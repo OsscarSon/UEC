@@ -1,0 +1,222 @@
+{
+  "generatedAt": "2026-11-30T18:23:11.695Z",
+  "chapters": [
+    {
+      "lessonKey": "化学1",
+      "chapter": 1,
+      "title": "绪论",
+      "path": "chem/chem01.md",
+      "bytes": 24602
+    },
+    {
+      "lessonKey": "化学2",
+      "chapter": 2,
+      "title": "水和氢",
+      "path": "chem/chem02.md",
+      "bytes": 19691
+    },
+    {
+      "lessonKey": "化学3",
+      "chapter": 3,
+      "title": "原子与分子",
+      "path": "chem/chem03.md",
+      "bytes": 46602
+    },
+    {
+      "lessonKey": "化学4",
+      "chapter": 4,
+      "title": "化学方程式与化学计算",
+      "path": "chem/chem04.md",
+      "bytes": 21070
+    },
+    {
+      "lessonKey": "化学5",
+      "chapter": 5,
+      "title": "原子结构",
+      "path": "chem/chem05.md",
+      "bytes": 32524
+    },
+    {
+      "lessonKey": "化学6",
+      "chapter": 6,
+      "title": "元素周期表",
+      "path": "chem/chem06.md",
+      "bytes": 27005
+    },
+    {
+      "lessonKey": "化学7",
+      "chapter": 7,
+      "title": "化学键与分子间作用力",
+      "path": "chem/chem07.md",
+      "bytes": 29997
+    },
+    {
+      "lessonKey": "化学8",
+      "chapter": 8,
+      "title": "氧化还原反应",
+      "path": "chem/chem08.md",
+      "bytes": 32893
+    },
+    {
+      "lessonKey": "化学9",
+      "chapter": 9,
+      "title": "IA族元素：钠和钾",
+      "path": "chem/chem09.md",
+      "bytes": 25127
+    },
+    {
+      "lessonKey": "化学10",
+      "chapter": 10,
+      "title": "IIA族元素：镁和钙",
+      "path": "chem/chem10.md",
+      "bytes": 32507
+    },
+    {
+      "lessonKey": "化学11",
+      "chapter": 11,
+      "title": "IIIA族元素：铝",
+      "path": "chem/chem11.md",
+      "bytes": 26027
+    },
+    {
+      "lessonKey": "化学12",
+      "chapter": 12,
+      "title": "IVA族元素：碳和硅",
+      "path": "chem/chem12.md",
+      "bytes": 27263
+    },
+    {
+      "lessonKey": "化学13",
+      "chapter": 13,
+      "title": "VA族元素：氮和磷",
+      "path": "chem/chem13.md",
+      "bytes": 44747
+    },
+    {
+      "lessonKey": "化学14",
+      "chapter": 14,
+      "title": "VIA族元素：氧和硫",
+      "path": "chem/chem14.md",
+      "bytes": 56514
+    },
+    {
+      "lessonKey": "化学15",
+      "chapter": 15,
+      "title": "VIIA族元素：卤素",
+      "path": "chem/chem15.md",
+      "bytes": 37843
+    },
+    {
+      "lessonKey": "化学16",
+      "chapter": 16,
+      "title": "过渡元素",
+      "path": "chem/chem16.md",
+      "bytes": 31779
+    },
+    {
+      "lessonKey": "化学17",
+      "chapter": 17,
+      "title": "气体",
+      "path": "chem/chem17.md",
+      "bytes": 48074
+    },
+    {
+      "lessonKey": "化学18",
+      "chapter": 18,
+      "title": "溶液及其性质",
+      "path": "chem/chem18.md",
+      "bytes": 48401
+    },
+    {
+      "lessonKey": "化学19",
+      "chapter": 19,
+      "title": "化学反应和能量",
+      "path": "chem/chem19.md",
+      "bytes": 34283
+    },
+    {
+      "lessonKey": "化学20",
+      "chapter": 20,
+      "title": "化学反应速率",
+      "path": "chem/chem20.md",
+      "bytes": 39872
+    },
+    {
+      "lessonKey": "化学21",
+      "chapter": 21,
+      "title": "化学平衡的移动",
+      "path": "chem/chem21.md",
+      "bytes": 34633
+    },
+    {
+      "lessonKey": "化学22",
+      "chapter": 22,
+      "title": "水溶液中的离子平衡",
+      "path": "chem/chem22.md",
+      "bytes": 37422
+    },
+    {
+      "lessonKey": "化学23",
+      "chapter": 23,
+      "title": "酸碱盐",
+      "path": "chem/chem23.md",
+      "bytes": 48384
+    },
+    {
+      "lessonKey": "化学24",
+      "chapter": 24,
+      "title": "电化学",
+      "path": "chem/chem24.md",
+      "bytes": 33581
+    },
+    {
+      "lessonKey": "化学25",
+      "chapter": 25,
+      "title": "核化学",
+      "path": "chem/chem25.md",
+      "bytes": 35277
+    }
+  ],
+  "bundles": [
+    {
+      "id": "chem-s1",
+      "title": "高中化学（上册）第1–16章完整知识包",
+      "path": "bundles/chem-s1.md",
+      "chapters": 16,
+      "bytes": 516276
+    },
+    {
+      "id": "chem-s2",
+      "title": "高中化学（中册）第17–25章完整知识包",
+      "path": "bundles/chem-s2.md",
+      "chapters": 9,
+      "bytes": 359999
+    }
+  ],
+  "scopes": [
+    {
+      "scope": "sem1_final",
+      "title": "兴华2027 第一学期期末考范围总包",
+      "path": "scopes/sem1_final.md",
+      "bytes": 194938
+    },
+    {
+      "scope": "pre_exam",
+      "title": "兴华2027 校内预试范围总包",
+      "path": "scopes/pre_exam.md",
+      "bytes": 557847
+    },
+    {
+      "scope": "sem2_final",
+      "title": "兴华2027 毕业考全范围总包",
+      "path": "scopes/sem2_final.md",
+      "bytes": 840728
+    },
+    {
+      "scope": "uec",
+      "title": "UEC 2027 正式统考范围总包",
+      "path": "scopes/uec.md",
+      "bytes": 885021
+    }
+  ]
+}

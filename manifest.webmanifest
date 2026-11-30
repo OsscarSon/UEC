@@ -1,0 +1,22 @@
+{
+  "name": "UEC 2027 高三理科作战系统",
+  "short_name": "UEC 2027",
+  "description": "物理、化学、生物、高级数学全科笔记、FSRS科学记忆、四科实战工具与Gemini联动复习平台",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f8f6",
+  "theme_color": "#178169",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

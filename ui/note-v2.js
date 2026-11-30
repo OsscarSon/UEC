@@ -129,7 +129,7 @@
       </article>`).join('')}</div>`;
 
     const v2FigsHtml = Array.isArray(v2Sec.diagrams) && v2Sec.diagrams.length
-      ? `<div class="note-v2-figure-grid">${v2Sec.diagrams.map(d => `<figure class="note-v2-figure"><button type="button" class="figure-open" data-a="figure-open" data-src="${safeEsc(d.src)}" data-caption="${safeEsc(d.caption || d.alt || '')}" aria-label="放大查看：${safeEsc(d.caption || d.alt || '')}"><img src="${safeEsc(d.src)}" alt="${safeEsc(d.alt || d.caption || '')}" loading="lazy"></button><figcaption>${d.pageRef ? `<span class="note-v2-page-tag">${safeEsc(d.pageRef)}</span> ` : ''}${richText(d.caption || '')} <span class="mu">· 点击放大</span></figcaption></figure>`).join('')}</div>`
+      ? `<div class="note-v2-figure-grid">${v2Sec.diagrams.map(d => `<figure class="note-v2-figure"><button type="button" class="figure-open" data-a="figure-open" data-src="${safeEsc(d.src)}" data-caption="${safeEsc(d.caption || d.alt || '')}" aria-label="放大查看：${safeEsc(d.caption || d.alt || '')}"><img src="${safeEsc(d.src)}" alt="${safeEsc(d.alt || d.caption || '')}" decoding="async"></button><figcaption>${d.pageRef ? `<span class="note-v2-page-tag">${safeEsc(d.pageRef)}</span> ` : ''}${richText(d.caption || '')} <span class="mu">· 点击放大</span></figcaption></figure>`).join('')}</div>`
       : '';
 
     const legacyFigs = (s.figs || [])
@@ -152,7 +152,7 @@
         <h5>${richText(p.title)}</h5>
         <p><b>典型错解：</b>${richText(p.wrong)}</p>
         <p><b>病因诊断：</b>${richText(p.diagnosis)}</p>
-        <p><b>正解规范：</b>${richText(p.right)}</p>
+        <p class="pitfall-right"><b>正解规范：</b>${richText(p.right)}</p>
         <p class="mu"><b>自检口诀：</b>${richText(p.checkRule)}</p>
       </article>`).join('')}</div>`;
 
@@ -232,13 +232,52 @@
     };
   }
 
-  // Wrap vLesson to render V2 chapter hero, scope pills, concept map, and strip duplicate legacy ex/pr dumps on V2 chapters.
+  const SCOPE_MAP = { sem1_final: '上半年期末考', pre_exam: '预试', sem2_final: '毕业考', uec: 'UEC 统考' };
+
+  function buildPrestudyPrompt(d, scopeLabels) {
+    return `我目前正在准备马来西亚独中 UEC 高三理科统考。请以金牌理科老师视角，帮我预习【${d[0]} ${d[1]} 第${d[2]}章：${d[3]}】。\n考纲条目：${d[4]}\n校内考试范围：${scopeLabels.join('、') || '全范围'}\n请输出：\n1. 本章核心概念框架（用直观逻辑串起来）\n2. 必须背牢的公式/定律与适用条件\n3. UEC Paper 1/Paper 2 最常出现的 3 个扣分陷阱\n4. 3 道由浅入深的自测题（含步骤解析）`;
+  }
+
+  // Wrap vLesson to render compact V2 chapter hero, tabbed metadata, unwritten syllabus card, and strip duplicate legacy dumps.
   const prevVLesson = window.vLesson;
   if (typeof prevVLesson === 'function') {
     window.vLesson = function (k) {
       const html = prevVLesson(k);
       const v2 = window.NOTES_V2?.[k];
-      if (!v2 || typeof document === 'undefined') return html;
+      if (typeof document === 'undefined') return html;
+
+      if (!v2) {
+        const L = typeof window.LS === 'function' ? window.LS(k) : null;
+        const d = typeof window.find === 'function' ? window.find(k) : null;
+        if (!L && d) {
+          const scopes = (window.ExamScopeHelper?.scopesFor?.(d[0], d[2]) || []).map(sc => SCOPE_MAP[sc] || sc);
+          const scopeHtml = scopes.map(sc => `<span class="note-v2-pill is-scope">${safeEsc(sc)}</span>`).join('');
+          const z = typeof window.zone === 'function' ? window.zone(d) : '';
+          const promptTxt = buildPrestudyPrompt(d, scopes);
+          return `<section class="syllabus-action-card">
+            <div class="note-v2-hero-header-bar">
+              <button data-a="tab" data-k="map">← 课程地图</button>
+              <span class="note-v2-pill">章节考纲作战卡 · 待精校编写</span>
+            </div>
+            <h3>${safeEsc((window.SN?.[d[0]] || d[0]))} 第${d[2]}章 · ${safeEsc(d[3])}</h3>
+            <div class="note-v2-badge-row">
+              <span class="tag P${safeEsc(d[6]?.[1] || '1')}">${safeEsc(d[6] || '核心')}</span>
+              ${z ? `<span class="tag zb">${safeEsc(z)}</span>` : ''}
+              ${scopeHtml}
+            </div>
+            <div class="syllabus-meta-grid">
+              <div class="syllabus-meta-box"><b>考纲条目</b><p>${safeEsc(d[4] || '对照 UEC 考纲')}</p></div>
+              <div class="syllabus-meta-box"><b>备考备注</b><p>${safeEsc(d[7] || '本章保留原目录，完整 Note V2 正在按大考优先级补齐。')}</p></div>
+            </div>
+            <div class="note-v2-actions">
+              <button type="button" class="primary" data-a="nb-copy-prestudy" data-prompt="${safeEsc(promptTxt)}">复制 Gemini Notebook 预习提示词</button>
+              <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">打开 AI 私教直接提问</button>
+              <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿纸</button>
+            </div>
+          </section>`;
+        }
+        return html;
+      }
 
       const holder = document.createElement('div');
       holder.innerHTML = html;
@@ -246,22 +285,51 @@
       const topCard = holder.firstElementChild;
       if (topCard) {
         topCard.classList.add('note-v2-hero');
-        const scopeMap = { sem1_final: '上半年期末考', pre_exam: '预试', sem2_final: '毕业考', uec: 'UEC 统考' };
-        const scopeHtml = (v2.examScopes || []).map(sc => `<span class="note-v2-pill is-scope">${scopeMap[sc] || sc}</span>`).join('');
-        const treeHtml = v2.chapterOverview?.conceptTree
-          ? `<div class="note-v2-overview-tree">${v2.chapterOverview.conceptTree.map(b => `<div class="note-v2-tree-branch"><b>${safeEsc(b.branch)}</b><ul>${b.items.map(it => `<li>${safeEsc(it)}</li>`).join('')}</ul></div>`).join('')}</div>`
-          : '';
-        const extraHero = document.createElement('div');
-        extraHero.innerHTML = `
+        const scopeHtml = (v2.examScopes || []).map(sc => `<span class="note-v2-pill is-scope">${SCOPE_MAP[sc] || sc}</span>`).join('');
+        const treeHtml = window.InteractiveBlocks?.renderConceptMindmap
+          ? window.InteractiveBlocks.renderConceptMindmap(v2)
+          : (v2.chapterOverview?.conceptTree
+            ? `<div class="note-v2-overview-tree">${v2.chapterOverview.conceptTree.map(b => `<div class="note-v2-tree-branch"><b>${safeEsc(b.branch)}</b><ul>${b.items.map(it => `<li>${safeEsc(it)}</li>`).join('')}</ul></div>`).join('')}</div>`
+            : '');
+        const examGuideHtml = `
+          ${v2.paperFocus?.length ? `<h5>命题结构对齐</h5>${richList(v2.paperFocus)}` : ''}
+          ${v2.solvingWorkflow?.length ? `<h5>标准解题流</h5>${richList(v2.solvingWorkflow, true)}` : ''}
+          ${v2.questionTypes?.length ? `<h5>高频题型</h5>${richList(v2.questionTypes)}` : ''}
+          ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}`;
+
+        const clozeOn = document.body?.classList?.contains('cloze-mode');
+        const focusOn = document.body?.classList?.contains('focus-reading');
+
+        const compactBar = document.createElement('div');
+        compactBar.innerHTML = `
           <div class="note-v2-badge-row">
             <span class="note-v2-pill">UEC 教材精校 V2 · 8模块</span>
             <span class="note-v2-pill is-source">${safeEsc(v2.bookCitation)}</span>
             ${scopeHtml}
           </div>
-          ${v2.chapterOverview?.summary ? `<p>${richText(v2.chapterOverview.summary)}</p>` : ''}
-          ${treeHtml}
-          ${v2.paperFocus?.length ? `<details style="margin-top:10px"><summary>兴华 2027 校内考 &amp; UEC 统考命题结构对齐</summary>${richList(v2.paperFocus)}</details>` : ''}`;
-        topCard.append(extraHero);
+          <div class="note-v2-actions" role="toolbar" aria-label="本章高效学习工具">
+            <button type="button" data-a="reader-v2-cloze" aria-pressed="${Boolean(clozeOn)}" title="快捷键 Space">挖空背诵</button>
+            <button type="button" data-a="fsrs-open-chapter" data-key="${safeEsc(k)}">60秒滑卡</button>
+            <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook</button>
+            <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">AI 私教</button>
+            <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿</button>
+            <button type="button" data-a="reader-v2-print">打印 PDF</button>
+            <button type="button" data-a="reader-focus" aria-pressed="${Boolean(focusOn)}" title="快捷键 F"><span>${focusOn ? '退出专注' : '专注模式'}</span></button>
+          </div>
+          <div class="note-v2-hero-tabs" role="tablist" aria-label="章节导览切换">
+            <button type="button" class="note-v2-hero-tab is-active" role="tab" aria-selected="true" data-a="reader-v2-hero-tab" data-pane="content">正文精讲</button>
+            <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="mindmap">概念导图</button>
+            <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="exam">考情与踩分攻略</button>
+          </div>
+          <div class="note-v2-hero-pane" data-hero-pane="mindmap">
+            ${v2.chapterOverview?.summary ? `<p>${richText(v2.chapterOverview.summary)}</p>` : ''}
+            ${treeHtml}
+          </div>
+          <div class="note-v2-hero-pane" data-hero-pane="exam">
+            ${examGuideHtml}
+          </div>
+          <div id="nb-chapter-notes" data-nb-key="${safeEsc(k)}"></div>`;
+        topCard.append(compactBar);
       }
 
       // Remove redundant legacy bottom ex/pr/toc/exam cards if already integrated inside V2 hero, reader rail & 8-module sections.
@@ -410,8 +478,79 @@
         } else {
           window.studyToast?.('此题已在错题本中');
         }
+      } else if (act === 'reader-v2-hero-tab') {
+        const hero = btn.closest('.note-v2-hero');
+        if (!hero) return;
+        const pane = btn.dataset.pane || 'content';
+        hero.querySelectorAll('.note-v2-hero-tab').forEach(t => {
+          const on = t === btn;
+          t.classList.toggle('is-active', on);
+          t.setAttribute('aria-selected', String(on));
+        });
+        hero.querySelectorAll('.note-v2-hero-pane').forEach(p => {
+          p.classList.toggle('is-active', p.dataset.heroPane === pane);
+        });
+      } else if (act === 'reader-v2-cloze') {
+        const on = document.body.classList.toggle('cloze-mode');
+        btn.setAttribute('aria-pressed', String(on));
+        document.querySelectorAll('.is-revealed').forEach(el => el.classList.remove('is-revealed'));
+        window.studyToast?.(on ? '已开启挖空背诵模式：点击模糊公式或要点即可揭晓' : '已关闭挖空背诵模式');
+      } else if (act === 'reader-v2-print') {
+        document.querySelectorAll('.lesson-section').forEach(d => { d.open = true; });
+        window.print();
+      } else if (act === 'nb-copy-prestudy') {
+        const txt = btn.dataset.prompt || '';
+        navigator.clipboard?.writeText(txt).then(
+          () => window.studyToast?.('已复制 Gemini Notebook 预习提示词！'),
+          () => window.studyToast?.('复制失败，请手动复制')
+        );
+      } else if (act === 'nb-open-chapter') {
+        window.NotebookBridge?.open?.(btn.dataset.key);
+      } else if (act === 'ai-open-chapter') {
+        window.AITutor?.open?.({ lessonKey: btn.dataset.key });
+      } else if (act === 'fsrs-open-chapter') {
+        window.FSRSCards?.openDeck?.({ chapterKey: btn.dataset.key, mode: 'chapter' });
+      } else if (act === 'scratch-open-chapter') {
+        window.ScratchpadDrawer?.open?.(btn.dataset.key);
       }
     });
+
+    document.addEventListener('click', ev => {
+      if (!document.body.classList.contains('cloze-mode')) return;
+      const target = ev.target.closest('.tex-block, .tex-inline, .note-v2-takeaway, .note-v2-cheatsheet li, .pitfall-right');
+      if (target) target.classList.toggle('is-revealed');
+    });
+
+    document.addEventListener('keydown', ev => {
+      if (ev.defaultPrevented || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      if (ev.target.closest('input, textarea, select, [contenteditable], .excalidraw, .uec-modal-backdrop, .uec-drawer')) return;
+      if (!document.querySelector('.lesson-section')) return;
+      if (ev.code === 'Space' && !ev.target.closest('button, a, summary')) {
+        ev.preventDefault();
+        const btn = document.querySelector('[data-a="reader-v2-cloze"]');
+        if (btn) btn.click();
+        else document.body.classList.toggle('cloze-mode');
+      } else if (ev.key.toLowerCase() === 'f') {
+        const btn = document.querySelector('[data-a="reader-focus"]');
+        if (btn) btn.click();
+      }
+    });
+
+    window.addEventListener('scroll', () => {
+      let bar = document.getElementById('reading-progress-bar');
+      if (!document.body.classList.contains('is-reader')) {
+        if (bar) bar.style.width = '0%';
+        return;
+      }
+      if (!bar) {
+        bar = document.createElement('div');
+        bar.id = 'reading-progress-bar';
+        document.body.append(bar);
+      }
+      const docH = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, (window.scrollY / docH) * 100));
+      bar.style.width = pct.toFixed(1) + '%';
+    }, { passive: true });
   }
 
   window.NoteV2 = {

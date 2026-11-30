@@ -12,6 +12,7 @@
     "build:exam-data": "node tools/build-exam-data.mjs",
     "build:kb": "node tools/build-knowledge-base.mjs",
     "build:notes-v2": "node tools/build-notes-v2.mjs",
+    "build:notebook": "node tools/build-notebook-packs.mjs",
     "test:exam-v2": "node tests/math-exams/engine-v2.cjs"
   },
   "dependencies": {
