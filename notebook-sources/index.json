@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:20:16.225Z",
+  "generatedAt": "2026-12-01T08:12:27.264Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -175,6 +175,20 @@
       "title": "核化学",
       "path": "chem/chem25.md",
       "bytes": 35277
+    },
+    {
+      "lessonKey": "化学26",
+      "chapter": 26,
+      "title": "有机化学",
+      "path": "chem/chem26.md",
+      "bytes": 32653
+    },
+    {
+      "lessonKey": "化学27",
+      "chapter": 27,
+      "title": "烷烃",
+      "path": "chem/chem27.md",
+      "bytes": 52659
     }
   ],
   "bundles": [
@@ -198,25 +212,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 194938
+      "bytes": 280252
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 557847
+      "bytes": 643161
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 840728
+      "bytes": 926042
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 885021
+      "bytes": 970335
     }
   ]
 }

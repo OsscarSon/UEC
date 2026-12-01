@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-01",
   "books": [
     {
       "id": "sm1-chemistry-2017",
@@ -62,6 +62,22 @@
         25
       ],
       "dataFile": "books/sm2-chemistry-2018.json"
+    },
+    {
+      "id": "sm3-chemistry-2019",
+      "subject": "化学",
+      "courseCode": "chemistry",
+      "title": "马来西亚华文独中教科书 · 高中适用 · 化学（下册）",
+      "shortTitle": "化下",
+      "volume": "下册",
+      "edition": "2019年12月第1版",
+      "driveFileId": "1pl1S9YkqKy3KtjLLLbxhTK-RJih9y0ph",
+      "status": "toc_complete_ch26_27_indexed",
+      "printedPages": 308,
+      "pdfPages": 314,
+      "pageOffset": 11,
+      "chaptersIndexed": [26, 27],
+      "dataFile": "books/sm3-chemistry-2019.json"
     }
   ]
 }

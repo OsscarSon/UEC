@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg27b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#141c24"/>
+    </linearGradient>
+    <marker id="arr27b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#5eead4"/>
+    </marker>
+    <marker id="arr27w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <rect width="860" height="410" rx="14" fill="url(#bg27b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="34" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 27-2 甲烷氯代自由基链式反应机理与多取代产物演进</text>
+  <text x="430" y="55" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.50–52 · 漫射光照触发 Cl—Cl 均裂，四步连环取代必得混合物</text>
+
+  <!-- Stage 1: Initiation -->
+  <rect x="24" y="76" width="248" height="174" rx="10" fill="#0f2321" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="148" y="102" text-anchor="middle" fill="#7dd3fc" font-size="14" font-weight="700">① 链引发（Initiation）</text>
+  <text x="148" y="136" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="700" font-family="monospace">Cl—Cl  ──hν──▶  2 Cl•</text>
+  <text x="40" y="172" fill="#cbd5e1" font-size="12">• 光照使 Cl—Cl 共价键均裂</text>
+  <text x="40" y="196" fill="#cbd5e1" font-size="12">• 产生高活性氯自由基 Cl•</text>
+  <text x="40" y="220" fill="#fca5a5" font-size="11.5">⚠ 不可用强光直射纯 Cl₂+CH₄（防爆炸）</text>
+
+  <!-- Stage 2: Propagation -->
+  <rect x="292" y="76" width="318" height="174" rx="10" fill="#0f2321" stroke="#2dd4bf" stroke-width="1.4"/>
+  <text x="451" y="102" text-anchor="middle" fill="#5eead4" font-size="14" font-weight="700">② 链增长（Propagation · 自由基传递）</text>
+  <rect x="310" y="118" width="282" height="44" rx="6" fill="#0b1918" stroke="#1e4642"/>
+  <text x="451" y="145" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-family="monospace">CH₄ + Cl• → •CH₃ + HCl</text>
+  <line x1="451" y1="162" x2="451" y2="180" stroke="#5eead4" stroke-width="1.6" marker-end="url(#arr27b)"/>
+  <rect x="310" y="182" width="282" height="52" rx="6" fill="#0b1918" stroke="#1e4642"/>
+  <text x="451" y="204" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-family="monospace">•CH₃ + Cl₂ → CH₃Cl + Cl•</text>
+  <text x="451" y="224" text-anchor="middle" fill="#6ee7b7" font-size="11.5">新生成的 Cl• 继续进攻下一分子，链式循环！</text>
+
+  <!-- Stage 3: Termination -->
+  <rect x="630" y="76" width="206" height="174" rx="10" fill="#0f2321" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="733" y="102" text-anchor="middle" fill="#fda4af" font-size="14" font-weight="700">③ 链终止（Termination）</text>
+  <text x="646" y="138" fill="#cbd5e1" font-size="12.5" font-family="monospace">Cl• + Cl• → Cl₂</text>
+  <text x="646" y="166" fill="#cbd5e1" font-size="12.5" font-family="monospace">•CH₃ + Cl• → CH₃Cl</text>
+  <text x="646" y="194" fill="#cbd5e1" font-size="12.5" font-family="monospace">•CH₃ + •CH₃ → C₂H₆</text>
+  <text x="646" y="224" fill="#fca5a5" font-size="11.5">两自由基偶联成稳定分子</text>
+
+  <!-- Bottom: Sequential substitution chain -->
+  <rect x="24" y="268" width="812" height="118" rx="10" fill="#0f2321" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="44" y="294" fill="#fde68a" font-size="13.5" font-weight="700">连续四步取代链（即使 1:1 投料也停不下来，四产物与 HCl 共存）：</text>
+
+  <g font-family="monospace" font-size="13" font-weight="700">
+    <rect x="44" y="312" width="110" height="54" rx="8" fill="#132b29" stroke="#38bdf8"/>
+    <text x="99" y="336" text-anchor="middle" fill="#f8fafc">CH₄</text>
+    <text x="99" y="355" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="sans-serif">气体</text>
+
+    <line x1="156" y1="339" x2="198" y2="339" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr27w)"/>
+    <text x="177" y="330" text-anchor="middle" fill="#fde68a" font-size="10.5">+Cl₂</text>
+
+    <rect x="202" y="312" width="122" height="54" rx="8" fill="#132b29" stroke="#2dd4bf"/>
+    <text x="263" y="336" text-anchor="middle" fill="#5eead4">CH₃Cl</text>
+    <text x="263" y="355" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="sans-serif">一氯甲烷(气)</text>
+
+    <line x1="326" y1="339" x2="368" y2="339" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr27w)"/>
+    <text x="347" y="330" text-anchor="middle" fill="#fde68a" font-size="10.5">+Cl₂</text>
+
+    <rect x="372" y="312" width="126" height="54" rx="8" fill="#132b29" stroke="#2dd4bf"/>
+    <text x="435" y="336" text-anchor="middle" fill="#5eead4">CH₂Cl₂</text>
+    <text x="435" y="355" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="sans-serif">二氯甲烷(油状液)</text>
+
+    <line x1="500" y1="339" x2="542" y2="339" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr27w)"/>
+    <text x="521" y="330" text-anchor="middle" fill="#fde68a" font-size="10.5">+Cl₂</text>
+
+    <rect x="546" y="312" width="126" height="54" rx="8" fill="#132b29" stroke="#2dd4bf"/>
+    <text x="609" y="336" text-anchor="middle" fill="#5eead4">CHCl₃</text>
+    <text x="609" y="355" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="sans-serif">氯仿(麻醉液)</text>
+
+    <line x1="674" y1="339" x2="716" y2="339" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr27w)"/>
+    <text x="695" y="330" text-anchor="middle" fill="#fde68a" font-size="10.5">+Cl₂</text>
+
+    <rect x="720" y="312" width="100" height="54" rx="8" fill="#132b29" stroke="#fb7185"/>
+    <text x="770" y="336" text-anchor="middle" fill="#fda4af">CCl₄</text>
+    <text x="770" y="355" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="sans-serif">四氯化碳(液)</text>
+  </g>
+</svg>
