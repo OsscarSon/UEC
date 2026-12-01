@@ -29,9 +29,22 @@ function units(code){const s=courses().find(s=>s.code===code);if(!s)return[];ret
 function state(code,ch){return code.startsWith('adv_math_')?S.mathSubjects[code]?.chapters?.[ch]||{}:{learned_at:S.learn[(subjectByCode(code)?.legacy||'')+ch],rv:S.rv[(subjectByCode(code)?.legacy||'')+ch]||[],legacy_mastery:S.mast[(subjectByCode(code)?.legacy||'')+ch]};}
 function href(code,ch,section=''){return code.startsWith('adv_math_')?'#subject='+code+(ch?'&chapter='+ch:'')+(section?'&section='+section:''):'#lesson='+encodeURIComponent((subjectByCode(code)?.legacy||'')+ch)+(section?'&section='+section:'');}
 function record(type,detail={}){const d=ensure();d.events.push({type,date:today(),at:Date.now(),...detail});save();}
-function plan(){const d=ensure(),date=today(),scope=window.ExamScopeHelper?.getCurrentScope?.()||'all';if(!d.plans[date]){
- const codes=['physics','chemistry','biology',new Date().getDate()%2?'adv_math_i':'adv_math_ii'];
- d.plans[date]=codes.map(code=>{const allNotes=units(code).filter(x=>LS(K(x))),scoped=scope==='all'?allNotes:allNotes.filter(x=>window.ExamScopeHelper.matchesChapter(code,x[2],scope)),list=scoped.length?scoped:allNotes,u=list.find(x=>!state(code,x[2]).learned_at)||list[0],s=LS(K(u)).sections[0];return{id:code+'-'+u[2],course:code,chapter:u[2],section:s?.id||'',title:s?s.id+' '+s.t:u[3],done:false};});save();}
+function plan(){const d=ensure(),date=today(),scope=window.ExamScopeHelper?.getCurrentScope?.()||'all';
+ const existing=d.plans[date];
+ const onlyOldP0=Array.isArray(existing)&&existing.length>0&&existing.every(t=>!t.done&&String(t.id||'').match(/-(1|2|9|12)$/));
+ if(!existing||onlyOldP0){
+  const codes=['physics','chemistry','biology','adv_math_ii'];
+  d.plans[date]=codes.map(code=>{
+   const allNotes=units(code).filter(x=>LS(K(x))&&x[6]!=='P0');
+   const pool=allNotes.length?allNotes:units(code).filter(x=>LS(K(x)));
+   const scoped=scope==='all'?pool.filter(x=>(window.ExamScopeHelper?.scopesFor?.(code,x[2])||[]).length>0):pool.filter(x=>window.ExamScopeHelper.matchesChapter(code,x[2],scope));
+   const list=scoped.length?scoped:pool;
+   const u=list.find(x=>!state(code,x[2]).learned_at&&window.NOTES_V2?.[K(x)])||list.find(x=>!state(code,x[2]).learned_at)||list[0];
+   const s=LS(K(u)).sections[0];
+   return{id:code+'-'+u[2],course:code,chapter:u[2],section:s?.id||'',title:s?s.id+' '+s.t:u[3],done:false};
+  });
+  save();
+ }
  return d.plans[date];}
 function due(){const out=[];for(const course of courses())for(const d of units(course.code)){const st=state(course.code,d[2]);if(!st.learned_at)continue;const elapsed=days(st.learned_at,today()),interval=IV.find(v=>!(st.rv||[]).includes(v)&&elapsed>=v);if(interval)out.push({course:course.code,chapter:d[2],title:d[3],interval,overdue:elapsed-interval});}return out.sort((a,b)=>b.overdue-a.overdue);}
 function activeErrors(){return S.err.map((e,index)=>({e,index})).filter(({e})=>!(e.s==='数学'&&!e.subject_code));}

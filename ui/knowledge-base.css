@@ -1,37 +1,46 @@
-/* Built-in Textbook Knowledge Base Workspace Stylesheet */
+/* Interactive 2-Column Electronic Textbook Knowledge Base Stylesheet */
 
 .kb-shelf {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 12px;
+  gap: 10px;
   margin-bottom: 14px;
 }
 
 .kb-book-card {
-  background: var(--cd);
-  border: 1px solid var(--bd);
-  border-left: 4px solid var(--ac);
+  text-align: left;
+  background: var(--ed-surface, var(--cd));
+  border: 1px solid var(--ed-border, var(--bd));
+  border-left: 4px solid var(--ed-accent, var(--ac));
   border-radius: 12px;
-  padding: 13px 15px;
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kb-book-card.is-active {
+  background: var(--ed-accent-soft, var(--ac2));
+  border-color: var(--ed-accent, var(--ac));
 }
 
 .kb-book-card h3 {
-  margin: 4px 0 6px;
-  font-size: 15.5px;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.4;
 }
 
-.kb-meta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 8px;
+.kb-book-progress {
+  width: 100%;
+  margin-top: 2px;
 }
 
 .kb-mode-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .kb-mode-tabs button {
@@ -41,9 +50,71 @@
 }
 
 .kb-mode-tabs button.on {
-  background: var(--ac);
+  background: var(--ed-accent, var(--ac));
   color: #fff;
-  border-color: var(--ac);
+  border-color: var(--ed-accent, var(--ac));
+}
+
+.kb-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.kb-sidebar-toc {
+  position: sticky;
+  top: 86px;
+  max-height: calc(100dvh - 110px);
+  overflow-y: auto;
+  background: var(--ed-surface, var(--cd));
+  border: 1px solid var(--ed-border, var(--bd));
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.kb-toc-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--ed-border, var(--bd));
+}
+
+.kb-chapter-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kb-ch-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  text-align: left;
+  font-size: 12.5px;
+  padding: 6px 9px;
+  min-height: 32px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.kb-ch-btn:hover {
+  background: var(--ed-subtle, var(--bg));
+}
+
+.kb-ch-btn.is-active {
+  background: var(--ed-accent-soft, var(--ac2));
+  color: var(--ed-accent, var(--ac));
+  font-weight: 600;
+}
+
+.kb-toolbar-panel {
+  margin-bottom: 14px;
 }
 
 .kb-filter-bar {
@@ -54,29 +125,52 @@
   margin-bottom: 10px;
 }
 
-.kb-filter-bar input[type="search"],
-.kb-filter-bar input[type="text"] {
+.kb-filter-bar input[type="search"] {
   flex: 1;
   min-width: 180px;
+}
+
+.kb-filter-bar button.on {
+  background: var(--ed-accent, var(--ac));
+  color: #fff;
+  border-color: var(--ed-accent, var(--ac));
 }
 
 .kb-type-chips {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 12px;
 }
 
 .kb-type-chips button {
-  font-size: 12.5px;
+  font-size: 12px;
   padding: 4px 10px;
+  min-height: 28px;
   border-radius: 999px;
 }
 
 .kb-type-chips button.on {
-  background: var(--ac);
+  background: var(--ed-accent, var(--ac));
   color: #fff;
-  border-color: var(--ac);
+  border-color: var(--ed-accent, var(--ac));
+}
+
+.kb-chapter-group {
+  margin-bottom: 20px;
+}
+
+.kb-chapter-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--ed-border, var(--bd));
+}
+
+.kb-chapter-head h3 {
+  margin: 0;
+  font-size: 15.5px;
 }
 
 .kb-entry-list {
@@ -86,15 +180,24 @@
 }
 
 .kb-entry-card {
-  background: var(--cd);
-  border: 1px solid var(--bd);
+  background: var(--ed-surface, var(--cd));
+  border: 1px solid var(--ed-border, var(--bd));
+  border-left: 4px solid var(--ed-teal, #0d9488);
   border-radius: 12px;
   padding: 13px 15px;
 }
 
+.kb-entry-card[data-entry-type="law"] { border-left-color: var(--ed-indigo, #4f46e5); }
+.kb-entry-card[data-entry-type="formula"] { border-left-color: #2563eb; }
+.kb-entry-card[data-entry-type="experiment"] { border-left-color: var(--ed-amber, #d97706); }
+.kb-entry-card[data-entry-type="table"] { border-left-color: var(--ed-violet, #7c3aed); }
+
 .kb-entry-card.is-highlighted {
-  border-color: var(--ac);
-  box-shadow: 0 0 0 2px rgba(47, 111, 94, 0.22);
+  box-shadow: 0 0 0 2px var(--ed-accent, var(--ac));
+}
+
+.kb-entry-card.is-read {
+  opacity: 0.88;
 }
 
 .kb-entry-head {
@@ -106,13 +209,25 @@
   margin-bottom: 6px;
 }
 
+.kb-entry-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+}
+
+.is-read-btn {
+  color: var(--ed-accent, var(--ac)) !important;
+  font-weight: 600;
+}
+
 .kb-entry-type {
   font-size: 11.5px;
   font-weight: 700;
   padding: 2px 8px;
   border-radius: 999px;
-  background: var(--ac2);
-  color: var(--ac);
+  background: var(--ed-accent-soft, var(--ac2));
+  color: var(--ed-accent, var(--ac));
 }
 
 .kb-entry-card h4 {
@@ -120,26 +235,46 @@
   font-size: 15px;
 }
 
-.kb-entry-card .tex-block {
-  margin: 8px 0;
-  padding: 8px 10px;
-  background: var(--bg);
-  border: 1px solid var(--bd);
-  border-radius: 8px;
-  overflow-x: auto;
+.kb-cloze-on .kb-cloze-target {
+  filter: blur(5px);
+  cursor: pointer;
+  transition: filter 0.16s ease;
+}
+
+.kb-cloze-on .kb-cloze-target.is-revealed {
+  filter: none;
+}
+
+.kb-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.kb-org-detail {
+  margin-top: 14px;
+}
+
+.kb-org-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+  margin-top: 8px;
 }
 
 .kb-toc-grid {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+  margin-bottom: 14px;
 }
 
 .kb-toc-chapter {
-  background: var(--cd);
-  border: 1px solid var(--bd);
+  background: var(--ed-surface, var(--cd));
+  border: 1px solid var(--ed-border, var(--bd));
   border-radius: 12px;
-  padding: 11px 14px;
+  padding: 10px 14px;
 }
 
 .kb-toc-chapter > summary {
@@ -155,4 +290,14 @@
   padding-left: 18px;
   font-size: 13.5px;
   line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .kb-layout {
+    grid-template-columns: 1fr;
+  }
+  .kb-sidebar-toc {
+    position: static;
+    max-height: 220px;
+  }
 }
