@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg30b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#0f2321"/>
+    </linearGradient>
+    <marker id="arrTeal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrSky" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect width="860" height="410" rx="14" fill="url(#bg30b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 30-2 甲苯的双重活性：甲基对苯环的邻对位致活 vs 苯环对侧链的活化</text>
+  <text x="430" y="53" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.130–132 · 基团相互影响决定反应部位：催化剂（FeCl₃ / 混酸）攻苯环邻对位；光照或 KMnO₄ 攻侧链</text>
+
+  <!-- Center Toluene Node -->
+  <rect x="330" y="138" width="200" height="175" rx="14" fill="#0b1918" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="430" y="162" text-anchor="middle" fill="#5eead4" font-size="14" font-weight="700">甲苯（C₆H₅—CH₃）</text>
+  <!-- Toluene drawing -->
+  <polygon points="430,206 460,223 460,257 430,274 400,257 400,223" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
+  <circle cx="430" cy="240" r="18" fill="none" stroke="#2dd4bf" stroke-width="1.8"/>
+  <line x1="430" y1="206" x2="430" y2="188" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="430" y="182" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700">CH₃</text>
+  <!-- Highlight ortho/para positions -->
+  <circle cx="460" cy="223" r="4.5" fill="#fb7185"/>
+  <circle cx="400" cy="223" r="4.5" fill="#fb7185"/>
+  <circle cx="430" cy="274" r="4.5" fill="#fb7185"/>
+  <text x="469" y="220" fill="#fda4af" font-size="10">邻</text>
+  <text x="383" y="220" fill="#fda4af" font-size="10">邻</text>
+  <text x="438" y="286" fill="#fda4af" font-size="10">对</text>
+  <text x="430" y="303" text-anchor="middle" fill="#94a3b8" font-size="11">红点：邻对位（2,4,6）电子云密度高</text>
+
+  <!-- Left Panel: Ring Activation (Nitration TNT & FeCl3 Halogenation) -->
+  <rect x="20" y="74" width="276" height="314" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="158" y="100" text-anchor="middle" fill="#2dd4bf" font-size="14" font-weight="700">一、甲基致活苯环（邻/对位取代）</text>
+
+  <!-- Reaction 1: TNT -->
+  <rect x="34" y="114" width="248" height="142" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="46" y="135" fill="#fb7185" font-size="12.5" font-weight="700">1. 硝化反应（30℃ 一硝基；100℃ 得 TNT）</text>
+  <!-- TNT miniature structure -->
+  <polygon points="158,158 182,172 182,200 158,214 134,200 134,172" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="158" cy="186" r="13" fill="none" stroke="#2dd4bf" stroke-width="1.5"/>
+  <line x1="158" y1="158" x2="158" y2="147" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="158" y="144" text-anchor="middle" fill="#fbbf24" font-size="10.5" font-weight="700">CH₃</text>
+  <text x="198" y="176" fill="#fda4af" font-size="10.5" font-weight="700">NO₂</text>
+  <text x="104" y="176" fill="#fda4af" font-size="10.5" font-weight="700">O₂N</text>
+  <text x="158" y="229" text-anchor="middle" fill="#fda4af" font-size="10.5" font-weight="700">NO₂</text>
+  <text x="158" y="247" text-anchor="middle" fill="#e2e8f0" font-size="11.5">2,4,6-三硝基甲苯（TNT）+ 3H₂O</text>
+
+  <!-- Reaction 2: FeCl3 ring halogenation -->
+  <rect x="34" y="268" width="248" height="104" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="46" y="289" fill="#5eead4" font-size="12.5" font-weight="700">2. 苯环卤代（必须加 FeCl₃ / Fe 催化剂）</text>
+  <text x="46" y="311" fill="#e2e8f0" font-size="11.5">+ Cl₂ / 液 Br₂  →  邻氯（溴）甲苯</text>
+  <text x="46" y="330" fill="#e2e8f0" font-size="11.5">                    + 对氯（溴）甲苯 + HX</text>
+  <text x="46" y="356" fill="#94a3b8" font-size="11">提示：甲基是活化基，比苯更易发生亲电取代</text>
+
+  <!-- Arrows from Center to Left -->
+  <path d="M330,192 L302,192" fill="none" stroke="#2dd4bf" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+  <text x="314" y="182" text-anchor="middle" fill="#99f6e4" font-size="10">混酸</text>
+  <path d="M330,280 L302,280" fill="none" stroke="#2dd4bf" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+  <text x="314" y="270" text-anchor="middle" fill="#99f6e4" font-size="10">FeCl₃</text>
+
+  <!-- Right Panel: Side-chain Activation -->
+  <rect x="564" y="74" width="276" height="314" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="702" y="100" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="700">二、苯环活化侧链（甲基反应）</text>
+
+  <!-- Side-chain Radical Chlorination -->
+  <rect x="578" y="114" width="248" height="124" rx="8" fill="#0b1918" stroke="#524119"/>
+  <text x="590" y="135" fill="#fbbf24" font-size="12.5" font-weight="700">1. 光照自由基取代（取代在甲基上！）</text>
+  <text x="590" y="158" fill="#e2e8f0" font-size="11.5">条件：Cl₂ + 光照（hν），无铁催化</text>
+  <text x="590" y="182" fill="#fde68a" font-size="12" font-weight="700">C₆H₅—CH₃ + Cl₂ → C₆H₅—CH₂Cl + HCl</text>
+  <text x="590" y="203" fill="#cbd5e1" font-size="11">产物：1-氯基-1-苯基甲烷（苄基氯）</text>
+  <text x="590" y="222" fill="#94a3b8" font-size="10.5">（类比烷烃氯代，可得一/二/三氯代混合物）</text>
+
+  <!-- Side-chain KMnO4 Oxidation -->
+  <rect x="578" y="250" width="248" height="122" rx="8" fill="#0b1918" stroke="#1e4d6b"/>
+  <text x="590" y="271" fill="#38bdf8" font-size="12.5" font-weight="700">2. 酸性 KMnO₄ 氧化（鉴别苯 vs 甲苯）</text>
+  <text x="590" y="294" fill="#e2e8f0" font-size="11.5">条件：酸性 KMnO₄ 溶液，加热（Δ）</text>
+  <text x="590" y="317" fill="#bae6fd" font-size="12" font-weight="700">C₆H₅—CH₃ → C₆H₅—COOH（苯甲酸）</text>
+  <text x="590" y="338" fill="#2dd4bf" font-size="11" font-weight="700">现象：紫红色褪去！</text>
+  <text x="590" y="357" fill="#fb7185" font-size="10.5">关键规则：仅限含 α-H 的侧链（叔丁基苯不反应）</text>
+
+  <!-- Arrows from Center to Right -->
+  <path d="M530,192 L558,192" fill="none" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrAmber)"/>
+  <text x="545" y="182" text-anchor="middle" fill="#fde68a" font-size="10">光照</text>
+  <path d="M530,280 L558,280" fill="none" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrSky)"/>
+  <text x="546" y="270" text-anchor="middle" fill="#bae6fd" font-size="10">KMnO₄</text>
+
+  <!-- Top / Bottom Callout -->
+  <rect x="330" y="76" width="200" height="48" rx="8" fill="#132a27" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="430" y="96" text-anchor="middle" fill="#e2f7f3" font-size="11.5" font-weight="700">苯 vs 烷基苯鉴别口诀</text>
+  <text x="430" y="114" text-anchor="middle" fill="#99f6e4" font-size="11">热酸性 KMnO₄：苯不褪色，甲苯褪色</text>
+
+  <rect x="330" y="326" width="200" height="60" rx="8" fill="#132a27" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="430" y="346" text-anchor="middle" fill="#fbbf24" font-size="11.5" font-weight="700">定位顺序陷阱（合成常考）</text>
+  <text x="430" y="363" text-anchor="middle" fill="#cbd5e1" font-size="10.5">苯→氯苯→对硝基氯苯（Cl 邻对位）</text>
+  <text x="430" y="378" text-anchor="middle" fill="#cbd5e1" font-size="10.5">苯→硝基苯→间氯硝基苯（NO₂ 间位）</text>
+</svg>

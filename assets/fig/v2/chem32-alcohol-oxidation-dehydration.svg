@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg32a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#102024"/>
+    </linearGradient>
+    <marker id="arr32a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arr32aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arr32aSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg32a)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="17.5" font-weight="700">图 32-1 醇的三大断键模式与条件控制：取代 · 消去/成醚 · 催化氧化</text>
+  <text x="430" y="52" text-anchor="middle" fill="#89b8b0" font-size="12">化下 p.173–178 · 反应条件（温度/试剂）决定断键部位，伯/仲/叔醇结构决定氧化产物</text>
+
+  <!-- Top Center: Ethanol Bond Cleavage Map -->
+  <rect x="110" y="66" width="640" height="82" rx="10" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="130" y="88" fill="#5eead4" font-size="12.5" font-weight="700">乙醇分子断键定位图</text>
+
+  <text x="315" y="114" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700" font-family="monospace">H — CH₂ — CH₂ — O — H</text>
+  <!-- Cleavage markers -->
+  <line x1="227" y1="95" x2="227" y2="124" stroke="#fbbf24" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="227" y="139" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">④ β-H (170℃消去)</text>
+
+  <line x1="312" y1="95" x2="312" y2="124" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="312" y="139" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="700">③ α-H (氧化必断)</text>
+
+  <line x1="382" y1="95" x2="382" y2="124" stroke="#fb7185" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="394" y="139" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="700">② C—O (HX/170℃)</text>
+
+  <line x1="422" y1="95" x2="422" y2="124" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="488" y="139" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="700">① O—H (Na/氧化/酯化)</text>
+
+  <rect x="565" y="76" width="170" height="62" rx="8" fill="#132b29" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="650" y="96" text-anchor="middle" fill="#99f6e4" font-size="11.5" font-weight="700">核心规律速记</text>
+  <text x="650" y="114" text-anchor="middle" fill="#cbd5e1" font-size="11">催化氧化：断 ① + ③</text>
+  <text x="650" y="130" text-anchor="middle" fill="#cbd5e1" font-size="11">分子内脱水：断 ② + ④</text>
+
+  <!-- Left Column: Substitution -->
+  <rect x="24" y="162" width="256" height="230" rx="10" fill="#0f2321" stroke="#2dd4bf" stroke-width="1.2"/>
+  <rect x="24" y="162" width="256" height="32" rx="10" fill="#134e4a"/>
+  <text x="152" y="183" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="700">一、取代反应（O—H 或 C—O）</text>
+
+  <text x="38" y="214" fill="#5eead4" font-size="12" font-weight="700">1. 与活泼金属 Na 反应（断 ① O—H）</text>
+  <text x="38" y="232" fill="#f8fafc" font-size="11.5" font-family="monospace">2ROH + 2Na → 2RONa + H₂↑</text>
+  <text x="38" y="249" fill="#94a3b8" font-size="11">钠沉于乙醇底部，反应比与水缓和得多</text>
+
+  <line x1="38" y1="262" x2="266" y2="262" stroke="#1e4642" stroke-width="1"/>
+
+  <text x="38" y="282" fill="#fda4af" font-size="12" font-weight="700">2. 与 HX / PX₃ / PX₅ 取代（断 ② C—O）</text>
+  <text x="38" y="301" fill="#f8fafc" font-size="11.5" font-family="monospace">CH₃CH₂OH + HBr ⇌ CH₃CH₂Br + H₂O</text>
+  <text x="38" y="320" fill="#f8fafc" font-size="11.5" font-family="monospace">3ROH + PX₃ → 3RX + H₃PO₃</text>
+  <text x="38" y="339" fill="#cbd5e1" font-size="11">ROH + PCl₅ → RCl + POCl₃ + HCl↑(白雾)</text>
+  <rect x="38" y="352" width="228" height="28" rx="6" fill="#162e2b" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <text x="152" y="370" text-anchor="middle" fill="#99f6e4" font-size="11">PCl₅ 产生 HCl 白雾可用于检验 —OH</text>
+
+  <!-- Middle Column: Dehydration -->
+  <rect x="294" y="162" width="268" height="230" rx="10" fill="#0f2321" stroke="#fbbf24" stroke-width="1.2"/>
+  <rect x="294" y="162" width="268" height="32" rx="10" fill="#423211"/>
+  <text x="428" y="183" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="700">二、浓 H₂SO₄ 脱水（温度控向）</text>
+
+  <rect x="308" y="206" width="240" height="82" rx="8" fill="#1b1810" stroke="#f59e0b" stroke-opacity="0.7"/>
+  <text x="320" y="225" fill="#fbbf24" font-size="12" font-weight="700">170℃ 分子内脱水（消去反应）</text>
+  <text x="320" y="245" fill="#f8fafc" font-size="11.5" font-family="monospace">CH₃CH₂OH ──→ CH₂=CH₂↑ + H₂O</text>
+  <text x="320" y="263" fill="#cbd5e1" font-size="11">断 ② C—O 与 ④ β-H；需存在 β-H！</text>
+  <text x="320" y="279" fill="#94a3b8" font-size="10.5">例：(CH₃)₃CCH₂OH 无 β-H，不按此式消去</text>
+
+  <rect x="308" y="298" width="240" height="82" rx="8" fill="#132528" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="320" y="317" fill="#7dd3fc" font-size="12" font-weight="700">140℃ 分子间脱水（取代反应）</text>
+  <text x="320" y="337" fill="#f8fafc" font-size="11.5" font-family="monospace">2C₂H₅OH ──→ C₂H₅OC₂H₅ + H₂O</text>
+  <text x="320" y="355" fill="#cbd5e1" font-size="11">一分子断 O—H，另一分子断 C—O</text>
+  <text x="320" y="371" fill="#94a3b8" font-size="10.5">产物：乙醚（b.p. 34.5℃，易燃麻醉剂）</text>
+
+  <!-- Right Column: Oxidation -->
+  <rect x="576" y="162" width="260" height="230" rx="10" fill="#0f2321" stroke="#38bdf8" stroke-width="1.2"/>
+  <rect x="576" y="162" width="260" height="32" rx="10" fill="#0c3a4f"/>
+  <text x="706" y="183" text-anchor="middle" fill="#bae6fd" font-size="13.5" font-weight="700">三、氧化规律与酒驾检测</text>
+
+  <text x="590" y="213" fill="#5eead4" font-size="12" font-weight="700">1. Cu/Ag 催化氧化（需有 α-H）</text>
+  <text x="590" y="231" fill="#f8fafc" font-size="11" font-family="monospace">2CH₃CH₂OH + O₂ ─Cu/Δ→ 2CH₃CHO + 2H₂O</text>
+
+  <rect x="590" y="242" width="232" height="74" rx="7" fill="#0b1918" stroke="#244a4e"/>
+  <text x="600" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 一级醇 (—CH₂OH)：[O]→ 醛 [O]→ 羧酸</text>
+  <text x="600" y="280" fill="#7dd3fc" font-size="11.5" font-weight="700">• 二级醇 (>CHOH)：[O]→ 酮（止于酮）</text>
+  <text x="600" y="300" fill="#fda4af" font-size="11.5" font-weight="700">• 三级醇 (>COH)：无 α-H，不被氧化！</text>
+
+  <rect x="590" y="324" width="232" height="56" rx="7" fill="#29161b" stroke="#fb7185" stroke-opacity="0.7"/>
+  <text x="600" y="343" fill="#fda4af" font-size="11.5" font-weight="700">2. 强氧化剂鉴别 &amp; 查酒驾（p.173, 175）</text>
+  <text x="600" y="361" fill="#f8fafc" font-size="11">CrO₃ / K₂Cr₂O₇(H⁺)：橙红色 → 蓝绿色 Cr³⁺</text>
+  <text x="600" y="375" fill="#cbd5e1" font-size="10.5">KMnO₄(H⁺)：紫色 → 粉红/无色 Mn²⁺（叔醇不变）</text>
+</svg>

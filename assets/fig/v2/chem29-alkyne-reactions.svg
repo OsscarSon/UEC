@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg29b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <marker id="arrT" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg29b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="33" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 29-2 炔烃核心反应网络与实验室电石制乙炔除杂流程</text>
+  <text x="430" y="54" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.101–106 · 两步可控加成 · 烯醇互变重排为醛/酮 · 端炔金属炔化物鉴别 · CuSO₄ 除 H₂S/PH₃</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="466" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="257" y="95" text-anchor="middle" fill="#5eead4" font-size="14.5" font-weight="700">一、炔烃特征转化网络（两步加成 / 水化重排 / 端炔沉淀）</text>
+
+  <!-- Central Hub -->
+  <rect x="192" y="196" width="130" height="40" rx="10" fill="#133b36" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="257" y="221" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">HC≡CH / R-C≡CH</text>
+
+  <!-- Top-Left: Hydrogenation -->
+  <rect x="38" y="110" width="184" height="62" rx="8" fill="#0b1918" stroke="#38bdf8" stroke-width="1"/>
+  <text x="130" y="128" text-anchor="middle" fill="#7dd3fc" font-size="11.8" font-weight="700">1. 分步催化加氢</text>
+  <text x="130" y="146" text-anchor="middle" fill="#cbd5e1" font-size="11">+ H₂（Lindlar）→ 烯烃（内炔得顺式）</text>
+  <text x="130" y="163" text-anchor="middle" fill="#cbd5e1" font-size="11">+ 2H₂（Ni/Pd）→ 饱和烷烃</text>
+  <path d="M210,196 L160,174" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrB)"/>
+
+  <!-- Top-Right: HX / X2 addition -->
+  <rect x="292" y="110" width="184" height="62" rx="8" fill="#0b1918" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="384" y="128" text-anchor="middle" fill="#5eead4" font-size="11.8" font-weight="700">2. 加 HCl / 卤素（马氏规则）</text>
+  <text x="384" y="146" text-anchor="middle" fill="#cbd5e1" font-size="11">+ HCl (HgCl₂) → CH₂=CHCl (氯乙烯)</text>
+  <text x="384" y="163" text-anchor="middle" fill="#fde68a" font-size="11">再 + HCl → CH₃CHCl₂（1,1-二氯乙烷）</text>
+  <path d="M304,196 L354,174" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrT)"/>
+
+  <!-- Bottom-Left: Hydration & Tautomerism -->
+  <rect x="38" y="264" width="208" height="112" rx="8" fill="#0b1918" stroke="#fbbf24" stroke-width="1.1"/>
+  <text x="142" y="284" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">3. 水化重排（H₂O / H₂SO₄·HgSO₄）</text>
+  <text x="142" y="305" text-anchor="middle" fill="#94a3b8" font-size="11">HC≡CH + H₂O → [CH₂=CH—OH] (不稳定烯醇)</text>
+  <text x="142" y="325" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">──重排──▶ CH₃CHO（乙醛）</text>
+  <text x="142" y="347" text-anchor="middle" fill="#cbd5e1" font-size="11">端炔 RC≡CH + H₂O → <tspan fill="#fde68a" font-weight="700">RCOCH₃（甲基酮）</tspan></text>
+  <text x="142" y="365" text-anchor="middle" fill="#94a3b8" font-size="10.5">如丙炔水化得丙酮（遵循马氏规则）</text>
+  <path d="M210,236 L166,262" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrA)"/>
+
+  <!-- Bottom-Right: Terminal alkyne precipitates -->
+  <rect x="256" y="264" width="220" height="112" rx="8" fill="#132c29" stroke="#fb7185" stroke-width="1.1"/>
+  <text x="366" y="284" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="700">4. 端炔 ≡C—H 鉴别（生成金属炔化物）</text>
+  <text x="366" y="306" text-anchor="middle" fill="#cbd5e1" font-size="11">+ Ag(NH₃)₂⁺ → <tspan fill="#ffffff" font-weight="700">R-C≡CAg↓（白色沉淀）</tspan></text>
+  <text x="366" y="327" text-anchor="middle" fill="#cbd5e1" font-size="11">+ Cu(NH₃)₂⁺ → <tspan fill="#fda4af" font-weight="700">R-C≡CCu↓（红棕色沉淀）</tspan></text>
+  <text x="366" y="348" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="700">鉴别 1-丁炔 vs 2-丁炔：唯有端炔沉淀！</text>
+  <text x="366" y="365" text-anchor="middle" fill="#94a3b8" font-size="10.5">酸化（HNO₃/HCl）可复原端炔，故亦可用于提纯</text>
+  <path d="M304,236 L348,262" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrT)"/>
+
+  <!-- Right Panel -->
+  <rect x="504" y="70" width="332" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="670" y="95" text-anchor="middle" fill="#7dd3fc" font-size="14.5" font-weight="700">二、实验室电石制乙炔及除杂流程</text>
+
+  <!-- Step 1 -->
+  <rect x="522" y="108" width="296" height="74" rx="8" fill="#0b1918" stroke="#2dd4bf" stroke-width="1.1"/>
+  <text x="534" y="128" fill="#5eead4" font-size="12" font-weight="700">Step 1 反应发生：CaC₂ + 2H₂O → C₂H₂↑ + Ca(OH)₂</text>
+  <text x="534" y="148" fill="#cbd5e1" font-size="11.2">• 用<tspan fill="#fde68a" font-weight="700">饱和食盐水</tspan>代替纯水（减缓反应速率）</text>
+  <text x="534" y="166" fill="#cbd5e1" font-size="11.2">• <tspan fill="#fda4af" font-weight="700">禁用启普发生器</tspan>（放热 + 糊状 Ca(OH)₂ 堵塞）</text>
+
+  <line x1="670" y1="182" x2="670" y2="202" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrT)"/>
+
+  <!-- Step 2 -->
+  <rect x="522" y="204" width="296" height="84" rx="8" fill="#0b1918" stroke="#fbbf24" stroke-width="1.1"/>
+  <text x="534" y="224" fill="#fde68a" font-size="12" font-weight="700">Step 2 洗气除杂：盛硫酸铜（CuSO₄）溶液洗气瓶</text>
+  <text x="534" y="244" fill="#cbd5e1" font-size="11.2">• 杂质来源：电石中 CaS/Ca₃P₂ 水解产 <tspan fill="#fda4af" font-weight="700">H₂S、PH₃</tspan></text>
+  <text x="534" y="262" fill="#cbd5e1" font-size="11.2">• H₂S + CuSO₄ → CuS↓ + H₂SO₄（同步除 PH₃）</text>
+  <text x="534" y="279" fill="#94a3b8" font-size="10.5">严禁直接通入溴水/KMnO₄，否则 H₂S 也会使其褪色！</text>
+
+  <line x1="670" y1="288" x2="670" y2="308" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrT)"/>
+
+  <!-- Step 3 -->
+  <rect x="522" y="310" width="296" height="66" rx="8" fill="#132c29" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="534" y="330" fill="#7dd3fc" font-size="12" font-weight="700">Step 3 性质检验与收集（纯净 C₂H₂ 无色无味）</text>
+  <text x="534" y="349" fill="#cbd5e1" font-size="11.2">• 通入溴水 / 酸性 KMnO₄ 均褪色；</text>
+  <text x="534" y="366" fill="#cbd5e1" font-size="11.2">• 微溶于水，可用<tspan fill="#5eead4" font-weight="700">排水法</tspan>收集（点燃前必先验纯！）</text>
+</svg>

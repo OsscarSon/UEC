@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg30a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#0f2321"/>
+    </linearGradient>
+    <linearGradient id="piCloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="410" rx="14" fill="url(#bg30a)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 30-1 凯库勒式误区 vs 苯分子 sp² 平面构型与大 π 键（Π₆⁶）离域本质</text>
+  <text x="430" y="53" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.115–118 · 12 原子全共面（120° 正六边形），C—C 键长均等 140 pm（非单双键交替）</text>
+
+  <!-- Panel 1: Kekule Misconception -->
+  <rect x="20" y="70" width="256" height="320" rx="12" fill="#0f2321" stroke="#3b2630" stroke-width="1.3"/>
+  <text x="148" y="96" text-anchor="middle" fill="#fb7185" font-size="14" font-weight="700">一、凯库勒式与两大实验矛盾</text>
+
+  <!-- Kekule Hexagon 1 -->
+  <polygon points="96,125 130,145 130,185 96,205 62,185 62,145" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="96" y1="133" x2="123" y2="149" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="123" y1="181" x2="96" y2="197" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="69" y1="181" x2="69" y2="149" stroke="#fb7185" stroke-width="2.5"/>
+
+  <text x="148" y="170" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700">vs</text>
+
+  <!-- Kekule Hexagon 2 -->
+  <polygon points="200,125 234,145 234,185 200,205 166,185 166,145" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="173" y1="149" x2="200" y2="133" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="227" y1="149" x2="227" y2="181" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="200" y1="197" x2="173" y2="181" stroke="#fb7185" stroke-width="2.5"/>
+
+  <text x="148" y="226" text-anchor="middle" fill="#cbd5e1" font-size="11.5">单双键交替假说（仅作习惯简写）</text>
+
+  <rect x="34" y="242" width="228" height="132" rx="8" fill="#17141d" stroke="#fb7185" stroke-opacity="0.45"/>
+  <text x="46" y="264" fill="#fb7185" font-size="12" font-weight="700">✗ 凯库勒式无法解释的事实：</text>
+  <text x="46" y="286" fill="#e2e8f0" font-size="11.5">1. 不使溴水、酸性 KMnO₄ 褪色</text>
+  <text x="46" y="306" fill="#94a3b8" font-size="11">   （不具有孤立 C=C 双键活性）</text>
+  <text x="46" y="328" fill="#e2e8f0" font-size="11.5">2. 邻二取代物（如邻二甲苯）</text>
+  <text x="46" y="346" fill="#fbbf24" font-size="11.5" font-weight="700">   仅 1 种结构（夹单/双键实为等同）</text>
+  <text x="46" y="366" fill="#94a3b8" font-size="11">3. ¹H-NMR 仅有 1 组吸收单峰</text>
+
+  <!-- Panel 2: sp2 Plane + Delocalized Pi66 -->
+  <rect x="292" y="70" width="290" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="437" y="96" text-anchor="middle" fill="#2dd4bf" font-size="14" font-weight="700">二、sp² 平面正六边形与大 π 键 Π₆⁶</text>
+
+  <!-- Delocalized ring glow -->
+  <circle cx="437" cy="192" r="34" fill="url(#piCloud)" stroke="#2dd4bf" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <!-- Outer C6 ring -->
+  <polygon points="437,140 482,166 482,218 437,244 392,218 392,166" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <!-- C-H bonds -->
+  <line x1="437" y1="140" x2="437" y2="117" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="482" y1="166" x2="502" y2="154" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="482" y1="218" x2="502" y2="230" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="437" y1="244" x2="437" y2="267" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="392" y1="218" x2="372" y2="230" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="392" y1="166" x2="372" y2="154" stroke="#94a3b8" stroke-width="2"/>
+  <!-- H labels -->
+  <text x="437" y="113" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+  <text x="511" y="154" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+  <text x="511" y="236" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+  <text x="437" y="280" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+  <text x="363" y="236" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+  <text x="363" y="154" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">H</text>
+
+  <!-- Angle 120 deg -->
+  <path d="M422,149 A18,18 0 0,0 452,149" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="437" y="172" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">120°</text>
+  <text x="437" y="196" text-anchor="middle" fill="#5eead4" font-size="13" font-weight="700">Π₆⁶</text>
+  <text x="437" y="213" text-anchor="middle" fill="#99f6e4" font-size="10">6个离域π电子</text>
+
+  <rect x="308" y="288" width="258" height="86" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="320" y="309" fill="#2dd4bf" font-size="12" font-weight="700">✓ 微观成键三大结论：</text>
+  <text x="320" y="329" fill="#e2e8f0" font-size="11.5">• 每个 C 呈 sp² 杂化，12 个原子全共面</text>
+  <text x="320" y="348" fill="#e2e8f0" font-size="11.5">• 未杂化 2p 轨域垂直环面重叠成环状 π 云</text>
+  <text x="320" y="367" fill="#fbbf24" font-size="11.5" font-weight="700">• 1 mol 苯含 12 个 σ 键（6 C-C + 6 C-H）+ Π₆⁶</text>
+
+  <!-- Panel 3: Bond Length & Hydrogenation Heat -->
+  <rect x="598" y="70" width="242" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="719" y="96" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700">三、键长均等与氢化热证据</text>
+
+  <!-- Bond length bar comparison -->
+  <text x="614" y="124" fill="#cbd5e1" font-size="11.5" font-weight="700">1. C—C 键长实测比较（pm）</text>
+  <text x="614" y="146" fill="#94a3b8" font-size="11">C—C 单键</text>
+  <rect x="678" y="136" width="142" height="12" rx="4" fill="#475569"/>
+  <text x="749" y="146" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700">154 pm</text>
+
+  <text x="614" y="170" fill="#2dd4bf" font-size="11" font-weight="700">苯环碳碳键</text>
+  <rect x="678" y="160" width="114" height="13" rx="4" fill="#2dd4bf"/>
+  <text x="735" y="170" text-anchor="middle" fill="#042f2e" font-size="10.5" font-weight="700">140 pm（均等）</text>
+
+  <text x="614" y="194" fill="#94a3b8" font-size="11">C=C 双键</text>
+  <rect x="678" y="184" width="96" height="12" rx="4" fill="#fb7185"/>
+  <text x="726" y="194" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">133 pm</text>
+
+  <!-- Hydrogenation stability evidence -->
+  <text x="614" y="228" fill="#cbd5e1" font-size="11.5" font-weight="700">2. 氢化热稳定性证据（kJ/mol）</text>
+  <rect x="614" y="242" width="210" height="132" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="624" y="264" fill="#94a3b8" font-size="11">理论“环己三烯”（3×环己烯）：</text>
+  <text x="624" y="282" fill="#fb7185" font-size="12" font-weight="700">3 × (-119.5) ≈ -358.5 kJ/mol</text>
+  <line x1="624" y1="292" x2="814" y2="292" stroke="#24423f" stroke-dasharray="4 3"/>
+  <text x="624" y="310" fill="#94a3b8" font-size="11">实测苯完全加氢放热：</text>
+  <text x="624" y="328" fill="#2dd4bf" font-size="12" font-weight="700">ΔH ≈ -208.5 kJ/mol（更低能！）</text>
+  <text x="624" y="352" fill="#fbbf24" font-size="11.5" font-weight="700">离域稳定化能 ≈ 150 kJ/mol</text>
+  <text x="624" y="368" fill="#cbd5e1" font-size="10.5">→ 苯环易取代、难氧化、能加成</text>
+</svg>

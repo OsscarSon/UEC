@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg28b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <marker id="arrTeal" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrAmber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrRose" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg28b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="33" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 28-2 烯烃亲电加成（马氏与反马氏规则）及氧化断键推结构规律</text>
+  <text x="430" y="54" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.74–79 · 亲电加成断 π 键（碳正离子稳定性主导）vs KMnO₄/臭氧化断键确定双键位置</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="408" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="228" y="95" text-anchor="middle" fill="#5eead4" font-size="14.5" font-weight="700">一、不对称烯烃加成：马氏规则 vs 过氧化物反马氏</text>
+
+  <!-- Reactant box -->
+  <rect x="98" y="108" width="260" height="36" rx="8" fill="#132c29" stroke="#2dd4bf" stroke-width="1.2"/>
+  <text x="228" y="131" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="700">CH₃—CH=CH₂  +  H—Br</text>
+
+  <!-- Split arrows -->
+  <path d="M168,144 L132,172" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <path d="M288,144 L324,172" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Path A: Markovnikov -->
+  <rect x="38" y="176" width="184" height="128" rx="9" fill="#0b1918" stroke="#2dd4bf" stroke-width="1.1"/>
+  <text x="130" y="196" text-anchor="middle" fill="#5eead4" font-size="12.5" font-weight="700">马氏规则（离子型亲电加成）</text>
+  <text x="130" y="214" text-anchor="middle" fill="#94a3b8" font-size="11">常规条件（无过氧化物）</text>
+  <text x="130" y="234" text-anchor="middle" fill="#cbd5e1" font-size="11.5">H⁺ 加在<tspan fill="#5eead4" font-weight="700">含氢较多</tspan>的 =CH₂</text>
+  <text x="130" y="253" text-anchor="middle" fill="#7dd3fc" font-size="11.2">→ 经更稳定二级碳正离子</text>
+  <text x="130" y="274" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">CH₃—CHBr—CH₃</text>
+  <text x="130" y="293" text-anchor="middle" fill="#5eead4" font-size="11.2" font-weight="700">2-溴丙烷（主产物）</text>
+
+  <!-- Path B: Anti-Markovnikov -->
+  <rect x="234" y="176" width="184" height="128" rx="9" fill="#0b1918" stroke="#fbbf24" stroke-width="1.1"/>
+  <text x="326" y="196" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="700">反马氏效应（自由基加成）</text>
+  <text x="326" y="214" text-anchor="middle" fill="#94a3b8" font-size="11">ROOR（过氧化物）/ 光照</text>
+  <text x="326" y="234" text-anchor="middle" fill="#cbd5e1" font-size="11.5">Br· 先加在<tspan fill="#fde68a" font-weight="700">含氢较多</tspan>的 =CH₂</text>
+  <text x="326" y="253" text-anchor="middle" fill="#fbbf24" font-size="11.2">→ 仅对 HBr 显反马氏效应</text>
+  <text x="326" y="274" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">CH₃—CH₂—CH₂Br</text>
+  <text x="326" y="293" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="700">1-溴丙烷（主产物）</text>
+
+  <!-- Bottom note in Left Panel -->
+  <rect x="38" y="314" width="380" height="62" rx="8" fill="#112624" stroke="#1e4642"/>
+  <text x="52" y="335" fill="#cbd5e1" font-size="11.8">• <tspan fill="#38bdf8" font-weight="700">水化（H⁺, Δ）</tspan>同遵马氏规则：丙烯 + H₂O → <tspan fill="#ffffff" font-weight="600">CH₃CH(OH)CH₃</tspan>（2-丙醇）</text>
+  <text x="52" y="357" fill="#cbd5e1" font-size="11.8">• <tspan fill="#fda4af" font-weight="700">溴水陷阱</tspan>：乙烯 + 溴水（含水）主产物为 <tspan fill="#ffffff" font-weight="600">BrCH₂CH₂OH</tspan>（2-溴乙醇）</text>
+
+  <!-- Right Panel -->
+  <rect x="448" y="70" width="388" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="642" y="95" text-anchor="middle" fill="#7dd3fc" font-size="14.5" font-weight="700">二、不同条件下烯烃的氧化断键与鉴别</text>
+
+  <!-- Tier 1: Cold KMnO4 -->
+  <rect x="464" y="108" width="356" height="64" rx="8" fill="#0b1918" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="478" y="128" fill="#5eead4" font-size="12.2" font-weight="700">1. 冷稀 KMnO₄（只断 π 键，C—C σ 键保留）→ 鉴别双键</text>
+  <text x="478" y="147" fill="#cbd5e1" font-size="11.5">• 碱性冷液：生成<tspan fill="#ffffff" font-weight="600">邻二醇</tspan>（如乙二醇），紫褪 + <tspan fill="#fde68a" font-weight="700">褐色 MnO₂↓</tspan></text>
+  <text x="478" y="164" fill="#cbd5e1" font-size="11.5">• 酸性冷液：生成邻二醇，紫褪且还原为无色 Mn²⁺（无沉淀）</text>
+
+  <!-- Tier 2: Hot conc acidic KMnO4 -->
+  <rect x="464" y="180" width="356" height="122" rx="8" fill="#0b1918" stroke="#fb7185" stroke-width="1.1"/>
+  <text x="478" y="200" fill="#fda4af" font-size="12.2" font-weight="700">2. 浓热酸性 KMnO₄/H⁺（C=C 双键彻底断裂！）</text>
+  <text x="478" y="222" fill="#cbd5e1" font-size="11.8">• <tspan fill="#fde68a" font-weight="700">=CH₂</tspan>（末端双键碳连 2 H）  ──▶  <tspan fill="#ffffff" font-weight="700">CO₂↑ + H₂O</tspan>（先甲醛再氧化）</text>
+  <text x="478" y="244" fill="#cbd5e1" font-size="11.8">• <tspan fill="#38bdf8" font-weight="700">=CHR</tspan>（双键碳连 1 H）     ──▶  <tspan fill="#ffffff" font-weight="700">R—COOH</tspan>（先醛再氧化为羧酸）</text>
+  <text x="478" y="266" fill="#cbd5e1" font-size="11.8">• <tspan fill="#5eead4" font-weight="700">=CR₁R₂</tspan>（双键碳无 H）     ──▶  <tspan fill="#ffffff" font-weight="700">R₁R₂C=O</tspan>（酮，不被继续氧化）</text>
+  <text x="478" y="289" fill="#94a3b8" font-size="11.2">实例：2-甲基-2-丁烯 (CH₃)₂C=CHCH₃ → (CH₃)₂C=O（丙酮）+ CH₃COOH（乙酸）</text>
+
+  <!-- Tier 3: Ozonolysis -->
+  <rect x="464" y="310" width="356" height="66" rx="8" fill="#132c29" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="478" y="330" fill="#7dd3fc" font-size="12.2" font-weight="700">3. 臭氧化还原水解（① O₃  ② H₂O/Zn）→ 精准推结构</text>
+  <text x="478" y="349" fill="#cbd5e1" font-size="11.5">切开 C=C 后两头直接补上“=O”，<tspan fill="#fde68a" font-weight="700">停留在醛 / 酮</tspan>而不生成酸或 CO₂；</text>
+  <text x="478" y="366" fill="#cbd5e1" font-size="11.5">逆推原烯烃：把两个产物的 <tspan fill="#5eead4" font-weight="700">C=O 氧原子去掉</tspan>，双键碳重新对接即可！</text>
+</svg>

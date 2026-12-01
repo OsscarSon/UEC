@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg29a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <radialGradient id="c29" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <radialGradient id="h29" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg29a)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="33" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 29-1 乙炔 sp 杂化直线形构型（180°）与烷 / 烯 / 炔成键对比</text>
+  <text x="430" y="54" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.96–98 · 碳原子 1 个 2s 与 1 个 2p 杂化为 2 个 sp 轨道，另余 2 个互相垂直的 2p 轨道形成 2 个 π 键</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="418" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="233" y="95" text-anchor="middle" fill="#5eead4" font-size="14.5" font-weight="700">一、乙炔（H—C≡C—H）1 个 σ + 2 个垂直 π 键</text>
+
+  <!-- 2pz (tilted depth plane) lobes -->
+  <ellipse cx="182" cy="184" rx="28" ry="11" transform="rotate(-35 182 184)" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.1"/>
+  <ellipse cx="152" cy="212" rx="28" ry="11" transform="rotate(-35 152 212)" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.1"/>
+  <ellipse cx="298" cy="184" rx="28" ry="11" transform="rotate(-35 298 184)" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.1"/>
+  <ellipse cx="268" cy="212" rx="28" ry="11" transform="rotate(-35 268 212)" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.1"/>
+  <line x1="196" y1="168" x2="312" y2="168" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="138" y1="228" x2="254" y2="228" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- 2py (vertical plane) lobes -->
+  <ellipse cx="167" cy="158" rx="12" ry="34" fill="#fb7185" fill-opacity="0.32" stroke="#fda4af" stroke-width="1.1"/>
+  <ellipse cx="167" cy="238" rx="12" ry="34" fill="#fb7185" fill-opacity="0.32" stroke="#fda4af" stroke-width="1.1"/>
+  <ellipse cx="283" cy="158" rx="12" ry="34" fill="#fb7185" fill-opacity="0.32" stroke="#fda4af" stroke-width="1.1"/>
+  <ellipse cx="283" cy="238" rx="12" ry="34" fill="#fb7185" fill-opacity="0.32" stroke="#fda4af" stroke-width="1.1"/>
+  <line x1="167" y1="126" x2="283" y2="126" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="167" y1="270" x2="283" y2="270" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="225" y="117" text-anchor="middle" fill="#fda4af" font-size="11.5" font-weight="700">π₁ 键（2pᵧ-2pᵧ 上下重叠）</text>
+  <text x="366" y="158" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="700">π₂ 键（2p_z 前后重叠）</text>
+  <text x="366" y="173" text-anchor="middle" fill="#fde68a" font-size="10.8">与 π₁ 互呈 90°</text>
+
+  <!-- Linear sigma backbone -->
+  <line x1="88" y1="198" x2="362" y2="198" stroke="#2dd4bf" stroke-width="4.5"/>
+  <!-- 180 deg indicator -->
+  <path d="M128,198 A40,40 0 0,1 206,198" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="122" y="176" fill="#7dd3fc" font-size="11.5" font-weight="700">180°</text>
+
+  <!-- Atoms -->
+  <circle cx="88" cy="198" r="13" fill="url(#h29)"/>
+  <text x="88" y="203" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">H</text>
+  <circle cx="167" cy="198" r="17" fill="url(#c29)" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="167" y="203" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">C</text>
+  <circle cx="283" cy="198" r="17" fill="url(#c29)" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="283" y="203" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">C</text>
+  <circle cx="362" cy="198" r="13" fill="url(#h29)"/>
+  <text x="362" y="203" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">H</text>
+
+  <text x="126" y="216" text-anchor="middle" fill="#5eead4" font-size="10.8" font-weight="700">σ</text>
+  <text x="225" y="216" text-anchor="middle" fill="#5eead4" font-size="10.8" font-weight="700">C—C σ 键</text>
+  <text x="323" y="216" text-anchor="middle" fill="#5eead4" font-size="10.8" font-weight="700">σ</text>
+
+  <!-- Bottom summary in Left Panel -->
+  <rect x="40" y="290" width="386" height="86" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="54" y="311" fill="#cbd5e1" font-size="11.8">• <tspan fill="#5eead4" font-weight="700">直线构型（180°）</tspan>：H—C≡C—H 共 4 个原子严格处于同一条直线上</text>
+  <text x="54" y="332" fill="#cbd5e1" font-size="11.8">• <tspan fill="#fde68a" font-weight="700">键能规律</tspan>：C≡C 键能 812 kJ·mol⁻¹ &lt; 3×348（单键）且 &lt; 348 + 615</text>
+  <text x="54" y="353" fill="#fda4af" font-size="11.8" font-weight="700">• 两个 π 键形成对称圆筒状电子云，易断 2 个 π 键发生两步加成与氧化</text>
+  <text x="54" y="370" fill="#94a3b8" font-size="11">提示：并非所有炔烃整分子都是直线型（如丙炔 —CH₃ 端为四面体，仅 4 原子共线）</text>
+
+  <!-- Right Panel -->
+  <rect x="458" y="70" width="378" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="647" y="95" text-anchor="middle" fill="#7dd3fc" font-size="14.5" font-weight="700">二、烷 · 烯 · 炔结构参数与碳电负性规律</text>
+
+  <!-- Comparison Table -->
+  <rect x="474" y="108" width="346" height="176" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <!-- Header row -->
+  <rect x="474" y="108" width="346" height="30" rx="8" fill="#13312e"/>
+  <text x="518" y="128" text-anchor="middle" fill="#5eead4" font-size="12" font-weight="700">指标</text>
+  <text x="596" y="128" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="700">乙烷</text>
+  <text x="684" y="128" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">乙烯</text>
+  <text x="774" y="128" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">乙炔</text>
+
+  <line x1="474" y1="168" x2="820" y2="168" stroke="#1e4642"/>
+  <line x1="474" y1="197" x2="820" y2="197" stroke="#1e4642"/>
+  <line x1="474" y1="226" x2="820" y2="226" stroke="#1e4642"/>
+  <line x1="474" y1="255" x2="820" y2="255" stroke="#1e4642"/>
+
+  <text x="518" y="157" text-anchor="middle" fill="#94a3b8" font-size="11.5">杂化/构型</text>
+  <text x="596" y="157" text-anchor="middle" fill="#e2e8f0" font-size="11.2">sp³ 四面体</text>
+  <text x="684" y="157" text-anchor="middle" fill="#e2e8f0" font-size="11.2">sp² 平面</text>
+  <text x="774" y="157" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="700">sp 直线形</text>
+
+  <text x="518" y="186" text-anchor="middle" fill="#94a3b8" font-size="11.5">键角</text>
+  <text x="596" y="186" text-anchor="middle" fill="#e2e8f0" font-size="11.2">109°28′</text>
+  <text x="684" y="186" text-anchor="middle" fill="#e2e8f0" font-size="11.2">120°</text>
+  <text x="774" y="186" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="700">180°</text>
+
+  <text x="518" y="215" text-anchor="middle" fill="#94a3b8" font-size="11.5">C—C 键长</text>
+  <text x="596" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11">1.54×10⁻¹⁰m</text>
+  <text x="684" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11">1.33×10⁻¹⁰m</text>
+  <text x="774" y="215" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">1.2×10⁻¹⁰m</text>
+
+  <text x="518" y="244" text-anchor="middle" fill="#94a3b8" font-size="11.5">键能(kJ/mol)</text>
+  <text x="596" y="244" text-anchor="middle" fill="#e2e8f0" font-size="11.2">348</text>
+  <text x="684" y="244" text-anchor="middle" fill="#e2e8f0" font-size="11.2">615</text>
+  <text x="774" y="244" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="700">812</text>
+
+  <text x="518" y="273" text-anchor="middle" fill="#94a3b8" font-size="11.5">s 轨道成分</text>
+  <text x="596" y="273" text-anchor="middle" fill="#e2e8f0" font-size="11.2">25%</text>
+  <text x="684" y="273" text-anchor="middle" fill="#7dd3fc" font-size="11.2">33.3%</text>
+  <text x="774" y="273" text-anchor="middle" fill="#5eead4" font-size="11.2" font-weight="700">50%（最高）</text>
+
+  <!-- Electronegativity & Acidity box -->
+  <rect x="474" y="294" width="346" height="82" rx="8" fill="#132c29" stroke="#2dd4bf" stroke-width="1.1"/>
+  <text x="488" y="315" fill="#5eead4" font-size="12.2" font-weight="700">s 成分越高 → 碳原子等效电负性越大（sp &gt; sp² &gt; sp³）</text>
+  <text x="488" y="335" fill="#cbd5e1" font-size="11.5">① 杂化轨道更贴近碳核 → 键长缩短、碳碳总键能增大；</text>
+  <text x="488" y="354" fill="#cbd5e1" font-size="11.5">② 吸电子能力强 → 端炔 <tspan fill="#fde68a" font-weight="700">≡C—H</tspan> 极性极强，显<tspan fill="#fda4af" font-weight="700">弱酸性</tspan></text>
+  <text x="488" y="370" fill="#94a3b8" font-size="11">→ 可与 Ag(NH₃)₂⁺、Cu(NH₃)₂⁺ 反应生成金属炔化物沉淀！</text>
+</svg>

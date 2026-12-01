@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg31b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#0f2321"/>
+    </linearGradient>
+    <marker id="arrT31b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrA31b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <rect width="860" height="410" rx="14" fill="url(#bg31b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 31-2 卤代烷中卤素检验三步法与格氏试剂（RMgX）制备及忌水反应</text>
+  <text x="430" y="53" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.154–156 · 先水解酸化除 OH⁻ 干扰再滴 AgNO₃；格氏试剂在无水乙醚制备实现“碳极性反转”</text>
+
+  <!-- Left Panel: Halogen Test 3 Steps -->
+  <rect x="20" y="72" width="404" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="222" y="98" text-anchor="middle" fill="#2dd4bf" font-size="14.5" font-weight="700">一、卤代烃中卤素元素检验三步法（p.155–156）</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="112" width="372" height="58" rx="8" fill="#0b1918" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="48" y="132" fill="#38bdf8" font-size="12.5" font-weight="700">第 1 步：加 NaOH 水溶液共热（水解断键）</text>
+  <text x="48" y="154" fill="#e2e8f0" font-size="11.5">R—X + NaOH → R—OH + NaX（将共价 —X 转化为游离 X⁻）</text>
+
+  <line x1="222" y1="170" x2="222" y2="188" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrT31b)"/>
+
+  <!-- Step 2 -->
+  <rect x="36" y="190" width="372" height="68" rx="8" fill="#1a1618" stroke="#fb7185" stroke-width="1.3"/>
+  <text x="48" y="210" fill="#fb7185" font-size="12.5" font-weight="700">第 2 步（关键易错！）：加稀 HNO₃ 酸化至溶液呈酸性</text>
+  <text x="48" y="230" fill="#e2e8f0" font-size="11.5">目的：中和过量 NaOH！否则 2Ag⁺ + 2OH⁻ → Ag₂O↓(褐黑) + H₂O</text>
+  <text x="48" y="248" fill="#fde68a" font-size="11">严禁用 HCl 或 H₂SO₄ 酸化（HCl 引入 Cl⁻，H₂SO₄ 易产生 Ag₂SO₄ 微溶干扰）</text>
+
+  <line x1="222" y1="258" x2="222" y2="276" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrT31b)"/>
+
+  <!-- Step 3 -->
+  <rect x="36" y="278" width="372" height="98" rx="8" fill="#0b1918" stroke="#2dd4bf" stroke-opacity="0.7"/>
+  <text x="48" y="298" fill="#2dd4bf" font-size="12.5" font-weight="700">第 3 步：滴加 AgNO₃ 溶液，依沉淀颜色定卤素种类</text>
+  <!-- Color chips -->
+  <rect x="48" y="312" width="106" height="50" rx="6" fill="#1e293b" stroke="#cbd5e1"/>
+  <circle cx="66" cy="330" r="7" fill="#f8fafc"/>
+  <text x="80" y="334" fill="#f8fafc" font-size="11.5" font-weight="700">AgCl↓</text>
+  <text x="101" y="352" text-anchor="middle" fill="#cbd5e1" font-size="10.5">白色沉淀（氯）</text>
+
+  <rect x="168" y="312" width="108" height="50" rx="6" fill="#1e293b" stroke="#fef08a"/>
+  <circle cx="186" cy="330" r="7" fill="#fef08a"/>
+  <text x="200" y="334" fill="#fef08a" font-size="11.5" font-weight="700">AgBr↓</text>
+  <text x="222" y="352" text-anchor="middle" fill="#cbd5e1" font-size="10.5">淡黄色沉淀（溴）</text>
+
+  <rect x="290" y="312" width="106" height="50" rx="6" fill="#1e293b" stroke="#facc15"/>
+  <circle cx="308" cy="330" r="7" fill="#facc15"/>
+  <text x="322" y="334" fill="#facc15" font-size="11.5" font-weight="700">AgI↓</text>
+  <text x="343" y="352" text-anchor="middle" fill="#cbd5e1" font-size="10.5">黄色沉淀（碘）</text>
+
+  <!-- Right Panel: Grignard Reagent -->
+  <rect x="438" y="72" width="402" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.3"/>
+  <text x="639" y="98" text-anchor="middle" fill="#fbbf24" font-size="14.5" font-weight="700">二、格氏试剂（RMgX）制备与有机合成转化</text>
+
+  <!-- Synthesis & Umpolung -->
+  <rect x="454" y="112" width="370" height="84" rx="8" fill="#0b1918" stroke="#524119"/>
+  <text x="466" y="132" fill="#fbbf24" font-size="12.5" font-weight="700">1. 制备与“极性反转”（严守无水、无 CO₂、无醇）</text>
+  <text x="639" y="156" text-anchor="middle" fill="#fef3c7" font-size="12.5" font-weight="700">R—X + Mg ──(无水乙醚)──→ R—MgX</text>
+  <text x="639" y="180" text-anchor="middle" fill="#99f6e4" font-size="11.5">C(δ⁺)—X(δ⁻) [碳正]  ══►  R(δ⁻)—Mg(δ⁺)X [碳负亲核试剂！]</text>
+
+  <!-- Three Reactions from CH3CH2MgBr -->
+  <rect x="454" y="208" width="150" height="72" rx="8" fill="#132220" stroke="#2dd4bf"/>
+  <text x="529" y="232" text-anchor="middle" fill="#5eead4" font-size="13" font-weight="700">CH₃CH₂MgBr</text>
+  <text x="529" y="253" text-anchor="middle" fill="#94a3b8" font-size="11">极活泼有机镁化合物</text>
+  <text x="529" y="270" text-anchor="middle" fill="#fb7185" font-size="10.5" font-weight="700">（不需分离直接使用）</text>
+
+  <!-- Arrow 1: H2O / NH3 -->
+  <path d="M604,220 L656,220" fill="none" stroke="#fb7185" stroke-width="2" marker-end="url(#arrA31b)"/>
+  <text x="630" y="213" text-anchor="middle" fill="#fda4af" font-size="10">H₂O/NH₃</text>
+  <rect x="662" y="204" width="162" height="34" rx="6" fill="#1c1518" stroke="#fb7185" stroke-opacity="0.7"/>
+  <text x="743" y="225" text-anchor="middle" fill="#fda4af" font-size="11.5" font-weight="700">CH₃CH₃（忌水分解成烷）</text>
+
+  <!-- Arrow 2: CO2 (H+) -->
+  <path d="M604,246 L656,258" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrT31b)"/>
+  <text x="630" y="245" text-anchor="middle" fill="#bae6fd" font-size="10">CO₂, H⁺</text>
+  <rect x="662" y="244" width="162" height="34" rx="6" fill="#0d222e" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="743" y="265" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="700">CH₃CH₂COOH（增1碳羧酸）</text>
+
+  <!-- Arrow 3: HCHO -->
+  <path d="M604,270 L656,298" fill="none" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrT31b)"/>
+  <text x="626" y="294" text-anchor="middle" fill="#99f6e4" font-size="10">HCHO</text>
+  <rect x="662" y="284" width="162" height="34" rx="6" fill="#0d2824" stroke="#2dd4bf" stroke-opacity="0.7"/>
+  <text x="743" y="305" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">CH₃CH₂CH₂OH（增1碳醇）</text>
+
+  <!-- Warning Box -->
+  <rect x="454" y="328" width="370" height="48" rx="8" fill="#1c1518" stroke="#fb7185" stroke-opacity="0.6"/>
+  <text x="466" y="348" fill="#fb7185" font-size="12" font-weight="700">⚠ 忌水警示：RMgX + H₂O → R—H + Mg(OH)X</text>
+  <text x="466" y="366" fill="#cbd5e1" font-size="11">实验器皿与乙醚必须严格干燥，隔绝空气湿气及醇、CO₂。</text>
+</svg>

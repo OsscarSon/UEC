@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg28a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <radialGradient id="c28" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <radialGradient id="h28" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </radialGradient>
+    <linearGradient id="piLobe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="piCloud" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#fb7185" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg28a)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="33" text-anchor="middle" fill="#e2f7f3" font-size="18" font-weight="700">图 28-1 乙烯 sp² 杂化平面构型、σ 键与 π 键重叠及顺反异构限制</text>
+  <text x="430" y="54" text-anchor="middle" fill="#89b8b0" font-size="12.5">化下 p.64–68 · 3 个 sp² 轨道呈平面三角形（约 120°），未杂化 2p 轨道肩并肩形成 π 键锁定平面</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="408" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="228" y="95" text-anchor="middle" fill="#5eead4" font-size="14.5" font-weight="700">一、乙烯（C₂H₄）6 原子共面 σ 骨架与 π 键</text>
+
+  <!-- Perspective plane parallelogram -->
+  <polygon points="74,238 140,188 380,188 314,238" fill="#134e4a" fill-opacity="0.28" stroke="#2dd4bf" stroke-opacity="0.45" stroke-dasharray="5 3" stroke-width="1.2"/>
+  <text x="342" y="230" fill="#5eead4" font-size="11" font-weight="600">6 原子共平面</text>
+
+  <!-- Unhybridized 2p lobes & pi cloud -->
+  <!-- Pi cloud bands above & below -->
+  <path d="M168,144 Q228,128 288,144 Q288,176 228,170 Q168,176 168,144 Z" fill="url(#piCloud)" stroke="#fb7185" stroke-opacity="0.7" stroke-width="1.2"/>
+  <path d="M168,282 Q228,298 288,282 Q288,250 228,256 Q168,250 168,282 Z" fill="url(#piCloud)" stroke="#fb7185" stroke-opacity="0.7" stroke-width="1.2"/>
+
+  <!-- 2p orbitals on C1(172,213) and C2(284,213) -->
+  <ellipse cx="172" cy="175" rx="13" ry="34" fill="url(#piLobe)" stroke="#fda4af" stroke-width="1"/>
+  <ellipse cx="172" cy="251" rx="13" ry="34" fill="url(#piLobe)" stroke="#fda4af" stroke-width="1"/>
+  <ellipse cx="284" cy="175" rx="13" ry="34" fill="url(#piLobe)" stroke="#fda4af" stroke-width="1"/>
+  <ellipse cx="284" cy="251" rx="13" ry="34" fill="url(#piLobe)" stroke="#fda4af" stroke-width="1"/>
+
+  <!-- Shoulder-to-shoulder overlap dashed lines -->
+  <line x1="172" y1="145" x2="284" y2="145" stroke="#fb7185" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="172" y1="281" x2="284" y2="281" stroke="#fb7185" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="228" y="124" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="700">π 键（2p-2p 肩并肩重叠，电子云在上下方）</text>
+
+  <!-- Sigma bonds -->
+  <line x1="172" y1="213" x2="284" y2="213" stroke="#2dd4bf" stroke-width="5"/>
+  <line x1="172" y1="213" x2="122" y2="195" stroke="#94a3b8" stroke-width="3.5"/>
+  <line x1="172" y1="213" x2="108" y2="233" stroke="#94a3b8" stroke-width="3.5"/>
+  <line x1="284" y1="213" x2="346" y2="195" stroke="#94a3b8" stroke-width="3.5"/>
+  <line x1="284" y1="213" x2="332" y2="233" stroke="#94a3b8" stroke-width="3.5"/>
+
+  <!-- Bond angle marker -->
+  <path d="M142,202 A32,32 0 0,0 138,224" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="90" y="216" fill="#fde68a" font-size="11.5" font-weight="700">≈120°</text>
+
+  <!-- Atoms -->
+  <circle cx="172" cy="213" r="16" fill="url(#c28)" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="172" y="218" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">C</text>
+  <circle cx="284" cy="213" r="16" fill="url(#c28)" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="284" y="218" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">C</text>
+
+  <circle cx="122" cy="195" r="11" fill="url(#h28)"/>
+  <text x="122" y="199" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">H</text>
+  <circle cx="108" cy="233" r="11" fill="url(#h28)"/>
+  <text x="108" y="237" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">H</text>
+  <circle cx="346" cy="195" r="11" fill="url(#h28)"/>
+  <text x="346" y="199" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">H</text>
+  <circle cx="332" cy="233" r="11" fill="url(#h28)"/>
+  <text x="332" y="237" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">H</text>
+
+  <text x="228" y="207" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="700">σ 键（sp²-sp²）</text>
+
+  <!-- Bottom data box in Left Panel -->
+  <rect x="40" y="302" width="376" height="74" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="54" y="323" fill="#cbd5e1" font-size="11.8">• <tspan fill="#5eead4" font-weight="700">5 个 σ 键</tspan>（1 C—C + 4 C—H）+ <tspan fill="#fda4af" font-weight="700">1 个 π 键</tspan>，键长 <tspan fill="#fde68a">1.33×10⁻¹⁰ m</tspan></text>
+  <text x="54" y="344" fill="#cbd5e1" font-size="11.8">• C=C 键能 615 kJ·mol⁻¹ &lt; 2×348（单键），π 键仅 265 kJ·mol⁻¹</text>
+  <text x="54" y="365" fill="#fde68a" font-size="11.8" font-weight="700">→ π 键重叠小、易极化断裂，故烯烃易发生加成与氧化反应！</text>
+
+  <!-- Right Panel -->
+  <rect x="448" y="70" width="388" height="320" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="642" y="95" text-anchor="middle" fill="#7dd3fc" font-size="14.5" font-weight="700">二、双键旋转受限与顺反异构判别条件</text>
+
+  <!-- Sub-box 1: Rotation restriction -->
+  <rect x="466" y="108" width="352" height="82" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="480" y="128" fill="#fb7185" font-size="12.5" font-weight="700">为何 C=C 双键不能像 C—C 单键那样自由旋转？</text>
+  <text x="480" y="149" fill="#cbd5e1" font-size="11.8">两个 2p 轨道必须<tspan fill="#5eead4" font-weight="700">互相平行</tspan>才能维持 π 键有效重叠；</text>
+  <text x="480" y="169" fill="#cbd5e1" font-size="11.8">若强制扭转 90°，p 轨道正交（重叠为 0），π 键将直接断裂！</text>
+
+  <!-- Sub-box 2: Cis vs Trans comparison -->
+  <rect x="466" y="200" width="352" height="108" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="642" y="219" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="700">2-丁烯的顺反异构体（分子式相同，空间排布不同）</text>
+
+  <!-- Cis-2-butene -->
+  <text x="548" y="242" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">顺-2-丁烯（cis）</text>
+  <text x="548" y="261" text-anchor="middle" fill="#e2f7f3" font-size="12">CH₃　　　CH₃</text>
+  <line x1="518" y1="264" x2="532" y2="274" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="578" y1="264" x2="564" y2="274" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="534" y1="274" x2="562" y2="274" stroke="#2dd4bf" stroke-width="2.2"/>
+  <line x1="534" y1="278" x2="562" y2="278" stroke="#2dd4bf" stroke-width="2.2"/>
+  <line x1="518" y1="288" x2="532" y2="278" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="578" y1="288" x2="564" y2="278" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="548" y="298" text-anchor="middle" fill="#94a3b8" font-size="11.5">H　　　　H</text>
+
+  <!-- Divider -->
+  <line x1="642" y1="228" x2="642" y2="300" stroke="#285852" stroke-dasharray="3 3"/>
+
+  <!-- Trans-2-butene -->
+  <text x="734" y="242" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700">反-2-丁烯（trans）</text>
+  <text x="734" y="261" text-anchor="middle" fill="#e2f7f3" font-size="12">CH₃　　　H</text>
+  <line x1="704" y1="264" x2="718" y2="274" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="764" y1="264" x2="750" y2="274" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="720" y1="274" x2="748" y2="274" stroke="#2dd4bf" stroke-width="2.2"/>
+  <line x1="720" y1="278" x2="748" y2="278" stroke="#2dd4bf" stroke-width="2.2"/>
+  <line x1="704" y1="288" x2="718" y2="278" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="764" y1="288" x2="750" y2="278" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="734" y="298" text-anchor="middle" fill="#94a3b8" font-size="11.5">H　　　　CH₃</text>
+
+  <!-- Sub-box 3: Strict condition -->
+  <rect x="466" y="317" width="352" height="59" rx="8" fill="#132c29" stroke="#2dd4bf" stroke-width="1.1"/>
+  <text x="642" y="338" text-anchor="middle" fill="#5eead4" font-size="12.5" font-weight="700">顺反异构黄金判据：a ≠ b 且 c ≠ d（abC=Ccd）</text>
+  <text x="642" y="359" text-anchor="middle" fill="#cbd5e1" font-size="11.5">任意一端双键碳连两个相同基团（如 =CH₂）→ 无顺反异构！</text>
+</svg>

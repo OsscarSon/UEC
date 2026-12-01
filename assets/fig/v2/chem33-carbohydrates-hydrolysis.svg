@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg33b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#101f24"/>
+    </linearGradient>
+    <marker id="arr33b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg33b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="17.5" font-weight="700">图 33-2 糖类分类体系、还原性对比与多糖/蔗糖水解检验链</text>
+  <text x="430" y="52" text-anchor="middle" fill="#89b8b0" font-size="12">化下 p.212–225 · 含醛基或半缩醛羟基呈还原性；酸水解液必须先用 NaOH 中和至碱性再做银镜/斐林检验！</text>
+
+  <!-- Column 1: Monosaccharides -->
+  <rect x="24" y="66" width="248" height="236" rx="11" fill="#0f2321" stroke="#2dd4bf" stroke-width="1.2"/>
+  <rect x="24" y="66" width="248" height="30" rx="11" fill="#134e4a"/>
+  <text x="148" y="86" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="700">单糖（不能再水解）</text>
+
+  <rect x="38" y="106" width="220" height="86" rx="7" fill="#0b1918" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="48" y="124" fill="#5eead4" font-size="12" font-weight="700">葡萄糖 C₆H₁₂O₆（多羟基醛）</text>
+  <text x="48" y="142" fill="#e2e8f0" font-size="11">• 水溶液呈 δ-氧环半缩醛平衡（α/β）</text>
+  <text x="48" y="158" fill="#6ee7b7" font-size="11" font-weight="700">• 还原性糖：发生银镜 &amp; 斐林反应</text>
+  <text x="48" y="175" fill="#94a3b8" font-size="10.5">体内缓慢氧化放热（-2804 kJ/mol）</text>
+
+  <rect x="38" y="200" width="220" height="52" rx="7" fill="#0b1918" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="48" y="218" fill="#7dd3fc" font-size="12" font-weight="700">果糖 C₆H₁₂O₆（多羟基酮）</text>
+  <text x="48" y="236" fill="#cbd5e1" font-size="11">最甜单糖，五元氧环为主，与葡萄糖同分异构</text>
+
+  <rect x="38" y="258" width="220" height="34" rx="7" fill="#0b1918" stroke="#1e4642"/>
+  <text x="148" y="279" text-anchor="middle" fill="#94a3b8" font-size="11">半乳糖 C₆H₁₂O₆（多羟基醛，还原性）</text>
+
+  <!-- Column 2: Disaccharides -->
+  <rect x="288" y="66" width="276" height="236" rx="11" fill="#0f2321" stroke="#fbbf24" stroke-width="1.2"/>
+  <rect x="288" y="66" width="276" height="30" rx="11" fill="#423211"/>
+  <text x="426" y="86" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="700">二糖 C₁₂H₂₂O₁₁（水解得 2 单糖）</text>
+
+  <rect x="302" y="106" width="248" height="84" rx="7" fill="#29161b" stroke="#fb7185" stroke-opacity="0.8"/>
+  <text x="312" y="124" fill="#fda4af" font-size="12" font-weight="700">蔗糖（α,β-1,2-苷键，非还原性糖！）</text>
+  <text x="312" y="142" fill="#e2e8f0" font-size="11">• 无半缩醛羟基 → 不能银镜/斐林反应</text>
+  <text x="312" y="159" fill="#f8fafc" font-size="11" font-family="monospace">蔗糖 + H₂O ─H⁺→ 葡萄糖 + 果糖</text>
+  <text x="312" y="176" fill="#94a3b8" font-size="10.5">等量混合物称“转化糖”（如蜂蜜）</text>
+
+  <rect x="302" y="198" width="248" height="52" rx="7" fill="#0b1918" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="312" y="216" fill="#5eead4" font-size="12" font-weight="700">麦芽糖（α-1,4-苷键，还原性糖！）</text>
+  <text x="312" y="235" fill="#e2e8f0" font-size="11">留有半缩醛羟基 → 水解得 2 分子葡萄糖</text>
+
+  <rect x="302" y="258" width="248" height="34" rx="7" fill="#0b1918" stroke="#1e4642"/>
+  <text x="426" y="279" text-anchor="middle" fill="#94a3b8" font-size="11">乳糖（β-1,4-苷键，还原性 → 半乳糖+葡萄糖）</text>
+
+  <!-- Column 3: Polysaccharides -->
+  <rect x="580" y="66" width="256" height="236" rx="11" fill="#0f2321" stroke="#38bdf8" stroke-width="1.2"/>
+  <rect x="580" y="66" width="256" height="30" rx="11" fill="#0c3a4f"/>
+  <text x="708" y="86" text-anchor="middle" fill="#bae6fd" font-size="13.5" font-weight="700">多糖 (C₆H₁₀O₅)ₙ（非还原性）</text>
+
+  <rect x="594" y="106" width="228" height="94" rx="7" fill="#0b1918" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="604" y="124" fill="#7dd3fc" font-size="12" font-weight="700">淀粉（直链 α-1,4 / 支链 α-1,6）</text>
+  <text x="604" y="142" fill="#fde68a" font-size="11" font-weight="700">• 特征显色：遇碘水（I₂）变蓝色</text>
+  <text x="604" y="160" fill="#e2e8f0" font-size="11">逐步水解链（H₂O / H⁺ 或酶）：</text>
+  <text x="604" y="177" fill="#5eead4" font-size="10.8">淀粉 → 糊精 → 麦芽糖 → 葡萄糖</text>
+  <text x="604" y="192" fill="#94a3b8" font-size="10">（与纤维素 n 值不同，不是同分异构体！）</text>
+
+  <rect x="594" y="208" width="228" height="84" rx="7" fill="#0b1918" stroke="#1e4642"/>
+  <text x="604" y="226" fill="#6ee7b7" font-size="12" font-weight="700">纤维素（β-1,4-苷键直链）</text>
+  <text x="604" y="244" fill="#e2e8f0" font-size="11">• 遇碘不变蓝，人体无分解它的酶</text>
+  <text x="604" y="261" fill="#cbd5e1" font-size="11">• 含醇羟基，可酯化制硝化纤维/人造丝</text>
+  <text x="604" y="278" fill="#94a3b8" font-size="10.5">糖原：动物肝脏肌肉，比支链淀粉分支多</text>
+
+  <!-- Bottom Strip: Acid Hydrolysis & Testing Protocol -->
+  <rect x="24" y="314" width="812" height="80" rx="10" fill="#132523" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="40" y="336" fill="#fbbf24" font-size="13" font-weight="700">统考实验铁律：淀粉 / 蔗糖酸性水解程度的“双管检验法”（化下 p.222, 230）</text>
+
+  <rect x="40" y="346" width="160" height="36" rx="6" fill="#0b1918" stroke="#2dd4bf"/>
+  <text x="120" y="369" text-anchor="middle" fill="#e2e8f0" font-size="11.5">淀粉/蔗糖 + 稀 H₂SO₄(Δ)</text>
+
+  <line x1="202" y1="364" x2="228" y2="352" stroke="#2dd4bf" stroke-width="1.5" marker-end="url(#arr33b)"/>
+  <line x1="202" y1="364" x2="228" y2="376" stroke="#2dd4bf" stroke-width="1.5" marker-end="url(#arr33b)"/>
+
+  <rect x="234" y="340" width="265" height="22" rx="5" fill="#0b1918" stroke="#38bdf8"/>
+  <text x="366" y="355" text-anchor="middle" fill="#7dd3fc" font-size="11">管① 直接滴碘水（勿加碱）：不变蓝 = 完全水解</text>
+
+  <rect x="234" y="366" width="320" height="22" rx="5" fill="#29161b" stroke="#fb7185"/>
+  <text x="394" y="381" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="700">管② 先加足量 NaOH 中和 H₂SO₄ 至碱性！</text>
+
+  <line x1="556" y1="377" x2="586" y2="377" stroke="#2dd4bf" stroke-width="1.5" marker-end="url(#arr33b)"/>
+
+  <rect x="592" y="346" width="230" height="38" rx="6" fill="#0b1918" stroke="#fbbf24"/>
+  <text x="707" y="363" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">再加斐林试剂/银氨溶液加热</text>
+  <text x="707" y="378" text-anchor="middle" fill="#6ee7b7" font-size="10.5">砖红沉淀/银镜 = 已发生水解生成还原糖</text>
+</svg>

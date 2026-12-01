@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg32b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#121e24"/>
+    </linearGradient>
+    <marker id="arr32b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg32b)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="32" text-anchor="middle" fill="#e2f7f3" font-size="17.5" font-weight="700">图 32-2 苯酚与醇的性质对比：p-π 共轭效应、酸性梯度与鉴别</text>
+  <text x="430" y="52" text-anchor="middle" fill="#89b8b0" font-size="12">化下 p.183–187 · 羟基氧孤电子对向苯环转移 → 苯环邻/对位活化 + O—H 键极性增强 + C—O 键稳固</text>
+
+  <!-- Left Panel: Structure Effect & Acidity Ladder -->
+  <rect x="24" y="68" width="386" height="324" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="217" y="92" text-anchor="middle" fill="#5eead4" font-size="14.5" font-weight="700">一、分子内基团相互影响与弱酸性梯度</text>
+
+  <!-- Phenol Ring Diagram -->
+  <rect x="40" y="104" width="354" height="106" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <polygon points="95,126 119,140 119,168 95,182 71,168 71,140" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="95" cy="154" r="13" fill="none" stroke="#2dd4bf" stroke-width="1.5"/>
+  <line x1="119" y1="140" x2="144" y2="128" stroke="#fbbf24" stroke-width="2.2"/>
+  <text x="148" y="132" fill="#fde68a" font-size="14" font-weight="700">OH</text>
+  <circle cx="119" cy="168" r="4" fill="#fb7185"/>
+  <circle cx="71" cy="140" r="4" fill="#fb7185"/>
+  <circle cx="71" cy="168" r="4" fill="#38bdf8" fill-opacity="0.3"/>
+  <text x="186" y="125" fill="#fda4af" font-size="11.5" font-weight="700">① 邻、对位（红点）电子云密度↑</text>
+  <text x="198" y="143" fill="#cbd5e1" font-size="11">常温即与浓溴水三取代（苯需 FeBr₃）</text>
+  <text x="186" y="165" fill="#fde68a" font-size="11.5" font-weight="700">② O—H 极性增强 → 显弱酸性</text>
+  <text x="198" y="183" fill="#cbd5e1" font-size="11">可溶 NaOH，但不能使石蕊变红</text>
+  <text x="186" y="201" fill="#7dd3fc" font-size="11">③ C—O 键引力↑，不易被 HX 取代断裂</text>
+
+  <!-- Acidity Ladder -->
+  <rect x="40" y="222" width="354" height="156" rx="8" fill="#132b29" stroke="#fbbf24" stroke-opacity="0.6"/>
+  <text x="217" y="244" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700">酸性强弱梯度标尺（强酸制弱酸铁律）</text>
+  <text x="217" y="268" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">HCl &gt; CH₃COOH &gt; H₂CO₃ &gt; C₆H₅OH &gt; HCO₃⁻ &gt; H₂O &gt; ROH</text>
+
+  <rect x="52" y="282" width="330" height="40" rx="6" fill="#0b1918" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="62" y="299" fill="#5eead4" font-size="11.5" font-weight="700">核心证明（p.187）：向苯酚钠通入 CO₂ 变浑浊！</text>
+  <text x="62" y="315" fill="#e2e8f0" font-size="11" font-family="monospace">C₆H₅ONa + CO₂ + H₂O → C₆H₅OH↓ + NaHCO₃</text>
+
+  <text x="54" y="343" fill="#fda4af" font-size="11.5" font-weight="700">⚠️ 高频陷阱：生成 NaHCO₃ 而非 Na₂CO₃！</text>
+  <text x="54" y="362" fill="#cbd5e1" font-size="11">因为 C₆H₅OH 酸性强于 HCO₃⁻，苯酚不能与 NaHCO₃ 反应放 CO₂。</text>
+
+  <!-- Right Panel: Alcohol vs Phenol Comparison & Tests -->
+  <rect x="424" y="68" width="412" height="324" rx="12" fill="#0f2321" stroke="#285852" stroke-width="1.2"/>
+  <text x="630" y="92" text-anchor="middle" fill="#38bdf8" font-size="14.5" font-weight="700">二、醇与酚的实验现象及鉴别总表</text>
+
+  <!-- Table Header -->
+  <rect x="438" y="106" width="384" height="28" rx="6" fill="#134e4a"/>
+  <text x="502" y="125" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">检验试剂</text>
+  <text x="624" y="125" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">醇 (如 C₂H₅OH)</text>
+  <text x="756" y="125" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">苯酚 (C₆H₅OH)</text>
+
+  <!-- Row 1: FeCl3 -->
+  <rect x="438" y="138" width="384" height="44" rx="5" fill="#0b1918"/>
+  <text x="502" y="164" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">FeCl₃ 溶液</text>
+  <text x="624" y="164" text-anchor="middle" fill="#94a3b8" font-size="11.5">无明显现象</text>
+  <text x="756" y="158" text-anchor="middle" fill="#d8b4fe" font-size="12" font-weight="700">溶液呈紫色</text>
+  <text x="756" y="174" text-anchor="middle" fill="#94a3b8" font-size="10.5">（酚类灵敏特征）</text>
+
+  <!-- Row 2: Br2(aq) -->
+  <rect x="438" y="186" width="384" height="48" rx="5" fill="#112422"/>
+  <text x="502" y="214" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">浓溴水 (Br₂)</text>
+  <text x="624" y="214" text-anchor="middle" fill="#94a3b8" font-size="11.5">不产生白色沉淀</text>
+  <text x="756" y="206" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="700">白色沉淀 + 褪色</text>
+  <text x="756" y="223" text-anchor="middle" fill="#cbd5e1" font-size="10.5">2,4,6-三溴苯酚 (1:3)</text>
+
+  <!-- Row 3: NaOH -->
+  <rect x="438" y="238" width="384" height="44" rx="5" fill="#0b1918"/>
+  <text x="502" y="264" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">NaOH 溶液</text>
+  <text x="624" y="264" text-anchor="middle" fill="#94a3b8" font-size="11.5">不反应（互溶/分层）</text>
+  <text x="756" y="258" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">浑浊变澄清</text>
+  <text x="756" y="274" text-anchor="middle" fill="#94a3b8" font-size="10.5">生成易溶苯酚钠</text>
+
+  <!-- Row 4: Na -->
+  <rect x="438" y="286" width="384" height="38" rx="5" fill="#112422"/>
+  <text x="502" y="309" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">金属钠 (Na)</text>
+  <text x="624" y="309" text-anchor="middle" fill="#7dd3fc" font-size="11.5">放出 H₂（均含—OH）</text>
+  <text x="756" y="309" text-anchor="middle" fill="#7dd3fc" font-size="11.5">放出 H₂（更剧烈）</text>
+
+  <!-- Safety & Separation Box -->
+  <rect x="438" y="332" width="384" height="48" rx="8" fill="#29161b" stroke="#fb7185" stroke-opacity="0.7"/>
+  <text x="450" y="352" fill="#fda4af" font-size="11.5" font-weight="700">安全与除杂铁律（p.184, 193）：</text>
+  <text x="450" y="370" fill="#e2e8f0" font-size="11">• 皮肤沾苯酚立即用酒精洗再水冲　• 除苯中苯酚用 NaOH 分液，绝不用溴水！</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="100%" height="auto" font-family="system-ui,-apple-system,'Segoe UI','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg35a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <marker id="arrTeal35a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrAmber35a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="410" rx="14" fill="url(#bg35a)" stroke="#24423f" stroke-width="1.5"/>
+  <text x="430" y="30" text-anchor="middle" fill="#e2f7f3" font-size="17.5" font-weight="700">图 35-1 加聚反应 vs 缩聚反应规律及典型高分子单体反推法则</text>
+  <text x="430" y="50" text-anchor="middle" fill="#89b8b0" font-size="12">化下 p.272–284 · 原子利用率 100% 加聚（去括号半键合双键）vs 脱小分子缩聚（断酰胺/酯键补 H/OH）</text>
+
+  <!-- Left Panel: Addition Polymerization -->
+  <rect x="20" y="64" width="405" height="332" rx="10" fill="#0f2321" stroke="#2dd4bf" stroke-width="1.2"/>
+  <text x="222" y="88" text-anchor="middle" fill="#5eead4" font-size="14" font-weight="700">一、加成聚合反应（加聚 · 无副产物）</text>
+
+  <!-- Rule Box -->
+  <rect x="34" y="100" width="377" height="84" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="46" y="119" fill="#fbbf24" font-size="12" font-weight="700">单体反推口诀：“见双碳变单烯，见四碳含双键变二烯”</text>
+  <text x="46" y="140" fill="#e2e8f0" font-size="12">① 单烯型：—[CH₂—CH(X)]ₙ—  ⟶  CH₂=CH—X</text>
+  <text x="46" y="159" fill="#7dd3fc" font-size="12">② 共轭二烯型：—[CH₂—CH=CH—CH₂]ₙ—  ⟶  CH₂=CH—CH=CH₂</text>
+  <text x="46" y="176" fill="#94a3b8" font-size="10.5">（法宝：去掉括号两端半键，两两向内合并或移位补齐碳四价双键！）</text>
+
+  <!-- Table of Typical Addition Polymers -->
+  <rect x="34" y="194" width="377" height="188" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <line x1="34" y1="220" x2="411" y2="220" stroke="#285852"/>
+  <line x1="138" y1="194" x2="138" y2="382" stroke="#1e4642"/>
+  <line x1="286" y1="194" x2="286" y2="382" stroke="#1e4642"/>
+
+  <text x="86" y="211" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">加聚物名称</text>
+  <text x="212" y="211" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">高分子链节</text>
+  <text x="348" y="211" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">反推单体</text>
+
+  <text x="86" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">聚乙烯 (PE)</text>
+  <text x="212" y="242" text-anchor="middle" fill="#cbd5e1" font-size="11">—[CH₂—CH₂]ₙ—</text>
+  <text x="348" y="242" text-anchor="middle" fill="#fde68a" font-size="11">CH₂=CH₂（乙烯）</text>
+  <line x1="34" y1="254" x2="411" y2="254" stroke="#163532"/>
+
+  <text x="86" y="274" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">聚氯乙烯 (PVC)</text>
+  <text x="212" y="274" text-anchor="middle" fill="#cbd5e1" font-size="11">—[CH₂—CH(Cl)]ₙ—</text>
+  <text x="348" y="274" text-anchor="middle" fill="#fde68a" font-size="11">CH₂=CHCl（氯乙烯）</text>
+  <line x1="34" y1="286" x2="411" y2="286" stroke="#163532"/>
+
+  <text x="86" y="306" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">有机玻璃 PMMA</text>
+  <text x="212" y="306" text-anchor="middle" fill="#cbd5e1" font-size="10.5">—[CH₂—C(CH₃)(COOCH₃)]ₙ—</text>
+  <text x="348" y="306" text-anchor="middle" fill="#fde68a" font-size="10.5">CH₂=C(CH₃)COOCH₃</text>
+  <line x1="34" y1="318" x2="411" y2="318" stroke="#163532"/>
+
+  <text x="86" y="338" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">聚丙烯腈 (腈纶)</text>
+  <text x="212" y="338" text-anchor="middle" fill="#cbd5e1" font-size="11">—[CH₂—CH(CN)]ₙ—</text>
+  <text x="348" y="338" text-anchor="middle" fill="#fde68a" font-size="11">CH₂=CH—CN</text>
+  <line x1="34" y1="350" x2="411" y2="350" stroke="#163532"/>
+
+  <text x="86" y="370" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">顺丁橡胶（共轭）</text>
+  <text x="212" y="370" text-anchor="middle" fill="#cbd5e1" font-size="10.5">—[CH₂—CH=CH—CH₂]ₙ—</text>
+  <text x="348" y="370" text-anchor="middle" fill="#7dd3fc" font-size="10.5">CH₂=CH—CH=CH₂</text>
+
+  <!-- Right Panel: Condensation Polymerization -->
+  <rect x="435" y="64" width="405" height="332" rx="10" fill="#0f2321" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="637" y="88" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="700">二、缩合聚合反应（缩聚 · 脱小分子）</text>
+
+  <!-- Rule Box -->
+  <rect x="449" y="100" width="377" height="84" rx="8" fill="#0b1918" stroke="#1e4642"/>
+  <text x="461" y="119" fill="#fb7185" font-size="12" font-weight="700">反推法则：“断酯键/酰胺键，羰基补 —OH，氧/氮补 —H”</text>
+  <text x="461" y="140" fill="#e2e8f0" font-size="11.5">• 单体要求：至少含 2 个或以上反应官能团（—OH/—COOH/—NH₂）</text>
+  <text x="461" y="159" fill="#5eead4" font-size="11.5">• 端基与小分子：含端基 H—[...]ₙ—OH 时脱 (2n-1) 个水；</text>
+  <text x="461" y="176" fill="#94a3b8" font-size="10.5">　教材简式无端基直接写作 2n H₂O（双单体）或 n H₂O（单单体）</text>
+
+  <!-- Typical Condensation Polymers Cards -->
+  <!-- PET -->
+  <rect x="449" y="194" width="377" height="58" rx="7" fill="#0b1918" stroke="#38bdf8" stroke-width="1"/>
+  <text x="461" y="213" fill="#7dd3fc" font-size="12" font-weight="700">1. 涤纶（聚对苯二甲酸乙二醇酯, PET）— 聚酯</text>
+  <text x="461" y="231" fill="#e2e8f0" font-size="11">单体：对苯二甲酸 HOOC—C₆H₄—COOH + 乙二醇 HOCH₂CH₂OH</text>
+  <text x="461" y="246" fill="#94a3b8" font-size="10.5">链节：—[C(=O)—C₆H₄—C(=O)—O—CH₂CH₂—O]ₙ—  （脱出 H₂O）</text>
+
+  <!-- Nylon-66 -->
+  <rect x="449" y="259" width="377" height="58" rx="7" fill="#0b1918" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="461" y="278" fill="#5eead4" font-size="12" font-weight="700">2. 尼龙-66（聚己二酰己二胺）— 聚酰胺</text>
+  <text x="461" y="296" fill="#e2e8f0" font-size="11">单体：己二酸 HOOC(CH₂)₄COOH + 1,6-己二胺 H₂N(CH₂)₆NH₂</text>
+  <text x="461" y="311" fill="#94a3b8" font-size="10.5">链节：—[C(=O)(CH₂)₄C(=O)—NH(CH₂)₆NH]ₙ—  （以酰胺键相连）</text>
+
+  <!-- Phenolic Resin -->
+  <rect x="449" y="324" width="377" height="58" rx="7" fill="#0b1918" stroke="#fb7185" stroke-width="1"/>
+  <text x="461" y="343" fill="#fda4af" font-size="12" font-weight="700">3. 酚醛树脂（电木）— 邻对位苯环 H 与甲醛缩聚</text>
+  <text x="461" y="361" fill="#e2e8f0" font-size="11">单体：苯酚（C₆H₅OH）+ 甲醛（HCHO），酸催化得线型，氨水得体型</text>
+  <text x="461" y="376" fill="#fbbf24" font-size="10.5">机理：甲醛脱氧原子 O，苯酚邻/对位脱 2 个 H，缩聚脱出 H₂O</text>
+</svg>
