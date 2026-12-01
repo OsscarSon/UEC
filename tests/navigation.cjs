@@ -10,8 +10,8 @@ const out='reports/navigation';fs.mkdirSync(out+'/screenshots',{recursive:true})
  page.on('response',r=>{if(r.url().startsWith(root)&&r.status()>=400)bad.push(r.url());});
  await page.goto(root);
  await page.evaluate(()=>{S.learn['物理3']='2026-11-01';S.mathSubjects.adv_math_i.study_minutes=17;S.mathSubjects.adv_math_ii.study_minutes=41;S.mathSubjects.adv_math_i.chapters['2']={mastery:2};S.mathSubjects.adv_math_ii.chapters['2']={mastery:1};save();});
- const expected=['today','map','bank','review','records','exams','tools','favorites','settings'];
- const destinations=[['today','today'],['adaptive','today'],['map','map'],['curriculum','map'],['bank','bank'],['mock','bank'],['review','review'],['diagnose','review'],['err','review'],['records','records'],['exams','exams'],['kb','exams'],['cal','exams'],['past-papers','exams'],['tools','tools'],['favorites','favorites'],['settings','settings'],['sync','settings']];
+ const expected=['today','map','kb','bank','review','tools','settings'];
+ const destinations=[['today','today'],['adaptive','today'],['records','today'],['map','map'],['curriculum','map'],['favorites','map'],['kb','kb'],['past-papers','bank'],['bank','bank'],['mock','bank'],['exams','bank'],['cal','bank'],['review','review'],['diagnose','review'],['err','review'],['tools','tools'],['settings','settings'],['sync','settings']];
  for(const width of [320,390,1440,1920]){
   await page.setViewportSize({width,height:1000});
   for(const [view,parent]of destinations){
@@ -20,7 +20,7 @@ const out='reports/navigation';fs.mkdirSync(out+'/screenshots',{recursive:true})
    assert.deepEqual(await page.locator('#n .nav-item').evaluateAll(ns=>ns.map(n=>n.dataset.tab)),expected);
    assert.equal(await page.locator('#n .nav-item[aria-current="page"]').getAttribute('data-tab'),parent);
    assert.equal(await page.locator('#n .nav-item.active').count(),1);
-   if(!['today','records','tools','favorites'].includes(view)){
+   if(!['today','kb','tools'].includes(view)){
     assert.equal(await page.locator('.workspace-tabs').count(),1);
     assert.ok(['static','relative'].includes(await page.locator('.workspace-tabs').evaluate(n=>getComputedStyle(n).position)));
     assert.ok(await page.locator('.workspace-tabs').evaluate(n=>n.getBoundingClientRect().left>=document.getElementById('v').getBoundingClientRect().left));
@@ -40,13 +40,13 @@ const out='reports/navigation';fs.mkdirSync(out+'/screenshots',{recursive:true})
  assert.ok(await page.getByRole('heading',{name:'设置与备份',exact:true}).isVisible());
  await page.reload();assert.ok(await page.getByLabel('导入备份',{exact:false}).count());
  await page.locator('#n [data-tab="bank"]').click();
- await page.getByRole('navigation',{name:'题库练习内导航'}).getByRole('link',{name:'限时模拟'}).click();
+ await page.getByRole('navigation',{name:'真题与刷题内导航'}).getByRole('link',{name:'限时模拟'}).click();
  await page.locator('#mock-form').waitFor({state:'visible'});
  await page.screenshot({path:out+'/screenshots/practice-desktop.png'});
  await page.locator('#n [data-tab="review"]').click();
- await page.getByRole('navigation',{name:'智能复习内导航'}).getByRole('link',{name:'前置诊断'}).click();
+ await page.getByRole('navigation',{name:'复习与错题内导航'}).getByRole('link',{name:'前置诊断'}).click();
  await page.locator('#diagnostic-form').waitFor({state:'visible'});
- await page.getByRole('navigation',{name:'智能复习内导航'}).getByRole('link',{name:'错题本'}).click();
+ await page.getByRole('navigation',{name:'复习与错题内导航'}).getByRole('link',{name:'错题本'}).click();
  await page.getByRole('heading',{name:'错题本',exact:true}).waitFor({state:'visible'});
  await page.locator('#n [data-tab="map"]').click();
  await page.getByRole('navigation',{name:'课程笔记内导航'}).getByRole('link',{name:'课程地图'}).click();
@@ -64,7 +64,7 @@ const out='reports/navigation';fs.mkdirSync(out+'/screenshots',{recursive:true})
  await page.screenshot({path:out+'/screenshots/sidebar-mobile.png'});
  await page.locator('#n [data-tab="review"]').click();
  assert.ok(!await page.locator('body').evaluate(n=>n.classList.contains('menu-open')));
- await page.getByRole('navigation',{name:'智能复习内导航'}).getByRole('link',{name:'前置诊断'}).click();
+ await page.getByRole('navigation',{name:'复习与错题内导航'}).getByRole('link',{name:'前置诊断'}).click();
  await page.locator('#diagnostic-form').waitFor({state:'visible'});
  await page.screenshot({path:out+'/screenshots/review-mobile.png'});
  await page.evaluate(()=>{S.dashboard.preferences.theme='dark';save();render();});

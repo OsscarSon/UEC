@@ -1,19 +1,35 @@
-/* 4-Subject Past Papers & Local Textbook Library with Free PDF Import, Progress Tracking & Exam Timer */
+/* 5-Subject Past Papers (Collapsed Accordions -> 4 Exams -> Year) + Click-to-View (Local PDF / Google Drive) & Exam Timer */
 (() => {
   const store = SourceLibraryStore;
   const escape = value => esc(String(value ?? ''));
-  const subjects = { physics: '物理', chemistry: '化学', biology: '生物', math: '高数' };
-  const examStages = [
-    ['UEC 统考', 'UEC 正式统考'],
-    ['兴华期末', '兴华学期期末考'],
-    ['兴华预试', '兴华校内预试'],
-    ['毕业考', '毕业考 / 模拟考']
+  const subjects = {
+    adv_math_ii: '高级数学 (II)',
+    adv_math_i: '高级数学 (I)',
+    physics: '物理',
+    chemistry: '化学',
+    biology: '生物'
+  };
+  const textbookSubjects = { biology: '生物', chemistry: '化学', physics: '物理', math: '高数' };
+  const SUBJECT_ORDER = ['adv_math_i', 'adv_math_ii', 'physics', 'chemistry', 'biology'];
+  const EXAM_STAGES = [
+    ['sem1_final', '上半年校内期末考'],
+    ['pre_exam', '预试'],
+    ['sem2_final', '下半年毕业考'],
+    ['uec', 'UEC 正式统考']
   ];
+  const EXAM_MAP = {
+    semester_final: { subject: 'adv_math_ii', stage: 'sem1_final' },
+    preexam_math_ii: { subject: 'adv_math_ii', stage: 'pre_exam' },
+    graduation_math_ii: { subject: 'adv_math_ii', stage: 'sem2_final' },
+    uec_math_i: { subject: 'adv_math_i', stage: 'uec' },
+    uec_math_ii: { subject: 'adv_math_ii', stage: 'uec' }
+  };
+
   const accepted = { pdf: 'application/pdf', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', avif: 'image/avif' };
   const collator = new Intl.Collator('zh-CN', { numeric: true });
   const filters = {
     textbooks: { subject: '', query: '', page: 1 },
-    'past-papers': { subject: '', type: '', year: '', query: '', page: 1 }
+    'past-papers': { stage: '', year: '', query: '' }
   };
   const pageSize = 24;
   const maxFileBytes = 512 * 1024 ** 2;
@@ -36,6 +52,12 @@
     return window.S.paperProgress;
   }
 
+  function linkStore() {
+    if (!window.S) return {};
+    window.S.paperLinks = window.S.paperLinks || {};
+    return window.S.paperLinks;
+  }
+
   function paperCatalog() {
     if (archive) return archive;
     const allInventories = window.ExamRegistry
@@ -48,9 +70,11 @@
     archive = allInventories.map(source => {
       const annual = heat?.exam_types.find(type => type.exam_type === source.exam_type)?.annual.find(row => row.year === source.year);
       const title = source.research?.exam_types?.find(t => t.exam_type === source.exam_type)?.title || categoryName(source.exam_type);
+      const mapped = EXAM_MAP[source.exam_type] || { subject: source.subject_id === 'math' ? 'adv_math_ii' : (source.subject_id || 'adv_math_ii'), stage: 'uec' };
       return {
         ...source,
-        subject: source.subject_id || 'math',
+        subject: mapped.subject,
+        examStage: mapped.stage,
         category: title,
         status: annual?.status,
         year_label: String(source.year)
@@ -63,7 +87,7 @@
 
   const labels = {
     textbooks: { title: '课本资料', description: '按科目和册别收纳课本 PDF 与拍照页。' },
-    'past-papers': { title: '历届考试资料', description: '支持物理、化学、生物、高数四科自由导入历届统考与校内考卷，内置计时与草稿刷题台。' }
+    'past-papers': { title: '历届考试资料', description: '按五科折叠整理，内部依四大考与年份分组；点击考卷即可直接刷卷计时。' }
   };
 
   const options = (rows, selected) => rows.map(([value, label]) =>
@@ -78,30 +102,38 @@
 
     return `<div class="page-heading"><h1>${labels[mode].title}</h1><p>${labels[mode].description}</p></div>
       <section class="panel source-library" data-source-library="${mode}">
-        <div class="panel-heading"><h2>${isBook ? '我的课本' : '四科真题与校内考卷库'}</h2>
-          ${isBook ? '' : '<a href="#view=mock&mode=research">查看高数逐题统计 →</a>'}
+        <div class="panel-heading"><h2>${isBook ? '我的课本' : '五科历届考卷（点击科目展开）'}</h2>
+          ${isBook ? '' : '<a href="#view=mock&mode=research">高数逐题统计 →</a>'}
         </div>
         <div class="source-filters">
-          <label>科目<select data-source-filter="subject">${options([['', '全部科目'], ...Object.entries(subjects)], filter.subject)}</select></label>
-          ${isBook ? '' : `<label>考试类别<select data-source-filter="type">${options([['', '全部类别'], ...(mathResearch()?.exam_types || []).map(s => [s.exam_type, s.title]), ...examStages], filter.type)}</select></label>
-            <label>年份<select data-source-filter="year">${options([['', '全部年份'], ...allYears.map(y => [y, y])], filter.year)}</select></label>`}
-          <label>搜索<input type="search" data-source-filter="query" value="${escape(filter.query)}" placeholder="${isBook ? '名称、册别或文件名' : '试卷名、科目、类别或年份'}"></label>
+          ${isBook
+            ? `<label>科目<select data-source-filter="subject">${options([['', '全部科目'], ...Object.entries(textbookSubjects)], filter.subject)}</select></label>`
+            : `<label>大考分组<select data-source-filter="stage">${options([['', '全部四大考'], ...EXAM_STAGES], filter.stage)}</select></label>
+               <label>年份<select data-source-filter="year">${options([['', '全部年份'], ...allYears.map(y => [y, y])], filter.year)}</select></label>`}
+          <label>搜索<input type="search" data-source-filter="query" value="${escape(filter.query)}" placeholder="${isBook ? '名称、册别或文件名' : '输入年份或考卷关键词…'}"></label>
         </div>
         <p class="muted" data-source-storage></p>
         <div data-source-results aria-busy="true"></div>
-        <details class="source-import" ${!local.some(item => item.kind === (isBook ? 'textbook' : 'paper')) ? 'open' : ''}>
-          <summary>${isBook ? '导入课本 ZIP、PDF 或照片' : '自由导入物理 / 化学 / 生物 / 高数原卷 PDF 或 ZIP'}</summary>
-          <p>${isBook ? '为本次文件选择科目和册别。照片按文件名数字顺序排列。' : '支持任意四科历届统考、兴华期末、预试真题 PDF（自动识别已有高数目录，其余直接归入本机四科真题库）。'}</p>
+        <details class="source-import">
+          <summary>${isBook ? '导入课本 ZIP、PDF 或照片' : '导入考卷 PDF / ZIP，或登记 Google Drive 云端考卷链接'}</summary>
+          <p>${isBook ? '为本次文件选择科目和册别。照片按文件名数字顺序排列。' : '上传的 PDF 保存在本机浏览器离线直看；也可粘贴 Google Drive 分享链接，实现点击直接阅卷。'}</p>
           <form data-source-import>
-            <label>科目<select name="subject">${options(Object.entries(subjects), filter.subject || (isBook ? 'biology' : 'chemistry'))}</select></label>
+            <label>科目<select name="subject">${options(isBook ? Object.entries(textbookSubjects) : SUBJECT_ORDER.map(k => [k, subjects[k]]), isBook ? (filter.subject || 'biology') : 'chemistry')}</select></label>
             ${isBook
               ? '<label>册别（可选）<input name="volume" maxlength="80" placeholder="例如 高三下册"></label>'
-              : `<label>考试类别<select name="examStage">${options(examStages, 'UEC 统考')}</select></label>
+              : `<label>大考分组<select name="examStage">${options(EXAM_STAGES, 'uec')}</select></label>
                  <label>年份<input name="year" type="number" min="2000" max="2035" value="2025" style="width:90px"></label>`}
             <label>选择文件<input name="files" type="file" multiple required accept="${isBook ? '.zip,.pdf,.jpg,.jpeg,.png,.webp,.avif' : '.zip,.pdf'}"></label>
             <button class="primary" type="submit">保存到本机</button>
           </form>
-          <p class="muted">原文件保存在当前浏览器 IndexedDB。换设备前请注意保留原 PDF。</p>
+          ${isBook ? '' : `<form data-source-drive-form style="margin-top:12px;padding-top:12px;border-top:1px dashed var(--bd)">
+            <label>科目<select name="subject">${options(SUBJECT_ORDER.map(k => [k, subjects[k]]), 'chemistry')}</select></label>
+            <label>大考分组<select name="examStage">${options(EXAM_STAGES, 'uec')}</select></label>
+            <label>年份<input name="year" type="number" min="2000" max="2035" value="2025" style="width:90px"></label>
+            <label>考卷名称<input name="title" required placeholder="例如 2025 UEC 化学 统考卷一+二" style="min-width:180px"></label>
+            <label>Google Drive 链接<input name="driveUrl" type="url" required placeholder="https://drive.google.com/file/d/.../view" style="min-width:220px"></label>
+            <button type="submit">添加云端考卷</button>
+          </form>`}
           <p data-source-message role="status">${escape(message)}</p>
         </details>
       </section>`;
@@ -135,98 +167,200 @@
     const source = new URLSearchParams(location.hash.slice(1)).get('source');
     if (!source || !archive.some(item => item.source_id === source)) return;
     filters['past-papers'].query = source;
-    filters['past-papers'].subject = '';
-    filters['past-papers'].type = '';
+    filters['past-papers'].stage = '';
     filters['past-papers'].year = '';
-    filters['past-papers'].page = 1;
     panel.querySelector('[data-source-filter="query"]').value = source;
-    panel.querySelector('[data-source-filter="subject"]').value = '';
-    panel.querySelector('[data-source-filter="type"]').value = '';
+    panel.querySelector('[data-source-filter="stage"]').value = '';
     panel.querySelector('[data-source-filter="year"]').value = '';
+  }
+
+  function normalizePaperStage(val) {
+    if (['sem1_final', 'pre_exam', 'sem2_final', 'uec'].includes(val)) return val;
+    if (String(val).includes('期末')) return 'sem1_final';
+    if (String(val).includes('预试')) return 'pre_exam';
+    if (String(val).includes('毕业')) return 'sem2_final';
+    return 'uec';
   }
 
   function combinedPapers() {
     paperCatalog();
-    const custom = local
+    const customLocal = local
       .filter(item => item.kind === 'paper' && !archiveById.has(item.id))
       .map(item => ({
         source_id: item.id,
         filename: item.name,
-        subject: item.subject || 'chemistry',
-        exam_type: item.examStage || 'UEC 统考',
-        category: item.examStage || '自导入真题',
+        subject: subjects[item.subject] ? item.subject : (item.subject === 'math' ? 'adv_math_ii' : 'chemistry'),
+        examStage: normalizePaperStage(item.examStage),
         year: Number(item.year) || 2025,
         year_label: String(item.year || '2025'),
         pages: item.pages || 'PDF',
         isCustom: true
       }));
-    return [...custom, ...archive];
+    const cloudOnly = Object.entries(linkStore())
+      .filter(([id, meta]) => id.startsWith('drive:custom:') && meta?.url)
+      .map(([id, meta]) => ({
+        source_id: id,
+        filename: meta.title || '云端考卷',
+        subject: subjects[meta.subject] ? meta.subject : 'chemistry',
+        examStage: normalizePaperStage(meta.examStage),
+        year: Number(meta.year) || 2025,
+        year_label: String(meta.year || '2025'),
+        pages: 'Drive',
+        isCustom: true
+      }));
+    return [...customLocal, ...cloudOnly, ...archive];
   }
 
   function draw(panel) {
     const mode = panel.dataset.sourceLibrary;
     const filter = filters[mode];
     const isBook = mode === 'textbooks';
-    const textbooks = local.filter(item => item.kind === 'textbook');
-    const available = new Set(local.filter(item => item.kind === 'paper').map(item => item.id));
-    const allPapers = isBook ? [] : combinedPapers();
-
-    const listing = isBook
-      ? textbooks.filter(item => !filter.subject || item.subject === filter.subject)
-          .sort((a, b) => collator.compare(a.volume, b.volume) || collator.compare(a.path, b.path))
-      : allPapers.filter(item =>
-          (!filter.subject || item.subject === filter.subject) &&
-          (!filter.type || item.exam_type === filter.type) &&
-          (!filter.year || item.year_label === filter.year));
-
-    const keys = isBook ? ['name', 'volume', 'path'] : ['filename', 'category', 'year_label', 'source_id', 'subject'];
-    const exactSource = !isBook && listing.find(item => item.source_id === filter.query.trim());
-    const matches = exactSource ? [exactSource] : filter.query.trim() ? SourceTools.find(filter.query, listing, keys, listing.length).rows : listing;
     const results = panel.querySelector('[data-source-results]');
-    const pages = Math.max(1, Math.ceil(matches.length / pageSize));
-    filter.page = Math.min(filter.page, pages);
-    const visible = matches.slice((filter.page - 1) * pageSize, filter.page * pageSize);
-    const count = isBook ? `本机 ${textbooks.length} 份课本文件` : `目录 ${allPapers.length} 份 · 本机已存 ${available.size} 份（支持四科自由导入）`;
 
-    panel.querySelector('[data-source-storage]').textContent = storageError ? '浏览器无法读取本地资料。请检查网站储存权限。' : count;
+    if (isBook) {
+      const textbooks = local.filter(item => item.kind === 'textbook');
+      const listing = textbooks
+        .filter(item => !filter.subject || item.subject === filter.subject)
+        .sort((a, b) => collator.compare(a.volume, b.volume) || collator.compare(a.path, b.path));
+      const matches = filter.query.trim() ? SourceTools.find(filter.query, listing, ['name', 'volume', 'path'], listing.length).rows : listing;
+      const pages = Math.max(1, Math.ceil(matches.length / pageSize));
+      filter.page = Math.min(filter.page, pages);
+      const visible = matches.slice((filter.page - 1) * pageSize, filter.page * pageSize);
+      panel.querySelector('[data-source-storage]').textContent = storageError ? '浏览器无法读取本地资料。' : `本机 ${textbooks.length} 份课本文件`;
+      panel.querySelector('[data-source-message]').textContent = message;
+      results.setAttribute('aria-busy', String(!ready));
+      results.innerHTML = visible.length
+        ? `<ul class="source-list">${visible.map(bookRow).join('')}</ul>`
+          + (pages > 1 ? `<nav class="source-pagination" aria-label="资料分页"><button data-source-page="-1" ${filter.page === 1 ? 'disabled' : ''}>上一页</button><span>${filter.page} / ${pages}</span><button data-source-page="1" ${filter.page === pages ? 'disabled' : ''}>下一页</button></nav>` : '')
+        : `<p class="source-empty">${!ready ? '正在读取本机资料…' : '还没有课本文件，可在下方导入。'}</p>`;
+      return;
+    }
+
+    const available = new Set(local.filter(item => item.kind === 'paper').map(item => item.id));
+    const links = linkStore();
+    const progMap = paperStore();
+    const allPapers = combinedPapers();
+    const filtered = allPapers.filter(item =>
+      (!filter.stage || item.examStage === filter.stage) &&
+      (!filter.year || item.year_label === filter.year)
+    );
+    const q = filter.query.trim();
+    const matches = q ? SourceTools.find(q, filtered, ['filename', 'year_label', 'source_id', 'subject', 'examStage'], filtered.length).rows : filtered;
+    const openByFilter = Boolean(q || filter.stage || filter.year);
+
+    const readyCount = allPapers.filter(x => available.has(x.source_id) || links[x.source_id]?.url).length;
+    panel.querySelector('[data-source-storage]').textContent = storageError
+      ? '浏览器无法读取本地资料。'
+      : `共 ${allPapers.length} 份目录 · 已可点击直看 ${readyCount} 份（默认折叠，点科目展开）`;
     panel.querySelector('[data-source-message]').textContent = message;
     panel.querySelectorAll('form input, form select, form button').forEach(control => { control.disabled = busy || storageError; });
     results.setAttribute('aria-busy', String(!ready));
-    results.innerHTML = visible.length
-      ? `<ul class="source-list">${visible.map(item => isBook ? bookRow(item) : examRow(item, available)).join('')}</ul>`
-        + (pages > 1 ? `<nav class="source-pagination" aria-label="资料分页"><button data-source-page="-1" ${filter.page === 1 ? 'disabled' : ''}>上一页</button>
-          <span>${filter.page} / ${pages} · ${matches.length} 份</span><button data-source-page="1" ${filter.page === pages ? 'disabled' : ''}>下一页</button></nav>` : '')
-      : `<p class="source-empty">${!ready ? '正在读取本机资料…' : filter.query ? '没有符合关键词的资料。' : isBook ? '还没有课本文件，可在下方导入。' : '当前筛选下没有原卷，可在下方直接导入四科 PDF。'}</p>`;
+
+    results.innerHTML = SUBJECT_ORDER.map(subjCode => {
+      const subjItems = matches.filter(p => p.subject === subjCode);
+      const readySubj = subjItems.filter(p => available.has(p.source_id) || links[p.source_id]?.url).length;
+      const doneSubj = subjItems.filter(p => ['done', 'reviewed'].includes(progMap[p.source_id]?.status)).length;
+
+      const stageBlocks = EXAM_STAGES.map(([stageId, stageName]) => {
+        const stageItems = subjItems.filter(p => p.examStage === stageId);
+        if (!stageItems.length) return '';
+        const years = [...new Set(stageItems.map(p => p.year_label))].sort((a, b) => Number(b) - Number(a));
+        return `<div class="paper-exam-group">
+          <div class="paper-exam-title"><b>${escape(stageName)}</b><small class="mu">${stageItems.length} 份</small></div>
+          ${years.map(yr => {
+            const yrItems = stageItems.filter(p => p.year_label === yr);
+            return `<div class="paper-year-group">
+              <span class="paper-year-pill">${escape(yr)} 年</span>
+              <ul class="source-list">${yrItems.map(item => examRow(item, available, links, progMap)).join('')}</ul>
+            </div>`;
+          }).join('')}
+        </div>`;
+      }).join('');
+
+      return `<details class="paper-subj-accordion" data-subj="${escape(subjCode)}" ${openByFilter && subjItems.length ? 'open' : ''}>
+        <summary>
+          <span><span class="subject-tag ${escape(subjCode)}">${escape(subjects[subjCode])}</span> <b>${subjItems.length} 份考卷</b></span>
+          <span class="mu">可直看 ${readySubj} · 已做 ${doneSubj}</span>
+        </summary>
+        <div class="paper-subj-body">
+          ${stageBlocks || '<p class="mu" style="padding:8px 0">暂无考卷，可在页面下方导入 PDF 或绑定 Google Drive 链接。</p>'}
+        </div>
+      </details>`;
+    }).join('');
   }
 
   function bookRow(item) {
-    return `<li><div class="source-row-copy"><b>${escape(item.name)}</b><small>${escape(subjects[item.subject] || item.subject)} · ${escape(item.volume || '未填册别')}${item.path === item.name ? '' : ' · ' + escape(item.path)}</small></div>
+    return `<li><div class="source-row-copy"><b>${escape(item.name)}</b><small>${escape(textbookSubjects[item.subject] || item.subject)} · ${escape(item.volume || '未填册别')}${item.path === item.name ? '' : ' · ' + escape(item.path)}</small></div>
       <button data-source-open="${escape(item.id)}">阅读</button></li>`;
   }
 
-  function examRow(item, available) {
-    const annual = item.status === 'year_unconfirmed' ? ' · 年份待核' : item.status === 'partial_paper' ? ' · 卷别不全' : '';
-    const params = new URLSearchParams(location.hash.slice(1));
-    const page = params.get('source') === item.source_id ? Number(params.get('page')) : 0;
-    const pdfPage = Number.isInteger(page) && page > 0 ? page : 1;
-    const label = item.year === 2026 ? `${item.year} 新制` : item.year;
-    const subjLabel = subjects[item.subject] || '高数';
-    const prog = paperStore()[item.source_id] || { status: 'todo', score: '' };
+  function examRow(item, available, links, progMap) {
+    const hasLocal = available.has(item.source_id);
+    const hasDrive = !!links[item.source_id]?.url;
+    const prog = progMap[item.source_id] || { status: 'todo', score: '' };
     const statusMap = { todo: '未做', done: '已完成', reviewed: '已复盘' };
+    const badge = hasLocal ? '<span class="tag">本机PDF</span>' : hasDrive ? '<span class="tag">云端Drive</span>' : '<span class="mu" style="font-size:11.5px">未导入</span>';
 
     return `<li>
       <div class="source-row-copy">
-        <b><span class="tag">${escape(subjLabel)}</span> ${escape(item.filename)}</b>
-        <small>${escape(item.category)} · ${label} · ${escape(item.pages)} 页${annual}${prog.score ? ` · 得分 ${escape(prog.score)}` : ''}</small>
+        <button type="button" class="paper-title-btn" data-source-view-paper="${escape(item.source_id)}">${escape(item.filename)}</button>
+        <small>${badge} · ${escape(item.pages)} 页${prog.score ? ` · 得分 ${escape(prog.score)}` : ''}</small>
       </div>
       <select class="source-prog-select" data-source-prog="${escape(item.source_id)}" aria-label="做卷进度">
         ${Object.entries(statusMap).map(([k, v]) => `<option value="${k}" ${prog.status === k ? 'selected' : ''}>${v}</option>`).join('')}
       </select>
-      ${available.has(item.source_id)
-        ? `<button class="primary" data-source-open="${escape(item.source_id)}" data-source-pdf-page="${pdfPage}">开始刷卷</button>`
-        : `<button data-source-import-link>导入原卷</button>`}
-      ${item.isCustom ? '' : `<button data-source-evidence="${escape(item.source_id)}">来源</button>`}
+      ${hasLocal || hasDrive
+        ? `<button class="primary" data-source-view-paper="${escape(item.source_id)}">看卷刷题</button>`
+        : `<button data-source-bind-drive="${escape(item.source_id)}" data-paper-name="${escape(item.filename)}">绑Drive/导入</button>`}
     </li>`;
+  }
+
+  function drivePreviewUrl(url) {
+    const m = String(url || '').match(/\/d\/([a-zA-Z0-9_-]+)/);
+    return m ? `https://drive.google.com/file/d/${m[1]}/preview` : url;
+  }
+
+  async function openPaper(id, page) {
+    const all = combinedPapers();
+    const meta = all.find(p => p.source_id === id);
+    const hasLocal = local.some(row => row.id === id);
+    if (hasLocal) return open(id, page);
+
+    const driveInfo = linkStore()[id];
+    if (driveInfo?.url) {
+      const embed = drivePreviewUrl(driveInfo.url);
+      const prog = paperStore()[id] || { status: 'todo', score: '' };
+      const title = meta?.filename || driveInfo.title || '云端考卷';
+      const examBar = `<div class="source-exam-bar">
+        <strong id="source-timer-clock">${formatTimer(timerSeconds)}</strong>
+        <button type="button" data-source-timer="toggle">开始计时</button>
+        <button type="button" data-source-timer="70">70分(P1)</button>
+        <button type="button" data-source-timer="120">120分(P2)</button>
+        <button type="button" data-source-scratch="${escape(title)}">随手草稿</button>
+        <button type="button" data-source-ai="${escape(meta?.subject || 'chemistry')}">📸 拍照问AI</button>
+        <input type="text" data-source-score="${escape(id)}" value="${escape(prog.score || '')}" placeholder="分数如 82/100" style="width:110px">
+      </div>`;
+      const actions = `<div class="source-preview-actions"><a href="${escape(driveInfo.url)}" target="_blank" rel="noopener">在 Google Drive 新标签打开 ↗</a><button type="button" data-source-unbind-drive="${escape(id)}">移除链接</button></div>`;
+      show(title, examBar + actions + `<iframe src="${escape(embed)}" title="${escape(title)}"></iframe>`);
+      return;
+    }
+
+    promptBindOrImport(id, meta?.filename || id);
+  }
+
+  function promptBindOrImport(id, name) {
+    show(name, `<p>这份考卷还没有关联本地 PDF 或 Google Drive 链接，任选一种方式即可直接点击阅卷：</p>
+      <div class="toolkit-card" style="margin-bottom:12px">
+        <h4>方式 A：绑定你的 Google Drive 考卷链接（跨设备可用）</h4>
+        <div class="row" style="gap:8px;margin-top:8px">
+          <input id="bind-drive-url" type="url" placeholder="粘贴 https://drive.google.com/file/d/.../view" style="flex:1">
+          <button type="button" class="primary" data-source-save-drive="${escape(id)}" data-paper-name="${escape(name)}">保存并立即看卷</button>
+        </div>
+      </div>
+      <div class="toolkit-card">
+        <h4>方式 B：直接从电脑导入本地 PDF（完全离线）</h4>
+        <button type="button" data-source-import-link>去下方选择本地 PDF 导入 →</button>
+      </div>`);
   }
 
   async function* archiveFiles(file, prefix = '', depth = 0) {
@@ -274,7 +408,7 @@
     const { subject, volume, examStage, year, files } = form.elements;
     const meta = isBook
       ? { subject: subject.value, volume: volume.value.trim() }
-      : { subject: subject?.value || 'chemistry', examStage: examStage?.value || 'UEC 统考', year: year?.value || '2025' };
+      : { subject: subject?.value || 'chemistry', examStage: examStage?.value || 'uec', year: year?.value || '2025' };
     const picked = [...files.files];
     const seen = new Set(local.map(item => item.id));
     let added = 0, skipped = 0;
@@ -395,18 +529,6 @@
     }
   }
 
-  function evidence(id) {
-    const item = archive.find(source => source.source_id === id);
-    if (!item) return;
-    ++previewVersion;
-    clearPreviewUrl();
-    const ready = local.some(row => row.id === id);
-    show(item.filename, `<p>${escape(item.category)} · 来源标年 ${item.year} · ${item.pages} 个 PDF 页面</p>
-      <dl class="source-evidence"><dt>来源 ID</dt><dd>${escape(id)}</dd><dt>SHA-256</dt><dd>${escape(item.sha256)}</dd></dl>
-      <div class="source-preview-actions"><a href="reports/math-exams/GAP_REGISTER.json" target="_blank" rel="noopener">逐份核验缺口</a>
-      ${ready ? `<button data-source-open="${escape(id)}">开始刷卷</button>` : '<button data-source-import-link>导入匹配原卷</button>'}</div>`);
-  }
-
   document.addEventListener('input', event => {
     if (event.target.dataset.sourceScore) {
       const id = event.target.dataset.sourceScore;
@@ -423,7 +545,7 @@
       history.replaceState(null, '', '#view=past-papers');
     }
     filter[field] = event.target.value;
-    filter.page = 1;
+    if ('page' in filter) filter.page = 1;
     draw(panel);
   });
 
@@ -437,9 +559,26 @@
   });
 
   document.addEventListener('submit', event => {
-    if (!event.target.matches('[data-source-import]')) return;
-    event.preventDefault();
-    importFiles(event.target);
+    if (event.target.matches('[data-source-import]')) {
+      event.preventDefault();
+      importFiles(event.target);
+    } else if (event.target.matches('[data-source-drive-form]')) {
+      event.preventDefault();
+      const { subject, examStage, year, title, driveUrl } = event.target.elements;
+      const id = 'drive:custom:' + Date.now();
+      linkStore()[id] = {
+        subject: subject.value,
+        examStage: examStage.value,
+        year: year.value || '2025',
+        title: title.value.trim(),
+        url: driveUrl.value.trim()
+      };
+      window.save?.();
+      event.target.reset();
+      studyToast('已添加 Google Drive 云端考卷！', 'success');
+      const panel = document.querySelector('[data-source-library]');
+      if (panel) draw(panel);
+    }
   });
 
   document.addEventListener('click', async event => {
@@ -448,7 +587,23 @@
     const data = button.dataset;
     const panel = document.querySelector('[data-source-library]');
     if (data.sourceOpen) open(data.sourceOpen, Number(data.sourcePdfPage) || undefined);
-    if (data.sourceEvidence) evidence(data.sourceEvidence);
+    if (data.sourceViewPaper) openPaper(data.sourceViewPaper);
+    if (data.sourceBindDrive) promptBindOrImport(data.sourceBindDrive, data.paperName || data.sourceBindDrive);
+    if (data.sourceSaveDrive) {
+      const url = document.getElementById('bind-drive-url')?.value.trim();
+      if (!url) return studyToast('请先粘贴 Google Drive 链接');
+      linkStore()[data.sourceSaveDrive] = { ...(linkStore()[data.sourceSaveDrive] || {}), title: data.paperName || '', url };
+      window.save?.();
+      if (panel) draw(panel);
+      openPaper(data.sourceSaveDrive);
+    }
+    if (data.sourceUnbindDrive) {
+      delete linkStore()[data.sourceUnbindDrive];
+      window.save?.();
+      dialog().close();
+      if (panel) draw(panel);
+      studyToast('已移除云端链接');
+    }
     if (data.sourceClose !== undefined) dialog().close();
     if (data.sourceTimer) {
       if (data.sourceTimer === 'toggle') {
@@ -472,13 +627,8 @@
         if (clk) clk.textContent = formatTimer(timerSeconds);
       }
     }
-    if (data.sourceScratch) {
-      window.ScratchpadDrawer?.open?.(data.sourceScratch);
-    }
-    if (data.sourceAi) {
-      dialog().close();
-      window.AITutor?.open?.({ tab: 'vision' });
-    }
+    if (data.sourceScratch) window.ScratchpadDrawer?.open?.(data.sourceScratch);
+    if (data.sourceAi) { dialog().close(); window.AITutor?.open?.({ tab: 'vision' }); }
     if (data.sourceImportLink !== undefined && panel) {
       if (dialog().open) dialog().close();
       panel.querySelector('.source-import').open = true;

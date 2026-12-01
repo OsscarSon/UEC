@@ -46,6 +46,31 @@
   background: var(--ed-subtle, var(--bg)); border: 1px solid var(--ed-border, var(--bd));
 }
 .source-exam-bar strong { font-size: 1.05rem; color: var(--ed-accent, var(--ac)); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.paper-subj-accordion {
+  border: 1px solid var(--ed-border, var(--bd)); border-radius: 14px;
+  background: var(--ed-surface, var(--cd)); margin-bottom: 10px; padding: 10px 14px;
+}
+.paper-subj-accordion > summary {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  cursor: pointer; list-style: none; font-size: 15px;
+}
+.paper-subj-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--ed-border, var(--bd)); }
+.paper-exam-group { margin-bottom: 14px; }
+.paper-exam-title {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 5px 10px; border-radius: 8px; background: var(--ed-subtle, var(--bg));
+  margin-bottom: 6px; font-size: 13.5px; color: var(--ed-accent, var(--ac));
+}
+.paper-year-group { margin: 8px 0 8px 10px; padding-left: 10px; border-left: 2px solid var(--ed-border, var(--bd)); }
+.paper-year-pill {
+  display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px;
+  border-radius: 999px; background: var(--ed-accent-soft, var(--ac2)); color: var(--ed-accent, var(--ac)); margin-bottom: 4px;
+}
+.paper-title-btn {
+  background: transparent; border: 0; padding: 0; min-height: auto; text-align: left;
+  font-weight: 600; color: var(--ed-ink, var(--tx)); cursor: pointer; display: block;
+}
+.paper-title-btn:hover { color: var(--ed-accent, var(--ac)); text-decoration: underline; }
 .source-evidence dd { margin: 0 0 12px; overflow-wrap: anywhere; }
 #study-notifications [data-sonner-toaster] { z-index: 2200; }
 @media (max-width: 650px) {

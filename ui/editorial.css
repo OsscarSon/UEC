@@ -108,6 +108,12 @@ body.is-reader #v > .lesson-section {
   background: transparent;
 }
 
+@media (min-width: 901px) {
+  .lesson-section .module-links {
+    display: none;
+  }
+}
+
 .lesson-section .module-links a {
   font-size: 12px;
   padding: 4px 10px;
