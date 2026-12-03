@@ -97,6 +97,7 @@ const files = fs.existsSync(v2Dir) ? fs.readdirSync(v2Dir).filter(f => f.endsWit
 const chapters = files.map(f => ({ file: f, data: JSON.parse(fs.readFileSync(path.join(v2Dir, f), 'utf8')) }));
 
 fs.mkdirSync(path.join(outDir, 'chem'), { recursive: true });
+fs.mkdirSync(path.join(outDir, 'phys'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'bundles'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'scopes'), { recursive: true });
 
@@ -104,16 +105,19 @@ const index = { generatedAt: new Date().toISOString(), chapters: [], bundles: []
 
 for (const { file, data } of chapters) {
   const base = file.replace(/\.json$/, '.md');
-  const rel = `chem/${base}`;
+  const subDir = data.courseCode === 'physics' ? 'phys' : 'chem';
+  const rel = `${subDir}/${base}`;
   const md = chapterToMarkdown(data);
   fs.writeFileSync(path.join(outDir, rel), md, 'utf8');
-  index.chapters.push({ lessonKey: data.lessonKey, chapter: data.chapter, title: data.title, path: rel, bytes: Buffer.byteLength(md) });
+  index.chapters.push({ lessonKey: data.lessonKey, courseCode: data.courseCode, chapter: data.chapter, title: data.title, path: rel, bytes: Buffer.byteLength(md) });
 }
 
-// Bundles: Chem S1 (1-16) and Chem S2 (17-25)
+// Bundles: Chem S1 (1-16), Chem S2 (17-25), Chem S3 (26-35), and Physics S1 (1-11)
 const bundles = [
-  { id: 'chem-s1', title: '高中化学（上册）第1–16章完整知识包', filter: ch => ch.chapter >= 1 && ch.chapter <= 16 },
-  { id: 'chem-s2', title: '高中化学（中册）第17–25章完整知识包', filter: ch => ch.chapter >= 17 && ch.chapter <= 25 }
+  { id: 'chem-s1', title: '高中化学（上册）第1–16章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 1 && ch.chapter <= 16 },
+  { id: 'chem-s2', title: '高中化学（中册）第17–25章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 17 && ch.chapter <= 25 },
+  { id: 'chem-s3', title: '高中化学（下册）第26–35章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 26 && ch.chapter <= 35 },
+  { id: 'phys-s1', title: '高中物理（上册）第1–11章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 1 && ch.chapter <= 11 }
 ];
 for (const b of bundles) {
   const subset = chapters.filter(c => b.filter(c.data));

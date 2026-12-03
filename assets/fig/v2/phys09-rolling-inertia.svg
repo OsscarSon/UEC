@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="24" y="34" font-size="18" font-weight="700" fill="#0f172a">无滑动纯滚动：受力分析、速度分布与转动惯量系数 β 竞速</text>
+  <text x="24" y="54" font-size="12" fill="#475569">约束条件 v_cm = ωR；静摩擦 f_s 提供力矩 τ = f_s R 且不消耗机械能（接触点瞬时速度 v = 0）</text>
+
+  <!-- Left Panel: Rolling on Incline + FBD & Velocity Profile -->
+  <rect x="20" y="68" width="405" height="314" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="36" y="92" font-size="14" font-weight="700" fill="#0f172a">1. 斜面纯滚动受力图 (FBD) 与瞬心速度分布</text>
+
+  <!-- Incline triangle -->
+  <polygon points="48,325 385,325 48,145" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <path d="M 335 325 A 50 50 0 0 1 344 303" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="315" y="317" font-size="13" font-weight="600" fill="#334155">θ</text>
+  <!-- Height h line -->
+  <line x1="38" y1="145" x2="38" y2="325" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="27" y="240" font-size="13" font-weight="700" fill="#334155">h</text>
+
+  <!-- Rolling wheel at mid-slope: slope angle atan(180/337) = 28.1 deg -->
+  <!-- Slope line from (48,145) to (385,325). Let center of wheel of R=40 be along normal at t=0.46 -->
+  <!-- Point on slope at t=0.46: x = 48 + 0.46*337 = 203, y = 145 + 0.46*180 = 227.8 -->
+  <!-- Normal vector pointing up-right: (sin28.1, -cos28.1) = (0.471, -0.882) -->
+  <!-- Wheel center: (203 + 40*0.471, 227.8 - 40*0.882) = (221.8, 192.5) -->
+  <circle cx="222" cy="193" r="40" fill="#eff6ff" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="222" cy="193" r="3" fill="#0f172a"/>
+  <!-- Contact point C = (203, 228) -->
+  <circle cx="203" cy="228" r="3.5" fill="#dc2626"/>
+  <text x="160" y="250" font-size="11" font-weight="700" fill="#dc2626">接触点 v = 0</text>
+
+  <!-- Gravity Mg straight down -->
+  <line x1="222" y1="193" x2="222" y2="275" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="228" y="272" font-size="12" font-weight="700" fill="#dc2626">Mg</text>
+
+  <!-- Normal force N perpendicular to slope (up-right) -->
+  <line x1="203" y1="228" x2="239" y2="161" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr-blue)"/>
+  <text x="242" y="160" font-size="12" font-weight="700" fill="#2563eb">N</text>
+
+  <!-- Static friction f_s up along slope from C (203,228) toward (48,145): unit (-0.882, -0.471) -->
+  <line x1="203" y1="228" x2="145" y2="197" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <text x="108" y="192" font-size="12" font-weight="700" fill="#0f766e">f_s (提供力矩)</text>
+
+  <!-- Center velocity v_cm down along slope: unit (+0.882, +0.471) -->
+  <line x1="222" y1="193" x2="282" y2="225" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="285" y="229" font-size="12" font-weight="700" fill="#2563eb">v_cm = ωR</text>
+
+  <!-- Top point velocity 2 v_cm -->
+  <line x1="241" y1="158" x2="328" y2="204" stroke="#d97706" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <text x="282" y="165" font-size="11" font-weight="700" fill="#b45309">顶点 v_top = 2v_cm</text>
+
+  <!-- Equations Box inside Left Panel -->
+  <rect x="34" y="335" width="377" height="36" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="44" y="357" font-size="12" font-weight="600" fill="#0f172a">能量守恒：Mgh = ½Mv_cm² + ½I_cmω² = ½M(1 + β)v_cm²</text>
+
+  <!-- Right Panel: β Comparison Race -->
+  <rect x="440" y="68" width="300" height="314" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="456" y="92" font-size="14" font-weight="700" fill="#0f172a">2. 相同高 h 下滑竞速：β 越小越快！</text>
+  <text x="456" y="112" font-size="12" fill="#475569">v_cm = √(2gh / (1 + β))  （与 M、R 无关）</text>
+
+  <!-- Sphere -->
+  <g transform="translate(456, 128)">
+    <rect x="0" y="0" width="268" height="68" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+    <circle cx="34" cy="34" r="20" fill="#10b981" fill-opacity="0.25" stroke="#0f766e" stroke-width="2"/>
+    <ellipse cx="34" cy="34" rx="20" ry="7" fill="none" stroke="#0f766e" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="66" y="25" font-size="13" font-weight="700" fill="#065f46">第1名：实心球 (I = 2/5 MR²)</text>
+    <text x="66" y="43" font-size="12" fill="#0f172a">β = 0.40 → 转动仅分走 28.6% 能量</text>
+    <text x="66" y="59" font-size="11" fill="#047857">v_cm = √(10gh / 7) ≈ 1.195√(gh)</text>
+  </g>
+
+  <!-- Disk / Cylinder -->
+  <g transform="translate(456, 208)">
+    <rect x="0" y="0" width="268" height="68" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+    <circle cx="34" cy="34" r="20" fill="#3b82f6" fill-opacity="0.22" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="34" cy="34" r="3" fill="#2563eb"/>
+    <text x="66" y="25" font-size="13" font-weight="700" fill="#1e40af">第2名：实心圆盘 (I = 1/2 MR²)</text>
+    <text x="66" y="43" font-size="12" fill="#0f172a">β = 0.50 → 转动分走 33.3% 能量</text>
+    <text x="66" y="59" font-size="11" fill="#1d4ed8">v_cm = √(4gh / 3) ≈ 1.155√(gh)</text>
+  </g>
+
+  <!-- Thin Hoop -->
+  <g transform="translate(456, 288)">
+    <rect x="0" y="0" width="268" height="68" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+    <circle cx="34" cy="34" r="20" fill="none" stroke="#dc2626" stroke-width="5"/>
+    <text x="66" y="25" font-size="13" font-weight="700" fill="#991b1b">第3名：薄圆环 (I = 1 MR²)</text>
+    <text x="66" y="43" font-size="12" fill="#0f172a">β = 1.00 → 转动平分 50.0% 能量</text>
+    <text x="66" y="59" font-size="11" fill="#b91c1c">v_cm = √(gh) = 1.000√(gh)</text>
+  </g>
+
+  <text x="456" y="374" font-size="11" font-weight="600" fill="#475569">对比：无摩擦纯滑块 β = 0 → v = √(2gh) ≈ 1.414√(gh) 最快</text>
+</svg>

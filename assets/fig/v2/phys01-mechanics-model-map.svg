@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <rect x="12" y="12" width="736" height="376" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+
+  <!-- Header -->
+  <text x="380" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#0f172a">高一力学混考解题总图：四步破题 + 四大母模型决策树</text>
+  <line x1="36" y1="49" x2="724" y2="49" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Top 4-Step Workflow Bar -->
+  <rect x="32" y="60" width="156" height="46" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="110" y="79" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0f766e">① 翻译黑话定状态</text>
+  <text x="110" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">静止→u=0 / 光滑→f=0</text>
+
+  <line x1="190" y1="83" x2="208" y2="83" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+
+  <rect x="212" y="60" width="156" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="290" y="79" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#2563eb">② 画过程图 + FBD</text>
+  <text x="290" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">分段标注初末态与受力</text>
+
+  <line x1="370" y1="83" x2="388" y2="83" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+
+  <rect x="392" y="60" width="156" height="46" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="470" y="79" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#dc2626">③ 选母模型列方程</text>
+  <text x="470" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">先定轴正方向，列主公式</text>
+
+  <line x1="550" y1="83" x2="568" y2="83" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+
+  <rect x="572" y="60" width="156" height="46" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="650" y="79" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0f172a">④ 单位量纲双验算</text>
+  <text x="650" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">km/h→m/s，极值查正负</text>
+
+  <!-- Decision Tree Root -->
+  <rect x="260" y="124" width="240" height="36" rx="18" fill="#0f172a"/>
+  <text x="380" y="147" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">混考题问什么？先看关键物理量</text>
+
+  <!-- Branches from Root -->
+  <path d="M 300 160 L 300 178 L 106 178 L 106 196" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <path d="M 353 160 L 353 178 L 288 178 L 288 196" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <path d="M 407 160 L 407 178 L 470 178 L 470 196" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+  <path d="M 460 160 L 460 178 L 652 178 L 652 196" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arrow-dark)"/>
+
+  <!-- Model 1: Kinematics -->
+  <rect x="24" y="200" width="164" height="170" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="24" y="200" width="164" height="28" rx="8" fill="#2563eb"/>
+  <text x="106" y="219" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">模型一：运动学 (第3章)</text>
+  <text x="34" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">触发信号：</text>
+  <text x="34" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 只问 u, v, a, s, t</text>
+  <text x="34" y="279" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 不涉及质量 m 或力 F</text>
+  <text x="34" y="295" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 含 s-t / v-t 图像</text>
+  <line x1="34" y1="306" x2="178" y2="306" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="34" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#2563eb">核心母方程：</text>
+  <text x="34" y="342" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">v = u + at</text>
+  <text x="34" y="358" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">s = ut + ½at² , v² = u² + 2as</text>
+
+  <!-- Model 2: Newton F=ma -->
+  <rect x="206" y="200" width="164" height="170" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="206" y="200" width="164" height="28" rx="8" fill="#dc2626"/>
+  <text x="288" y="219" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">模型二：牛顿定律 (第4-5章)</text>
+  <text x="216" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">触发信号：</text>
+  <text x="216" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 问拉力 T、支持力 N、f</text>
+  <text x="216" y="279" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 问瞬时加速度 a 或平衡</text>
+  <text x="216" y="295" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 含斜坡、滑轮、多体连接</text>
+  <line x1="216" y1="306" x2="360" y2="306" stroke="#fecaca" stroke-width="1"/>
+  <text x="216" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">核心母方程：</text>
+  <text x="216" y="342" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">ΣF = ma  (平衡时 ΣF = 0)</text>
+  <text x="216" y="358" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">先画隔离体 FBD 再分解</text>
+
+  <!-- Model 3: Work-Energy -->
+  <rect x="388" y="200" width="164" height="170" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="388" y="200" width="164" height="28" rx="8" fill="#0f766e"/>
+  <text x="470" y="219" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">模型三：功与能 (第7章)</text>
+  <text x="398" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#115e59">触发信号：</text>
+  <text x="398" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 涉及高度 h、位移 s、速率 v</text>
+  <text x="398" y="279" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 问功 W、功率 P、效率 η</text>
+  <text x="398" y="295" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 不问时间 t（优先用能量）</text>
+  <line x1="398" y1="306" x2="542" y2="306" stroke="#99f6e4" stroke-width="1"/>
+  <text x="398" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f766e">核心母方程：</text>
+  <text x="398" y="342" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">W合 = ΔEk = ½mv² - ½mu²</text>
+  <text x="398" y="358" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">E初 + W非保 = E末</text>
+
+  <!-- Model 4: Momentum -->
+  <rect x="570" y="200" width="166" height="170" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="570" y="200" width="166" height="28" rx="8" fill="#0f172a"/>
+  <text x="653" y="219" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">模型四：冲量与动量 (第8章)</text>
+  <text x="580" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">触发信号：</text>
+  <text x="580" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 碰撞、爆炸、反冲、粘合</text>
+  <text x="580" y="279" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 打击时间极短 Δt（求 F平）</text>
+  <text x="580" y="295" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 外力合为零：动量守恒</text>
+  <line x1="580" y1="306" x2="726" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="580" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">核心母方程：</text>
+  <text x="580" y="342" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">FΔt = mv - mu (注意矢量±)</text>
+  <text x="580" y="358" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">Σm u = Σm v  (分段联立能量)</text>
+</svg>

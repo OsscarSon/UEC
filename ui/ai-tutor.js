@@ -29,9 +29,12 @@
     if (!lessonKey) return '';
     if (packCache.has(lessonKey)) return packCache.get(lessonKey);
     const v2 = window.NOTES_V2?.[lessonKey];
-    if (v2?.courseCode !== 'chemistry' || !v2.chapter) return '';
+    if (!v2?.chapter) return '';
+    const dirMap = { chemistry: ['chem', 'chem'], physics: ['phys', 'phys'] };
+    const spec = dirMap[v2.courseCode];
+    if (!spec) return '';
     try {
-      const url = `notebook-sources/chem/chem${String(v2.chapter).padStart(2, '0')}.md`;
+      const url = `notebook-sources/${spec[0]}/${spec[1]}${String(v2.chapter).padStart(2, '0')}.md`;
       const resp = await fetch(url);
       if (!resp.ok) return '';
       let txt = await resp.text();

@@ -292,11 +292,17 @@
           : (v2.chapterOverview?.conceptTree
             ? `<div class="note-v2-overview-tree">${v2.chapterOverview.conceptTree.map(b => `<div class="note-v2-tree-branch"><b>${safeEsc(b.branch)}</b><ul>${b.items.map(it => `<li>${safeEsc(it)}</li>`).join('')}</ul></div>`).join('')}</div>`
             : '');
+        const pastPapersHtml = Array.isArray(v2.pastPapers) && v2.pastPapers.length
+          ? `<h5>2018–2025 UEC 历届真题直达（按本章模型筛选）</h5>
+             <p class="mu">逆向提分用法：先自己画图列式，卡住超过 3 分钟只点开网站里的「一句话提示」，不要直接看完整解答。</p>
+             <ul>${v2.pastPapers.map(p => `<li><a href="${safeEsc(p.url)}" target="_blank" rel="noopener"><b>${safeEsc(p.year)} ${safeEsc(p.paper)} ${safeEsc(p.qno)}</b> · ${safeEsc(p.model)}</a>${p.hint ? ` <small class="mu">（提示：${safeEsc(p.hint)}）</small>` : ''}</li>`).join('')}</ul>`
+          : '';
         const examGuideHtml = `
           ${v2.paperFocus?.length ? `<h5>命题结构对齐</h5>${richList(v2.paperFocus)}` : ''}
           ${v2.solvingWorkflow?.length ? `<h5>标准解题流</h5>${richList(v2.solvingWorkflow, true)}` : ''}
           ${v2.questionTypes?.length ? `<h5>高频题型</h5>${richList(v2.questionTypes)}` : ''}
-          ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}`;
+          ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}
+          ${pastPapersHtml}`;
 
         const clozeOn = document.body?.classList?.contains('cloze-mode');
         const sprintOn = document.body?.classList?.contains('sprint-review-mode');

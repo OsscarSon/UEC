@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <marker id="arr-blue5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-dark5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">力矩平衡核心：找准垂距力臂 ℓ = r sinθ 与「选支点消未知力」</text>
+
+  <!-- Left Panel: Lever Arm Geometric Definition -->
+  <rect x="16" y="42" width="356" height="342" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+  <text x="194" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">力臂 ℓ 是「转轴到力作用线的垂直距离」</text>
+
+  <!-- Pivot O=(85,225), Force point P=(255,165), Foot Q=(162,105) -->
+  <!-- Line of action of F from (135,88) through Q(162,105) and P(255,165) to (335,216) -->
+  <line x1="135" y1="88" x2="335" y2="216" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="198" y="114" font-family="sans-serif" font-size="11" fill="#dc2626">F 的作用线（可向前后延长）</text>
+
+  <!-- Rod O to P -->
+  <line x1="85" y1="225" x2="255" y2="165" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <text x="172" y="210" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">r</text>
+  <circle cx="85" cy="225" r="7" fill="#0f172a"/>
+  <text x="48" y="244" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">O (转轴)</text>
+
+  <!-- Angle theta between rod OP and line of action at P -->
+  <path d="M 226 175 A 30 30 0 0 1 232 150" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="212" y="162" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">θ</text>
+
+  <!-- Perpendicular Lever Arm O(85,225) to Q(162,105) -->
+  <line x1="85" y1="225" x2="162" y2="105" stroke="#0f766e" stroke-width="2.6"/>
+  <!-- Right angle mark at Q(162,105) -->
+  <polyline points="155,116 166,123 173,112" fill="none" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="92" y="156" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f766e">力臂 ℓ = r sinθ</text>
+
+  <!-- Force F vector from P(255,165) to (325,210) -->
+  <circle cx="255" cy="165" r="4.5" fill="#dc2626"/>
+  <line x1="255" y1="165" x2="325" y2="210" stroke="#dc2626" stroke-width="3.2" marker-end="url(#arr-red5)"/>
+  <text x="328" y="205" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">F</text>
+
+  <!-- Formula summary left -->
+  <rect x="28" y="264" width="332" height="106" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2" rx="6"/>
+  <text x="40" y="285" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991b1b">力矩计算防错口诀：</text>
+  <text x="40" y="305" font-family="sans-serif" font-size="12" fill="#0f172a">• 几何式：τ = F × ℓ = F r sinθ（θ 为 r 与 F 的夹角）</text>
+  <text x="40" y="325" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">• 避坑：绝不能直接拿杆长 r 当力臂，除非 F ⊥ 杆！</text>
+  <text x="40" y="346" font-family="sans-serif" font-size="11" fill="#475569">• 过转轴 O 的力（延长线经过 O），力臂 ℓ = 0，力矩 τ = 0。</text>
+
+  <!-- Right Panel: Choosing Pivot to Eliminate Unknown Forces (Ladder / Hinged Rod) -->
+  <rect x="388" y="42" width="356" height="342" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+  <text x="566" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">战略铁律：把支点选在「未知力最多」的交点</text>
+
+  <!-- Wall and rough ground -->
+  <line x1="440" y1="86" x2="440" y2="245" stroke="#334155" stroke-width="3.5"/>
+  <line x1="440" y1="245" x2="690" y2="245" stroke="#334155" stroke-width="3.5"/>
+  <text x="415" y="160" font-family="sans-serif" font-size="11" fill="#475569">光滑墙</text>
+  <text x="595" y="261" font-family="sans-serif" font-size="11" fill="#475569">粗糙地面</text>
+
+  <!-- Ladder from A(630,245) to B(440,105) -->
+  <line x1="630" y1="245" x2="440" y2="105" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+  <!-- Pivot highlight at A(630,245) -->
+  <circle cx="630" cy="245" r="13" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>
+  <circle cx="630" cy="245" r="4.5" fill="#dc2626"/>
+  <text x="646" y="242" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">选 A 为支点!</text>
+
+  <!-- Unknown forces at A: N_A up, f_A left -->
+  <line x1="630" y1="245" x2="630" y2="195" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arr-dark5)"/>
+  <text x="636" y="202" font-family="sans-serif" font-size="11" fill="#475569">N_A (τ_A=0)</text>
+  <line x1="630" y1="245" x2="572" y2="245" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arr-dark5)"/>
+  <text x="556" y="236" font-family="sans-serif" font-size="11" fill="#475569">f_A (τ_A=0)</text>
+
+  <!-- Gravity mg at midpoint (535,175) -->
+  <circle cx="535" cy="175" r="4" fill="#0f172a"/>
+  <line x1="535" y1="175" x2="535" y2="232" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr-dark5)"/>
+  <text x="541" y="220" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">mg</text>
+  <!-- Horizontal lever arm for mg: from (535,245) to (630,245) -->
+  <line x1="535" y1="232" x2="535" y2="245" stroke="#0f172a" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="562" y="259" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563eb">½ L cosα</text>
+
+  <!-- Wall normal N_B at B(440,105) horizontal right -->
+  <line x1="440" y1="105" x2="505" y2="105" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal5)"/>
+  <text x="509" y="109" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">N_B (力臂 L sinα)</text>
+
+  <text x="598" y="238" font-family="sans-serif" font-size="11" fill="#0f172a">α</text>
+
+  <!-- Summary right -->
+  <rect x="402" y="268" width="328" height="102" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" rx="6"/>
+  <text x="414" y="288" font-family="sans-serif" font-size="12" font-weight="bold" fill="#166534">平面一般力系三步黄金解：</text>
+  <text x="414" y="308" font-family="sans-serif" font-size="12" fill="#0f172a">1. 选 A 为支点，N_A、f_A 力矩均为 0 → 一步求出 N_B！</text>
+  <text x="414" y="328" font-family="sans-serif" font-size="12" fill="#0f172a">   N_B · (L sinα) = mg · (½ L cosα)</text>
+  <text x="414" y="348" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">2. 再用 ΣFx = 0 得 f_A = N_B；ΣFy = 0 得 N_A = mg。</text>
+</svg>

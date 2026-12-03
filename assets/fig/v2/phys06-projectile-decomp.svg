@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">抛体运动的独立性分解：水平匀速 (a_x = 0) + 竖直匀变速 (a_y = -g)</text>
+
+  <!-- Left Panel: Oblique Projectile -->
+  <rect x="20" y="44" width="430" height="336" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="34" y="66" font-size="13.5" font-weight="700" fill="#0f766e">(A) 斜抛运动：最高点 v_y = 0，但合速率 v = v_x ≠ 0</text>
+
+  <!-- Axes -->
+  <line x1="56" y1="318" x2="424" y2="318" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="328" x2="66" y2="90" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="428" y="322" font-size="12" font-weight="700" fill="#0f172a">x</text>
+  <text x="61" y="84" font-size="12" font-weight="700" fill="#0f172a">y</text>
+
+  <!-- Parabolic Trajectory -->
+  <path d="M 66 318 Q 226 42 386 318" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- Launch point (66, 318) -->
+  <circle cx="66" cy="318" r="5" fill="#0f172a"/>
+  <!-- u vector -->
+  <line x1="66" y1="318" x2="122" y2="221" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+  <!-- vx at launch -->
+  <line x1="66" y1="318" x2="122" y2="318" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <!-- vy at launch -->
+  <line x1="66" y1="318" x2="66" y2="221" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <line x1="122" y1="318" x2="122" y2="221" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="66" y1="221" x2="122" y2="221" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="108" y="216" font-size="12" font-weight="700" fill="#0f172a">u</text>
+  <text x="90" y="303" font-size="11.5" font-weight="700" fill="#0f172a">θ</text>
+  <text x="74" y="335" font-size="11.5" font-weight="700" fill="#2563eb">v_x = u cosθ</text>
+  <text x="72" y="216" font-size="11.5" font-weight="700" fill="#dc2626">v_y0 = u sinθ</text>
+
+  <!-- Mid-ascent point (146, 214) -->
+  <circle cx="146" cy="214" r="4.5" fill="#0f766e"/>
+  <line x1="146" y1="214" x2="202" y2="214" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="146" y1="214" x2="146" y2="165" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="174" y="229" font-size="11" fill="#2563eb">v_x 恒定</text>
+  <text x="152" y="168" font-size="11" fill="#dc2626">v_y 减小</text>
+
+  <!-- Apex point (226, 180) -->
+  <circle cx="226" cy="180" r="5.5" fill="#dc2626"/>
+  <line x1="226" y1="180" x2="282" y2="180" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <line x1="226" y1="180" x2="226" y2="318" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="231" y="255" font-size="11.5" font-weight="700" fill="#475569">H_max</text>
+  <rect x="176" y="114" width="165" height="52" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="258" y="133" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">最高点关键：v_y = 0</text>
+  <text x="258" y="150" text-anchor="middle" font-size="11" fill="#1e293b">v = v_x = u cosθ (动能 ≠ 0)</text>
+  <text x="288" y="184" font-size="11.5" font-weight="700" fill="#2563eb">v_x</text>
+
+  <!-- Descent point (334, 240) -->
+  <circle cx="334" cy="240" r="4.5" fill="#0f766e"/>
+  <line x1="334" y1="240" x2="390" y2="240" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="334" y1="240" x2="334" y2="305" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="334" y1="240" x2="390" y2="305" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="394" y="243" font-size="11" fill="#2563eb">v_x</text>
+  <text x="310" y="295" font-size="11" fill="#dc2626">v_y</text>
+  <text x="392" y="308" font-size="11" font-weight="700" fill="#0f172a">v</text>
+
+  <!-- Range bracket -->
+  <text x="226" y="365" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">射程 R = v_x · t_总（上升时间 = 下降时间）</text>
+
+  <!-- Right Panel: Horizontal Projectile -->
+  <rect x="466" y="44" width="274" height="336" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="480" y="66" font-size="13.5" font-weight="700" fill="#2563eb">(B) 平抛运动：θ = 0° 特例</text>
+
+  <!-- Platform & Axes -->
+  <rect x="484" y="122" width="44" height="196" fill="#e2e8f0" stroke="#64748b"/>
+  <line x1="528" y1="318" x2="720" y2="318" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="528" cy="118" r="5" fill="#0f172a"/>
+  <line x1="528" y1="118" x2="580" y2="118" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="546" y="108" font-size="11.5" font-weight="700" fill="#2563eb">v_0 = v_x</text>
+
+  <!-- Trajectory -->
+  <path d="M 528 118 Q 620 128 696 318" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4"/>
+
+  <!-- Height h label -->
+  <line x1="506" y1="118" x2="506" y2="318" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <text x="494" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">h</text>
+
+  <!-- Impact velocity decomposition -->
+  <circle cx="660" cy="236" r="4.5" fill="#2563eb"/>
+  <line x1="660" y1="236" x2="712" y2="236" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="660" y1="236" x2="660" y2="292" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="660" y1="236" x2="712" y2="292" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="716" y="239" font-size="11" fill="#2563eb">v_x=v_0</text>
+  <text x="636" y="286" font-size="11" fill="#dc2626">v_y=gt</text>
+  <text x="716" y="295" font-size="11" font-weight="700" fill="#0f172a">v</text>
+
+  <!-- Formula Summary Box -->
+  <rect x="480" y="330" width="246" height="40" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="603" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">落地时间只由高度决定：t = √(2h/g)</text>
+  <text x="603" y="362" text-anchor="middle" font-size="11" fill="#1e293b">合速率 v = √(v_x² + v_y²)，tanα = v_y / v_x</text>
+</svg>

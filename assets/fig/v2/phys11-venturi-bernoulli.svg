@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#0f172a">文丘里管（水平变截面管）：连续性方程与伯努利方程联立模型</text>
+  <text x="24" y="52" font-size="12" fill="#475569">不可压缩理想流体定常流动：截面积 A 越小 → 流速 v 越大 → 静压强 p 越小 → 测压管液柱 h 越低</text>
+
+  <rect x="20" y="66" width="720" height="316" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Piezometer tube 1 (wide section, x=150..176, taller liquid h1) -->
+  <rect x="150" y="88" width="26" height="122" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="150" y="88" width="26" height="18" fill="#ffffff"/>
+  <line x1="150" y1="106" x2="176" y2="106" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Piezometer tube 2 (narrow throat, x=410..436, shorter liquid h2) -->
+  <rect x="410" y="88" width="26" height="154" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="410" y="88" width="26" height="86" fill="#ffffff"/>
+  <line x1="410" y1="174" x2="436" y2="174" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Main horizontal Venturi pipe shape -->
+  <!-- Wide left y: 205..305 (h=100) from x=60..240; transition to narrow y: 235..275 (h=40) at x=340..490; transition back to y: 205..305 at x=590..700 -->
+  <path d="M 60 205 L 150 205 M 176 205 L 240 205 L 340 235 L 410 235 M 436 235 L 490 235 L 590 205 L 700 205" fill="none" stroke="#334155" stroke-width="3"/>
+  <path d="M 60 305 L 240 305 L 340 275 L 490 275 L 590 305 L 700 305" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Fluid fill inside pipe -->
+  <path d="M 60 206 L 240 206 L 340 236 L 490 236 L 590 206 L 700 206 L 700 304 L 590 304 L 490 274 L 340 274 L 240 304 L 60 304 Z" fill="#dbeafe" fill-opacity="0.7"/>
+
+  <!-- Streamlines -->
+  <path d="M 70 225 L 235 225 L 340 245 L 490 245 L 595 225 L 690 225" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="70" y1="255" x2="685" y2="255" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <path d="M 70 285 L 235 285 L 340 265 L 490 265 L 595 285 L 690 285" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Velocity vectors -->
+  <line x1="90" y1="255" x2="140" y2="255" stroke="#0f766e" stroke-width="3" marker-end="url(#arr-v)"/>
+  <text x="95" y="246" font-size="13" font-weight="700" fill="#0f766e">v₁ (慢)</text>
+  <line x1="365" y1="255" x2="465" y2="255" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arr-v)"/>
+  <text x="380" y="248" font-size="13" font-weight="700" fill="#0f766e">v₂ (快)</text>
+
+  <!-- Cross-section markers -->
+  <ellipse cx="163" cy="255" rx="10" ry="48" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="148" y="325" font-size="13" font-weight="700" fill="#1e40af">A₁, p₁</text>
+  <ellipse cx="423" cy="255" rx="7" ry="19" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="406" y="298" font-size="13" font-weight="700" fill="#1e40af">A₂, p₂</text>
+
+  <!-- Height difference Δh -->
+  <line x1="176" y1="106" x2="410" y2="106" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="388" y1="106" x2="388" y2="174" stroke="#dc2626" stroke-width="2"/>
+  <line x1="382" y1="106" x2="394" y2="106" stroke="#dc2626" stroke-width="2"/>
+  <line x1="382" y1="174" x2="394" y2="174" stroke="#dc2626" stroke-width="2"/>
+  <text x="275" y="135" font-size="13" font-weight="700" fill="#dc2626">Δh = h₁ − h₂</text>
+  <text x="255" y="153" font-size="11" font-weight="600" fill="#991b1b">p₁ − p₂ = ρgΔh</text>
+
+  <!-- Equation Cards at bottom -->
+  <rect x="44" y="334" width="320" height="38" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="56" y="357" font-size="13" font-weight="700" fill="#065f46">① 连续性方程：A₁v₁ = A₂v₂  (体积流量 Q = Av)</text>
+
+  <rect x="380" y="334" width="336" height="38" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="392" y="357" font-size="13" font-weight="700" fill="#1e40af">② 水平伯努利：p₁ + ½ρv₁² = p₂ + ½ρv₂²</text>
+</svg>

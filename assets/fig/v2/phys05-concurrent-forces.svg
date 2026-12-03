@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <marker id="arr-blue4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-dark4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">共点力平衡核心模型：正交分解 / 封闭矢量三角形 / 球面公法线接触</text>
+
+  <!-- Left Panel: Concurrent 3-Force Equilibrium -->
+  <rect x="16" y="42" width="356" height="342" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+  <text x="194" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">方法 1 &amp; 2：正交分解 vs 封闭矢量三角形</text>
+
+  <!-- Ceiling & Two Strings -->
+  <line x1="40" y1="88" x2="210" y2="88" stroke="#475569" stroke-width="3"/>
+  <line x1="65" y1="88" x2="128" y2="165" stroke="#0f172a" stroke-width="2"/>
+  <line x1="195" y1="88" x2="128" y2="165" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="128" cy="165" r="4" fill="#dc2626"/>
+  <line x1="128" y1="165" x2="128" y2="215" stroke="#0f172a" stroke-width="2"/>
+  <rect x="110" y="215" width="36" height="28" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" rx="3"/>
+  <text x="128" y="233" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">W</text>
+
+  <!-- Force arrows at knot -->
+  <line x1="128" y1="165" x2="88" y2="116" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue4)"/>
+  <text x="64" y="132" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">T₁</text>
+  <line x1="128" y1="165" x2="172" y2="114" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal4)"/>
+  <text x="176" y="132" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">T₂</text>
+  <line x1="128" y1="165" x2="128" y2="210" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red4)"/>
+  <text x="136" y="205" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">W</text>
+  <text x="90" y="102" font-family="sans-serif" font-size="11" fill="#475569">θ₁</text>
+  <text x="160" y="102" font-family="sans-serif" font-size="11" fill="#475569">θ₂</text>
+
+  <!-- Closed Force Triangle on right side of left panel -->
+  <text x="292" y="102" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">矢量首尾相接</text>
+  <line x1="255" y1="120" x2="255" y2="225" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red4)"/>
+  <text x="238" y="175" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">W</text>
+  <line x1="255" y1="225" x2="328" y2="165" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal4)"/>
+  <text x="302" y="208" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">T₂</text>
+  <line x1="328" y1="165" x2="255" y2="120" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue4)"/>
+  <text x="302" y="136" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">T₁</text>
+
+  <rect x="30" y="264" width="328" height="106" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2" rx="6"/>
+  <text x="42" y="285" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e40af">共点力平衡两大工具：</text>
+  <text x="42" y="305" font-family="sans-serif" font-size="12" fill="#0f172a">1. 正交分解：ΣFx = 0，ΣFy = 0（多力/求未知力通用）</text>
+  <text x="42" y="325" font-family="sans-serif" font-size="12" fill="#0f172a">2. 三力封闭三角形 / 拉密定理：F₁/sinα = F₂/sinβ = F₃/sinγ</text>
+  <text x="42" y="346" font-family="sans-serif" font-size="11" fill="#475569">口诀：三力平衡必共点（或平行），任意两力合力与第三力等大反向！</text>
+
+  <!-- Right Panel: Smooth Spheres & Rod/Wall Contact -->
+  <rect x="388" y="42" width="356" height="342" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+  <text x="566" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">高频考点：光滑球面弹力必沿公法线（过球心）</text>
+
+  <!-- Bowl / Three spheres or Sphere + Smooth Wall + Rod -->
+  <!-- Semi-circular bowl -->
+  <path d="M 435 120 A 130 130 0 0 0 695 120" fill="none" stroke="#334155" stroke-width="3"/>
+  <text x="565" y="92" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">光滑半球碗（碗心 O）</text>
+  <circle cx="565" cy="120" r="3" fill="#475569"/>
+  <text x="572" y="124" font-family="sans-serif" font-size="11" fill="#475569">O</text>
+
+  <!-- Sphere A (left), Sphere B (right), Sphere C (top) -->
+  <circle cx="527" cy="195" r="38" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+  <text x="527" y="199" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">A</text>
+  <circle cx="603" cy="195" r="38" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+  <text x="603" y="199" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">B</text>
+  <circle cx="565" cy="130" r="38" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="565" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#134e4a">C</text>
+
+  <!-- Equilateral triangle dashed connecting centers -->
+  <polygon points="527,195 603,195 565,130" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Normal forces on C from A and B along center lines -->
+  <line x1="546" y1="162" x2="565" y2="130" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red4)"/>
+  <line x1="584" y1="162" x2="565" y2="130" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red4)"/>
+  <text x="515" y="148" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">N_AC (60°)</text>
+  <text x="595" y="148" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">N_BC</text>
+
+  <!-- Bowl normal through center O to A -->
+  <line x1="490" y1="224" x2="527" y2="195" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-teal4)"/>
+  <text x="456" y="232" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">N碗 (过O)</text>
+
+  <rect x="402" y="264" width="328" height="106" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" rx="6"/>
+  <text x="414" y="285" font-family="sans-serif" font-size="12" font-weight="bold" fill="#166534">球体接触面受力铁律：</text>
+  <text x="414" y="305" font-family="sans-serif" font-size="12" fill="#0f172a">1. 光滑接触面无摩擦，弹力 N 必沿「公法线」（过球心）。</text>
+  <text x="414" y="325" font-family="sans-serif" font-size="12" fill="#0f172a">2. 三等球相切：连心线构成等边三角形（夹角 60° / 30°）。</text>
+  <text x="414" y="346" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">3. 隔离法铁律：N_AC 画在 C 上，N_CA 画在 A 上，严禁画在同一图！</text>
+</svg>

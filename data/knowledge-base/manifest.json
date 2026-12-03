@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "books": [
     {
       "id": "sm1-chemistry-2017",
@@ -78,6 +78,23 @@
       "pageOffset": 11,
       "chaptersIndexed": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35],
       "dataFile": "books/sm3-chemistry-2019.json"
+    },
+    {
+      "id": "sm1-physics-2017",
+      "subject": "物理",
+      "courseCode": "physics",
+      "title": "马来西亚华文独中教科书 · 高中适用 · 物理（上册）",
+      "shortTitle": "物上",
+      "volume": "上册",
+      "publisher": "董教总华文独中工委会统一课程委员会",
+      "edition": "2017年版",
+      "printedPages": 0,
+      "pdfPages": 0,
+      "pageOffset": 0,
+      "driveFileId": "1LhAFTXSJ-aKdvZ91r48NVLeEzmkqOkXW",
+      "status": "complete_11_chapters",
+      "chaptersIndexed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "dataFile": "books/sm1-physics-2017.json"
     }
   ]
 }

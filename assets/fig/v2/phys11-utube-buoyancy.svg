@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="24" y="32" font-size="17" font-weight="700" fill="#0f172a">流体静力学双核心：U形管等压面法则 &amp; 浮力视重模型</text>
+
+  <!-- Left Panel: U-tube -->
+  <rect x="20" y="50" width="352" height="334" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="36" y="74" font-size="14" font-weight="700" fill="#0f172a">1. U形管：同种连通液体等高面等压</text>
+  <text x="36" y="93" font-size="11" fill="#475569">p_0 大气压相同，必须在同一连通液体画水平等压线！</text>
+
+  <!-- U-tube outer wall & inner liquids -->
+  <!-- Left arm x: 90..130, Right arm x: 240..280, Bottom curve -->
+  <!-- Liquid 2 (heavier, blue): fills bottom up to y=240 on left, y=190 on right? Wait: lighter liquid 1 on left makes left column taller! -->
+  <!-- Let Liquid 2 (denser, blue) be at y=245 on left (interface A) and y=195 on right? No, if left has lighter liquid rho1 on top from y=125 to 245 (h1=120), right has only rho2 up to y=165? Wait: p_A = p_0 + rho1 g h1, p_B = p_0 + rho2 g h2. If rho1 < rho2 then h1 > h2! So y_top_left = 125 (h1=120 above interface y=245), and y_top_right = 165 (h2=80 above y=245). Yes! -->
+  <!-- Left liquid 1 (amber, lighter) from y=125 to 245 -->
+  <rect x="95" y="125" width="32" height="120" fill="#fde68a"/>
+  <!-- Liquid 2 (blue, denser): left arm y=245..295, bottom y=295..328, right arm y=165..295 -->
+  <path d="M 95 245 L 95 300 A 91 50 0 0 0 277 300 L 277 165 L 245 165 L 245 298 A 59 24 0 0 1 127 298 L 127 245 Z" fill="#93c5fd"/>
+
+  <!-- U-tube glass walls -->
+  <path d="M 95 108 L 95 300 A 91 50 0 0 0 277 300 L 277 108" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <path d="M 127 108 L 127 298 A 59 24 0 0 1 245 298 L 245 108" fill="none" stroke="#334155" stroke-width="2.5"/>
+
+  <!-- Equal pressure line at y=245 (interface A to point B inside Liquid 2) -->
+  <line x1="72" y1="245" x2="305" y2="245" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="111" cy="245" r="4" fill="#dc2626"/>
+  <circle cx="261" cy="245" r="4" fill="#dc2626"/>
+  <text x="74" y="239" font-size="12" font-weight="700" fill="#dc2626">A</text>
+  <text x="285" y="239" font-size="12" font-weight="700" fill="#dc2626">B</text>
+  <text x="155" y="240" font-size="11" font-weight="700" fill="#dc2626">等压面 p_A = p_B</text>
+
+  <!-- Height brackets -->
+  <line x1="74" y1="125" x2="74" y2="245" stroke="#b45309" stroke-width="1.5"/>
+  <line x1="69" y1="125" x2="79" y2="125" stroke="#b45309" stroke-width="1.5"/>
+  <line x1="69" y1="245" x2="79" y2="245" stroke="#b45309" stroke-width="1.5"/>
+  <text x="48" y="188" font-size="12" font-weight="700" fill="#b45309">h₁</text>
+  <text x="135" y="180" font-size="11" font-weight="600" fill="#92400e">液体 1 (ρ₁)</text>
+
+  <line x1="296" y1="165" x2="296" y2="245" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="291" y1="165" x2="301" y2="165" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="291" y1="245" x2="301" y2="245" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="306" y="210" font-size="12" font-weight="700" fill="#1d4ed8">h₂</text>
+  <text x="148" y="310" font-size="11" font-weight="600" fill="#1e3a8a">液体 2 (ρ₂, 同一连通液)</text>
+
+  <!-- Formula box -->
+  <rect x="34" y="342" width="324" height="32" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="46" y="362" font-size="12" font-weight="700" fill="#991b1b">p₀ + ρ₁gh₁ = p₀ + ρ₂gh₂  ⇒  ρ₁/ρ₂ = h₂/h₁</text>
+
+  <!-- Right Panel: Archimedes Apparent Weight -->
+  <rect x="388" y="50" width="352" height="334" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="404" y="74" font-size="14" font-weight="700" fill="#0f172a">2. 浮力与视重 FBD（真重 − 视重 = 浮力）</text>
+  <text x="404" y="93" font-size="11" fill="#475569">排开液体后物体真实质量不变，弹簧秤变小只因多了 F_浮</text>
+
+  <!-- Beaker -->
+  <path d="M 435 160 L 435 305 L 595 305 L 595 160" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <!-- Liquid inside beaker -->
+  <rect x="437" y="185" width="156" height="118" fill="#dbeafe"/>
+  <line x1="437" y1="185" x2="593" y2="185" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="540" y="294" font-size="11" font-weight="600" fill="#1e40af">液密度 ρ_液</text>
+
+  <!-- Spring scale at top -->
+  <rect x="498" y="106" width="34" height="24" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  <text x="504" y="122" font-size="10" font-weight="700" fill="#0f172a">秤 T</text>
+  <line x1="515" y1="130" x2="515" y2="215" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Submerged block -->
+  <rect x="485" y="215" width="60" height="54" rx="4" fill="#94a3b8" fill-opacity="0.7" stroke="#0f172a" stroke-width="2"/>
+  <text x="499" y="246" font-size="11" font-weight="700" fill="#0f172a">ρ_物, V</text>
+
+  <!-- Forces on block -->
+  <!-- T upward -->
+  <line x1="505" y1="215" x2="505" y2="150" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-t)"/>
+  <text x="444" y="160" font-size="11" font-weight="700" fill="#0f766e">T = W_视</text>
+  <!-- F_buoy upward -->
+  <line x1="525" y1="215" x2="525" y2="165" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <text x="533" y="172" font-size="11" font-weight="700" fill="#2563eb">F_浮</text>
+  <!-- mg downward -->
+  <line x1="515" y1="269" x2="515" y2="320" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <text x="522" y="318" font-size="11" font-weight="700" fill="#dc2626">mg = W_真</text>
+
+  <!-- Right side equation cards -->
+  <rect x="606" y="125" width="124" height="180" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="614" y="146" font-size="12" font-weight="700" fill="#0f172a">平衡 3 连式：</text>
+  <text x="614" y="168" font-size="11" fill="#0f172a">① T + F_浮 = mg</text>
+  <text x="614" y="190" font-size="11" font-weight="700" fill="#2563eb">② F_浮 = W_真 − W_视</text>
+  <text x="614" y="210" font-size="11" fill="#0f172a">   = ρ_液 g V_排</text>
+  <text x="614" y="236" font-size="11" font-weight="700" fill="#0f766e">③ 实心浸没测密度：</text>
+  <text x="614" y="256" font-size="11" font-weight="700" fill="#0f766e">ρ_物 = W_真 / F_浮 × ρ_液</text>
+  <text x="614" y="282" font-size="10" fill="#64748b">反作用力：杯底秤</text>
+  <text x="614" y="296" font-size="10" fill="#64748b">示数增加 F_浮！</text>
+
+  <rect x="404" y="342" width="324" height="32" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="414" y="362" font-size="12" font-weight="700" fill="#065f46">漂浮条件：F_浮 = G_物 ⇒ V_排/V_物 = ρ_物/ρ_液</text>
+</svg>

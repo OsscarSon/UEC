@@ -324,7 +324,7 @@
       </div>
       ${books.map(b => {
         const toc = kb.tocByBook[b.id] || [];
-        return `<h2>${safeEsc(b.title)} · 完整原书目录（p.1–${safeEsc(b.printedPages)}）</h2>
+        return `<h2>${safeEsc(b.title)} · 完整原书目录${b.printedPages ? `（p.1–${safeEsc(b.printedPages)}）` : ''}</h2>
           <div class="kb-toc-grid">${toc.map(ch => `
             <details class="kb-toc-chapter" ${tocExpandAll ? 'open' : ''}>
               <summary>

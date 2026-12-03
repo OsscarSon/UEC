@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <marker id="arr-blue3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-dark3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" fill="#f8fafc" rx="12"/>
+  <text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">升降机视重与超重/失重：只看加速度 a 方向，不看速度 v 方向</text>
+
+  <!-- Panel 1: a = 0 -->
+  <rect x="16" y="44" width="232" height="278" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+  <text x="132" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. 平衡态 (a = 0)</text>
+  <text x="132" y="86" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">静止 / 匀速上升 / 匀速下降</text>
+
+  <!-- Elevator cab 1 -->
+  <rect x="66" y="102" width="132" height="128" fill="#f1f5f9" stroke="#334155" stroke-width="2" rx="4"/>
+  <!-- Scale & mass -->
+  <rect x="100" y="206" width="64" height="14" fill="#94a3b8" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="112" y="172" width="40" height="34" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" rx="3"/>
+  <text x="132" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">m</text>
+  <!-- N and mg equal -->
+  <line x1="132" y1="172" x2="132" y2="122" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal3)"/>
+  <text x="140" y="135" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">N = mg</text>
+  <line x1="132" y1="206" x2="132" y2="256" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr-dark3)"/>
+  <text x="140" y="252" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">mg</text>
+
+  <rect x="28" y="266" width="208" height="44" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="5"/>
+  <text x="132" y="285" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">ΣF = 0 ⇒ N = mg</text>
+  <text x="132" y="302" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">视重 = 实重（与 v 无关）</text>
+
+  <!-- Panel 2: a upward (Overweight) -->
+  <rect x="264" y="44" width="232" height="278" fill="#ffffff" stroke="#86efac" stroke-width="1.8" rx="8"/>
+  <text x="380" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">2. 超重态 (a 向上)</text>
+  <text x="380" y="86" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#0f766e">向上加速 OR 向下减速</text>
+
+  <rect x="314" y="102" width="132" height="128" fill="#f0fdf4" stroke="#0f766e" stroke-width="2" rx="4"/>
+  <!-- a arrow upward -->
+  <line x1="464" y1="190" x2="464" y2="128" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-blue3)"/>
+  <text x="470" y="158" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2563eb">a↑</text>
+
+  <rect x="348" y="206" width="64" height="14" fill="#94a3b8" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="360" y="172" width="40" height="34" fill="#ccfbf1" stroke="#0f766e" stroke-width="2" rx="3"/>
+  <text x="380" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#134e4a">m</text>
+  <!-- N longer than mg -->
+  <line x1="380" y1="172" x2="380" y2="108" stroke="#0f766e" stroke-width="3" marker-end="url(#arr-teal3)"/>
+  <text x="388" y="122" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">N (更长)</text>
+  <line x1="380" y1="206" x2="380" y2="252" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arr-dark3)"/>
+  <text x="388" y="248" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">mg</text>
+
+  <rect x="276" y="266" width="208" height="44" fill="#f0fdf4" stroke="#86efac" stroke-width="1" rx="5"/>
+  <text x="380" y="285" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#166534">N − mg = ma ⇒ N = m(g + a)</text>
+  <text x="380" y="302" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#0f766e">视重 N &gt; 实重 mg（弹簧伸长变大）</text>
+
+  <!-- Panel 3: a downward (Weightless) -->
+  <rect x="512" y="44" width="232" height="278" fill="#ffffff" stroke="#fca5a5" stroke-width="1.8" rx="8"/>
+  <text x="628" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">3. 失重态 (a 向下)</text>
+  <text x="628" y="86" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#dc2626">向下加速 OR 向上减速</text>
+
+  <rect x="562" y="102" width="132" height="128" fill="#fef2f2" stroke="#dc2626" stroke-width="2" rx="4"/>
+  <!-- a arrow downward -->
+  <line x1="712" y1="128" x2="712" y2="190" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red3)"/>
+  <text x="718" y="165" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">a↓</text>
+
+  <rect x="596" y="206" width="64" height="14" fill="#94a3b8" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="608" y="172" width="40" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="2" rx="3"/>
+  <text x="628" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991b1b">m</text>
+  <!-- N shorter than mg -->
+  <line x1="628" y1="172" x2="628" y2="140" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal3)"/>
+  <text x="636" y="150" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">N (变短)</text>
+  <line x1="628" y1="206" x2="628" y2="258" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr-dark3)"/>
+  <text x="636" y="254" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">mg</text>
+
+  <rect x="524" y="266" width="208" height="44" fill="#fef2f2" stroke="#fca5a5" stroke-width="1" rx="5"/>
+  <text x="628" y="285" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991b1b">mg − N = ma ⇒ N = m(g − a)</text>
+  <text x="628" y="302" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#dc2626">当 a = g（自由下落）：N = 0 完全失重</text>
+
+  <!-- Bottom Banner -->
+  <rect x="16" y="334" width="728" height="50" fill="#1e293b" rx="8"/>
+  <text x="380" y="356" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">考场秒判口诀：超重/失重改变的是「视重 N (或弹簧弹力 T)」，物体真实重力 mg 永远不变！</text>
+  <text x="380" y="375" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#cbd5e1">例：弹簧秤示数减半 ⇒ T = ½mg ⇒ 加速度必向下且 a = 0.5g（此时电梯可能正加速下降，也可能正减速上升！）</text>
+</svg>
