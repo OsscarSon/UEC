@@ -38,6 +38,7 @@ const iso=t=>t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+Stri
 const today=()=>iso(new Date()),days=(a,b)=>Math.round((new Date(b+'T00:00')-new Date(a+'T00:00'))/864e5);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const K=d=>d[0]+d[2],find=k=>D.find(d=>K(d)===k),ch=(s,c)=>find(s+c);
+Object.defineProperty(window,'S',{get:()=>S,set:v=>{S=v},configurable:true});window.save=save;window.today=today;window.esc=esc;window.D=D;window.findUnit=find;window.SN=SN;
 /* 假期4周进度：[章号数组,备注] */
 const WK=[{物理:[[3],''],化学:[[3],''],生物:[[1],''],数学:[[8,9],'视摸底结果']},
 {物理:[[4],''],化学:[[4],''],生物:[[2],''],数学:[[11],'复数的前置']},
@@ -51,7 +52,7 @@ let h=`<div class="card"><b>记一道错题</b><div class="row" style="margin-to
 h+=`<div class="card"><b>待重做 ${o.length} 题</b><div class="mu">${CAUSE.map(c=>c+' '+o.filter(e=>e.w===c).length).join(' · ')}<br>连续重做对 2 次算掌握；每周只重做错题。</div></div>`;
 S.err.forEach((e,i)=>{const d=ch(e.s,e.c),w=!e.last||days(e.last,t)>=7;h+=`<div class="card ${e.st>=2?'done':''}"><div class="row"><span><span class="dot" style="background:${SC[e.s]}"></span>${SN[e.s]}${e.c?' 第'+e.c+'章 ':' '}${d?esc(d[3]):''}</span><span class="tag">${e.w}</span></div><div class="mu">${esc(e.q||'（无描述）')} · ${e.d}${e.st>=2?' · 已掌握':w?' · <span class="wa">本周待重做</span>':''}</div>${e.st<2?`<div class="row" style="margin-top:6px"><button data-a="eok" data-k="${i}">重做对了（${e.st}/2）</button><button data-a="ebad" data-k="${i}">又错了</button><button data-a="edel" data-k="${i}">删除</button></div>`:`<button data-a="edel" data-k="${i}" style="margin-top:6px">删除</button>`}</div>`});return h}
 let lk='';
-const LS=k=>(window.LESSONS||{})[k];
+const LS=k=>(window.LESSONS||{})[k];window.LS=LS;window.zone=zone;
 function zone(d){const s=d[0],c=d[2];if(s==='物理')return [10,13,14,15,16,17,18,19,20,25,26,27].includes(c)?'必答区':[3,4,5,6,7,8,11,21,22,23,24].includes(c)?'选答区':'';if(s==='化学')return c<3?(c===2?'选答区':''):c<=8?'必答区':'选答区';if(s==='生物')return [11,16].includes(c)?'必答·含社会议题':'必答区';return '待核实映射'}
 const fm=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'<code>$1</code>');
 const ul=a=>'<ul>'+a.map(x=>'<li>'+fm(x)+'</li>').join('')+'</ul>',ol=a=>'<ol>'+a.map(x=>'<li>'+fm(x)+'</li>').join('')+'</ol>';

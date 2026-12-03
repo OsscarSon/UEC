@@ -862,3 +862,26 @@ body.focus-reading #reader-toolbar {
     filter: none !important;
   }
 }
+
+/* -------------------------------------------------------------------------- */
+/* 11. Sprint Review Mode & Error Feedback                                    */
+/* -------------------------------------------------------------------------- */
+
+body.sprint-review-mode .lesson-section-v2 .note-module-v2:not([data-module="3"]):not([data-module="4"]):not([data-module="7"]) {
+  display: none;
+}
+
+body.sprint-review-mode .lesson-section-v2 .module-links a:not([href$="-m3"]):not([href$="-m4"]):not([href$="-m7"]),
+body.sprint-review-mode #reader-rail details > div > a:not([href$="-m3"]):not([href$="-m4"]):not([href$="-m7"]) {
+  display: none;
+}
+
+.note-v2-qhead button.is-suggest-error {
+  color: var(--ed-rose);
+  font-weight: 600;
+}
+
+.note-v2-qhead button.is-added {
+  color: var(--ed-accent);
+  font-weight: 600;
+}

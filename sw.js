@@ -1,5 +1,5 @@
 /* UEC 2027 Offline Service Worker (HTTPS only, never intercepts external API calls) */
-const CACHE_NAME = 'uec-science-os-v1';
+const CACHE_NAME = 'uec-science-os-v2';
 const CORE_ASSETS = [
   './',
   './index.html',

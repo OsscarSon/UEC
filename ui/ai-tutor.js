@@ -4,6 +4,7 @@
 
   const KEY_STORAGE = 'uec_gemini_api_key';
   const MODEL_STORAGE = 'uec_gemini_model';
+  const packCache = new Map();
   let activeTab = 'chat', activeKey = '', messages = [], lastVisionResult = null;
 
   function safeEsc(s) {
@@ -18,19 +19,53 @@
     return localStorage.getItem(MODEL_STORAGE) || 'gemini-2.5-flash';
   }
 
-  function buildGroundedContext(lessonKey) {
-    if (!lessonKey) return '当前未指定章节，请围绕马来西亚独中 UEC 高三理科统考（物理/化学/生物/高数）解答。';
-    const d = typeof window.find === 'function' ? window.find(lessonKey) : null;
+  function unitLabel(lessonKey) {
+    if (!lessonKey) return '';
+    const d = typeof window.findUnit === 'function' ? window.findUnit(lessonKey) : null;
+    return d ? `${lessonKey} · ${d[3]}` : lessonKey;
+  }
+
+  async function loadChapterPack(lessonKey) {
+    if (!lessonKey) return '';
+    if (packCache.has(lessonKey)) return packCache.get(lessonKey);
     const v2 = window.NOTES_V2?.[lessonKey];
-    const kb = (window.UEC_KNOWLEDGE_BASE?.entriesByLesson?.[lessonKey] || []).slice(0, 6);
+    if (v2?.courseCode !== 'chemistry' || !v2.chapter) return '';
+    try {
+      const url = `notebook-sources/chem/chem${String(v2.chapter).padStart(2, '0')}.md`;
+      const resp = await fetch(url);
+      if (!resp.ok) return '';
+      let txt = await resp.text();
+      if (txt.length > 18000) txt = txt.slice(0, 18000) + '\n\n（章节知识包已截断至核心部分）';
+      packCache.set(lessonKey, txt);
+      return txt;
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function buildGroundedContext(lessonKey, packMd = '') {
+    if (!lessonKey) return '当前未指定章节，请围绕马来西亚独中 UEC 高三理科统考（物理/化学/生物/高数）解答。';
+    const d = typeof window.findUnit === 'function' ? window.findUnit(lessonKey) : null;
+    const v2 = window.NOTES_V2?.[lessonKey];
     const parts = [`当前学习章节：${lessonKey}${d ? ' · ' + d[3] : ''}`];
+    if (packMd) {
+      parts.push(`以下是本章完整精校知识包：\n${packMd}`);
+      return parts.join('\n\n');
+    }
+    const kb = (window.UEC_KNOWLEDGE_BASE?.entriesByLesson?.[lessonKey] || []).slice(0, 8);
     if (v2) {
       parts.push(`教材出处：${v2.bookCitation}`);
       if (v2.chapterOverview?.summary) parts.push(`章节总览：${v2.chapterOverview.summary}`);
-      const formulas = (v2.sections || []).flatMap(s => s.formulas || []).slice(0, 8).map(f => `${f.title}: ${f.plain || f.tex} (${f.conditions})`);
-      if (formulas.length) parts.push(`核心公式：\n${formulas.join('\n')}`);
-      const pitfalls = (v2.sections || []).flatMap(s => s.pitfalls || []).slice(0, 5).map(p => `${p.title}: ${p.diagnosis}`);
+      const secTitles = (v2.sections || []).map(s => `${s.id} ${s.t}`).join('；');
+      if (secTitles) parts.push(`小节目录：${secTitles}`);
+      if (v2.paperFocus?.length) parts.push(`考情重点：\n${v2.paperFocus.join('\n')}`);
+      if (v2.scoringNotes?.length) parts.push(`Paper 2 采分要点：\n${v2.scoringNotes.join('\n')}`);
+      const formulas = (v2.sections || []).flatMap(s => s.formulas || []).slice(0, 16).map(f => `${f.title}: ${f.plain || f.tex} (${f.conditions})`);
+      if (formulas.length) parts.push(`核心公式与方程式：\n${formulas.join('\n')}`);
+      const pitfalls = (v2.sections || []).flatMap(s => s.pitfalls || []).slice(0, 10).map(p => `${p.title}: ${p.diagnosis} | 正解：${p.right}`);
       if (pitfalls.length) parts.push(`高频陷阱：\n${pitfalls.join('\n')}`);
+      const cheats = (v2.sections || []).flatMap(s => s.cheatSheet || []).slice(0, 15);
+      if (cheats.length) parts.push(`考前速记：\n${cheats.join('\n')}`);
     }
     if (kb.length) {
       parts.push(`教材原文锚点：\n${kb.map(k => `[${k.page}] ${k.title}: ${k.summary}`).join('\n')}`);
@@ -76,7 +111,7 @@
       <div class="panel-heading">
         <div>
           <span class="eyebrow">BYOK GEMINI SCIENCE TUTOR</span>
-          <h3 style="margin:2px 0">AI 理科私教 ${activeKey ? '· ' + safeEsc(activeKey) : ''}</h3>
+          <h3 style="margin:2px 0">AI 理科私教 ${activeKey ? '· ' + safeEsc(unitLabel(activeKey)) : ''}</h3>
         </div>
         <button type="button" class="icon-button" data-a="ai-close" aria-label="关闭">${uiIcon('close')}</button>
       </div>
@@ -110,9 +145,10 @@
   }
 
   function renderChatTab() {
+    const label = unitLabel(activeKey);
     const listHtml = messages.length
       ? messages.map(m => `<div class="ai-msg ${m.role === 'user' ? 'is-user' : 'is-bot'}">${renderMarkdownKaTeX(m.text)}</div>`).join('')
-      : '<p class="mu">已自动注入本章 Note V2 与教材知识点。卡壳时可勾选「苏格拉底模式」，AI 只给你一步提示而不直接剧透答案。</p>';
+      : `<p class="mu">${label ? `已挂载「${safeEsc(label)}」精校笔记与知识库。` : '已挂载当前章节 Note V2 与教材知识点。'}卡壳时可勾选「苏格拉底模式」，AI 只给你一步提示而不直接剧透答案；按 Ctrl+Enter 发送。</p>`;
     return `
       <div class="ai-msg-list" id="ai-msg-list">${listHtml}</div>
       <label style="font-size:12.5px;display:flex;align-items:center;gap:6px;margin-bottom:6px">
@@ -197,7 +233,8 @@
       const box = document.getElementById('ai-msg-list');
       if (box) box.insertAdjacentHTML('beforeend', '<div class="ai-msg is-bot">思考中…</div>');
       try {
-        const sys = `你是马来西亚独中 UEC 高三理科（物理/化学/生物/高数）金牌私教。请严格基于以下章节资料回答，数学与化学公式必须用 \\(...\\) 或 \\[...\\] 包裹。\n${socratic ? '当前开启【苏格拉底引导模式】：请先给出1-2句核心原理启发和下一步思考提示，不要直接给出最终计算结果或完整答案。' : ''}\n\n${buildGroundedContext(activeKey)}`;
+        const packMd = await loadChapterPack(activeKey);
+        const sys = `你是马来西亚独中 UEC 高三理科（物理/化学/生物/高数）金牌私教。请严格基于以下章节资料回答，数学与化学公式必须用 \\(...\\) 或 \\[...\\] 包裹。\n${socratic ? '当前开启【苏格拉底引导模式】：请先给出1-2句核心原理启发和下一步思考提示，不要直接给出最终计算结果或完整答案。' : ''}\n\n${buildGroundedContext(activeKey, packMd)}`;
         const reply = await callGemini([{ text: q }], sys);
         messages.push({ role: 'bot', text: reply });
       } catch (err) {
@@ -209,7 +246,8 @@
       const out = document.getElementById('ai-drill-out');
       if (out) out.innerHTML = '<div class="ai-msg is-bot">正在命制 UEC 风格变式题…</div>';
       try {
-        const sys = `你是马来西亚独中 UEC 命题老师。请用中文出 2 道针对「${topic}」的统考风格变式题（1道L2中等，1道L4综合），数学化学式用 \\(...\\) 或 \\[...\\]，并在每题后附可折叠提示式的标准步骤与采分点。\n\n${buildGroundedContext(activeKey)}`;
+        const packMd = await loadChapterPack(activeKey);
+        const sys = `你是马来西亚独中 UEC 命题老师。请用中文出 2 道针对「${topic}」的统考风格变式题（1道L2中等，1道L4综合），数学化学式用 \\(...\\) 或 \\[...\\]，并在每题后附可折叠提示式的标准步骤与采分点。\n\n${buildGroundedContext(activeKey, packMd)}`;
         const reply = await callGemini([{ text: `请围绕 ${topic} 出 2 道变式题。` }], sys);
         if (out) {
           out.innerHTML = `<div class="ai-msg is-bot">${renderMarkdownKaTeX(reply)}</div>`;
@@ -259,6 +297,13 @@
       window.StudyApp?.recordErrorAdded?.();
       window.save?.();
       window.studyToast?.('已写入错题本并纳入 FSRS 复习队列！');
+    }
+  });
+
+  document.addEventListener('keydown', ev => {
+    if (ev.target?.id === 'ai-chat-in' && (ev.ctrlKey || ev.metaKey) && ev.key === 'Enter') {
+      ev.preventDefault();
+      document.querySelector('[data-a="ai-send-chat"]')?.click();
     }
   });
 

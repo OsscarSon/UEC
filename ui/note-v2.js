@@ -234,10 +234,6 @@
 
   const SCOPE_MAP = { sem1_final: '上半年期末考', pre_exam: '预试', sem2_final: '毕业考', uec: 'UEC 统考' };
 
-  function buildPrestudyPrompt(d, scopeLabels) {
-    return `我目前正在准备马来西亚独中 UEC 高三理科统考。请以金牌理科老师视角，帮我预习【${d[0]} ${d[1]} 第${d[2]}章：${d[3]}】。\n考纲条目：${d[4]}\n校内考试范围：${scopeLabels.join('、') || '全范围'}\n请输出：\n1. 本章核心概念框架（用直观逻辑串起来）\n2. 必须背牢的公式/定律与适用条件\n3. UEC Paper 1/Paper 2 最常出现的 3 个扣分陷阱\n4. 3 道由浅入深的自测题（含步骤解析）`;
-  }
-
   // Wrap vLesson to render compact V2 chapter hero, tabbed metadata, unwritten syllabus card, and strip duplicate legacy dumps.
   const prevVLesson = window.vLesson;
   if (typeof prevVLesson === 'function') {
@@ -248,12 +244,11 @@
 
       if (!v2) {
         const L = typeof window.LS === 'function' ? window.LS(k) : null;
-        const d = typeof window.find === 'function' ? window.find(k) : null;
+        const d = typeof window.findUnit === 'function' ? window.findUnit(k) : null;
         if (!L && d) {
           const scopes = (window.ExamScopeHelper?.scopesFor?.(d[0], d[2]) || []).map(sc => SCOPE_MAP[sc] || sc);
           const scopeHtml = scopes.map(sc => `<span class="note-v2-pill is-scope">${safeEsc(sc)}</span>`).join('');
           const z = typeof window.zone === 'function' ? window.zone(d) : '';
-          const promptTxt = buildPrestudyPrompt(d, scopes);
           return `<section class="syllabus-action-card">
             <div class="note-v2-hero-header-bar">
               <button data-a="tab" data-k="map">← 课程地图</button>
@@ -270,7 +265,7 @@
               <div class="syllabus-meta-box"><b>备考备注</b><p>${safeEsc(d[7] || '本章保留原目录，完整 Note V2 正在按大考优先级补齐。')}</p></div>
             </div>
             <div class="note-v2-actions">
-              <button type="button" class="primary" data-a="nb-copy-prestudy" data-prompt="${safeEsc(promptTxt)}">复制 Gemini Notebook 预习提示词</button>
+              <button type="button" class="primary" data-a="nb-open-chapter" data-key="${safeEsc(k)}">打开 Gemini Notebook ↗</button>
               <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">打开 AI 私教直接提问</button>
               <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿纸</button>
             </div>
@@ -285,6 +280,12 @@
       const topCard = holder.firstElementChild;
       if (topCard) {
         topCard.classList.add('note-v2-hero');
+        topCard.querySelectorAll(':scope > .mu').forEach(el => {
+          const txt = el.textContent?.trim() || '';
+          if (!txt || txt === v2.bookCitation || /教材精校|化上|化中|化下/.test(txt)) {
+            el.remove();
+          }
+        });
         const scopeHtml = (v2.examScopes || []).map(sc => `<span class="note-v2-pill is-scope">${SCOPE_MAP[sc] || sc}</span>`).join('');
         const treeHtml = window.InteractiveBlocks?.renderConceptMindmap
           ? window.InteractiveBlocks.renderConceptMindmap(v2)
@@ -298,7 +299,7 @@
           ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}`;
 
         const clozeOn = document.body?.classList?.contains('cloze-mode');
-        const focusOn = document.body?.classList?.contains('focus-reading');
+        const sprintOn = document.body?.classList?.contains('sprint-review-mode');
 
         const compactBar = document.createElement('div');
         compactBar.innerHTML = `
@@ -308,13 +309,14 @@
             ${scopeHtml}
           </div>
           <div class="note-v2-actions" role="toolbar" aria-label="本章高效学习工具">
+            <button type="button" data-a="reader-v2-sprint" aria-pressed="${Boolean(sprintOn)}" title="只展开公式、陷阱与60秒速记">${sprintOn ? '退出速览' : '考前速览'}</button>
+            <button type="button" data-a="reader-v2-toggle-sections">折叠全部小节</button>
             <button type="button" data-a="reader-v2-cloze" aria-pressed="${Boolean(clozeOn)}" title="快捷键 Space">挖空背诵</button>
             <button type="button" data-a="fsrs-open-chapter" data-key="${safeEsc(k)}">60秒滑卡</button>
-            <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook</button>
+            <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook ↗</button>
             <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">AI 私教</button>
             <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿</button>
             <button type="button" data-a="reader-v2-print">打印 PDF</button>
-            <button type="button" data-a="reader-focus" aria-pressed="${Boolean(focusOn)}" title="快捷键 F"><span>${focusOn ? '退出专注' : '专注模式'}</span></button>
           </div>
           <div class="note-v2-hero-tabs" role="tablist" aria-label="章节导览切换">
             <button type="button" class="note-v2-hero-tab is-active" role="tab" aria-selected="true" data-a="reader-v2-hero-tab" data-pane="content">正文精讲</button>
@@ -327,8 +329,7 @@
           </div>
           <div class="note-v2-hero-pane" data-hero-pane="exam">
             ${examGuideHtml}
-          </div>
-          <div id="nb-chapter-notes" data-nb-key="${safeEsc(k)}"></div>`;
+          </div>`;
         topCard.append(compactBar);
       }
 
@@ -451,6 +452,9 @@
         const card = btn.closest('.note-v2-qcard') || btn.closest('.card');
         const sol = card?.querySelector('details.note-v2-sol-box');
         if (sol) sol.open = true;
+        if (correct && choice !== correct) {
+          card?.querySelector('[data-a="reader-v2-add-error"]')?.classList.add('is-suggest-error');
+        }
       } else if (act === 'reader-v2-add-error') {
         if (!window.S) return;
         const code = btn.dataset.course || 'chemistry';
@@ -474,8 +478,14 @@
           });
           window.StudyApp?.recordErrorAdded?.();
           window.save?.();
+          btn.textContent = '已入错题本 ✓';
+          btn.classList.remove('is-suggest-error');
+          btn.classList.add('is-added');
           window.studyToast?.('已将该题加入错题本');
         } else {
+          btn.textContent = '已在错题本 ✓';
+          btn.classList.remove('is-suggest-error');
+          btn.classList.add('is-added');
           window.studyToast?.('此题已在错题本中');
         }
       } else if (act === 'reader-v2-hero-tab') {
@@ -490,6 +500,16 @@
         hero.querySelectorAll('.note-v2-hero-pane').forEach(p => {
           p.classList.toggle('is-active', p.dataset.heroPane === pane);
         });
+      } else if (act === 'reader-v2-sprint') {
+        const on = document.body.classList.toggle('sprint-review-mode');
+        btn.setAttribute('aria-pressed', String(on));
+        btn.textContent = on ? '退出速览' : '考前速览';
+        window.studyToast?.(on ? '已开启考前速览：仅展开公式卡、高频陷阱与 60 秒速记' : '已恢复完整 8 模块精学模式');
+      } else if (act === 'reader-v2-toggle-sections') {
+        const secs = [...document.querySelectorAll('.lesson-section-v2')];
+        const shouldClose = secs.some(s => s.open);
+        secs.forEach(s => { s.open = !shouldClose; });
+        btn.textContent = shouldClose ? '展开全部小节' : '折叠全部小节';
       } else if (act === 'reader-v2-cloze') {
         const on = document.body.classList.toggle('cloze-mode');
         btn.setAttribute('aria-pressed', String(on));
@@ -498,12 +518,6 @@
       } else if (act === 'reader-v2-print') {
         document.querySelectorAll('.lesson-section').forEach(d => { d.open = true; });
         window.print();
-      } else if (act === 'nb-copy-prestudy') {
-        const txt = btn.dataset.prompt || '';
-        navigator.clipboard?.writeText(txt).then(
-          () => window.studyToast?.('已复制 Gemini Notebook 预习提示词！'),
-          () => window.studyToast?.('复制失败，请手动复制')
-        );
       } else if (act === 'nb-open-chapter') {
         window.NotebookBridge?.open?.(btn.dataset.key);
       } else if (act === 'ai-open-chapter') {

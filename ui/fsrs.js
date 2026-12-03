@@ -282,6 +282,10 @@
   }
 
   document.addEventListener('click', ev => {
+    if (ev.target?.id === 'fsrs-modal') {
+      ev.target.remove();
+      return;
+    }
     const b = ev.target.closest('[data-a]');
     if (!b) return;
     const a = b.dataset.a;
@@ -305,6 +309,20 @@
         flipped = false;
         renderDeckModal();
       }
+    }
+  });
+
+  document.addEventListener('keydown', ev => {
+    const modal = document.getElementById('fsrs-modal');
+    if (!modal) return;
+    if (ev.key === 'Escape') {
+      modal.remove();
+      return;
+    }
+    if (ev.code === 'Space' && !flipped && !ev.target.closest('input, textarea, select, [contenteditable]')) {
+      ev.preventDefault();
+      flipped = true;
+      renderDeckModal();
     }
   });
 

@@ -56,6 +56,8 @@
   let kbExpStep = false;
   let tocExpandAll = false;
   let selectedOrgNode = 'alkene';
+  let selectedOrgEdge = -1;
+  let orgQuizMode = false;
   let searchDebounce = null;
   const revealedStepMap = new Map();
 
@@ -229,12 +231,29 @@
   function renderOrganicMapView() {
     const nodeById = new Map(ORG_NODES.map(n => [n.id, n]));
     const related = ORG_EDGES.filter(e => e.from === selectedOrgNode || e.to === selectedOrgNode);
+    const activeEdge = selectedOrgEdge >= 0 ? ORG_EDGES[selectedOrgEdge] : null;
+    const displayedEdges = activeEdge ? [activeEdge] : related;
     const selNode = nodeById.get(selectedOrgNode) || ORG_NODES[2];
 
-    const lines = ORG_EDGES.map(e => {
+    const lines = ORG_EDGES.map((e, idx) => {
       const a = nodeById.get(e.from), b = nodeById.get(e.to);
-      const hot = e.from === selectedOrgNode || e.to === selectedOrgNode;
-      return `<line x1="${a.x + 65}" y1="${a.y + 22}" x2="${b.x + 65}" y2="${b.y + 22}" stroke="${hot ? 'var(--ed-accent)' : 'var(--ed-border)'}" stroke-width="${hot ? '2.8' : '1.4'}" stroke-dasharray="${hot ? '0' : '4 3'}" opacity="${hot ? '1' : '0.65'}"/>`;
+      const ax = a.x + 65, ay = a.y + 22;
+      const bx = b.x + 65, by = b.y + 22;
+      const dx = bx - ax, dy = by - ay;
+      const len = Math.hypot(dx, dy) || 1;
+      const ux = dx / len, uy = dy / len;
+      const px = -uy, py = ux;
+      const hasReverse = ORG_EDGES.some(x => x.from === e.to && x.to === e.from);
+      const shift = hasReverse ? 7 : 0;
+      const tx = Math.abs(ux) > 1e-6 ? 65 / Math.abs(ux) : 1e9;
+      const ty = Math.abs(uy) > 1e-6 ? 22 / Math.abs(uy) : 1e9;
+      const dist = Math.min(tx, ty) + 4;
+      const x1 = (ax + px * shift + ux * dist).toFixed(1);
+      const y1 = (ay + py * shift + uy * dist).toFixed(1);
+      const x2 = (bx + px * shift - ux * (dist + 3)).toFixed(1);
+      const y2 = (by + py * shift - uy * (dist + 3)).toFixed(1);
+      const hot = activeEdge ? selectedOrgEdge === idx : (e.from === selectedOrgNode || e.to === selectedOrgNode);
+      return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${hot ? 'var(--ed-accent)' : 'var(--ed-border)'}" stroke-width="${hot ? '2.6' : '1.4'}" stroke-dasharray="${hot ? '0' : '4 3'}" opacity="${hot ? '1' : '0.65'}" marker-end="url(#${hot ? 'org-arrow-hot' : 'org-arrow'})"/><line class="org-edge-hit" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="transparent" stroke-width="14" data-a="dash-kb-orgedge" data-edge="${idx}"/>`;
     }).join('');
 
     const nodesSvg = ORG_NODES.map(n => {
@@ -246,23 +265,46 @@
       </g>`;
     }).join('');
 
+    const detailHeading = activeEdge
+      ? `${nodeById.get(activeEdge.from).label} → ${nodeById.get(activeEdge.to).label} · ${activeEdge.title}`
+      : `${selNode.label}（${selNode.ch}）相关转化 · 共 ${related.length} 条`;
+
     return `<section class="panel">
-      <div class="panel-heading"><h2>高三有机化学合成转化全景网 (Ch 26–35)</h2><span class="muted">点击任意官能团查看所有制法与衍生反应</span></div>
+      <div class="panel-heading">
+        <div>
+          <h2>高三有机化学合成转化全景网 (Ch 26–35)</h2>
+          <span class="muted">点击官能团或任意箭头查看反应条件，开启自测可默写试剂与条件</span>
+        </div>
+        <div class="row" style="gap:6px">
+          ${activeEdge ? '<button type="button" data-a="dash-kb-orgall">查看该官能团全部转化</button>' : ''}
+          <button type="button" class="${orgQuizMode ? 'on' : ''}" data-a="dash-kb-orgquiz" aria-pressed="${orgQuizMode}">遮盖试剂与条件（默写自测）</button>
+        </div>
+      </div>
       <div class="mindmap-svg-wrap">
         <svg viewBox="0 0 800 335" width="100%" style="min-width:620px;height:auto;display:block" role="img" aria-label="高三有机合成转化网">
+          <defs>
+            <marker id="org-arrow" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto">
+              <path d="M0,1 L9,4 L0,7 z" fill="var(--ed-border)"/>
+            </marker>
+            <marker id="org-arrow-hot" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto">
+              <path d="M0,1 L9,4 L0,7 z" fill="var(--ed-accent)"/>
+            </marker>
+          </defs>
           ${lines}
           ${nodesSvg}
         </svg>
       </div>
       <div class="kb-org-detail">
-        <h3>${safeEsc(selNode.label)}（${safeEsc(selNode.ch)}）相关转化 · 共 ${related.length} 条</h3>
-        <div class="kb-org-grid">${related.map(r => {
+        <h3>${safeEsc(detailHeading)}</h3>
+        <div class="kb-org-grid">${displayedEdges.map(r => {
           const isOut = r.from === selectedOrgNode;
           const fromN = nodeById.get(r.from), toN = nodeById.get(r.to);
+          const condHtml = orgQuizMode ? `<span class="kb-org-cloze" title="点击揭晓">${safeEsc(r.cond)}</span>` : safeEsc(r.cond);
+          const trapHtml = orgQuizMode ? `<span class="kb-org-cloze" title="点击揭晓">${safeEsc(r.trap)}</span>` : safeEsc(r.trap);
           return `<article class="kb-entry-card" data-entry-type="${isOut ? 'formula' : 'experiment'}">
             <div class="kb-entry-head"><b>${safeEsc(fromN.label)} → ${safeEsc(toN.label)}</b><span class="tag">${safeEsc(r.title)}</span></div>
-            <p><b>试剂与条件：</b>${safeEsc(r.cond)}</p>
-            <p class="mu"><b>考场避坑：</b>${safeEsc(r.trap)}</p>
+            <p><b>试剂与条件：</b>${condHtml}</p>
+            <p class="mu"><b>考场避坑：</b>${trapHtml}</p>
           </article>`;
         }).join('')}</div>
       </div>
@@ -344,6 +386,10 @@
           const target = ev.target.closest('.kb-cloze-target');
           if (target) target.classList.toggle('is-revealed');
         }
+        if (orgQuizMode) {
+          const orgTarget = ev.target.closest('.kb-org-cloze');
+          if (orgTarget) orgTarget.classList.toggle('is-revealed');
+        }
         return;
       }
       const a = btn.dataset.a;
@@ -380,6 +426,16 @@
         window.render?.();
       } else if (a === 'dash-kb-orgnode') {
         selectedOrgNode = btn.dataset.node || 'alkene';
+        selectedOrgEdge = -1;
+        window.render?.();
+      } else if (a === 'dash-kb-orgedge') {
+        selectedOrgEdge = Number(btn.dataset.edge);
+        window.render?.();
+      } else if (a === 'dash-kb-orgall') {
+        selectedOrgEdge = -1;
+        window.render?.();
+      } else if (a === 'dash-kb-orgquiz') {
+        orgQuizMode = !orgQuizMode;
         window.render?.();
       } else if (a === 'dash-kb-toc-expand') {
         tocExpandAll = btn.dataset.open === '1';
