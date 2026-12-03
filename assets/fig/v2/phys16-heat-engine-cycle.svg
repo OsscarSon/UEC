@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">热机循环 P-V 闭合回路净功、热流方向与卡诺效率极限</text>
+
+  <!-- Left Panel: Clockwise P-V Cycle -->
+  <rect x="16" y="42" width="388" height="342" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="30" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) P-V 循环图：闭合面积 = 净功 |W_净|</text>
+
+  <!-- Axes -->
+  <line x1="56" y1="312" x2="378" y2="312" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="322" x2="66" y2="86" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="382" y="316" font-size="12" font-weight="700" fill="#0f172a">V</text>
+  <text x="58" y="84" font-size="12" font-weight="700" fill="#0f172a">P</text>
+
+  <!-- Cycle region A-B-C-D-A -->
+  <path d="M 120 120 Q 185 152 278 164 Q 305 210 330 246 Q 230 238 158 212 Q 138 168 120 120 Z" fill="#ccfbf1" stroke="none"/>
+
+  <!-- Segment A->B (isothermal expansion T_H) -->
+  <path d="M 120 120 Q 185 152 278 164" fill="none" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+  <text x="206" y="132" font-size="11" font-weight="700" fill="#dc2626">等温吸热 Q_吸 (T_H)</text>
+
+  <!-- Segment B->C (adiabatic expansion) -->
+  <path d="M 278 164 Q 305 210 330 246" fill="none" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <text x="315" y="202" font-size="10.5" font-weight="700" fill="#334155">绝热膨胀</text>
+
+  <!-- Segment C->D (isothermal compression T_C) -->
+  <path d="M 330 246 Q 230 238 158 212" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <text x="246" y="260" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">等温放热 Q_放 (T_C)</text>
+
+  <!-- Segment D->A (adiabatic compression) -->
+  <path d="M 158 212 Q 138 168 120 120" fill="none" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <text x="102" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">绝热</text>
+  <text x="102" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">压缩</text>
+
+  <!-- Vertices -->
+  <circle cx="120" cy="120" r="4" fill="#0f172a"/>
+  <circle cx="278" cy="164" r="4" fill="#0f172a"/>
+  <circle cx="330" cy="246" r="4" fill="#0f172a"/>
+  <circle cx="158" cy="212" r="4" fill="#0f172a"/>
+  <text x="110" y="116" font-size="11.5" font-weight="700" fill="#0f172a">A</text>
+  <text x="284" y="160" font-size="11.5" font-weight="700" fill="#0f172a">B</text>
+  <text x="336" y="252" font-size="11.5" font-weight="700" fill="#0f172a">C</text>
+  <text x="148" y="224" font-size="11.5" font-weight="700" fill="#0f172a">D</text>
+
+  <!-- Inside cycle label -->
+  <text x="224" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">顺时针循环</text>
+  <text x="224" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">净对外做功 W_净 &gt; 0</text>
+
+  <rect x="30" y="328" width="360" height="44" rx="5" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="210" y="346" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">回到初态 ΔU_循环 = 0 ⇒ 净功 W_净 = Q_吸 - Q_放</text>
+  <text x="210" y="363" text-anchor="middle" font-size="10.5" fill="#334155">（若逆时针循环，则为制冷机/热泵，外界须对气体做净功）</text>
+
+  <!-- Right Panel: Heat Engine Energy Flow -->
+  <rect x="416" y="42" width="328" height="342" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="580" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">(B) 热机能量流图与效率上限</text>
+
+  <!-- Hot Reservoir -->
+  <rect x="456" y="82" width="160" height="42" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="536" y="101" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">高温热源 T_H (K)</text>
+  <text x="536" y="116" text-anchor="middle" font-size="10.5" fill="#7f1d1d">提供吸收热量 Q_吸</text>
+
+  <!-- Arrow Q_H down -->
+  <line x1="536" y1="124" x2="536" y2="162" stroke="#dc2626" stroke-width="5" marker-end="url(#arr-red)"/>
+  <text x="550" y="149" font-size="12" font-weight="700" fill="#dc2626">Q_吸</text>
+
+  <!-- Heat Engine Circle -->
+  <circle cx="536" cy="196" r="30" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.4"/>
+  <text x="536" y="193" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">热机</text>
+  <text x="536" y="209" text-anchor="middle" font-size="10" fill="#334155">ΔU_环 = 0</text>
+
+  <!-- Arrow W_net right -->
+  <line x1="566" y1="196" x2="646" y2="196" stroke="#0f766e" stroke-width="4" marker-end="url(#arr-teal)"/>
+  <text x="652" y="192" font-size="12" font-weight="700" fill="#0f766e">W_净</text>
+  <text x="652" y="208" font-size="10.5" fill="#334155">= Q_吸 - Q_放</text>
+
+  <!-- Arrow Q_C down -->
+  <line x1="536" y1="226" x2="536" y2="264" stroke="#2563eb" stroke-width="3.2" marker-end="url(#arr-blue)"/>
+  <text x="550" y="250" font-size="12" font-weight="700" fill="#2563eb">Q_放 (&gt; 0)</text>
+
+  <!-- Cold Reservoir -->
+  <rect x="456" y="270" width="160" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="536" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">低温热源 T_C (K)</text>
+  <text x="536" y="304" text-anchor="middle" font-size="10.5" fill="#1e3a8a">开尔文表述：不可能不放热！</text>
+
+  <!-- Bottom Efficiency Box -->
+  <rect x="430" y="322" width="300" height="54" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="580" y="341" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">η = W_净 / Q_吸 = 1 - Q_放 / Q_吸  ≤  1 - T_C / T_H</text>
+  <text x="580" y="361" text-anchor="middle" font-size="10.5" fill="#b91c1c">必考防错：计算卡诺极限必须把 °C 转为开尔文 K；效率永远 &lt; 100%！</text>
+</svg>

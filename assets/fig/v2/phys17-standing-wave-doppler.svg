@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">驻波节点与腹点结构（左）及多普勒效应波前机制（右）</text>
+
+  <!-- Left Panel: Standing Wave -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 驻波结构（两列等幅同频反向波叠加）</text>
+
+  <!-- Fixed walls at x=44 and x=344 (L = 300px = 3 half-waves, half-wave = 100px) -->
+  <rect x="34" y="106" width="10" height="124" fill="#94a3b8"/>
+  <rect x="344" y="106" width="10" height="124" fill="#94a3b8"/>
+  <!-- Equilibrium axis -->
+  <line x1="44" y1="168" x2="344" y2="168" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Standing wave envelope 1 (solid teal): peaks at 94 (-), 194 (+), 294 (-) -->
+  <path d="M 44 168 Q 94 74 144 168 Q 194 262 244 168 Q 294 74 344 168" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <!-- Standing wave envelope 2 (dashed blue): opposite phase -->
+  <path d="M 44 168 Q 94 262 144 168 Q 194 74 244 168 Q 294 262 344 168" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+
+  <!-- Nodes N at 44, 144, 244, 344 -->
+  <circle cx="44" cy="168" r="5" fill="#dc2626"/>
+  <circle cx="144" cy="168" r="5" fill="#dc2626"/>
+  <circle cx="244" cy="168" r="5" fill="#dc2626"/>
+  <circle cx="344" cy="168" r="5" fill="#dc2626"/>
+  <text x="52" y="185" font-size="11.5" font-weight="700" fill="#dc2626">N</text>
+  <text x="144" y="188" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">N(波节)</text>
+  <text x="244" y="188" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">N(波节)</text>
+  <text x="334" y="185" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">N</text>
+
+  <!-- Antinodes A at 94, 194, 294 -->
+  <line x1="94" y1="126" x2="94" y2="210" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="94" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">A (2A₀)</text>
+  <text x="194" y="232" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">A (反相)</text>
+  <text x="294" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">A (同第1腹)</text>
+
+  <!-- Spacing brackets: N to N = λ/2, N to A = λ/4 -->
+  <line x1="144" y1="244" x2="244" y2="244" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="144" y1="238" x2="144" y2="250" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="244" y1="238" x2="244" y2="250" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="194" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">相邻波节距 = λ/2</text>
+
+  <line x1="244" y1="244" x2="294" y2="244" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="294" y1="238" x2="294" y2="250" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="278" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">N–A = λ/4</text>
+
+  <!-- Summary box (A) -->
+  <rect x="32" y="280" width="328" height="88" rx="7" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="299" font-size="11.5" font-weight="700" fill="#0f766e">驻波与空气柱共鸣考点</text>
+  <text x="44" y="317" font-size="11" fill="#1e293b">• 波节 N 振幅恒为 0；波腹 A 振幅最大 = 2A₀</text>
+  <text x="44" y="335" font-size="11" fill="#1e293b">• 同一腹区质点同相；相邻腹区相位差 π（反相）</text>
+  <text x="44" y="353" font-size="11" fill="#1e293b">• 两端固定弦：L = n(λ/2)；一端闭管：L = (2k-1)(λ/4)</text>
+
+  <!-- Right Panel: Doppler Effect -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13.5" font-weight="700" fill="#2563eb">(B) 多普勒效应（波源向右运动 v_s）</text>
+
+  <!-- Wavefronts emitted earlier at centers x=520, 542, 564, current source S at 586 -->
+  <!-- Wait: concentric-shifted circles centered left of current source -->
+  <circle cx="525" cy="168" r="88" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+  <circle cx="545" cy="168" r="64" fill="none" stroke="#64748b" stroke-width="1.6"/>
+  <circle cx="565" cy="168" r="40" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="585" cy="168" r="18" fill="none" stroke="#0f766e" stroke-width="2"/>
+
+  <!-- Current Source S -->
+  <circle cx="598" cy="168" r="6" fill="#dc2626"/>
+  <line x1="598" y1="168" x2="634" y2="168" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="615" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">S (v_s)</text>
+
+  <!-- Observer O1 in front (right) -->
+  <circle cx="678" cy="168" r="7" fill="#0f766e"/>
+  <text x="678" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">O₁(前方)</text>
+  <text x="678" y="192" text-anchor="middle" font-size="10.5" fill="#0f766e">λ前 变短</text>
+  <text x="678" y="207" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">f' &gt; f₀</text>
+
+  <!-- Observer O2 behind (left) -->
+  <circle cx="420" cy="168" r="7" fill="#2563eb"/>
+  <text x="420" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">O₂(后方)</text>
+  <text x="420" y="192" text-anchor="middle" font-size="10.5" fill="#2563eb">λ后 变长</text>
+  <text x="420" y="207" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">f' &lt; f₀</text>
+
+  <!-- Wavelength spacing marks on right vs left -->
+  <line x1="603" y1="226" x2="613" y2="226" stroke="#0f766e" stroke-width="2"/>
+  <text x="614" y="242" text-anchor="middle" font-size="10.5" fill="#0f766e">λ前 = (v - v_s)/f₀</text>
+  <line x1="437" y1="226" x2="481" y2="226" stroke="#2563eb" stroke-width="2"/>
+  <text x="472" y="242" text-anchor="middle" font-size="10.5" fill="#2563eb">λ后 = (v + v_s)/f₀</text>
+
+  <!-- Summary box (B) -->
+  <rect x="400" y="280" width="328" height="88" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="412" y="299" font-size="11.5" font-weight="700" fill="#1d4ed8">通用公式：f' = f₀ · (v ± v_o) / (v ∓ v_s)</text>
+  <text x="412" y="317" font-size="11" fill="#1e293b">• 分子 v_o（观察者）：靠近用 +，远离用 -（改相遇速率）</text>
+  <text x="412" y="335" font-size="11" fill="#1e293b">• 分母 v_s（波源）：靠近用 -，远离用 +（改介质波长 λ）</text>
+  <text x="412" y="353" font-size="10.5" fill="#dc2626">注意：声波相对介质波速 v 仅由介质决定，不随波源变！</text>
+</svg>

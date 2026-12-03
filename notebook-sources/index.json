@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:32:19.816Z",
+  "generatedAt": "2026-12-03T16:29:13.544Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -368,6 +368,78 @@
       "title": "流体力学",
       "path": "phys/phys11.md",
       "bytes": 27691
+    },
+    {
+      "lessonKey": "物理12",
+      "courseCode": "physics",
+      "chapter": 12,
+      "title": "物质的性质",
+      "path": "phys/phys12.md",
+      "bytes": 29608
+    },
+    {
+      "lessonKey": "物理13",
+      "courseCode": "physics",
+      "chapter": 13,
+      "title": "温度与热量",
+      "path": "phys/phys13.md",
+      "bytes": 38004
+    },
+    {
+      "lessonKey": "物理14",
+      "courseCode": "physics",
+      "chapter": 14,
+      "title": "热的传递",
+      "path": "phys/phys14.md",
+      "bytes": 26525
+    },
+    {
+      "lessonKey": "物理15",
+      "courseCode": "physics",
+      "chapter": 15,
+      "title": "气体定律",
+      "path": "phys/phys15.md",
+      "bytes": 38066
+    },
+    {
+      "lessonKey": "物理16",
+      "courseCode": "physics",
+      "chapter": 16,
+      "title": "气体分子运动论与热力学",
+      "path": "phys/phys16.md",
+      "bytes": 34846
+    },
+    {
+      "lessonKey": "物理17",
+      "courseCode": "physics",
+      "chapter": 17,
+      "title": "机械波",
+      "path": "phys/phys17.md",
+      "bytes": 41780
+    },
+    {
+      "lessonKey": "物理18",
+      "courseCode": "physics",
+      "chapter": 18,
+      "title": "光的反射与折射",
+      "path": "phys/phys18.md",
+      "bytes": 37913
+    },
+    {
+      "lessonKey": "物理19",
+      "courseCode": "physics",
+      "chapter": 19,
+      "title": "棱镜和透镜",
+      "path": "phys/phys19.md",
+      "bytes": 24956
+    },
+    {
+      "lessonKey": "物理20",
+      "courseCode": "physics",
+      "chapter": 20,
+      "title": "光的波动性",
+      "path": "phys/phys20.md",
+      "bytes": 35843
     }
   ],
   "bundles": [
@@ -398,6 +470,13 @@
       "path": "bundles/phys-s1.md",
       "chapters": 11,
       "bytes": 314787
+    },
+    {
+      "id": "phys-s2",
+      "title": "高中物理（中册）第12–20章完整知识包",
+      "path": "bundles/phys-s2.md",
+      "chapters": 9,
+      "bytes": 307613
     }
   ],
   "scopes": [
@@ -411,19 +490,19 @@
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 1237044
+      "bytes": 1452114
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 1519925
+      "bytes": 1797866
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 1564218
+      "bytes": 1842159
     }
   ]
 }

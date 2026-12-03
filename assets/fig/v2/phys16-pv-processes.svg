@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">理想气体四大热力学过程（P-V 图线对比）与 ΔU = Q + W 符号约定</text>
+
+  <!-- Left Panel: P-V diagram -->
+  <rect x="16" y="42" width="430" height="342" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="30" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 从同一点 A(V_0, P_0) 出发的四条过程线</text>
+
+  <!-- Axes -->
+  <line x1="58" y1="322" x2="424" y2="322" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="330" x2="66" y2="82" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="426" y="326" font-size="12" font-weight="700" fill="#0f172a">V</text>
+  <text x="58" y="80" font-size="12" font-weight="700" fill="#0f172a">P</text>
+
+  <!-- Shaded area for Isobaric A->B -->
+  <rect x="136" y="180" width="210" height="142" fill="#fef3c7" opacity="0.55"/>
+  <text x="242" y="294" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">等压膨胀面积 = P_0 ΔV</text>
+  <text x="242" y="310" text-anchor="middle" font-size="10.5" fill="#b45309">(气体对外做功 W_对外 = +P_0 ΔV)</text>
+
+  <!-- Dashed guides for A -->
+  <line x1="66" y1="180" x2="136" y2="180" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="136" y1="180" x2="136" y2="322" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="346" y1="180" x2="346" y2="322" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="52" y="184" text-anchor="end" font-size="11" font-weight="700" fill="#334155">P_0</text>
+  <text x="136" y="338" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">V_0</text>
+  <text x="346" y="338" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">V_末</text>
+
+  <!-- Reference isotherms (light gray dashed) -->
+  <path d="M 104 114 Q 145 190 368 242" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="372" y="246" font-size="10" fill="#64748b">T = T_0</text>
+
+  <!-- 1. Isochoric A -> E (vertical up) -->
+  <line x1="136" y1="180" x2="136" y2="104" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+  <circle cx="136" cy="96" r="4" fill="#0f766e"/>
+  <text x="145" y="102" font-size="11.5" font-weight="700" fill="#0f766e">E (等容升压：W = 0)</text>
+
+  <!-- 2. Isobaric A -> B (horizontal right) -->
+  <line x1="136" y1="180" x2="338" y2="180" stroke="#d97706" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+  <circle cx="346" cy="180" r="4" fill="#d97706"/>
+  <text x="278" y="170" font-size="11.5" font-weight="700" fill="#b45309">B (等压膨胀：T↑)</text>
+
+  <!-- 3. Isothermal A -> C -->
+  <path d="M 136 180 Q 202 222 338 242" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <circle cx="346" cy="243" r="4" fill="#2563eb"/>
+  <text x="352" y="232" font-size="11.5" font-weight="700" fill="#2563eb">C (等温)</text>
+  <text x="352" y="247" font-size="10.5" fill="#2563eb">ΔU = 0</text>
+
+  <!-- 4. Adiabatic A -> D (steeper) -->
+  <path d="M 136 180 Q 190 250 338 278" fill="none" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+  <circle cx="346" cy="280" r="4" fill="#dc2626"/>
+  <text x="352" y="276" font-size="11.5" font-weight="700" fill="#dc2626">D (绝热)</text>
+  <text x="352" y="291" font-size="10.5" fill="#dc2626">Q = 0, 更陡</text>
+
+  <!-- Point A -->
+  <circle cx="136" cy="180" r="5.5" fill="#0f172a"/>
+  <text x="122" y="172" font-size="12" font-weight="700" fill="#0f172a">A</text>
+
+  <text x="240" y="366" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">同膨胀至 V_末：做功大小 |W_等压| &gt; |W_等温| &gt; |W_绝热|</text>
+
+  <!-- Right Panel: Sign Convention & Comparison -->
+  <rect x="458" y="42" width="286" height="342" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="601" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">(B) 符号约定与四过程判断卡</text>
+
+  <!-- Sign convention box -->
+  <rect x="470" y="76" width="262" height="106" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="601" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">热力学第一定律（推荐统一用“外界对气体做功 W”）</text>
+  <text x="601" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">ΔU = Q + W    (等价于 ΔU = Q - W_对外)</text>
+  <text x="480" y="136" font-size="11" fill="#1e293b">• 气体吸热：Q &gt; 0；气体放热：Q &lt; 0</text>
+  <text x="480" y="153" font-size="11" fill="#1e293b">• 体积膨胀 (ΔV &gt; 0)：外界做负功 W &lt; 0 (气体对外做功)</text>
+  <text x="480" y="170" font-size="11" fill="#1e293b">• 体积压缩 (ΔV &lt; 0)：外界做正功 W &gt; 0</text>
+
+  <!-- Process summary boxes -->
+  <rect x="470" y="192" width="262" height="122" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="480" y="211" font-size="11.5" font-weight="700" fill="#0f766e">1. 等容 (ΔV=0)：W = 0 ⇒ ΔU = Q</text>
+  <text x="480" y="232" font-size="11.5" font-weight="700" fill="#b45309">2. 等压 (P恒定)：W = -PΔV，Q 与 ΔU 同号</text>
+  <text x="480" y="253" font-size="11.5" font-weight="700" fill="#2563eb">3. 等温 (ΔT=0)：ΔU = 0 ⇒ Q = -W (吸多少做多少)</text>
+  <text x="480" y="274" font-size="11.5" font-weight="700" fill="#dc2626">4. 绝热 (Q=0)：ΔU = W (压缩升温, 膨胀降温)</text>
+  <text x="480" y="299" font-size="10.5" fill="#475569">为何绝热线比等温线陡？绝热膨胀无热量补充，</text>
+  <text x="480" y="311" font-size="10.5" fill="#475569">只能消耗自身内能降温，故压强下降得比等温更快！</text>
+
+  <!-- Ideal gas U warning -->
+  <rect x="470" y="324" width="262" height="48" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="601" y="343" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">理想气体内能铁律：U 只取决于温度 T (与 n)</text>
+  <text x="601" y="361" text-anchor="middle" font-size="10.5" fill="#1e293b">只要 ΔT = 0（等温），理想气体 ΔU 必定为 0！</text>
+</svg>

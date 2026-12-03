@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">固体弹性形变 (σ-ε 曲线与杨氏模量 E) 及液体表面张力与毛细现象</text>
+
+  <!-- Left Panel: Stress-Strain & Wire Stiffness -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 固体拉伸 σ-ε 曲线：材料模量 E vs 丝材劲度 k</text>
+
+  <!-- Stress-Strain Axes -->
+  <line x1="60" y1="232" x2="346" y2="232" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="60" y1="236" x2="60" y2="82" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="342" y="248" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">应变 ε = ΔL / L₀</text>
+  <text x="66" y="92" font-size="11.5" font-weight="700" fill="#0f172a">应力 σ = F / A (Pa)</text>
+
+  <!-- Linear Elastic Line OA + Curve -->
+  <line x1="60" y1="232" x2="150" y2="112" stroke="#0f766e" stroke-width="2.6"/>
+  <path d="M 150 112 Q 168 92 184 96 Q 204 102 222 108 Q 260 88 296 95 Q 316 102 324 126" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Key Points -->
+  <circle cx="150" cy="112" r="4" fill="#0f766e"/>
+  <circle cx="174" cy="96" r="4" fill="#2563eb"/>
+  <circle cx="204" cy="102" r="4" fill="#d97706"/>
+  <circle cx="324" cy="126" r="4" fill="#dc2626"/>
+
+  <!-- Slope triangle -->
+  <line x1="90" y1="192" x2="132" y2="192" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="132" y1="192" x2="132" y2="136" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="137" y="168" font-size="11" font-weight="700" fill="#0f766e">斜率 = E = σ / ε</text>
+
+  <!-- Point Labels -->
+  <text x="142" y="106" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">P 比例极限</text>
+  <text x="176" y="86" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">弹性极限</text>
+  <text x="220" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">屈服点</text>
+  <text x="322" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">断裂点</text>
+
+  <!-- Wire Diagram inside Left Panel -->
+  <line x1="74" y1="264" x2="180" y2="264" stroke="#64748b" stroke-width="2"/>
+  <rect x="74" y="274" width="76" height="16" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+  <rect x="150" y="274" width="26" height="16" fill="#fecaca" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="176" y1="282" x2="214" y2="282" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="112" y="286" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">原长 L₀，截面 A</text>
+  <text x="163" y="305" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">ΔL</text>
+  <text x="218" y="286" font-size="11.5" font-weight="700" fill="#dc2626">F</text>
+
+  <!-- Formula Summary Box Left -->
+  <rect x="32" y="316" width="328" height="54" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="196" y="334" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">材料杨氏模量 E = (F/A)/(ΔL/L₀)（只与材料有关）</text>
+  <text x="196" y="352" text-anchor="middle" font-size="11" fill="#1e293b">整根线等效劲度 k = F/ΔL = EA/L₀（截面积大、线短则更硬）</text>
+  <text x="196" y="366" text-anchor="middle" font-size="10.5" fill="#475569">弹性能密度 u = ½ σε；线弹性区内面积 = 单位体积弹性能</text>
+
+  <!-- Right Panel: Surface Tension & Capillary -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13" font-weight="700" fill="#2563eb">(B) 液膜双面因子 2 与毛细管液面升降</text>
+
+  <!-- Top Sub-diagram: Double-sided soap film -->
+  <rect x="400" y="76" width="328" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="412" y="94" font-size="11.5" font-weight="700" fill="#0f172a">肥皂膜拉框：前、后共两个表面 → F = 2γL</text>
+  <!-- U-frame -->
+  <path d="M 432 108 L 534 108 M 432 108 L 432 162 L 534 162" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Film -->
+  <rect x="434" y="110" width="76" height="50" fill="#bae6fd" opacity="0.65"/>
+  <!-- Sliding wire -->
+  <line x1="510" y1="103" x2="510" y2="167" stroke="#0f172a" stroke-width="3.2"/>
+  <!-- Tension arrows (front + back) -->
+  <line x1="510" y1="124" x2="478" y2="124" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="510" y1="146" x2="478" y2="146" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <!-- External pull -->
+  <line x1="510" y1="135" x2="554" y2="135" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="558" y="139" font-size="11.5" font-weight="700" fill="#dc2626">F = 2γL</text>
+  <text x="419" y="139" font-size="11" font-weight="700" fill="#0f172a">L</text>
+  <text x="615" y="122" font-size="10.5" fill="#1e293b">单液面线：F = γL</text>
+  <text x="615" y="139" font-size="10.5" font-weight="700" fill="#2563eb">双面液膜：乘 2！</text>
+  <text x="615" y="156" font-size="10.5" fill="#475569">圆环拉出：L = 2πr</text>
+
+  <!-- Bottom Sub-diagram: Capillary Rise vs Depression -->
+  <!-- Wetting Tube (Left) -->
+  <rect x="412" y="268" width="136" height="56" fill="#dbeafe" stroke="#64748b"/>
+  <rect x="466" y="192" width="24" height="114" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+  <!-- Water column inside tube -->
+  <path d="M 467 214 Q 478 224 489 214 L 489 305 L 467 305 Z" fill="#60a5fa" opacity="0.75"/>
+  <path d="M 467 214 Q 478 224 489 214" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Height h arrow -->
+  <line x1="504" y1="268" x2="504" y2="220" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="510" y="246" font-size="11" font-weight="700" fill="#dc2626">h↑</text>
+  <text x="480" y="340" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">润湿 (θ &lt; 90°)：凹面上升</text>
+
+  <!-- Non-wetting Tube (Right) -->
+  <rect x="576" y="268" width="136" height="56" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="630" y="192" width="24" height="114" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+  <!-- Mercury column depressed -->
+  <path d="M 631 292 Q 642 282 653 292 L 653 305 L 631 305 Z" fill="#94a3b8"/>
+  <path d="M 631 292 Q 642 282 653 292" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <line x1="668" y1="268" x2="668" y2="288" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="674" y="283" font-size="11" font-weight="700" fill="#dc2626">h↓</text>
+  <text x="644" y="340" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">不润湿 (θ &gt; 90°)：凸面下降</text>
+
+  <!-- Capillary Formula Box -->
+  <rect x="400" y="350" width="328" height="24" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="564" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">毛细高度 h = 2γ cosθ / (ρgr)（用半径 r 非直径 d！细管升得更高）</text>
+</svg>

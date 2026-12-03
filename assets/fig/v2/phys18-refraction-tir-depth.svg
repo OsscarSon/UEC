@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">折射核心模型：视深公式与侧移（左）及全反射临界角与光纤（右）</text>
+
+  <!-- Left Panel: Apparent Depth -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 视深效应：高折射率向低折射率斜看变浅</text>
+
+  <!-- Water medium fill below y=155 -->
+  <rect x="34" y="155" width="324" height="122" fill="#e0f2fe" stroke="none"/>
+  <line x1="34" y1="155" x2="358" y2="155" stroke="#0284c7" stroke-width="2"/>
+  <text x="44" y="144" font-size="11" font-weight="700" fill="#475569">观察介质 (空气 n₂)</text>
+  <text x="44" y="173" font-size="11" font-weight="700" fill="#0369a1">物所在介质 (水 n₁ &gt; n₂)</text>
+
+  <!-- Normals at x=130 and x=175 -->
+  <line x1="130" y1="90" x2="130" y2="268" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="175" y1="95" x2="175" y2="220" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="180" y="106" font-size="10.5" fill="#475569">法线</text>
+
+  <!-- Real Object O at (130, 255) -->
+  <circle cx="130" cy="255" r="5" fill="#0f172a"/>
+  <text x="140" y="264" font-size="11.5" font-weight="700" fill="#0f172a">实物 O</text>
+
+  <!-- Apparent Image I at (130, 230) -->
+  <circle cx="130" cy="222" r="4.5" fill="#dc2626"/>
+  <text x="140" y="226" font-size="11.5" font-weight="700" fill="#dc2626">虚像 I</text>
+
+  <!-- Ray 1 straight up along normal -->
+  <line x1="130" y1="255" x2="130" y2="104" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <!-- Ray 2: O(130,255) -> surface(175,155) -> eye(217,85); backward dashed I(130,222) -> (175,155) -->
+  <!-- Wait let's make eye path collinear with I(130, 222) and surface(175, 155): slope = -67/45 = -1.489, at y=88: x = 175 + (155-88)/1.489 = 220 -->
+  <line x1="130" y1="255" x2="174" y2="157" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="175" y1="155" x2="219" y2="89" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="130" y1="222" x2="175" y2="155" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+  <!-- Eye icon at (224, 84) -->
+  <ellipse cx="226" cy="84" rx="10" ry="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="226" cy="84" r="2.5" fill="#0f172a"/>
+  <text x="242" y="88" font-size="11" font-weight="700" fill="#0f172a">人眼</text>
+
+  <!-- Depth brackets on right side (x=280 and x=320) -->
+  <line x1="130" y1="255" x2="335" y2="255" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="130" y1="222" x2="295" y2="222" stroke="#fca5a5" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="286" y1="155" x2="286" y2="222" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="266" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">视深 d'</text>
+  <line x1="326" y1="155" x2="326" y2="255" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="342" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">d</text>
+
+  <!-- Angles labels -->
+  <text x="158" y="182" font-size="10.5" font-weight="700" fill="#2563eb">i</text>
+  <text x="182" y="132" font-size="10.5" font-weight="700" fill="#2563eb">r</text>
+
+  <!-- Summary Box (A) -->
+  <rect x="32" y="286" width="328" height="82" rx="7" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="305" font-size="11.5" font-weight="700" fill="#0f766e">近法线小角近似公式：d' = d · (n观察 / n物)</text>
+  <text x="44" y="323" font-size="11" fill="#1e293b">• 从空气看水下鱼：n观察 &lt; n物 → 视深变浅 (d' = d/n)</text>
+  <text x="44" y="341" font-size="11" fill="#1e293b">• 从水下看空中鸟：n观察 &gt; n物 → 视高变高 (d' = n·d)</text>
+  <text x="44" y="359" font-size="10.5" fill="#2563eb">平行玻璃砖出射光平行原光路，侧移 δ = t·sin(i-r)/cos r</text>
+
+  <!-- Right Panel: TIR & Optical Fiber -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13.5" font-weight="700" fill="#dc2626">(B) 全反射 (TIR) 临界演变与光纤导光</text>
+
+  <!-- Top diagram: interface at y=138 -->
+  <rect x="402" y="138" width="324" height="68" fill="#fef2f2" stroke="none"/>
+  <line x1="402" y1="138" x2="726" y2="138" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="410" y="128" font-size="10.5" font-weight="700" fill="#475569">光疏介质 n₂ (如空气)</text>
+  <text x="410" y="154" font-size="10.5" font-weight="700" fill="#b91c1c">光密介质 n₁ (n₁ &gt; n₂)</text>
+
+  <!-- Normal at x=564 -->
+  <line x1="564" y1="84" x2="564" y2="202" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Case 1: i < ic (blue) from (526,198) -> (564,138) -> (624,90) -->
+  <line x1="526" y1="198" x2="562" y2="141" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <line x1="564" y1="138" x2="622" y2="92" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="630" y="96" font-size="10" font-weight="700" fill="#2563eb">i &lt; i_c (折射出)</text>
+
+  <!-- Case 2: i = ic (teal) from (500,198) -> (564,138) -> along surface (696,138) -->
+  <line x1="500" y1="198" x2="562" y2="140" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="564" y1="138" x2="692" y2="138" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <text x="688" y="128" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">i = i_c (r = 90°)</text>
+
+  <!-- Case 3: i > ic (red TIR) from (464,198) -> (564,138) -> reflected (664,198) -->
+  <line x1="464" y1="198" x2="561" y2="140" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="564" y1="138" x2="661" y2="196" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="668" y="196" font-size="10.5" font-weight="700" fill="#dc2626">i &gt; i_c (全反射!)</text>
+
+  <!-- Bottom inset: Optical fiber cross section y=220..272 -->
+  <rect x="444" y="216" width="256" height="58" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="444" y="228" width="256" height="34" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="450" y="225" font-size="9.5" fill="#475569">包层 n₂</text>
+  <text x="660" y="250" font-size="9.5" font-weight="700" fill="#b45309">纤芯 n₁</text>
+  <!-- Zigzag TIR ray in fiber -->
+  <polyline points="410,256 444,245 496,228 564,262 632,228 696,260" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="414" y="272" font-size="10" font-weight="700" fill="#0f172a">入射角 θ_max</text>
+
+  <!-- Summary Box (B) -->
+  <rect x="400" y="286" width="328" height="82" rx="7" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="412" y="305" font-size="11.5" font-weight="700" fill="#b91c1c">全反射两必要条件（简答题缺一扣分）</text>
+  <text x="412" y="323" font-size="11" fill="#1e293b">1. 光必须从光密介质射向光疏介质（n₁ &gt; n₂）</text>
+  <text x="412" y="341" font-size="11" fill="#1e293b">2. 入射角必须大于临界角：i &gt; i_c，其中 sin i_c = n₂ / n₁</text>
+  <text x="412" y="359" font-size="10.5" fill="#0f766e">若外介质非空气（如水），不可省写成 1/n₁，必写 n₂/n₁！</text>
+</svg>

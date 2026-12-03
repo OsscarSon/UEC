@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">光的偏振（Malus 定律）与平面电磁波正交横波图景</text>
+
+  <!-- Left Panel: Polarization & Malus's Law -->
+  <rect x="18" y="42" width="366" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 偏振片级联与 Malus 定律（证明光是横波）</text>
+
+  <!-- Propagation ray axis -->
+  <line x1="36" y1="176" x2="366" y2="176" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr-dark)"/>
+
+  <!-- Unpolarized light symbol at x=62 -->
+  <circle cx="62" cy="176" r="22" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="62" y1="156" x2="62" y2="196" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="42" y1="176" x2="82" y2="176" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="48" y1="162" x2="76" y2="190" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="48" y1="190" x2="76" y2="162" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="62" y="216" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">自然光 I₀</text>
+
+  <!-- Polarizer P1 at x=128 -->
+  <ellipse cx="128" cy="176" rx="14" ry="44" fill="#dbeafe" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+  <line x1="128" y1="138" x2="128" y2="214" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="128" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">起偏器 P₁</text>
+  <text x="128" y="238" text-anchor="middle" font-size="10.5" fill="#475569">竖直轴</text>
+
+  <!-- Linearly polarized light I1 = 0.5 I0 at x=188 -->
+  <line x1="188" y1="152" x2="188" y2="200" stroke="#dc2626" stroke-width="2.6"/>
+  <path d="M 184 158 L 188 150 L 192 158" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <path d="M 184 194 L 188 202 L 192 194" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="188" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">I₁ = I₀ / 2</text>
+
+  <!-- Analyzer P2 at x=252, axis tilted by theta -->
+  <ellipse cx="252" cy="176" rx="14" ry="44" fill="#dcfce7" fill-opacity="0.7" stroke="#0f766e" stroke-width="2"/>
+  <line x1="252" y1="142" x2="252" y2="210" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="234" y1="208" x2="270" y2="144" stroke="#0f766e" stroke-width="2.4"/>
+  <text x="252" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">检偏器 P₂</text>
+  <text x="266" y="156" font-size="11" font-weight="700" fill="#0f766e">θ</text>
+
+  <!-- Output light I2 = I1 cos^2 theta at x=322 -->
+  <line x1="308" y1="198" x2="334" y2="154" stroke="#0f766e" stroke-width="2.4"/>
+  <text x="324" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">I₂ = I₁cos²θ</text>
+
+  <!-- Bottom Malus & 3-polarizer surprise box -->
+  <rect x="30" y="254" width="342" height="114" rx="7" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="201" y="274" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">偏振计算三大铁律</text>
+  <text x="201" y="295" text-anchor="middle" font-size="11.2" fill="#1e293b">1. 自然光过首片：强度必减半 I₁ = ½I₀（统计平均）</text>
+  <text x="201" y="315" text-anchor="middle" font-size="11.2" fill="#1e293b">2. 线偏振光过次片：I₂ = I₁cos²θ（偏振轴转至新片轴）</text>
+  <text x="201" y="335" text-anchor="middle" font-size="11.2" font-weight="700" fill="#dc2626">3. 两片正交 (90°) 原本不透光；中间插入 45° 片后透光！</text>
+  <text x="201" y="355" text-anchor="middle" font-size="11" fill="#475569">（声波为纵波，不能产生偏振现象）</text>
+
+  <!-- Right Panel: EM Wave 3D Schematic & Spectrum -->
+  <rect x="396" y="42" width="346" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="410" y="64" font-size="13.5" font-weight="700" fill="#2563eb">(B) 电磁波：E ⊥ B ⊥ c 同相传播</text>
+
+  <!-- 3D Axes: origin at (442, 168) -->
+  <!-- x-axis (propagation c) -->
+  <line x1="442" y1="168" x2="718" y2="168" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="722" y="172" font-size="12" font-weight="700" fill="#0f172a">c</text>
+  <!-- y-axis (E) -->
+  <line x1="442" y1="228" x2="442" y2="86" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="436" y="82" font-size="12" font-weight="700" fill="#dc2626">E</text>
+  <!-- z-axis (B, slanted) -->
+  <line x1="442" y1="168" x2="408" y2="216" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="406" y="229" font-size="12" font-weight="700" fill="#2563eb">B</text>
+
+  <!-- E-wave sine in x-y plane (wavelength = 120px, from 442 to 682) -->
+  <path d="M 442 168 Q 472 86 502 168 Q 532 250 562 168 Q 592 86 622 168 Q 652 250 682 168" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <!-- E-field vertical vectors -->
+  <line x1="472" y1="168" x2="472" y2="127" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <line x1="532" y1="168" x2="532" y2="209" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <line x1="592" y1="168" x2="592" y2="127" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <!-- B-wave sine in x-z plane (in-phase: at 472 goes down-left (+z), at 532 goes up-right (-z)) -->
+  <path d="M 442 168 Q 460 202 502 168 Q 544 134 562 168 Q 580 202 622 168 Q 664 134 682 168" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 2"/>
+  <line x1="472" y1="168" x2="462" y2="185" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <line x1="532" y1="168" x2="542" y2="151" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Wavelength bracket -->
+  <line x1="472" y1="98" x2="592" y2="98" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="532" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">λ</text>
+
+  <!-- EM Spectrum Bar at bottom -->
+  <rect x="410" y="254" width="318" height="114" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="569" y="274" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">电磁波谱规律（真空波速 c = 3.00×10⁸ m/s 恒同）</text>
+
+  <!-- Spectrum blocks -->
+  <rect x="420" y="286" width="298" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="569" y="301" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0f172a">无线电 → 微波 → 红外 → 可见光(红→紫) → 紫外 → X → γ</text>
+  <text x="569" y="328" text-anchor="middle" font-size="11.2" font-weight="700" fill="#dc2626">→ 频率 f 递增   |   单光子能量 hf 递增   |   波长 λ 递减 →</text>
+  <text x="569" y="352" text-anchor="middle" font-size="11" fill="#1e293b">E₀ = cB₀，真空中高频波不会跑得更快（c = fλ）</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">纯物质受热升温与物态变化曲线：平台段温度恒定，持续吸热改变分子势能</text>
+
+  <!-- Left Main Graph Panel -->
+  <rect x="18" y="42" width="486" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 冰 → 水 → 水蒸气 五段受热路径（1 atm 标准气压）</text>
+
+  <!-- Axes -->
+  <line x1="64" y1="306" x2="482" y2="306" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="64" y1="350" x2="64" y2="82" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="480" y="324" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">吸收总热量 Q (或加热时间 t)</text>
+  <text x="72" y="92" font-size="11.5" font-weight="700" fill="#0f172a">温度 T (℃)</text>
+
+  <!-- Reference temperature lines 0C and 100C -->
+  <line x1="64" y1="274" x2="466" y2="274" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="64" y1="148" x2="466" y2="148" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="58" y="340" text-anchor="end" font-size="11" font-weight="700" fill="#475569">-20</text>
+  <text x="58" y="278" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">0</text>
+  <text x="58" y="152" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">100</text>
+
+  <!-- Heating Curve Segments -->
+  <!-- A(64,336) -> B(98,274) -> C(172,274) -> D(254,148) -> E(416,148) -> F(462,92) -->
+  <polyline points="64,336 98,274" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+  <polyline points="98,274 172,274" fill="none" stroke="#0f766e" stroke-width="3.2"/>
+  <polyline points="172,274 254,148" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+  <polyline points="254,148 416,148" fill="none" stroke="#dc2626" stroke-width="3.2"/>
+  <polyline points="416,148 462,92" fill="none" stroke="#d97706" stroke-width="2.8"/>
+
+  <!-- Vertices -->
+  <circle cx="64" cy="336" r="4" fill="#0f172a"/>
+  <circle cx="98" cy="274" r="4.5" fill="#0f766e"/>
+  <circle cx="172" cy="274" r="4.5" fill="#0f766e"/>
+  <circle cx="254" cy="148" r="4.5" fill="#dc2626"/>
+  <circle cx="416" cy="148" r="4.5" fill="#dc2626"/>
+  <circle cx="462" cy="92" r="4" fill="#d97706"/>
+
+  <!-- Vertex Labels -->
+  <text x="72" y="344" font-size="11" font-weight="700" fill="#0f172a">A</text>
+  <text x="95" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">B</text>
+  <text x="172" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">C</text>
+  <text x="250" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">D</text>
+  <text x="416" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">E</text>
+  <text x="466" y="88" font-size="11" font-weight="700" fill="#b45309">F</text>
+
+  <!-- Segment Annotations -->
+  <text x="95" y="324" font-size="10.5" fill="#1d4ed8">① 冰升温 mc_冰 ΔT</text>
+  <rect x="92" y="220" width="110" height="36" rx="5" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="147" y="235" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">② 熔化平台 Q = mL_f</text>
+  <text x="147" y="250" text-anchor="middle" font-size="10" fill="#334155">固液共存（T=0℃）</text>
+
+  <text x="235" y="218" font-size="10.5" font-weight="700" fill="#1d4ed8">③ 水升温 mc_水 ΔT</text>
+  <text x="235" y="233" font-size="10" fill="#475569">斜率更缓（c_水 &gt; c_冰）</text>
+
+  <rect x="272" y="96" width="136" height="40" rx="5" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="340" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">④ 汽化平台 Q = mL_v</text>
+  <text x="340" y="128" text-anchor="middle" font-size="10" fill="#334155">平台极长（L_v ≫ L_f）</text>
+
+  <text x="444" y="114" text-anchor="end" font-size="10.5" fill="#b45309">⑤ 汽升温</text>
+
+  <!-- Bottom note -->
+  <rect x="32" y="346" width="458" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="261" y="364" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">倾斜段斜率 = 1/(mc)（c 越大越平缓）；平台段长度 ∝ L（ΔT = 0 严禁套 mcΔT）</text>
+
+  <!-- Right Panel: Paper 2 Calculation Checklist -->
+  <rect x="516" y="42" width="226" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="528" y="64" font-size="13" font-weight="700" fill="#dc2626">(B) 混考热学避坑四步法</text>
+
+  <rect x="528" y="78" width="202" height="62" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="536" y="96" font-size="11" font-weight="700" fill="#b91c1c">1. 平台段≠不吸热！</text>
+  <text x="536" y="113" font-size="10.5" fill="#1e293b">温度不变时，加热器照常做功，</text>
+  <text x="536" y="129" font-size="10.5" fill="#1e293b">能量全用于克服分子间作用力。</text>
+
+  <rect x="528" y="150" width="202" height="68" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="536" y="168" font-size="11" font-weight="700" fill="#1d4ed8">2. 先算阈值，再判最终物态</text>
+  <text x="536" y="185" font-size="10.5" fill="#1e293b">混合冰水时，先算把冰升到 0℃</text>
+  <text x="536" y="201" font-size="10.5" fill="#1e293b">及全熔所需 Q_需，与热源 Q_放 比！</text>
+  <text x="536" y="214" font-size="10" fill="#dc2626">若 Q_放 &lt; Q_全熔 → 末温停在 0℃！</text>
+
+  <rect x="528" y="228" width="202" height="66" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="536" y="246" font-size="11" font-weight="700" fill="#0f766e">3. 区分 c 与热容量 C</text>
+  <text x="536" y="263" font-size="10.5" fill="#1e293b">c = 比热容（J·kg⁻¹·K⁻¹）</text>
+  <text x="536" y="279" font-size="10.5" fill="#1e293b">C = mc = 容器热容（J·K⁻¹）</text>
+  <text x="536" y="291" font-size="10" fill="#475569">量热器吸热项：Q_容 = C_容 ΔT</text>
+
+  <rect x="528" y="304" width="202" height="66" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="536" y="322" font-size="11" font-weight="700" fill="#b45309">4. 温度比值禁用摄氏度</text>
+  <text x="536" y="339" font-size="10.5" fill="#1e293b">温差 ΔT：Δt(℃) = ΔT(K)</text>
+  <text x="536" y="355" font-size="10.5" fill="#1e293b">但绝对温度 T = t + 273.15</text>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">水银柱封闭气柱压强平衡：沿管轴受力分析与液面等压法则</text>
+
+  <!-- Panel A: Vertical Up -->
+  <rect x="16" y="44" width="168" height="278" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="100" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">(A) 开口向上竖直管</text>
+
+  <!-- Tube A -->
+  <path d="M 80 86 L 80 250 A 20 8 0 0 0 120 250 L 120 86" fill="none" stroke="#334155" stroke-width="2.2"/>
+  <!-- Gas A -->
+  <rect x="81" y="182" width="38" height="68" fill="#dbeafe" opacity="0.7"/>
+  <!-- Mercury A -->
+  <rect x="81" y="128" width="38" height="54" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af">封闭气体</text>
+  <text x="100" y="236" text-anchor="middle" font-size="11" fill="#1e40af">P_气</text>
+
+  <!-- Arrows A -->
+  <line x1="100" y1="84" x2="100" y2="122" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="100" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">P_0 A</text>
+  <line x1="100" y1="154" x2="100" y2="178" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="134" y="159" font-size="10.5" font-weight="700" fill="#334155">h</text>
+  <line x1="66" y1="128" x2="66" y2="182" stroke="#475569" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="58" y="159" text-anchor="end" font-size="10.5" fill="#475569">mg</text>
+  <line x1="100" y1="205" x2="100" y2="185" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <rect x="24" y="268" width="152" height="44" rx="5" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="100" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">P_气 = P_0 + ρgh</text>
+  <text x="100" y="303" text-anchor="middle" font-size="10.5" fill="#334155">(cmHg: P_气 = P_0 + h)</text>
+
+  <!-- Panel B: Vertical Down -->
+  <rect x="196" y="44" width="168" height="278" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="280" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">(B) 开口向下倒置管</text>
+
+  <!-- Tube B -->
+  <path d="M 260 246 L 260 88 A 20 8 0 0 1 300 88 L 300 246" fill="none" stroke="#334155" stroke-width="2.2"/>
+  <!-- Gas B -->
+  <rect x="261" y="88" width="38" height="72" fill="#dbeafe" opacity="0.7"/>
+  <!-- Mercury B -->
+  <rect x="261" y="160" width="38" height="54" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <text x="280" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af">封闭气体</text>
+  <text x="280" y="138" text-anchor="middle" font-size="11" fill="#1e40af">P_气</text>
+
+  <!-- Arrows B -->
+  <line x1="280" y1="145" x2="280" y2="160" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="280" y1="184" x2="280" y2="208" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="314" y="191" font-size="10.5" font-weight="700" fill="#334155">h</text>
+  <text x="242" y="191" text-anchor="end" font-size="10.5" fill="#475569">mg</text>
+  <line x1="280" y1="254" x2="280" y2="218" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="280" y="264" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">P_0 A (向上托)</text>
+
+  <rect x="204" y="268" width="152" height="44" rx="5" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="280" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">P_气 = P_0 - ρgh</text>
+  <text x="280" y="303" text-anchor="middle" font-size="10.5" fill="#334155">(cmHg: P_气 = P_0 - h)</text>
+
+  <!-- Panel C: Horizontal -->
+  <rect x="376" y="44" width="168" height="278" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="460" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">(C) 水平放置管</text>
+
+  <!-- Tube C -->
+  <path d="M 526 144 L 398 144 A 6 18 0 0 0 398 180 L 526 180" fill="none" stroke="#334155" stroke-width="2.2"/>
+  <!-- Gas C -->
+  <rect x="398" y="145" width="60" height="34" fill="#dbeafe" opacity="0.7"/>
+  <!-- Mercury C -->
+  <rect x="458" y="145" width="42" height="34" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <text x="428" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">P_气</text>
+
+  <!-- Arrows C -->
+  <line x1="444" y1="162" x2="456" y2="162" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="528" y1="162" x2="504" y2="162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="518" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">P_0 A</text>
+  <line x1="479" y1="162" x2="479" y2="206" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="479" y="221" text-anchor="middle" font-size="10.5" fill="#334155">mg 垂直管轴</text>
+  <text x="479" y="236" text-anchor="middle" font-size="10.5" fill="#64748b">(水平分量为 0)</text>
+
+  <rect x="384" y="268" width="152" height="44" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="460" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">P_气 = P_0</text>
+  <text x="460" y="303" text-anchor="middle" font-size="10.5" fill="#334155">水银重力不影响水平平衡</text>
+
+  <!-- Panel D: Tilted Tube -->
+  <rect x="556" y="44" width="188" height="278" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="650" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b45309">(D) 倾斜管（倾角 θ）</text>
+
+  <!-- Ground line -->
+  <line x1="572" y1="226" x2="728" y2="226" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Tilted tube rotated around (590, 224) by -32 deg -->
+  <g transform="translate(588,220) rotate(-32)">
+    <path d="M 134 -16 L 10 -16 A 6 16 0 0 0 10 16 L 134 16" fill="none" stroke="#334155" stroke-width="2.2"/>
+    <rect x="10" y="-15" width="54" height="30" fill="#dbeafe" opacity="0.7"/>
+    <rect x="64" y="-15" width="44" height="30" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+    <text x="36" y="4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">P_气</text>
+    <text x="86" y="4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">L</text>
+    <line x1="138" y1="0" x2="112" y2="0" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  </g>
+  <!-- Angle theta & vertical height h -->
+  <path d="M 628 226 A 36 36 0 0 0 621 206" fill="none" stroke="#b45309" stroke-width="1.5"/>
+  <text x="636" y="217" font-size="11" font-weight="700" fill="#b45309">θ</text>
+  <line x1="680" y1="162" x2="680" y2="186" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="698" y="178" font-size="10.5" font-weight="700" fill="#0f766e">h=L sinθ</text>
+  <text x="694" y="132" font-size="10.5" font-weight="700" fill="#dc2626">P_0</text>
+  <text x="650" y="250" text-anchor="middle" font-size="10.5" fill="#475569">只取竖直高度差 h = L sinθ</text>
+
+  <rect x="564" y="268" width="172" height="44" rx="5" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="650" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">P_气 = P_0 + ρgL sinθ</text>
+  <text x="650" y="303" text-anchor="middle" font-size="10.5" fill="#334155">（开口斜向下则改为减号）</text>
+
+  <!-- Bottom Golden Rule Banner -->
+  <rect x="16" y="332" width="728" height="54" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="380" y="353" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">U 形管与连通器黄金法则：1. 找不混溶液体交界面  →  2. 过界面画水平等压线（必须穿过同种静止连通液体）  →  3. 列 P_左 = P_右</text>
+  <text x="380" y="373" text-anchor="middle" font-size="11.5" fill="#334155">提醒：若水银柱以加速度 a 向上加速，等效重力 g_eff = g + a（竖直开口向上管中 P_气 = P_0 + ρ(g+a)h）；所有气体定律必须代绝对压强！</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">固体热膨胀（带孔金属板同比例放大）与液体表观溢出膨胀模型</text>
+
+  <!-- Left Panel: Solid Hole Expansion + Bimetallic -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 固体均匀热膨胀：圆孔随板一同变大！</text>
+
+  <!-- Cold plate -->
+  <rect x="44" y="92" width="104" height="104" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="96" cy="144" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="96" y1="144" x2="120" y2="144" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="108" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">r₀</text>
+  <text x="96" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">低温初态 (L₀, r₀)</text>
+
+  <!-- Heating Arrow -->
+  <line x1="158" y1="144" x2="194" y2="144" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="176" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+ΔT</text>
+
+  <!-- Hot plate (scaled larger, hole ALSO scaled larger) -->
+  <rect x="206" y="80" width="128" height="128" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <rect x="218" y="92" width="104" height="104" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="270" cy="144" r="30" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="270" cy="144" r="24" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="270" y1="144" x2="300" y2="144" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="285" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">r↑</text>
+  <text x="270" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">受热后：外框与内孔同比例变大</text>
+
+  <!-- Bimetallic strip -->
+  <rect x="32" y="238" width="328" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="44" y="256" font-size="11.5" font-weight="700" fill="#0f172a">双金属片受热弯曲（α_上 &gt; α_下 → 向 α 小的一侧弯）</text>
+  <!-- Straight cold -->
+  <rect x="48" y="270" width="100" height="8" fill="#fca5a5" stroke="#dc2626"/>
+  <rect x="48" y="278" width="100" height="8" fill="#93c5fd" stroke="#2563eb"/>
+  <text x="98" y="301" text-anchor="middle" font-size="10" fill="#475569">常温平直</text>
+  <line x1="160" y1="278" x2="188" y2="278" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <!-- Curved hot -->
+  <path d="M 200 272 Q 254 270 302 296" fill="none" stroke="#dc2626" stroke-width="7"/>
+  <path d="M 200 279 Q 250 278 296 302" fill="none" stroke="#2563eb" stroke-width="7"/>
+  <text x="312" y="286" font-size="10.5" font-weight="700" fill="#dc2626">α₁&gt;α₂</text>
+  <text x="312" y="302" font-size="10.5" font-weight="700" fill="#1d4ed8">向下弯</text>
+
+  <!-- Formula Summary Left -->
+  <rect x="32" y="318" width="328" height="52" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="196" y="336" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">线胀 ΔL = α L₀ ΔT | 面胀 ΔA ≈ 2α A₀ ΔT | 体胀 ΔV ≈ 3α V₀ ΔT</text>
+  <text x="196" y="354" text-anchor="middle" font-size="10.5" fill="#1e293b">孔/内径完全按实体同等比例膨胀：Δr = α r₀ ΔT（绝不会变窄！）</text>
+
+  <!-- Right Panel: Liquid Apparent Expansion -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13" font-weight="700" fill="#2563eb">(B) 液体真膨胀 vs 容器内表观膨胀（溢出问题）</text>
+
+  <!-- Container 1: Initial Full -->
+  <rect x="412" y="106" width="84" height="128" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <rect x="414" y="108" width="80" height="124" fill="#93c5fd" opacity="0.65"/>
+  <text x="454" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">初始恰满</text>
+  <text x="454" y="192" text-anchor="middle" font-size="11" fill="#1e3a8a">V_液0 = V_容0 = V₀</text>
+  <text x="454" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">初温 T₀</text>
+
+  <!-- Arrow +ΔT -->
+  <line x1="510" y1="170" x2="552" y2="170" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="531" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+ΔT</text>
+
+  <!-- Container 2: Expanded Container + Overflow -->
+  <rect x="566" y="96" width="96" height="140" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="568" y="98" width="92" height="136" fill="#60a5fa" opacity="0.65"/>
+  <!-- Overflow spout & spilled beaker -->
+  <path d="M 662 106 L 682 114 L 682 192" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="4 3"/>
+  <rect x="668" y="194" width="46" height="42" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <rect x="670" y="212" width="42" height="22" fill="#3b82f6" opacity="0.75"/>
+  <text x="691" y="252" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">溢出量 ΔV_溢</text>
+
+  <text x="614" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">容器也膨胀！</text>
+  <text x="614" y="174" text-anchor="middle" font-size="10.5" fill="#0f172a">新容积 = V₀ + ΔV_容</text>
+  <text x="614" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">末温 T₀ + ΔT</text>
+
+  <!-- Right Formula Breakdown -->
+  <rect x="400" y="268" width="328" height="102" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="412" y="288" font-size="11.5" font-weight="700" fill="#1d4ed8">混考核心关系（切忌把溢出当成真实总膨胀！）：</text>
+  <text x="412" y="307" font-size="11" fill="#0f172a">• 液体真实膨胀：ΔV_液 = β_液 V₀ ΔT</text>
+  <text x="412" y="325" font-size="11" fill="#0f172a">• 容器自身增容：ΔV_容 = β_容 V₀ ΔT（固体常取 β_容 ≈ 3α_容）</text>
+  <text x="412" y="343" font-size="11" font-weight="700" fill="#dc2626">• 观测溢出量：ΔV_溢 = ΔV_液 - ΔV_容 ≈ (β_液 - β_容) V₀ ΔT</text>
+  <text x="412" y="361" font-size="10.5" fill="#475569">（温度计瞬态：玻璃先受热膨胀 → 液柱先微降，随后再上升）</text>
+</svg>
