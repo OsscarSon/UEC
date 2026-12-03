@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">带电粒子在有界匀强磁场中的圆周运动：定圆心 · 求半径 · 算圆心角时间</text>
+
+  <!-- Left Panel: Straight Boundary & Rectangular Strip -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 单直线边界对称性 &amp; 矩形条带相切临界</text>
+
+  <!-- Magnetic field region (below y=145) -->
+  <rect x="34" y="138" width="324" height="145" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-dasharray="5 3"/>
+  <text x="50" y="160" font-size="12" font-weight="700" fill="#2563eb">B (⊗)</text>
+  <text x="342" y="160" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">边界 MN</text>
+
+  <!-- Straight boundary chord & arc: +q bends upward and exits symmetrically at angle θ -->
+  <!-- Entry A(108,138), Exit B(248,138), Center O(178, 68) -->
+  <path d="M 108 138 A 99 99 0 0 0 248 138" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <!-- Entry & exit velocity -->
+  <line x1="76" y1="106" x2="108" y2="138" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <line x1="248" y1="138" x2="280" y2="106" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="72" y="102" font-size="11.5" font-weight="700" fill="#0f172a">v₀ (+q)</text>
+  <text x="282" y="104" font-size="11.5" font-weight="700" fill="#0f172a">v</text>
+
+  <!-- Center O and radii -->
+  <circle cx="178" cy="68" r="3.5" fill="#0f766e"/>
+  <text x="178" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">圆心 O</text>
+  <line x1="178" y1="68" x2="108" y2="138" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="178" y1="68" x2="248" y2="138" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="132" y="104" font-size="11" font-weight="700" fill="#0f766e">R</text>
+  <text x="218" y="104" font-size="11" font-weight="700" fill="#0f766e">R</text>
+  <!-- Angle labels -->
+  <text x="90" y="133" font-size="10.5" font-weight="700" fill="#dc2626">θ</text>
+  <text x="257" y="133" font-size="10.5" font-weight="700" fill="#dc2626">θ</text>
+  <text x="178" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">α = 2θ</text>
+  <text x="178" y="186" text-anchor="middle" font-size="10.5" fill="#1e293b">弦长 L = 2R sinθ（同角进必同角出）</text>
+
+  <!-- Tangent exit strip illustration -->
+  <line x1="34" y1="242" x2="358" y2="242" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="346" y="236" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">下边界（宽度 d = 104 px 示意）</text>
+  <!-- Critical tangent arc from (108,138) tangent to y=242 -->
+  <path d="M 108 138 A 104 104 0 0 0 212 242" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="212" cy="242" r="4" fill="#7c3aed"/>
+  <text x="218" y="258" font-size="10.5" font-weight="700" fill="#7c3aed">垂直射入相切临界：R = d</text>
+
+  <!-- Summary formula box -->
+  <rect x="30" y="294" width="332" height="76" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="196" y="315" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">核心公式：R = mv / (qB)　　T = 2πm / (qB)（与 v、R 无关！）</text>
+  <text x="196" y="335" text-anchor="middle" font-size="11" fill="#0f766e">运动时间：t = (α / 2π) · T = αm / (qB)（α 为圆心角 = 速度偏向角）</text>
+  <text x="196" y="355" text-anchor="middle" font-size="10.5" fill="#dc2626">左手定则陷阱：负电荷四指必须指向 v 的反方向！</text>
+
+  <!-- Right Panel: Circular Field & Magnetic Focusing -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13" font-weight="700" fill="#2563eb">(B) 圆形有界磁场：径向射入径向射出 &amp; 磁聚焦</text>
+
+  <!-- Sub-case 1: Radial in -> Radial out -->
+  <circle cx="482" cy="166" r="66" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <circle cx="482" cy="166" r="3" fill="#2563eb"/>
+  <text x="488" y="176" font-size="10.5" font-weight="700" fill="#2563eb">O_B</text>
+  <text x="436" y="128" font-size="11" font-weight="700" fill="#2563eb">B (⊗)</text>
+  <!-- Radial entry from left (416, 166) heading toward O_B -->
+  <line x1="392" y1="166" x2="416" y2="166" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <!-- Arc bending up and exiting at top (482, 100); center at (416, 100), radius = 66 -->
+  <path d="M 416 166 A 66 66 0 0 0 482 100" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="482" y1="100" x2="482" y2="74" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <line x1="416" y1="166" x2="482" y2="166" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="482" y1="166" x2="482" y2="100" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="482" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">径向射入 → 必径向射出</text>
+  <text x="482" y="268" text-anchor="middle" font-size="10.5" fill="#334155">tan(α/2) = R_B / R_粒子</text>
+
+  <!-- Sub-case 2: Magnetic Focusing (R_particle = R_B) -->
+  <circle cx="654" cy="166" r="66" fill="#f0fdf4" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="654" cy="166" r="3" fill="#0f766e"/>
+  <text x="660" y="176" font-size="10.5" font-weight="700" fill="#0f766e">O_B</text>
+  <!-- Parallel horizontal rays bend upward to focus P(654, 100) -->
+  <!-- Ray 1: entry at (588, 166), radius 66, center at (588, 100) -->
+  <line x1="564" y1="166" x2="588" y2="166" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <path d="M 588 166 A 66 66 0 0 0 654 100" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <!-- Ray 2: entry at (607, 213), radius 66, center at (607, 147) -->
+  <line x1="564" y1="213" x2="607" y2="213" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <path d="M 607 213 A 66 66 0 0 0 654 100" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <!-- Ray 3: entry at (607, 119), radius 66, center at (607, 53) -->
+  <line x1="564" y1="119" x2="607" y2="119" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <path d="M 607 119 A 66 66 0 0 0 654 100" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+  <!-- Focus point P -->
+  <circle cx="654" cy="100" r="4.5" fill="#dc2626"/>
+  <text x="662" y="96" font-size="11" font-weight="700" fill="#dc2626">焦点 P</text>
+  <text x="654" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">磁聚焦：R_粒子 = R_B</text>
+  <text x="654" y="268" text-anchor="middle" font-size="10.5" fill="#334155">平行射入必交于圆周同一点 P</text>
+
+  <!-- Bottom Box: Geometry Toolkit -->
+  <rect x="400" y="294" width="328" height="76" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="564" y="314" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">圆周运动破题三步走（绝不直接套半径背结论）</text>
+  <text x="564" y="334" text-anchor="middle" font-size="10.8" fill="#334155">1. 定圆心：作入射与出射速度垂线交点（或速度垂线 ∩ 弦中垂线）</text>
+  <text x="564" y="354" text-anchor="middle" font-size="10.8" fill="#2563eb">2. 算半径与角：勾股/三角求 R，速度偏向角 φ = 圆心角 α</text>
+</svg>

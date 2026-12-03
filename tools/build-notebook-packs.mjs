@@ -118,7 +118,8 @@ const bundles = [
   { id: 'chem-s2', title: '高中化学（中册）第17–25章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 17 && ch.chapter <= 25 },
   { id: 'chem-s3', title: '高中化学（下册）第26–35章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 26 && ch.chapter <= 35 },
   { id: 'phys-s1', title: '高中物理（上册）第1–11章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 1 && ch.chapter <= 11 },
-  { id: 'phys-s2', title: '高中物理（中册）第12–20章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 12 && ch.chapter <= 20 }
+  { id: 'phys-s2', title: '高中物理（中册）第12–20章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 12 && ch.chapter <= 20 },
+  { id: 'phys-s3', title: '高中物理（下册）第21–27章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 21 && ch.chapter <= 27 }
 ];
 for (const b of bundles) {
   const subset = chapters.filter(c => b.filter(c.data));

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">RLC 串联交流电路：矢量相量合成（U ≠ U_R + U_L + U_C）与谐振曲线</text>
+
+  <!-- Left Panel (A): Phasor Diagram -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 电压旋转矢量图（以串联同电流 I 为参考轴）</text>
+
+  <!-- Origin at (96, 214) -->
+  <!-- Reference axis I -->
+  <line x1="96" y1="214" x2="328" y2="214" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-dark)"/>
+  <text x="334" y="218" font-size="11.5" font-weight="700" fill="#475569">I 相位</text>
+
+  <!-- U_R rightward -->
+  <line x1="96" y1="214" x2="236" y2="214" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+  <text x="166" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">U_R = I R (同相)</text>
+
+  <!-- U_L upward (leads by 90 deg) -->
+  <line x1="96" y1="214" x2="96" y2="92" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <text x="104" y="100" font-size="11.5" font-weight="700" fill="#2563eb">U_L = I X_L (超前 90°)</text>
+
+  <!-- U_C downward (lags by 90 deg) -->
+  <line x1="96" y1="214" x2="96" y2="294" stroke="#d97706" stroke-width="2.6" marker-end="url(#arr-dark)"/>
+  <text x="104" y="294" font-size="11.5" font-weight="700" fill="#b45309">U_C = I X_C (滞后 90°)</text>
+
+  <!-- Net U_L - U_C along +y: length 122 - 80 = 42, or let's make it visible: U_L up to 92 (len 122), U_C down to 274 (len 60), net = 62 up -> y = 152 -->
+  <!-- Adjust dashed box to y=144 -->
+  <line x1="96" y1="144" x2="236" y2="144" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="236" y1="214" x2="236" y2="144" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="242" y="182" font-size="11" font-weight="700" fill="#2563eb">U_L - U_C</text>
+
+  <!-- Total U vector -->
+  <line x1="96" y1="214" x2="234" y2="145" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+  <text x="172" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626" transform="rotate(-26 172 164)">总电压 U</text>
+  <text x="148" y="206" font-size="11.5" font-weight="700" fill="#0f172a">φ</text>
+
+  <!-- Summary Formula Box -->
+  <rect x="32" y="308" width="328" height="62" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="196" y="326" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991b1b">电压与阻抗均遵循勾股矢量合成（不可代数相加!）</text>
+  <text x="196" y="345" text-anchor="middle" font-size="11" fill="#0f172a">U = √[U_R² + (U_L - U_C)²]     Z = √[R² + (X_L - X_C)²]</text>
+  <text x="196" y="362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">功率因数 cosφ = R/Z = U_R/U，有用功率 P = U I cosφ = I²R</text>
+
+  <!-- Right Panel (B): Frequency & Resonance -->
+  <rect x="388" y="42" width="354" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="402" y="64" font-size="13.5" font-weight="700" fill="#2563eb">(B) 电抗随频率变化与串联谐振峰值</text>
+
+  <!-- Graph 1: X_L and X_C vs f -->
+  <line x1="422" y1="214" x2="720" y2="214" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="422" y1="214" x2="422" y2="82" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="725" y="218" font-size="11" font-weight="700" fill="#0f172a">f</text>
+  <text x="410" y="88" font-size="11" font-weight="700" fill="#0f172a">X</text>
+
+  <!-- X_L = 2 pi f L (linear) -->
+  <line x1="422" y1="214" x2="680" y2="92" stroke="#2563eb" stroke-width="2.4"/>
+  <text x="646" y="96" font-size="11" font-weight="700" fill="#2563eb">X_L = 2πfL</text>
+
+  <!-- X_C = 1/(2 pi f C) (hyperbola) -->
+  <path d="M 442 94 Q 470 166 704 198" fill="none" stroke="#d97706" stroke-width="2.4"/>
+  <text x="634" y="186" font-size="11" font-weight="700" fill="#b45309">X_C = 1/(2πfC)</text>
+
+  <!-- Resonance intersection f_0 around x=540, y=158 -->
+  <circle cx="540" cy="158" r="5" fill="#dc2626"/>
+  <line x1="540" y1="158" x2="540" y2="338" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="548" y="148" font-size="11" font-weight="700" fill="#dc2626">X_L = X_C（谐振）</text>
+
+  <!-- Graph 2: Current I vs f -->
+  <line x1="422" y1="338" x2="720" y2="338" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="422" y1="338" x2="422" y2="236" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="725" y="342" font-size="11" font-weight="700" fill="#0f172a">f</text>
+  <text x="410" y="242" font-size="11" font-weight="700" fill="#0f172a">I</text>
+  <path d="M 426 332 C 480 328, 514 252, 540 252 C 566 252, 600 328, 700 332" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="540" cy="252" r="4.5" fill="#dc2626"/>
+  <text x="540" y="354" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">f_0 = 1 / (2π√LC)</text>
+  <text x="646" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">I_max = U / R</text>
+  <text x="646" y="280" text-anchor="middle" font-size="10.5" fill="#334155">Z 最小 = R, φ = 0</text>
+
+  <!-- Bottom note -->
+  <text x="565" y="374" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">注意：谐振时 U_L = U_C 虽相抵，但两者各自电压可远超电源 U！</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">正弦交流电核心相位（中性面 vs 峰值面）与远距离高压输电三回路模型</text>
+
+  <!-- Top Section (A): AC Generator Phase Contrast -->
+  <rect x="18" y="42" width="724" height="160" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="63" font-size="13.5" font-weight="700" fill="#0f766e">(A) 交流电线圈旋转两关键瞬间与有效值定义</text>
+
+  <!-- Neutral plane diagram -->
+  <rect x="32" y="74" width="190" height="116" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="127" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">中性面（线圈 ⊥ B）</text>
+  <!-- B arrows -->
+  <line x1="48" y1="114" x2="206" y2="114" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="48" y1="138" x2="206" y2="138" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <!-- Vertical coil -->
+  <line x1="127" y1="100" x2="127" y2="152" stroke="#0f766e" stroke-width="4"/>
+  <text x="127" y="169" text-anchor="middle" font-size="11" fill="#0f172a">Φ = BS 最大，但 e = 0</text>
+  <text x="127" y="184" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">电流方向在此处反向</text>
+
+  <!-- Parallel plane diagram -->
+  <rect x="234" y="74" width="190" height="116" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="329" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">峰值面（线圈 ∥ B）</text>
+  <line x1="250" y1="114" x2="408" y2="114" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="250" y1="138" x2="408" y2="138" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <!-- Horizontal coil -->
+  <line x1="296" y1="126" x2="362" y2="126" stroke="#dc2626" stroke-width="4"/>
+  <text x="329" y="169" text-anchor="middle" font-size="11" fill="#0f172a">Φ = 0，但 e = E_m = NBSω</text>
+  <text x="329" y="184" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">变化率 ΔΦ/Δt 最大</text>
+
+  <!-- RMS vs Max Summary Box -->
+  <rect x="436" y="74" width="292" height="116" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="582" y="94" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">正弦交流电四大数值口诀</text>
+  <text x="448" y="114" font-size="11" fill="#0f172a">• 峰值: E_m = NBSω (耐压值/击穿看最大值 U_m)</text>
+  <text x="448" y="133" font-size="11" fill="#0f172a">• 有效值: U = U_m/√2, I = I_m/√2 (电表/焦耳热/熔丝)</text>
+  <text x="448" y="152" font-size="11" fill="#0f172a">• 平均值: E_均 = NΔΦ/Δt (只用于算电荷量 q!)</text>
+  <text x="448" y="171" font-size="11" font-weight="700" fill="#dc2626">• 严禁混淆: 算热量 Q = I²Rt 必须用有效值 I!</text>
+
+  <!-- Bottom Section (B): High-Voltage Transmission 3-Loop Model -->
+  <rect x="18" y="214" width="724" height="168" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="236" font-size="13.5" font-weight="700" fill="#2563eb">(B) 高压输电“三回路隔离图”：严禁把 U_送 直接代进 U²/R_线</text>
+
+  <!-- Loop 1: Generator -->
+  <circle cx="62" cy="296" r="20" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="62" y="301" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">~</text>
+  <text x="62" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">发电站 P, U_1</text>
+
+  <!-- Wires to Step-up Transformer -->
+  <line x1="82" y1="286" x2="146" y2="286" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="82" y1="306" x2="146" y2="306" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- Step-up Transformer -->
+  <rect x="146" y="266" width="54" height="60" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <path d="M158,274 C164,274 164,284 158,284 C164,284 164,294 158,294 C164,294 164,304 158,304 C164,304 164,314 158,314" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <line x1="170" y1="274" x2="170" y2="318" stroke="#475569" stroke-width="2"/>
+  <line x1="176" y1="274" x2="176" y2="318" stroke="#475569" stroke-width="2"/>
+  <path d="M188,272 C182,272 182,280 188,280 C182,280 182,288 188,288 C182,288 182,296 188,296 C182,296 182,304 188,304 C182,304 182,312 188,312 C182,312 182,320 188,320" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="173" y="342" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">升压 n_1 : n_2</text>
+
+  <!-- High Voltage Transmission Line -->
+  <line x1="200" y1="280" x2="310" y2="280" stroke="#dc2626" stroke-width="2.2"/>
+  <rect x="310" y="272" width="60" height="16" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="340" y="284" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">R_线</text>
+  <line x1="370" y1="280" x2="496" y2="280" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="200" y1="312" x2="496" y2="312" stroke="#dc2626" stroke-width="2.2"/>
+
+  <!-- Line labels -->
+  <line x1="226" y1="272" x2="274" y2="272" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <text x="250" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">I_线 = P / U_2</text>
+  <text x="434" y="266" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">ΔU = I_线 R_线</text>
+  <text x="348" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">ΔP_损 = I_线² R_线 = (P/U_2)² R_线</text>
+  <text x="234" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e293b">U_2 = (n_2/n_1)U_1</text>
+  <text x="454" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e293b">U_3 = U_2 - ΔU</text>
+
+  <!-- Step-down Transformer -->
+  <rect x="496" y="266" width="54" height="60" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <path d="M508,272 C514,272 514,280 508,280 C514,280 514,288 508,288 C514,288 514,296 508,296 C514,296 514,304 508,304 C514,304 514,312 508,312 C514,312 514,320 508,320" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <line x1="520" y1="274" x2="520" y2="318" stroke="#475569" stroke-width="2"/>
+  <line x1="526" y1="274" x2="526" y2="318" stroke="#475569" stroke-width="2"/>
+  <path d="M538,278 C532,278 532,288 538,288 C532,288 532,298 538,298 C532,298 532,308 538,308" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="523" y="342" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">降压 n_3 : n_4</text>
+
+  <!-- User Loop -->
+  <line x1="550" y1="286" x2="620" y2="286" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="550" y1="306" x2="620" y2="306" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="620" y="274" width="96" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="668" y="294" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">用户负载</text>
+  <text x="668" y="310" text-anchor="middle" font-size="10.5" fill="#78350f">U_4, P_用 = P - ΔP</text>
+  <text x="630" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">电压升 k 倍 → 线损降为 1/k²</text>
+</svg>

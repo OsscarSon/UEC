@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">比结合能曲线 (EB/A vs A)：聚变与裂变为何同时释放核能？</text>
+
+  <!-- Main Curve Panel -->
+  <rect x="18" y="42" width="486" height="342" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Shaded regions -->
+  <rect x="66" y="72" width="90" height="248" fill="#eff6ff" opacity="0.7"/>
+  <rect x="156" y="72" width="320" height="248" fill="#fef2f2" opacity="0.45"/>
+
+  <!-- Axes -->
+  <line x1="56" y1="320" x2="486" y2="320" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="330" x2="66" y2="68" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="488" y="324" font-size="11.5" font-weight="700" fill="#0f172a">A</text>
+  <text x="72" y="74" font-size="11.5" font-weight="700" fill="#0f172a">比结合能 EB/A (MeV)</text>
+
+  <!-- Y axis ticks -->
+  <text x="58" y="324" text-anchor="end" font-size="10" fill="#475569">0</text>
+  <text x="58" y="210" text-anchor="end" font-size="10" fill="#475569">4</text>
+  <text x="58" y="102" text-anchor="end" font-size="10" fill="#475569">8</text>
+  <text x="58" y="82" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">8.8</text>
+  <line x1="66" y1="82" x2="156" y2="82" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- X axis ticks: A=0 at 66, A=56 at 156, A=235 at 442 -->
+  <line x1="156" y1="82" x2="156" y2="320" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="156" y="335" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">56 (Fe)</text>
+  <text x="442" y="335" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">235 (U)</text>
+
+  <!-- Binding energy curve -->
+  <!-- H-1 (68,320) -> H-2 (72,290) -> He-4 spike (78,128) -> Li-6 (84,174) -> C-12 (98,112) -> Fe-56 peak (156,82) -> U-235 (442,115) -->
+  <path d="M 68 320 L 72 290 L 78 128 L 85 174 L 98 112 Q 124 85 156 82 Q 280 88 456 118" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+
+  <!-- Key Nucleus dots -->
+  <circle cx="72" cy="290" r="3.5" fill="#2563eb"/>
+  <circle cx="78" cy="128" r="4" fill="#2563eb"/>
+  <circle cx="156" cy="82" r="5" fill="#0f766e"/>
+  <circle cx="442" cy="115" r="4.5" fill="#dc2626"/>
+
+  <text x="82" y="293" font-size="10" font-weight="700" fill="#2563eb">²H (1.1)</text>
+  <text x="84" y="132" font-size="10" font-weight="700" fill="#2563eb">⁴He (7.07)</text>
+  <text x="166" y="76" font-size="11" font-weight="700" fill="#0f766e">⁵⁶Fe 峰值 (≈8.8 MeV 最稳定)</text>
+  <text x="442" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">²³⁵U (7.6)</text>
+
+  <!-- Fusion & Fission arrows -->
+  <path d="M 80 264 L 136 168" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="112" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">轻核聚变</text>
+  <text x="112" y="261" text-anchor="middle" font-size="10" fill="#1e293b">比结合能急升</text>
+
+  <path d="M 420 144 L 240 120" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="330" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">重核裂变 (碎裂为中等核)</text>
+  <text x="330" y="175" text-anchor="middle" font-size="10" fill="#1e293b">比结合能由 7.6 升至 ~8.5 MeV</text>
+
+  <text x="260" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">核心规律：无论聚变还是裂变，只要产物比结合能更大（更紧致），就会释放核能！</text>
+
+  <!-- Right Panel: Q-value & Trap Checker -->
+  <rect x="514" y="42" width="228" height="342" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="628" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">核反应 Q 值防反计算卡</text>
+
+  <rect x="528" y="84" width="200" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="628" y="104" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">路径 1：用质量计算 (反 − 生)</text>
+  <text x="628" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Q = (m反应物 − m生成物) c²</text>
+  <text x="628" y="146" text-anchor="middle" font-size="10.5" fill="#1e293b">换算：1 u = 931.5 MeV/c²</text>
+  <text x="628" y="162" text-anchor="middle" font-size="10" fill="#475569">质量亏损 (Δm &gt; 0) ⇒ 放能 (Q &gt; 0)</text>
+
+  <rect x="528" y="184" width="200" height="86" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="628" y="204" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">路径 2：用结合能计算 (生 − 反)</text>
+  <text x="628" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Q = EB,生成物 − EB,反应物</text>
+  <text x="628" y="246" text-anchor="middle" font-size="10.5" fill="#1e293b">注意总结合能 EB = A · (EB/A)</text>
+  <text x="628" y="262" text-anchor="middle" font-size="10" fill="#475569">产物结合更紧 (EB更大) ⇒ 放能</text>
+
+  <rect x="528" y="284" width="200" height="84" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="628" y="304" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">高频夺命坑提醒</text>
+  <text x="628" y="324" text-anchor="middle" font-size="10.2" fill="#1e293b">1. 核稳定性看比结合能 EB/A</text>
+  <text x="628" y="340" text-anchor="middle" font-size="10.2" fill="#1e293b">   (Fe-56 最大，而非 U-235)</text>
+  <text x="628" y="357" text-anchor="middle" font-size="10.2" fill="#1e293b">2. 核反应前后质量数 A 不变</text>
+</svg>

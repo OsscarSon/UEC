@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">安培定则（右手定则）与安培力 FBD：矢量叠加 &amp; 倾斜导轨受力分解</text>
+
+  <!-- Left Panel: Ampere's Right-Hand Rules & Superposition -->
+  <rect x="18" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#0f766e">(A) 安培定则（右手定则）与双导线磁场叠加</text>
+
+  <!-- Straight wire -->
+  <line x1="88" y1="205" x2="88" y2="85" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+  <text x="97" y="102" font-size="12" font-weight="700" fill="#dc2626">I</text>
+  <!-- Left side dot (out of page) -->
+  <circle cx="52" cy="145" r="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <circle cx="52" cy="145" r="3" fill="#2563eb"/>
+  <text x="32" y="170" font-size="11" font-weight="700" fill="#2563eb">B 出纸面 (⊙)</text>
+  <!-- Right side cross (into page) -->
+  <circle cx="124" cy="145" r="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="118" y1="139" x2="130" y2="151" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="130" y1="139" x2="118" y2="151" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="108" y="170" font-size="11" font-weight="700" fill="#dc2626">B 入纸面 (⊗)</text>
+  <text x="88" y="224" text-anchor="middle" font-size="11" fill="#334155">拇指指 I，四指环绕为 B (B ∝ I/r)</text>
+
+  <!-- Solenoid -->
+  <rect x="206" y="108" width="120" height="54" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <!-- Coils (front downward current arrows) -->
+  <path d="M 222 108 L 222 162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 244 108 L 244 162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 266 108 L 266 162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 288 108 L 288 162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 310 108 L 310 162" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <!-- B axis arrow -->
+  <line x1="348" y1="135" x2="178" y2="135" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="184" y="126" font-size="12" font-weight="700" fill="#2563eb">N 极</text>
+  <text x="332" y="126" font-size="12" font-weight="700" fill="#475569">S 极</text>
+  <text x="266" y="182" text-anchor="middle" font-size="11" fill="#334155">四指顺电流 I，拇指指内部 B (N 极)</text>
+
+  <!-- Two Parallel Wires Superposition Box -->
+  <rect x="30" y="242" width="332" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="42" y="262" font-size="11.5" font-weight="700" fill="#0f172a">双平行直导线在 P 点的矢量叠加：先定各自方向再加减！</text>
+  <!-- Wire 1 -->
+  <circle cx="96" cy="298" r="11" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="96" cy="298" r="3.5" fill="#dc2626"/>
+  <text x="72" y="294" font-size="11" font-weight="700" fill="#dc2626">I₁(⊙)</text>
+  <!-- Wire 2 -->
+  <circle cx="240" cy="298" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="234" y1="292" x2="246" y2="304" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="246" y1="292" x2="234" y2="304" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="256" y="294" font-size="11" font-weight="700" fill="#2563eb">I₂(⊗)</text>
+  <!-- Midpoint P -->
+  <circle cx="168" cy="298" r="3.5" fill="#0f172a"/>
+  <text x="168" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">P</text>
+  <!-- B1 & B2 at P both upward -->
+  <line x1="165" y1="330" x2="165" y2="305" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <line x1="172" y1="330" x2="172" y2="305" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <text x="168" y="346" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">反向电流中点：B₁ 与 B₂ 同向相加 (B_合 = B₁ + B₂)</text>
+  <text x="168" y="362" text-anchor="middle" font-size="10.5" fill="#475569">（同向电流中点磁场反向相减，若 I₁ = I₂ 则中点 B_合 = 0）</text>
+
+  <!-- Right Panel: Inclined Rail FBD + Parallel Wire Force -->
+  <rect x="386" y="42" width="356" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13" font-weight="700" fill="#2563eb">(B) 倾斜导轨安培力 FBD 对比 &amp; 平行导线相互作用</text>
+
+  <!-- Sub-case 1: Vertical B -> Horizontal F_amp -->
+  <text x="480" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">情景1：B 竖直向上 → F_安 必水平</text>
+  <polygon points="404,188 552,188 552,118" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <text x="436" y="183" font-size="11" font-weight="700" fill="#334155">θ</text>
+  <!-- Rod cross-section at (485, 149) -->
+  <circle cx="485" cy="149" r="9" fill="#fff7ed" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="480" y1="144" x2="490" y2="154" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="490" y1="144" x2="480" y2="154" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- B upward -->
+  <line x1="432" y1="138" x2="432" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+  <text x="422" y="114" font-size="11" font-weight="700" fill="#0f766e">B</text>
+  <!-- mg down -->
+  <line x1="485" y1="158" x2="485" y2="205" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="490" y="203" font-size="11" font-weight="700" fill="#0f172a">mg</text>
+  <!-- N perp -->
+  <line x1="485" y1="149" x2="458" y2="102" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="448" y="102" font-size="11" font-weight="700" fill="#2563eb">N</text>
+  <!-- F_amp horizontal right -->
+  <line x1="494" y1="149" x2="546" y2="149" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="525" y="143" font-size="11" font-weight="700" fill="#dc2626">F_安(水平)</text>
+  <text x="478" y="222" text-anchor="middle" font-size="10.5" fill="#dc2626">F_安 = mg tanθ（切勿误当沿斜面!）</text>
+
+  <!-- Sub-case 2: B perp incline -> F_amp along incline -->
+  <text x="652" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">情景2：B 垂直斜面 → F_安 沿斜面</text>
+  <polygon points="578,188 726,188 726,118" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <text x="610" y="183" font-size="11" font-weight="700" fill="#334155">θ</text>
+  <circle cx="659" cy="149" r="9" fill="#fff7ed" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="654" y1="144" x2="664" y2="154" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="664" y1="144" x2="654" y2="154" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- B perp incline -->
+  <line x1="612" y1="138" x2="594" y2="104" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+  <text x="586" y="114" font-size="11" font-weight="700" fill="#0f766e">B</text>
+  <!-- mg down -->
+  <line x1="659" y1="158" x2="659" y2="205" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="664" y="203" font-size="11" font-weight="700" fill="#0f172a">mg</text>
+  <!-- N perp -->
+  <line x1="659" y1="149" x2="634" y2="104" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="626" y="102" font-size="11" font-weight="700" fill="#2563eb">N</text>
+  <!-- F_amp along incline up -->
+  <line x1="659" y1="149" x2="704" y2="127" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="688" y="118" font-size="11" font-weight="700" fill="#dc2626">F_安</text>
+  <text x="652" y="222" text-anchor="middle" font-size="10.5" fill="#2563eb">光滑静止：F_安 = mg sinθ（最小安培力）</text>
+
+  <!-- Bottom Box: Parallel Wires Interaction -->
+  <rect x="400" y="242" width="328" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="564" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">平行通电直导线相互作用（电流产生 B + 左手判 F）</text>
+
+  <!-- Attract -->
+  <line x1="448" y1="336" x2="448" y2="278" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <line x1="518" y1="336" x2="518" y2="278" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <line x1="448" y1="308" x2="474" y2="308" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="518" y1="308" x2="492" y2="308" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="483" y="356" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">同向电流 → 相互吸引</text>
+
+  <line x1="564" y1="274" x2="564" y2="360" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+
+  <!-- Repel -->
+  <line x1="612" y1="336" x2="612" y2="278" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <line x1="682" y1="278" x2="682" y2="336" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <line x1="612" y1="308" x2="586" y2="308" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="682" y1="308" x2="708" y2="308" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="647" y="356" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">反向电流 → 相互排斥</text>
+</svg>

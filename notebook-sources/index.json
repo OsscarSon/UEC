@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:29:13.544Z",
+  "generatedAt": "2026-12-03T17:07:24.731Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -440,6 +440,62 @@
       "title": "光的波动性",
       "path": "phys/phys20.md",
       "bytes": 35843
+    },
+    {
+      "lessonKey": "物理21",
+      "courseCode": "physics",
+      "chapter": 21,
+      "title": "电场",
+      "path": "phys/phys21.md",
+      "bytes": 38447
+    },
+    {
+      "lessonKey": "物理22",
+      "courseCode": "physics",
+      "chapter": 22,
+      "title": "恒定电流",
+      "path": "phys/phys22.md",
+      "bytes": 43034
+    },
+    {
+      "lessonKey": "物理23",
+      "courseCode": "physics",
+      "chapter": 23,
+      "title": "电流与磁场",
+      "path": "phys/phys23.md",
+      "bytes": 42082
+    },
+    {
+      "lessonKey": "物理24",
+      "courseCode": "physics",
+      "chapter": 24,
+      "title": "电磁感应与交流电",
+      "path": "phys/phys24.md",
+      "bytes": 37592
+    },
+    {
+      "lessonKey": "物理25",
+      "courseCode": "physics",
+      "chapter": 25,
+      "title": "量子物理学",
+      "path": "phys/phys25.md",
+      "bytes": 29004
+    },
+    {
+      "lessonKey": "物理26",
+      "courseCode": "physics",
+      "chapter": 26,
+      "title": "原子与原子核物理学",
+      "path": "phys/phys26.md",
+      "bytes": 31457
+    },
+    {
+      "lessonKey": "物理27",
+      "courseCode": "physics",
+      "chapter": 27,
+      "title": "相对论简介",
+      "path": "phys/phys27.md",
+      "bytes": 20285
     }
   ],
   "bundles": [
@@ -477,6 +533,13 @@
       "path": "bundles/phys-s2.md",
       "chapters": 9,
       "bytes": 307613
+    },
+    {
+      "id": "phys-s3",
+      "title": "高中物理（下册）第21–27章完整知识包",
+      "path": "bundles/phys-s3.md",
+      "chapters": 7,
+      "bytes": 241969
     }
   ],
   "scopes": [
@@ -484,25 +547,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 629579
+      "bytes": 753145
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 1452114
+      "bytes": 1613273
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 1797866
+      "bytes": 2039774
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 1842159
+      "bytes": 2084067
     }
   ]
 }

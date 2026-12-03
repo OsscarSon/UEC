@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">霍尔效应（Hall Effect）：载流子偏转方向一致，电势高低由载流子正负决定！</text>
+
+  <!-- Left Panel: Metal / N-type (Electrons) -->
+  <rect x="18" y="42" width="356" height="232" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13" font-weight="700" fill="#2563eb">(A) 金属 / N型半导体（自由电子 −e）</text>
+
+  <!-- Slab -->
+  <rect x="64" y="108" width="264" height="106" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Current I rightward -->
+  <line x1="28" y1="161" x2="64" y2="161" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <line x1="328" y1="161" x2="364" y2="161" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <text x="44" y="150" font-size="12" font-weight="700" fill="#0f172a">I</text>
+  <text x="346" y="150" font-size="12" font-weight="700" fill="#0f172a">I</text>
+
+  <!-- B into page symbol -->
+  <circle cx="94" cy="134" r="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="88" y1="128" x2="100" y2="140" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="100" y1="128" x2="88" y2="140" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="110" y="138" font-size="11.5" font-weight="700" fill="#0f766e">B (⊗)</text>
+
+  <!-- Electron moving LEFT (opposite to I) -->
+  <circle cx="196" cy="161" r="9" fill="#2563eb"/>
+  <text x="196" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">−</text>
+  <line x1="185" y1="161" x2="146" y2="161" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="150" y="177" font-size="11" font-weight="700" fill="#2563eb">v_d (向左)</text>
+
+  <!-- Lorentz force UPWARD (palm facing out, fingers right because -e opposite to v_d -> thumb UP!) -->
+  <line x1="196" y1="150" x2="196" y2="122" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="204" y="134" font-size="11" font-weight="700" fill="#dc2626">F_洛 (向上)</text>
+  <!-- Electric force DOWNWARD in steady state -->
+  <line x1="196" y1="172" x2="196" y2="200" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <text x="204" y="196" font-size="11" font-weight="700" fill="#0f766e">F_电 (向下)</text>
+
+  <!-- Accumulated charges -->
+  <text x="196" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">−  −  −  −  上表面（低电势 φ_上）</text>
+  <text x="196" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">+  +  +  +  下表面（高电势 φ_下）</text>
+  <!-- Height h label -->
+  <line x1="340" y1="108" x2="340" y2="214" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="346" y="185" font-size="11" font-weight="700" fill="#475569">h</text>
+  <text x="196" y="258" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">结论：电子向上偏转 → 上低、下高 (φ_上 &lt; φ_下)</text>
+
+  <!-- Right Panel: P-type Semiconductor (Positive Holes) -->
+  <rect x="386" y="42" width="356" height="232" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="400" y="64" font-size="13" font-weight="700" fill="#dc2626">(B) P型半导体 / 电解液（正电荷/空穴 +q）</text>
+
+  <rect x="432" y="108" width="264" height="106" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="396" y1="161" x2="432" y2="161" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <line x1="696" y1="161" x2="732" y2="161" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+  <text x="412" y="150" font-size="12" font-weight="700" fill="#0f172a">I</text>
+  <text x="714" y="150" font-size="12" font-weight="700" fill="#0f172a">I</text>
+
+  <circle cx="462" cy="134" r="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="456" y1="128" x2="468" y2="140" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="468" y1="128" x2="456" y2="140" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="478" y="138" font-size="11.5" font-weight="700" fill="#0f766e">B (⊗)</text>
+
+  <!-- Positive carrier moving RIGHT (same as I) -->
+  <circle cx="564" cy="161" r="9" fill="#dc2626"/>
+  <text x="564" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">+</text>
+  <line x1="575" y1="161" x2="614" y2="161" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="598" y="177" font-size="11" font-weight="700" fill="#dc2626">v_d (向右)</text>
+
+  <!-- Lorentz force UPWARD (palm facing out, fingers right -> thumb UP!) -->
+  <line x1="564" y1="150" x2="564" y2="122" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="572" y="134" font-size="11" font-weight="700" fill="#dc2626">F_洛 (向上)</text>
+  <!-- Electric force DOWNWARD -->
+  <line x1="564" y1="172" x2="564" y2="200" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <text x="572" y="196" font-size="11" font-weight="700" fill="#0f766e">F_电 (向下)</text>
+
+  <!-- Accumulated charges -->
+  <text x="564" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">+  +  +  +  上表面（高电势 φ_上）</text>
+  <text x="564" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">−  −  −  −  下表面（低电势 φ_下）</text>
+  <text x="564" y="258" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">结论：正电荷也向上偏转 → 上高、下低 (φ_上 &gt; φ_下)</text>
+
+  <!-- Bottom Full-Width Derivation & Trap Box -->
+  <rect x="18" y="286" width="724" height="96" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="380" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">稳态霍尔电压公式推导（横向力平衡：qE_H = qv_d B  与  I = nq(hd)v_d 联立）</text>
+  <text x="380" y="334" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">U_H = E_H · h = v_d · B · h = ( I / (n q h d) ) · B · h = I B / (n q d)</text>
+  <text x="380" y="362" text-anchor="middle" font-size="11.5" fill="#dc2626">考场防坑：U_H 与横向宽度 h 无关，只与沿磁场方向的厚度 d 成反比！（d 越薄，霍尔元件越灵敏）</text>
+</svg>

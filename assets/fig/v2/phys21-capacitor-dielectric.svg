@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">平行板电容器决定式与“开关通断（U 恒定 vs Q 恒定）”动态分析</text>
+
+  <!-- Left Panel: Parallel Plate Capacitor + Dielectric -->
+  <rect x="18" y="42" width="330" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 平行板电容器定义式与决定式</text>
+
+  <!-- Left Plate (+Q) and Right Plate (-Q) -->
+  <rect x="92" y="96" width="16" height="156" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="100" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="100" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+</text>
+  <text x="72" y="178" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">+Q</text>
+
+  <rect x="234" y="96" width="16" height="156" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="242" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="136" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="224" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="242" y="244" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">-</text>
+  <text x="270" y="178" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">-Q</text>
+
+  <!-- Dielectric slab inserted -->
+  <rect x="116" y="114" width="110" height="122" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="171" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">电介质 ε_r</text>
+  <text x="171" y="164" text-anchor="middle" font-size="10.5" fill="#78350f">(削弱内部合场强)</text>
+
+  <!-- E field arrows -->
+  <line x1="122" y1="186" x2="220" y2="186" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <line x1="122" y1="212" x2="220" y2="212" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="171" y="203" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">E = U / d</text>
+
+  <!-- Dimensions d & S -->
+  <line x1="108" y1="266" x2="234" y2="266" stroke="#475569" stroke-width="1.3"/>
+  <line x1="108" y1="260" x2="108" y2="272" stroke="#475569" stroke-width="1.3"/>
+  <line x1="234" y1="260" x2="234" y2="272" stroke="#475569" stroke-width="1.3"/>
+  <text x="171" y="281" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">板间距 d（正对面积 S）</text>
+
+  <!-- Formula Box -->
+  <rect x="30" y="294" width="306" height="78" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="183" y="313" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">定义式：C = Q / U （C 与 Q、U 无关！）</text>
+  <text x="183" y="333" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">决定式：C = ε_r ε_0 S / d = ε_r S / (4πkd)</text>
+  <text x="183" y="352" text-anchor="middle" font-size="11" fill="#334155">静电计指针偏角大小反映的是板间电势差 U</text>
+  <text x="183" y="367" text-anchor="middle" font-size="10.5" fill="#b91c1c">能量储存：E_c = ½ Q U = ½ C U² = Q² / (2C)</text>
+
+  <!-- Right Panel: Switch Closed vs Switch Open -->
+  <rect x="360" y="42" width="382" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="374" y="64" font-size="13.5" font-weight="700" fill="#2563eb">(B) 极板移动 / 插入介质时的两大解题铁律</text>
+
+  <!-- Case 1: Switch Closed (U constant) -->
+  <rect x="374" y="78" width="354" height="138" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text x="388" y="99" font-size="12.5" font-weight="700" fill="#1d4ed8">情况一：开关 S 闭合（一直连着电源）→ U 恒定不变！</text>
+  <!-- Mini circuit schematic -->
+  <line x1="396" y1="126" x2="438" y2="126" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="396" y1="156" x2="438" y2="156" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Battery -->
+  <line x1="396" y1="126" x2="396" y2="137" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="388" y1="137" x2="404" y2="137" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="392" y1="144" x2="400" y2="144" stroke="#2563eb" stroke-width="2.4"/>
+  <line x1="396" y1="144" x2="396" y2="156" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Switch closed -->
+  <circle cx="412" cy="126" r="2.2" fill="#0f172a"/>
+  <circle cx="426" cy="126" r="2.2" fill="#0f172a"/>
+  <line x1="412" y1="126" x2="426" y2="126" stroke="#0f766e" stroke-width="2.2"/>
+  <text x="419" y="118" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">S 闭合</text>
+  <!-- Capacitor symbol -->
+  <line x1="438" y1="126" x2="438" y2="138" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="430" y1="138" x2="446" y2="138" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="430" y1="144" x2="446" y2="144" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="438" y1="144" x2="438" y2="156" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="419" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">U = E_电 恒定</text>
+
+  <!-- Arrows / consequences -->
+  <text x="470" y="124" font-size="11.5" font-weight="700" fill="#0f172a">① 若 d 增大：C ↓  →  Q = CU ↓（电荷回流电源）</text>
+  <text x="470" y="145" font-size="11.5" font-weight="700" fill="#dc2626">   场强 E = U / d ↓（静电计/场强跟着变小）</text>
+  <text x="470" y="168" font-size="11.5" font-weight="700" fill="#0f172a">② 若插入介质 ε_r ↑：C ↑ → Q = CU ↑</text>
+  <text x="470" y="189" font-size="11.5" fill="#334155">   而板间场强 E = U / d 保持不变！</text>
+  <text x="470" y="206" font-size="10.5" font-weight="700" fill="#0f766e">口诀：接电源先定 U，再算 C，最后看 Q = CU 与 E = U/d</text>
+
+  <!-- Case 2: Switch Open (Q constant) -->
+  <rect x="374" y="226" width="354" height="146" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text x="388" y="247" font-size="12.5" font-weight="700" fill="#b91c1c">情况二：开关 S 断开（充电后断电）→ Q 恒定不变！</text>
+  <!-- Mini circuit schematic -->
+  <line x1="396" y1="274" x2="412" y2="274" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="426" y1="274" x2="438" y2="274" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="396" y1="304" x2="438" y2="304" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Battery -->
+  <line x1="396" y1="274" x2="396" y2="285" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="388" y1="285" x2="404" y2="285" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="392" y1="292" x2="400" y2="292" stroke="#2563eb" stroke-width="2.4"/>
+  <line x1="396" y1="292" x2="396" y2="304" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Switch open -->
+  <circle cx="412" cy="274" r="2.2" fill="#0f172a"/>
+  <circle cx="426" cy="274" r="2.2" fill="#0f172a"/>
+  <line x1="412" y1="274" x2="424" y2="264" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="419" y="261" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">S 断开</text>
+  <!-- Capacitor symbol -->
+  <line x1="438" y1="274" x2="438" y2="286" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="430" y1="286" x2="446" y2="286" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="430" y1="292" x2="446" y2="292" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="438" y1="292" x2="438" y2="304" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="419" y="324" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">Q 守恒锁死</text>
+
+  <!-- Consequences -->
+  <text x="470" y="272" font-size="11.5" font-weight="700" fill="#0f172a">① 若 d 增大：C ↓  →  U = Q / C ↑（静电计偏角变大）</text>
+  <text x="470" y="294" font-size="11.5" font-weight="700" fill="#dc2626">   高频神结论：E = Q / (ε_r ε_0 S) 与 d 无关，E 不变！</text>
+  <text x="470" y="317" font-size="11.5" font-weight="700" fill="#0f172a">② 若正对面积 S 减小：C ↓ → U ↑ 且 E ↑</text>
+  <text x="470" y="338" font-size="11.5" fill="#334155">③ 若插入介质 ε_r ↑：C ↑ → U ↓ 且 E ↓</text>
+  <text x="470" y="359" font-size="10.5" font-weight="700" fill="#b91c1c">警告：断电只改 d 时，板间场强 E 绝不改变（油滴仍静止）！</text>
+</svg>

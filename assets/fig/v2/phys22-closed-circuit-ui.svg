@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,4 L0,7 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="400" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="380" y="27" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">闭合电路欧姆定律：非纯电阻辨析、路端电压 U-I 图像与最大输出功率</text>
+
+  <!-- Left Panel: Closed Circuit + Motor Trap -->
+  <rect x="18" y="42" width="328" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="32" y="64" font-size="13.5" font-weight="700" fill="#0f766e">(A) 闭合电路模型与非纯电阻分水岭</text>
+
+  <!-- Dashed battery box (E, r) -->
+  <rect x="52" y="84" width="256" height="72" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="180" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">真实电源内部：电动势 E ，内阻 r（U_内 = I r）</text>
+
+  <!-- Battery symbol inside box -->
+  <line x1="78" y1="128" x2="128" y2="128" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="128" y1="115" x2="128" y2="141" stroke="#dc2626" stroke-width="2.6"/>
+  <line x1="138" y1="121" x2="138" y2="135" stroke="#2563eb" stroke-width="2.6"/>
+  <line x1="138" y1="128" x2="178" y2="128" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="133" y="150" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">E</text>
+
+  <!-- Internal resistor r -->
+  <rect x="178" y="119" width="52" height="18" rx="3" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="204" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">r</text>
+  <line x1="230" y1="128" x2="286" y2="128" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- External loop wires -->
+  <line x1="78" y1="128" x2="78" y2="210" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="286" y1="128" x2="286" y2="210" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="78" y1="210" x2="148" y2="210" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="216" y1="210" x2="286" y2="210" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- Current arrow -->
+  <line x1="286" y1="168" x2="286" y2="192" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="296" y="184" font-size="12" font-weight="700" fill="#2563eb">I</text>
+
+  <!-- External Load R -->
+  <rect x="148" y="200" width="68" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="182" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">外电阻 R</text>
+
+  <!-- Voltmeter across external terminals -->
+  <line x1="108" y1="210" x2="108" y2="250" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="256" y1="210" x2="256" y2="250" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="108" y1="250" x2="167" y2="250" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="197" y1="250" x2="256" y2="250" stroke="#0f766e" stroke-width="1.5"/>
+  <circle cx="182" cy="250" r="15" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="182" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">V</text>
+  <text x="182" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">路端电压 U = E - I r</text>
+
+  <!-- Pure vs Non-pure box -->
+  <rect x="30" y="290" width="304" height="82" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="182" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">闭合电路通用：E = U + I r  ⇒  P_总 = EI = UI + I²r</text>
+  <text x="182" y="328" text-anchor="middle" font-size="11" fill="#1e293b">纯电阻（电热丝）：U = IR，P_电 = UI = I²R = U²/R</text>
+  <text x="182" y="347" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">非纯电阻（电动机 M）：UI = I²R_机 + P_机械</text>
+  <text x="182" y="364" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">转动时严禁对电动机用 I = U/R_机 或 P_热 = U²/R_机！</text>
+
+  <!-- Right Panel: U-I graph & P_out-R graph -->
+  <rect x="358" y="42" width="384" height="340" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="372" y="64" font-size="13.5" font-weight="700" fill="#2563eb">(B) 电源 U-I 图像与输出功率 P_出 极值</text>
+
+  <!-- Sub-graph 1: U-I graph -->
+  <line x1="404" y1="226" x2="554" y2="226" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="404" y1="234" x2="404" y2="86" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="558" y="230" font-size="12" font-weight="700" fill="#0f172a">I</text>
+  <text x="396" y="82" font-size="12" font-weight="700" fill="#0f172a">U</text>
+
+  <!-- U-I straight line -->
+  <line x1="404" y1="108" x2="530" y2="226" stroke="#2563eb" stroke-width="2.6"/>
+  <circle cx="404" cy="108" r="4" fill="#dc2626"/>
+  <circle cx="530" cy="226" r="4" fill="#dc2626"/>
+  <text x="386" y="112" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">E</text>
+  <text x="530" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">I_短=E/r</text>
+  <text x="392" y="240" font-size="11" fill="#475569">0</text>
+
+  <!-- Slope callout -->
+  <text x="488" y="142" font-size="11.5" font-weight="700" fill="#2563eb">斜率 |k| = r</text>
+  <text x="488" y="159" font-size="11" fill="#334155">r = |ΔU / ΔI|</text>
+
+  <!-- Sub-graph 2: P_out vs R -->
+  <line x1="584" y1="226" x2="728" y2="226" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="584" y1="234" x2="584" y2="86" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="732" y="230" font-size="12" font-weight="700" fill="#0f172a">R</text>
+  <text x="576" y="82" font-size="12" font-weight="700" fill="#0f172a">P_出</text>
+
+  <!-- Curve peaking at x=626, y=118 -->
+  <path d="M 584 226 Q 608 118 626 118 T 718 188" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="626" cy="118" r="4.2" fill="#dc2626"/>
+  <line x1="626" y1="118" x2="626" y2="226" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="584" y1="118" x2="626" y2="118" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="626" y="242" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">R = r</text>
+  <text x="640" y="106" font-size="11" font-weight="700" fill="#dc2626">P_max = E²/(4r)</text>
+  <text x="656" y="122" font-size="10.5" fill="#0f766e">(效率 η = 50%)</text>
+
+  <!-- Warning Box on non-zero origin U-axis -->
+  <rect x="372" y="260" width="356" height="112" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="550" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">U-I 图像两大考场超级陷阱！</text>
+  <text x="384" y="302" font-size="11.5" font-weight="700" fill="#0f172a">1. 纵轴截距不从 0 开始时（如 U 轴起点为 1.0 V）：</text>
+  <text x="394" y="320" font-size="11" fill="#334155">横轴交点不是短路电流！绝对不能直接用 r = E / I_交点！</text>
+  <text x="394" y="338" font-size="11" font-weight="700" fill="#1d4ed8">正确求法：取直线上两点算斜率绝对值 r = |U₂ - U₁| / |I₂ - I₁|。</text>
+  <text x="384" y="359" font-size="11" fill="#0f766e">2. 电源线与定值电阻线 U=IR 交点 = 该电阻实际工作点 (U, I)。</text>
+</svg>
