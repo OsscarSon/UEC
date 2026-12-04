@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#147d6b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="340" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="624" height="324" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="320" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">第1章核心图解（一）：定比分点（内分与外分）及直线斜率</text>
+  <line x1="20" y1="40" x2="620" y2="40" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel: Section Formula -->
+  <rect x="18" y="48" width="296" height="274" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="166" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#147d6b">一、定比分点：交叉相乘，分清内分与外分</text>
+
+  <!-- Internal division line -->
+  <text x="30" y="89" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">1. 内分点 P（在线段 AB 之间，AP : PB = m : n）</text>
+  <line x1="48" y1="118" x2="278" y2="118" stroke="#147d6b" stroke-width="2.5"/>
+  <circle cx="48" cy="118" r="4.5" fill="#1d4ed8"/>
+  <circle cx="186" cy="118" r="5" fill="#147d6b"/>
+  <circle cx="278" cy="118" r="4.5" fill="#1d4ed8"/>
+  <text x="48" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">A(x₁, y₁)</text>
+  <text x="186" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#147d6b">P(x, y)</text>
+  <text x="278" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">B(x₂, y₂)</text>
+  <text x="117" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#147d6b">m 份</text>
+  <text x="232" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#147d6b">n 份</text>
+
+  <rect x="30" y="145" width="272" height="32" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="166" y="165" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">P = ( (nx₁ + mx₂)/(m+n) , (ny₁ + my₂)/(m+n) )</text>
+
+  <!-- External division line -->
+  <text x="30" y="198" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">2. 外分点 Q（在延长线上，AQ : QB = m : n，m ≠ n）</text>
+  <line x1="48" y1="226" x2="210" y2="226" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line x1="210" y1="226" x2="286" y2="226" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="48" cy="226" r="4.5" fill="#1d4ed8"/>
+  <circle cx="210" cy="226" r="4.5" fill="#1d4ed8"/>
+  <circle cx="286" cy="226" r="5" fill="#dc2626"/>
+  <text x="48" y="243" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">A</text>
+  <text x="210" y="243" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">B</text>
+  <text x="286" y="243" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">Q(外分)</text>
+  <path d="M 48 212 Q 167 198 286 212" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="167" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">AQ = m 份（m &gt; n 时在 B 外侧）</text>
+  <text x="248" y="241" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">QB = n</text>
+
+  <rect x="30" y="253" width="272" height="58" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="166" y="272" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Q = ( (mx₂ - nx₁)/(m-n) , (my₂ - ny₁)/(m-n) )</text>
+  <text x="166" y="290" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f1d1d">口诀：m 乘 B，n 乘 A；外分把公式中 n 改为 -n</text>
+  <text x="166" y="304" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f1d1d">注意“Q 分 AB 成 m:n”未标内外时，可能有两点！</text>
+
+  <!-- Right Panel: Slope & Inclination -->
+  <rect x="326" y="48" width="296" height="274" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="474" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">二、直线斜率 m = tanθ 与铅垂线禁区</text>
+
+  <!-- Coordinate axes -->
+  <line x1="346" y1="205" x2="598" y2="205" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="406" y1="242" x2="406" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="602" y="209" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#0f172a">x</text>
+  <text x="411" y="88" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#0f172a">y</text>
+  <text x="396" y="218" font-family="Cambria Math, serif" font-size="10.5" fill="#475569">O</text>
+
+  <!-- Positive slope line -->
+  <line x1="362" y1="234" x2="546" y2="112" stroke="#147d6b" stroke-width="2.2"/>
+  <circle cx="436" cy="185" r="3.5" fill="#147d6b"/>
+  <circle cx="512" cy="135" r="3.5" fill="#147d6b"/>
+  <!-- Rise / Run triangle -->
+  <line x1="436" y1="185" x2="512" y2="185" stroke="#147d6b" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="512" y1="185" x2="512" y2="135" stroke="#147d6b" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="474" y="198" text-anchor="middle" font-family="Cambria Math, sans-serif" font-size="10" font-weight="700" fill="#147d6b">Δx = x₂ - x₁</text>
+  <text x="546" y="164" text-anchor="middle" font-family="Cambria Math, sans-serif" font-size="10" font-weight="700" fill="#147d6b">Δy = y₂ - y₁</text>
+  <!-- Angle theta arc -->
+  <path d="M 426 205 A 20 20 0 0 0 421 195" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="433" y="201" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">θ</text>
+  <text x="530" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#147d6b">m &gt; 0 (0°&lt;θ&lt;90°)</text>
+
+  <!-- Negative slope line -->
+  <line x1="354" y1="120" x2="494" y2="232" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="348" y="114" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">m &lt; 0 (钝角)</text>
+
+  <!-- Vertical line -->
+  <line x1="572" y1="92" x2="572" y2="238" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="572" y="87" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">x = x₀</text>
+  <text x="572" y="251" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">θ = 90° 斜率不存在</text>
+
+  <!-- Formula & Warning box -->
+  <rect x="338" y="256" width="272" height="56" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="474" y="275" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">m = (y₂ - y₁)/(x₂ - x₁) = tanθ  (x₁ ≠ x₂)</text>
+  <text x="474" y="292" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626">高频丢分点：用点斜式 y - y₀ = m(x - x₀) 求切线/过定点</text>
+  <text x="474" y="306" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626">直线时，务必单独验证斜率不存在的铅垂线 x = x₀！</text>
+</svg>

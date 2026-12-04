@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="340" fill="#f8fafc" rx="12"/>
+  <rect x="10" y="10" width="620" height="320" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+
+  <!-- Header -->
+  <text x="320" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">逻辑核心模型：集合包含判充要条件 &amp; 原命题与逆否命题等价</text>
+  <line x1="24" y1="44" x2="616" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Left Panel: Venn Diagram for Sufficient & Necessary -->
+  <rect x="20" y="54" width="286" height="264" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="163" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">一、充分 / 必要条件的集合判别（小推大）</text>
+
+  <!-- Outer Circle Q -->
+  <ellipse cx="163" cy="156" rx="116" ry="68" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="234" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">集合 Q（大范围）</text>
+  <text x="236" y="130" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#1e40af">例：{x | x² = 1} = {-1, 1}</text>
+
+  <!-- Inner Circle P -->
+  <ellipse cx="122" cy="166" rx="64" ry="40" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="122" y="160" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">集合 P（小范围）</text>
+  <text x="122" y="177" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#115e59">例：{x | x = 1} = {1}</text>
+
+  <!-- Arrow from P to Q -->
+  <path d="M 164 142 Q 192 126 212 142" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <text x="188" y="122" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">P ⊆ Q ⇒ p → q</text>
+
+  <!-- Summary Rules -->
+  <rect x="30" y="232" width="266" height="76" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="40" y="250" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">• <tspan font-weight="700" fill="#0f766e">小推大</tspan>：P ⊆ Q ⇔ p 是 q 的<tspan font-weight="700" fill="#0f766e">充分</tspan>条件</text>
+  <text x="40" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">• <tspan font-weight="700" fill="#2563eb">反向推</tspan>：q 是 p 的<tspan font-weight="700" fill="#2563eb">必要</tspan>条件（缺 q 不行）</text>
+  <text x="40" y="286" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">• <tspan font-weight="700" fill="#7c3aed">集合相等</tspan>：P = Q ⇔ p ⇔ q（<tspan font-weight="700" fill="#7c3aed">充要条件</tspan>）</text>
+  <text x="40" y="302" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626">口诀：若 A ⊈ B 且 B ⊈ A，则既不充分也不必要</text>
+
+  <!-- Right Panel: Four Forms & Equivalence -->
+  <rect x="320" y="54" width="300" height="264" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="470" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">二、四种命题关系 &amp; 命题的否定辨析</text>
+
+  <!-- 4 Boxes -->
+  <rect x="334" y="92" width="112" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="390" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">原命题</text>
+  <text x="390" y="127" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">若 p 则 q (p → q)</text>
+
+  <rect x="494" y="92" width="112" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <text x="550" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">逆命题</text>
+  <text x="550" y="127" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">若 q 则 p (q → p)</text>
+
+  <rect x="334" y="186" width="112" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <text x="390" y="204" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">否命题</text>
+  <text x="390" y="221" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">~p → ~q (全否定)</text>
+
+  <rect x="494" y="186" width="112" height="44" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="550" y="204" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">逆否命题</text>
+  <text x="550" y="221" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">~q → ~p</text>
+
+  <!-- Horizontal/Vertical labels -->
+  <line x1="448" y1="114" x2="492" y2="114" stroke="#64748b" stroke-width="1.2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="470" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">互逆</text>
+
+  <line x1="448" y1="208" x2="492" y2="208" stroke="#64748b" stroke-width="1.2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="470" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">互逆</text>
+
+  <line x1="390" y1="138" x2="390" y2="184" stroke="#64748b" stroke-width="1.2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="373" y="165" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">互否</text>
+
+  <line x1="550" y1="138" x2="550" y2="184" stroke="#64748b" stroke-width="1.2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="568" y="165" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">互否</text>
+
+  <!-- Diagonal equivalence lines -->
+  <line x1="444" y1="136" x2="496" y2="186" stroke="#0f766e" stroke-width="2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+  <line x1="496" y1="136" x2="444" y2="186" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
+  <rect x="434" y="152" width="72" height="18" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1"/>
+  <text x="470" y="165" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0f766e">同真同假等价</text>
+
+  <!-- Pitfall Warning Box -->
+  <rect x="330" y="242" width="280" height="66" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="340" y="259" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">高频易错：命题的否定 ≠ 否命题！</text>
+  <text x="340" y="276" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 命题的否定 (~p)：只否定结论 + 改量词 (∀ ↔ ∃)</text>
+  <text x="340" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 有效推理：肯定前件 (p→q, p ⊢ q) | 否定后件 (~q ⊢ ~p)</text>
+</svg>

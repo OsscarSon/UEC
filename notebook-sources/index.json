@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:07:31.174Z",
+  "generatedAt": "2026-12-04T15:55:32.645Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -282,6 +282,110 @@
       "bytes": 46123
     },
     {
+      "lessonKey": "数学1",
+      "courseCode": "adv_math_ii",
+      "chapter": 1,
+      "title": "直角坐标系与直线",
+      "path": "math/math01.md",
+      "bytes": 37131
+    },
+    {
+      "lessonKey": "数学2",
+      "courseCode": "adv_math_ii",
+      "chapter": 2,
+      "title": "一元二次方程式与二次函数",
+      "path": "math/math02.md",
+      "bytes": 28227
+    },
+    {
+      "lessonKey": "数学3",
+      "courseCode": "adv_math_ii",
+      "chapter": 3,
+      "title": "多项式",
+      "path": "math/math03.md",
+      "bytes": 28284
+    },
+    {
+      "lessonKey": "数学4",
+      "courseCode": "adv_math_ii",
+      "chapter": 4,
+      "title": "无理式",
+      "path": "math/math04.md",
+      "bytes": 22495
+    },
+    {
+      "lessonKey": "数学5",
+      "courseCode": "adv_math_ii",
+      "chapter": 5,
+      "title": "函数",
+      "path": "math/math05.md",
+      "bytes": 35330
+    },
+    {
+      "lessonKey": "数学6",
+      "courseCode": "adv_math_ii",
+      "chapter": 6,
+      "title": "不等式",
+      "path": "math/math06.md",
+      "bytes": 34941
+    },
+    {
+      "lessonKey": "数学7",
+      "courseCode": "adv_math_ii",
+      "chapter": 7,
+      "title": "逻辑",
+      "path": "math/math07.md",
+      "bytes": 33271
+    },
+    {
+      "lessonKey": "数学8",
+      "courseCode": "adv_math_ii",
+      "chapter": 8,
+      "title": "角度与弧度",
+      "path": "math/math08.md",
+      "bytes": 14270
+    },
+    {
+      "lessonKey": "数学9",
+      "courseCode": "adv_math_ii",
+      "chapter": 9,
+      "title": "任意角的三角函数",
+      "path": "math/math09.md",
+      "bytes": 28897
+    },
+    {
+      "lessonKey": "数学10",
+      "courseCode": "adv_math_ii",
+      "chapter": 10,
+      "title": "三角学的应用",
+      "path": "math/math10.md",
+      "bytes": 24853
+    },
+    {
+      "lessonKey": "数学11",
+      "courseCode": "adv_math_ii",
+      "chapter": 11,
+      "title": "三角恒等式与三角方程式",
+      "path": "math/math11.md",
+      "bytes": 24877
+    },
+    {
+      "lessonKey": "数学12",
+      "courseCode": "adv_math_ii",
+      "chapter": 12,
+      "title": "指数与对数",
+      "path": "math/math12.md",
+      "bytes": 19846
+    },
+    {
+      "lessonKey": "数学13",
+      "courseCode": "adv_math_ii",
+      "chapter": 13,
+      "title": "数列与级数",
+      "path": "math/math13.md",
+      "bytes": 32201
+    },
+    {
       "lessonKey": "物理1",
       "courseCode": "physics",
       "chapter": 1,
@@ -540,6 +644,13 @@
       "path": "bundles/phys-s3.md",
       "chapters": 7,
       "bytes": 241969
+    },
+    {
+      "id": "math-s1",
+      "title": "高中高级数学（高一上·下册）第1–13章完整知识包",
+      "path": "bundles/math-s1.md",
+      "chapters": 13,
+      "bytes": 364719
     }
   ],
   "scopes": [
@@ -547,25 +658,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 753145
+      "bytes": 1117781
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 1613273
+      "bytes": 1977909
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 2039774
+      "bytes": 2404410
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 2084067
+      "bytes": 2448703
     }
   ]
 }

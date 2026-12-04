@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="340" fill="#f8fafc" rx="12"/>
+  <rect x="10" y="10" width="620" height="320" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+
+  <!-- Header -->
+  <text x="320" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">弧度制（1 rad）定义、弧长与扇形/弓形面积计算模型</text>
+  <line x1="24" y1="44" x2="616" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Left Panel: 1 Radian Definition -->
+  <rect x="20" y="54" width="276" height="264" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="158" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">一、1 弧度（1 rad）与角度互化</text>
+
+  <!-- Circle showing 1 rad -->
+  <circle cx="158" cy="148" r="56" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- 1 rad ~ 57.3 deg: cos(57.3)=0.54, sin(57.3)=0.84 -> (158+56*0.54, 148-56*0.84) = (188.2, 100.9) -->
+  <path d="M 158 148 L 214 148 A 56 56 0 0 0 188.2 100.9 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <path d="M 214 148 A 56 56 0 0 0 188.2 100.9" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="158" cy="148" r="3" fill="#0f172a"/>
+  <text x="148" y="153" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" font-weight="700" fill="#0f172a">O</text>
+  <text x="186" y="160" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f766e">r</text>
+  <text x="165" y="122" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f766e">r</text>
+  <text x="219" y="152" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">A</text>
+  <text x="193" y="96" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">B</text>
+  <text x="220" y="116" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">弧长 l = r</text>
+  <text x="177" y="142" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" font-weight="700" fill="#0f766e">1 rad</text>
+
+  <!-- Conversion Box -->
+  <rect x="32" y="216" width="252" height="92" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="158" y="235" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">核心换算基准：π rad = 180°（2π = 360°）</text>
+  <text x="44" y="256" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">• 角度 → 弧度：乘以 <tspan font-weight="700" fill="#2563eb">π / 180°</tspan>（如 60° = π/3）</text>
+  <text x="44" y="275" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">• 弧度 → 角度：乘以 <tspan font-weight="700" fill="#0f766e">180° / π</tspan>（1 rad ≈ 57.3°）</text>
+  <text x="44" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">• 分秒换算：1° = 60'，1' = 60''（先化小数度）</text>
+
+  <!-- Right Panel: Sector & Segment Area -->
+  <rect x="308" y="54" width="312" height="264" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="464" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">二、弧长公式、扇形与弓形面积</text>
+
+  <!-- Sector Diagram -->
+  <!-- Center (405, 165), r = 74, angles from -30 deg to +50 deg -> symmetric or 0 to 72 deg -->
+  <!-- Let's place A at -35 deg (465.6, 122.6) and B at +35 deg (465.6, 207.4), center C(392, 165), r=74 -->
+  <path d="M 392 165 L 452.6 122.6 A 74 74 0 0 1 452.6 207.4 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Segment fill -->
+  <path d="M 452.6 122.6 A 74 74 0 0 1 452.6 207.4 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <!-- Arc highlight -->
+  <path d="M 452.6 122.6 A 74 74 0 0 1 452.6 207.4" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+  <!-- Angle arc -->
+  <path d="M 414 149.6 A 27 27 0 0 1 414 180.4" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+  <circle cx="392" cy="165" r="3" fill="#0f172a"/>
+  <text x="383" y="169" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" font-weight="700" fill="#0f172a">O</text>
+  <text x="424" y="169" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" font-weight="700" fill="#0f766e">θ</text>
+  <text x="418" y="138" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#1d4ed8">r</text>
+  <text x="456" y="118" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">A</text>
+  <text x="456" y="220" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#0f172a">B</text>
+  <text x="476" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#ea580c">弓形</text>
+  <text x="476" y="184" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-weight="700" fill="#2563eb">弧 l = rθ</text>
+
+  <!-- Right Side Formula Stack -->
+  <rect x="320" y="216" width="288" height="92" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="330" y="234" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">1. 弧长：<tspan font-weight="700" fill="#2563eb">l = rθ</tspan> （或 s = rθ，周长 = l + 2r）</text>
+  <text x="330" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">2. 扇形面积：<tspan font-weight="700" fill="#0f766e">S = ½r²θ = ½lr</tspan></text>
+  <text x="330" y="270" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f172a">3. 弓形面积：<tspan font-weight="700" fill="#ea580c">S弓 = ½r²(θ - sinθ)</tspan>（扇形 − 三角形）</text>
+  <text x="330" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">⚠ 必查坑点：以上三式中的 θ 必须先转为弧度！</text>
+</svg>

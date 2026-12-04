@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#147d6b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="340" fill="#f8fbfa" rx="10"/>
+  <rect x="10" y="10" width="620" height="320" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="320" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">第11章 三角恒等式互化关系总图（同角 · 和差 · 倍角/半角 · 辅助角）</text>
+  <line x1="24" y1="44" x2="616" y2="44" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Card 1: Same-angle identities -->
+  <rect x="22" y="56" width="184" height="122" rx="7" fill="#f0fdfa" stroke="#147d6b" stroke-width="1.5"/>
+  <rect x="22" y="56" width="184" height="24" rx="7" fill="#147d6b"/>
+  <text x="114" y="72" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">11.1 同角基本关系（降次/化弦）</text>
+  <text x="32" y="96" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#0f172a">sin²θ + cos²θ = 1</text>
+  <text x="32" y="114" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#0f172a">1 + tan²θ = sec²θ</text>
+  <text x="32" y="132" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#0f172a">1 + cot²θ = cosec²θ</text>
+  <text x="32" y="150" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#147d6b">tanθ = sinθ / cosθ</text>
+  <text x="32" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">口诀：1 可化 sin²+cos²，切割化弦</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="208" y1="115" x2="226" y2="115" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- Card 2: Sum & Difference -->
+  <rect x="228" y="56" width="194" height="122" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="228" y="56" width="194" height="24" rx="7" fill="#1d4ed8"/>
+  <text x="325" y="72" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">11.2 两角和与差（母公式）</text>
+  <text x="236" y="96" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#0f172a">sin(α±β) = sinαcosβ ± cosαsinβ</text>
+  <text x="236" y="114" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#0f172a">cos(α±β) = cosαcosβ ∓ sinαsinβ</text>
+  <text x="236" y="134" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#1d4ed8">tan(α±β) = (tanα ± tanβ) / (1 ∓ tanαtanβ)</text>
+  <text x="236" y="154" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">注意：cos 和差中间符号相反！</text>
+  <text x="236" y="169" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">推论：两直线夹角 tanα=(m₂-m₁)/(1+m₁m₂)</text>
+
+  <!-- Arrow 2 -> 3 (Auxiliary Angle) -->
+  <line x1="424" y1="115" x2="442" y2="115" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+
+  <!-- Card 3: Auxiliary angle -->
+  <rect x="444" y="56" width="174" height="122" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="444" y="56" width="174" height="24" rx="7" fill="#dc2626"/>
+  <text x="531" y="72" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">辅助角 R-公式（合一变形）</text>
+  <text x="454" y="96" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#0f172a">a sinθ ± b cosθ = R sin(θ ± α)</text>
+  <text x="454" y="114" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#0f172a">a cosθ ± b sinθ = R cos(θ ∓ α)</text>
+  <text x="454" y="134" font-family="Cambria Math, Times New Roman, serif" font-size="10.5" fill="#dc2626">R = √(a² + b²) &gt; 0</text>
+  <text x="454" y="152" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">锐角 α：tanα = b / a (按展开比系数)</text>
+  <text x="454" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">用途：速求值域 [-R, R] 与解方程</text>
+
+  <!-- Arrow 2 down -> Double Angle -->
+  <line x1="325" y1="180" x2="325" y2="198" stroke="#147d6b" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <text x="333" y="193" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#147d6b">令 β = α</text>
+
+  <!-- Bottom Card: Double Angle & Half-angle / Power Reduction -->
+  <rect x="22" y="200" width="596" height="84" rx="7" fill="#f8fafc" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="22" y="200" width="596" height="22" rx="7" fill="#0f766e"/>
+  <text x="320" y="215" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">11.3 二倍角公式 &amp; 降幂 / 半角转换枢纽（高数 I·II 必考）</text>
+
+  <text x="34" y="240" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#0f172a">sin2α = 2sinαcosα</text>
+  <text x="34" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#1d4ed8">tan2α = 2tanα / (1 - tan²α)</text>
+  <text x="34" y="275" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">双向：2sinαcosα 逆用为 sin2α</text>
+
+  <line x1="215" y1="226" x2="215" y2="278" stroke="#cbd5e1" stroke-width="1"/>
+
+  <text x="226" y="240" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#0f172a">cos2α = cos²α - sin²α</text>
+  <text x="226" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#dc2626">      = 2cos²α - 1 = 1 - 2sin²α</text>
+  <text x="226" y="275" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">最灵活！消 1 必选 2cos² 或 1-2sin²</text>
+
+  <line x1="428" y1="226" x2="428" y2="278" stroke="#cbd5e1" stroke-width="1"/>
+
+  <text x="438" y="240" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#147d6b">降幂：cos²α = (1 + cos2α)/2</text>
+  <text x="438" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="11" fill="#147d6b">      sin²α = (1 - cos2α)/2</text>
+  <text x="438" y="275" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">半角 α/2 取正负先判 α/2 所在象限</text>
+
+  <!-- Footer tip bar -->
+  <rect x="22" y="292" width="596" height="28" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="320" y="310" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a">解题四字诀：见切化弦 · 异角化同（倍角/和差） · 见 1±cos2θ 立刻半角降次 · 见 a sinθ + b cosθ 立刻用 R-公式</text>
+</svg>

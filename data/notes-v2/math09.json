@@ -1,0 +1,1389 @@
+{
+  "lessonKey": "数学9",
+  "courseCode": "adv_math_ii",
+  "subject": "数学",
+  "chapter": 9,
+  "title": "任意角的三角函数",
+  "syllabus": "高一下第9章 任意角的三角函数（高数 II 第 10 热门 · 校内期末第 4 热门）",
+  "bookId": "sm1-advmaths-2023",
+  "bookCitation": "《马来西亚华文独中教科书 · 高级数学（高一下册）》（2023年版）第9章",
+  "examScopes": [
+    "sem1_final",
+    "pre_exam",
+    "sem2_final",
+    "uec"
+  ],
+  "chapterOverview": {
+    "summary": "第9章《任意角的三角函数》是 **高数 II 第 10 热门 · 校内期末第 4 热门**，也是整个高中三角恒等式（第11章）、三角方程通解以及微积分三角导数与复数极坐标的共同地基。本章把锐角三角比推广到坐标平面与单位圆（9.1 坐标定义与 ASTC 象限符号），用“奇变偶不变，符号看象限”统御所有诱导公式（9.2），建立 \\(y = a\\sin(bx+c)+d\\) 的波形图谱与逆向读图求参法（9.3），最后以严格限定的单调主值区间建立三大反三角函数（9.4）。",
+    "conceptTree": [
+      {
+        "branch": "9.1 任意角的三角函数（p.24–35）",
+        "items": [
+          "坐标定义：\\(\\sin\\theta = \\frac{y}{r},\\; \\cos\\theta = \\frac{x}{r},\\; \\tan\\theta = \\frac{y}{x}\\)（\\(r = \\sqrt{x^2+y^2} > 0\\)）",
+          "单位圆模型 \\(P(\\cos\\theta, \\sin\\theta)\\) 与 ASTC 四象限正负符号口诀",
+          "相伴锐角（参考角）法：符号看象限，绝对值看终边与 x 轴所夹锐角",
+          "轴线角（\\(0^\\circ, 90^\\circ, 180^\\circ, 270^\\circ\\)）函数值与无定义点（分母为零）"
+        ]
+      },
+      {
+        "branch": "9.2 三角函数的诱导公式（p.35–40）",
+        "items": [
+          "周期消去：\\(\\theta + k\\cdot 360^\\circ\\)（\\(2k\\pi\\)）与 \\(\\theta\\) 同名函数值相等",
+          "负角公式：\\(\\cos(-\\theta) = \\cos\\theta\\)（偶函数），\\(\\sin(-\\theta),\\; \\tan(-\\theta)\\) 提负号",
+          "“奇变偶不变，符号看象限”：\\(k\\cdot 90^\\circ \\pm \\theta\\) 统一通则",
+          "三角形内角关系：\\(A+B+C = 180^\\circ\\) 与半角余角转换"
+        ]
+      },
+      {
+        "branch": "9.3 三角函数的图像（p.41–53）",
+        "items": [
+          "三基本图像：\\(\\sin x,\\; \\cos x\\)（波幅 1，周期 \\(2\\pi\\)）；\\(\\tan x\\)（周期 \\(\\pi\\)，渐近线，无最值）",
+          "变换公式 \\(y = a\\sin(bx+c)+d\\)：先提 \\(b\\) 得 \\(b(x + \\frac{c}{b})\\) 再左右平移",
+          "读图求解析式：先定 \\(d, |a|\\)，再由周期定 \\(b\\)，最后代极值点定 \\(c\\)"
+        ]
+      },
+      {
+        "branch": "9.4 反三角函数（p.53–62）",
+        "items": [
+          "主值区间：\\(\\sin^{-1}x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)；\\(\\cos^{-1}x \\in [0, \\pi]\\)；\\(\\tan^{-1}x \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)",
+          "非对称特例：\\(\\cos^{-1}(-x) = \\pi - \\cos^{-1}x\\)（不能直接提负号！）",
+          "区间还原：已知 \\(\\sin x\\) 或 \\(\\cos x\\) 求指定非主值区间角（如 \\(\\pi < x < 2\\pi\\)）"
+        ]
+      }
+    ]
+  },
+  "paperFocus": [
+    "**高数 II 第 10 热门 · 校内期末第 4 热门**：几乎每次高一期末考与高数 II 统考都会以“选择题 + 简算/作答大题”组合出现。",
+    "**不求角求值 & 多解象限讨论**：已知 \\(\\sin\\theta = \\frac{4}{5}\\)（未告知象限！）或已知 \\(\\sec\\alpha = -\\frac{17}{15}\\) 求其他三角函数值，**未限定象限时必须分两象限写出两组答案**（如教材例3、习题 9.1 第5题）。",
+    "**诱导公式化简与代数代换**：给出含 \\(\\frac{3\\pi}{2} - \\theta\\)、\\(270^\\circ - \\alpha\\) 的分式化简求值，或给出 \\(\\cos 140^\\circ = k\\)（或 \\(\\cos(\\theta + \\frac{2\\pi}{5}) = p\\)）用字母表示另一角三角函数值（教材总复习题9 第7、12题）。",
+    "**读图求解析式 & 反三角主值避坑**：从正余弦波形（含潮汐、简谐振动实际情境）读取最值、周期求出 \\(a, b, c, d\\)；辨析 \\(\\sin^{-1}x\\) 定义域 \\([-1,1]\\) 及 \\(\\tan^{-1}(\\tan\\frac{3\\pi}{4}) = -\\frac{\\pi}{4}\\)（不是 \\(\\frac{3\\pi}{4}\\)！）。"
+  ],
+  "solvingWorkflow": [
+    "第1步 · 画直角坐标系定象限：已知三角比求其余比值时，先用 ASTC 圈出所有可能象限；画出 \\(P(x, y)\\) 直角三角形，\\(r > 0\\) 永远取正，\\(x, y\\) 依象限严格带正负号！",
+    "第2步 · 化任意角按三板斧：先减/加 \\(2k\\pi\\)（或 \\(360^\\circ k\\)）消大角，再化 \\(k\\cdot\\frac{\\pi}{2} \\pm \\theta\\)，用“奇变偶不变（看 \\(k\\)），符号看象限（看**原函数**在原角象限 ASTC）”一步到位。",
+    "第3步 · 读三角图抓四参数：先找最大值 \\(M\\) 与最小值 \\(m\\) 算出 \\(d = \\frac{M+m}{2}\\) 和 \\(|a| = \\frac{M-m}{2}\\)；再从相邻波峰间距（或半周期两倍）求 \\(T\\) 得 \\(b = \\frac{2\\pi}{T}\\)；最后代图上已知特征点求相移 \\(c\\)。",
+    "第4步 · 算反三角先查双域：先查输入值是否在定义域 \\([-1, 1]\\) 内，再把输出死锁在主值区间 \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)、\\([0, \\pi]\\) 或 \\((-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\) 内；若求非主值区间角，先算相伴锐角再按目标象限补 \\(\\pi\\) 或 \\(2\\pi\\)。"
+  ],
+  "questionTypes": [
+    "已知终边点 \\(P(x,y)\\) 或已知一个三角函数值（含/不含象限条件）求其余三角函数值",
+    "不使用计算器求任意角精确值及诱导公式分式化简、参数代换（如用 \\(k\\) 表示）",
+    "三角函数图像变换作图（含绝对值翻折 \\(y = |\\sin x|\\)）及看图反求 \\(a, b, c, d\\) 与物理/潮汐应用",
+    "反三角函数定义域判定、特殊值计算及复合化简 \\(\\tan^{-1}(\\tan\\alpha)\\) / 特定区间反三角表示角"
+  ],
+  "scoringNotes": [
+    "已知某三角函数值（未告知象限）时，漏掉第二组可能象限的解会直接扣去一半分数！",
+    "使用诱导公式时，若题目给定 \\(\\theta\\) 在具体象限（如第二象限），注意“符号看象限”口诀**依然要把 \\(\\theta\\) 暂时假想成锐角**来决定公式本身的恒等正负号，切勿带入 \\(\\theta\\) 自身符号双重抵消！",
+    "作三角函数草图时，必须清楚标出坐标原点、振幅上下界（虚线）、一个完整周期内的关键点横坐标（如 \\(\\frac{\\pi}{2}, \\pi, \\frac{3\\pi}{2}, 2\\pi\\)）及正切曲线的垂直渐近线。",
+    "写反三角函数结果时，若题目未要求角度，默认使用**弧度**表示，且不得将 \\(\\cos^{-1}(-\\frac{1}{2})\\) 错写成 \\(-\\frac{\\pi}{3}\\)（必须在 \\([0, \\pi]\\) 内取 \\(\\frac{2\\pi}{3}\\)）。"
+  ],
+  "pastPapers": [],
+  "vid": [
+    {
+      "t": "单位圆、ASTC象限符号与“奇变偶不变”彻底讲透",
+      "q": "任意角三角函数 单位圆 ASTC 诱导公式 奇变偶不变"
+    },
+    {
+      "t": "三角函数图像变换 y=Asin(ωx+φ)+k 与反三角主值",
+      "q": "三角函数图像 周期 振幅 相移 反三角函数主值区间"
+    }
+  ],
+  "sections": [
+    {
+      "id": "9.1",
+      "t": "任意角的三角函数",
+      "anchor": {
+        "pages": "高一下 第9章 p.24–35",
+        "syllabus": "9.1 任意角的三角函数定义与符号",
+        "examScopes": [
+          "sem1_final",
+          "pre_exam",
+          "sem2_final",
+          "uec"
+        ],
+        "examWeight": "高数 II 与校内期末必考基础（象限判断、ASTC符号、多象限分类求值与相伴锐角）",
+        "terms": [
+          "单位圆 (unit circle)",
+          "正弦 (sine) / 余弦 (cosine) / 正切 (tangent)",
+          "余切 (cotangent) / 正割 (secant) / 余割 (cosecant)",
+          "相伴锐角 / 参考角 (associated acute / reference angle)"
+        ],
+        "prerequisites": [
+          "第8章任意角终边相同角与弧度制",
+          "直角坐标系四象限正负符号及勾股定理"
+        ],
+        "goals": [
+          "掌握任意角六大三角函数的坐标定义（\\(x, y, r\\)）及单位圆解释 \\(P(\\cos\\theta, \\sin\\theta)\\)",
+          "熟练使用 ASTC 口诀判断任意角（含大于 \\(360^\\circ\\)、负角与无圈弧度角）的三角函数正负",
+          "会用“相伴锐角法”不借助计算器求任意特殊角三角函数值，并在缺象限条件时完整分类讨论"
+        ]
+      },
+      "concepts": [
+        {
+          "kind": "definition",
+          "title": "六大三角函数的坐标定义与单位圆模型",
+          "pageRef": "高一下 p.26–28",
+          "body": [
+            "将任意角 \\(\\theta\\) 顶点置于原点、始边置于正 \\(x\\) 轴，在终边上任取异于原点的一点 \\(P(x, y)\\)，记到原点距离 **\\(r = \\sqrt{x^2 + y^2} > 0\\)**（\\(r\\) 恒正！），则定义：<br>\\(\\sin\\theta = \\frac{y}{r}\\)，\\(\\cos\\theta = \\frac{x}{r}\\)，\\(\\tan\\theta = \\frac{y}{x}\\ (x \\ne 0)\\)；<br>其倒数函数分别为：\\(\\operatorname{cosec}\\theta = \\frac{r}{y}\\ (y \\ne 0)\\)，\\(\\sec\\theta = \\frac{r}{x}\\ (x \\ne 0)\\)，\\(\\cot\\theta = \\frac{x}{y}\\ (y \\ne 0)\\)。",
+            "若取半径 \\(r = 1\\) 的**单位圆**，终边交圆于 \\(P(x, y)\\)，则直接有 **\\(x = \\cos\\theta,\\; y = \\sin\\theta\\)**（即单位圆上的点横坐标就是余弦、纵坐标就是正弦）。"
+          ],
+          "takeaway": "记住坐标决定正负：**\\(r\\) 永远为正**，正弦看纵坐标 \\(y\\)，余弦看横坐标 \\(x\\)，正切看斜率 \\(\\frac{y}{x}\\)！"
+        },
+        {
+          "kind": "law",
+          "title": "ASTC 四象限符号口诀 & 相伴锐角转化两步法",
+          "pageRef": "高一下 p.29–33",
+          "body": [
+            "**ASTC 象限正值规律**（按第 I → II → III → IV 象限逆时针记忆）：<br>• 第 I 象限 **A (All)**：所有三角函数全为正；<br>• 第 II 象限 **S (Sine)**：只有 \\(\\sin\\theta\\) 与 \\(\\operatorname{cosec}\\theta\\) 为正；<br>• 第 III 象限 **T (Tangent)**：只有 \\(\\tan\\theta\\) 与 \\(\\cot\\theta\\) 为正；<br>• 第 IV 象限 **C (Cosine)**：只有 \\(\\cos\\theta\\) 与 \\(\\sec\\theta\\) 为正。",
+            "**相伴锐角（参考角 \\(\\alpha\\)）求值两步法**：无论角 \\(\\theta\\) 落在第几象限，其终边与 **\\(x\\) 轴**（切记不是 \\(y\\) 轴！）所夹的锐角称为相伴锐角 \\(\\alpha\\)。求任意角 \\(\\theta\\) 的三角函数值时：① 先判 \\(\\theta\\) 所在象限，按 ASTC 定**正负号**；② 再算与 \\(x\\) 轴夹角 \\(\\alpha\\) 的锐角函数值。轴线角（\\(0^\\circ, 90^\\circ, 180^\\circ, 270^\\circ\\)）不属于任何象限，用单位圆点 \\((1,0),(0,1),(-1,0),(0,-1)\\) 直接读出，分母为 \\(0\\) 时**没有定义**。"
+          ],
+          "takeaway": "相伴锐角永远夹在**终边与 \\(x\\) 轴**之间（绝对不能拿与 \\(y\\) 轴夹角当参考角！）。"
+        },
+        {
+          "kind": "table",
+          "title": "9.1 题目特征 -> 第一步动作 触发器速查表",
+          "pageRef": "高一下 p.24–35",
+          "body": [
+            "遇到任意角判断象限、坐标求值与无象限已知条件时，按此表立即动作："
+          ],
+          "table": {
+            "headers": [
+              "题目特征",
+              "经典失分点",
+              "第一步动作"
+            ],
+            "rows": [
+              [
+                "给定纯实数弧度角如 \\(\\tan 4\\) 或 \\(-2\\)，判正负或象限",
+                "把 \\(4\\) 当成 \\(4^\\circ\\) 或不会估 \\(\\pi\\) 区间",
+                "立刻比对轴线弧度：\\(\\frac{\\pi}{2}\\approx 1.57\\), \\(\\pi\\approx 3.14\\), \\(\\frac{3\\pi}{2}\\approx 4.71\\), \\(2\\pi\\approx 6.28\\)"
+              ],
+              [
+                "已知一个三角函数值（如 \\(\\sin\\theta = \\frac{4}{5}\\)），**未告知象限**求其余值",
+                "只画第一象限直角三角形，漏掉另一个符号也符合的象限",
+                "用 ASTC 圈出**两个**符合正负的象限，分别标出带正负号的 \\((x, y)\\) 分两组作答"
+              ],
+              [
+                "已知 \\(\\tan\\theta\\) 且知终边在第二/三/四象限，求 \\(\\sin\\theta, \\cos\\theta\\)",
+                "把 \\(x\\) 或 \\(y\\) 写成正数再代入而没看象限符号",
+                "按该象限符号特征写出含符号的 \\((x, y)\\)，算 \\(r = \\sqrt{x^2+y^2} > 0\\)，再套坐标定义"
+              ],
+              [
+                "角终边落在坐标轴上（如 \\(90^\\circ, \\pi, \\frac{3\\pi}{2}\\)）求 \\(\\tan\\theta, \\sec\\theta\\) 等",
+                "乱写无穷大或当成 \\(0\\)",
+                "标出单位圆交点坐标，凡分母为 \\(0\\)（\\(\\tan 90^\\circ, \\sec 90^\\circ, \\cot 0^\\circ, \\csc 180^\\circ\\)）一律写“**没有定义**”"
+              ]
+            ]
+          },
+          "takeaway": "缺象限条件必分两象限作答；纯数字角先比 \\(1.57, 3.14, 4.71, 6.28\\)！"
+        }
+      ],
+      "formulas": [
+        {
+          "title": "任意角六大三角函数坐标定义式",
+          "tex": "\\sin\\theta = \\frac{y}{r}, \\quad \\cos\\theta = \\frac{x}{r}, \\quad \\tan\\theta = \\frac{y}{x} \\;(x\\ne 0), \\quad \\operatorname{cosec}\\theta = \\frac{r}{y}, \\quad \\sec\\theta = \\frac{r}{x}, \\quad \\cot\\theta = \\frac{x}{y}",
+          "plain": "在终边任取点 P(x, y)，r = √(x² + y²) > 0，正弦为 y/r，余弦为 x/r，正切为 y/x，余割正割余切分别为三者倒数。",
+          "conditions": "r > 0 恒成立；分母对应坐标不可为零（即轴线角上某些函数无定义）。",
+          "note": "切记单位圆上 \\(r = 1\\)，交点坐标直接就是 \\((\\cos\\theta, \\sin\\theta)\\)。",
+          "pageRef": "高一下 p.26, 28"
+        },
+        {
+          "title": "相伴锐角（参考角）与同终边转化通式",
+          "tex": "\\text{I: } \\alpha = \\theta, \\quad \\text{II: } \\alpha = 180^\\circ - \\theta, \\quad \\text{III: } \\alpha = \\theta - 180^\\circ, \\quad \\text{IV: } \\alpha = 360^\\circ - \\theta \\quad (0^\\circ < \\theta < 360^\\circ)",
+          "plain": "相伴锐角 α 是角 θ 的终边与 x 轴正半轴或负半轴之间所夹的锐角。",
+          "conditions": "先把任意角通过加减 360°k（或 2kπ）归入 [0°, 360°) 区间。",
+          "note": "任何三角函数值的绝对值恒等于相伴锐角 \\(\\alpha\\) 的同名三角函数值，正负号由 ASTC 决定。",
+          "pageRef": "高一下 p.30–32"
+        }
+      ],
+      "pitfalls": [
+        {
+          "title": "未给出象限时只写第一象限（或只取正根）而漏解",
+          "wrong": "已知 \\(\\sec\\alpha = -\\frac{17}{15}\\)（未指明象限），由 \\(\\cos\\alpha = -\\frac{15}{17}\\) 令 \\(x = -15, r = 17\\)，直接算 \\(y = \\sqrt{17^2 - (-15)^2} = 8\\)，只答一组解 \\(\\sin\\alpha = \\frac{8}{17}\\)。",
+          "diagnosis": "\\(\\cos\\alpha < 0\\) 时终边可以在**第二象限**（\\(y = +8\\)），也可以在**第三象限**（\\(y = -8\\)）！",
+          "right": "必须分两种情况作答：① 第二象限：\\(y = 8 \\implies \\sin\\alpha = \\frac{8}{17},\\; \\tan\\alpha = -\\frac{8}{15}\\)；② 第三象限：\\(y = -8 \\implies \\sin\\alpha = -\\frac{8}{17},\\; \\tan\\alpha = \\frac{8}{15}\\)（教材习题 9.1 第5题）。",
+          "checkRule": "看到“不求出角 \\(\\theta\\)，求……值”，第一秒扫描题干有没有限定象限，**没限定必出两组解**！"
+        },
+        {
+          "title": "用“终边与 \\(y\\) 轴夹角”误充当相伴锐角，或把含字母终边坐标的符号弄反",
+          "wrong": "计算 \\(\\sin 210^\\circ\\) 时取与 \\(270^\\circ\\) 的差 \\(60^\\circ\\) 得 \\(-\\sin 60^\\circ\\)；或已知点 \\((-6, y)\\) 在终边上且 \\(\\cos\\theta = -\\frac{4}{5}\\)，得出 \\(y = \\frac{9}{2}\\) 后忘了负值 \\(-\\frac{9}{2}\\)。",
+          "diagnosis": "相伴锐角只能是终边与 **\\(x\\) 轴**（\\(180^\\circ\\) 或 \\(360^\\circ\\)）所夹锐角；且给定 \\(x = -6 < 0\\) 只能排除一、四象限，二、三象限均满足 \\(x < 0\\)。",
+          "right": "\\(210^\\circ\\) 在第三象限，与 \\(180^\\circ\\) 相差 \\(30^\\circ\\)，故 \\(\\sin 210^\\circ = -\\sin 30^\\circ = -\\frac{1}{2}\\)；而总复习题9 第2题由 \\(\\frac{-6}{\\sqrt{36+y^2}} = -\\frac{4}{5}\\) 解得 \\(y^2 = \\frac{81}{4}\\)，故 \\(y = \\frac{9}{2}\\)（二象限，\\(\\tan\\theta = -\\frac{3}{4}\\)）或 \\(y = -\\frac{9}{2}\\)（三象限，\\(\\tan\\theta = \\frac{3}{4}\\)）。",
+          "checkRule": "找参考角永远用 **\\(180^\\circ\\) 或 \\(360^\\circ\\)（\\(\\pi\\) 或 \\(2\\pi\\)）加减**，别去凑 \\(90^\\circ\\) 或 \\(270^\\circ\\)！"
+        }
+      ],
+      "examples": [
+        {
+          "label": "例 9.1.1",
+          "tier": "L2",
+          "tierLabel": "L2 教材坐标与符号综合",
+          "title": "含参数终边坐标与象限限定求三角函数值",
+          "prompt": "（改编自教材 p.34 习题 9.1 第6题 & p.60 总复习题9 第2题）<br>(1) 已知 \\(P(-6, y)\\) 是角 \\(\\theta\\) 终边上一点，且 \\(\\cos\\theta = -\\frac{4}{5}\\)，求 \\(y\\) 及 \\(\\tan\\theta\\) 的值；<br>(2) 若 \\(\\sin\\theta = k\\)（其中 \\(-1 < k < 0\\) 且 \\(\\cos\\theta > 0\\)），用 \\(k\\) 表示 \\(\\tan\\theta\\) 的值。",
+          "clues": [
+            "(1) 中 \\(x = -6\\) 既可能在第二象限也可能在第三象限，平方开方后有两解",
+            "(2) 先由 \\(\\sin\\theta < 0\\) 与 \\(\\cos\\theta > 0\\) 唯一锁定 \\(\\theta\\) 在第四象限，再令 \\(r = 1, y = k\\)"
+          ],
+          "given": "(1) \\(P(-6, y)\\), \\(\\cos\\theta = -\\frac{4}{5}\\)；(2) \\(\\sin\\theta = k < 0, \\cos\\theta > 0\\)",
+          "strategy": "套用坐标定义 \\(\\cos\\theta = \\frac{x}{r}\\) 与 \\(\\sin\\theta = \\frac{y}{r}\\)，先确定所在象限以决定未知坐标符号。",
+          "principle": "\\(r = \\sqrt{x^2 + y^2} > 0\\)；ASTC 判定坐标正负。",
+          "steps": [
+            "对 (1)：由 \\(x = -6\\)，\\(r = \\sqrt{(-6)^2 + y^2} = \\sqrt{36 + y^2}\\)。代入 \\(\\cos\\theta = \\frac{-6}{\\sqrt{36 + y^2}} = -\\frac{4}{5}\\)，得 \\(\\sqrt{36 + y^2} = \\frac{30}{4} = \\frac{15}{2}\\)。两边平方得 \\(36 + y^2 = \\frac{225}{4} \\implies y^2 = \\frac{81}{4} \\implies y = \\pm \\frac{9}{2}\\)。当 \\(y = \\frac{9}{2}\\)（二象限）时，\\(\\tan\\theta = \\frac{9/2}{-6} = -\\frac{3}{4}\\)；当 \\(y = -\\frac{9}{2}\\)（三象限）时，\\(\\tan\\theta = \\frac{-9/2}{-6} = \\frac{3}{4}\\)。",
+            "对 (2)：因为 \\(\\sin\\theta = k < 0\\) 且 \\(\\cos\\theta > 0\\)，由 ASTC 知 \\(\\theta\\) 属于**第四象限**（\\(x > 0, y < 0\\)）。在单位圆上取 \\(r = 1\\)，则 \\(y = k\\)，故 \\(x = +\\sqrt{1 - k^2}\\)（第四象限取正！）。因此 \\(\\tan\\theta = \\frac{y}{x} = \\frac{k}{\\sqrt{1 - k^2}}\\)。"
+          ],
+          "answer": "(1) \\(y = \\frac{9}{2},\\; \\tan\\theta = -\\frac{3}{4}\\) 或 \\(y = -\\frac{9}{2},\\; \\tan\\theta = \\frac{3}{4}\\)；(2) \\(\\tan\\theta = \\frac{k}{\\sqrt{1 - k^2}}\\)。",
+          "markingPoints": [
+            "第(1)题由 \\(\\cos\\theta\\) 列方程解出 \\(y = \\pm \\frac{9}{2}\\)（2分）",
+            "对应算出两组 \\(\\tan\\theta = \\mp \\frac{3}{4}\\)（1分）",
+            "第(2)题锁定第四象限取 \\(x = +\\sqrt{1 - k^2}\\) 得 \\(\\frac{k}{\\sqrt{1 - k^2}}\\)（2分）"
+          ],
+          "verification": "核对 (2)：因为 \\(k < 0\\) 而 \\(\\sqrt{1-k^2} > 0\\)，所以分式 \\(\\frac{k}{\\sqrt{1-k^2}} < 0\\)，正符合第四象限 \\(\\tan\\theta < 0\\)！对照教材 p.235 与 p.238 答案完全一致。",
+          "pitfall": "在 (2) 中看到 \\(k < 0\\) 便画蛇添足在根号前多加一个负号变成 \\(-\\frac{k}{\\sqrt{1-k^2}}\\)（负负得正变成第一象限了！）。"
+        },
+        {
+          "label": "例 9.1.2",
+          "tier": "L3",
+          "tierLabel": "L3 相伴锐角综合计算",
+          "title": "不用计算器求多角混合精确值 & 同正弦方程多解",
+          "prompt": "（综合教材 p.35 习题 9.1 第8、10题）不使用计算器：<br>(1) 计算 \\(\\sin\\frac{25\\pi}{6} + \\cos\\frac{25\\pi}{6} + \\tan\\left(-\\frac{25\\pi}{4}\\right) - \\cos 2\\pi\\)；<br>(2) 若 \\(0^\\circ \\le \\theta \\le 360^\\circ\\)，且 \\(\\sec\\theta = -\\sec 34^\\circ\\)，求 \\(\\theta\\) 的所有可能值。",
+          "clues": [
+            "先把每个大角减去 \\(2k\\pi\\) 化入 \\([0, 2\\pi)\\)，再找相伴锐角",
+            "\\(\\sec\\theta = -\\sec 34^\\circ < 0\\)，对应余弦为负的哪两个象限？"
+          ],
+          "given": "(1) 弧度三角混合式；(2) \\(\\sec\\theta = -\\sec 34^\\circ\\)，\\(0^\\circ \\le \\theta \\le 360^\\circ\\)",
+          "strategy": "周期降角 → 相伴锐角定值 → ASTC 定符号；第二问先定象限再用 \\(180^\\circ \\pm \\alpha\\) 求角。",
+          "principle": "终边相同角三角函数相等；\\(\\sec\\theta\\) 与 \\(\\cos\\theta\\) 同号。",
+          "steps": [
+            "对 (1)：逐项降角：<br>① \\(\\frac{25\\pi}{6} = 4\\pi + \\frac{\\pi}{6}\\)，故 \\(\\sin\\frac{25\\pi}{6} = \\sin\\frac{\\pi}{6} = \\frac{1}{2}\\)，\\(\\cos\\frac{25\\pi}{6} = \\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}\\)。<br>② \\(-\\frac{25\\pi}{4} = -6\\pi - \\frac{\\pi}{4}\\)，与 \\(-\\frac{\\pi}{4}\\)（第四象限）终边相同，故 \\(\\tan\\left(-\\frac{25\\pi}{4}\\right) = -\\tan\\frac{\\pi}{4} = -1\\)。<br>③ \\(\\cos 2\\pi = 1\\)。<br>合计：\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2} - 1 - 1 = \\frac{-3 + \\sqrt{3}}{2}\\)。",
+            "对 (2)：因为 \\(\\sec 34^\\circ > 0\\)，所以 \\(\\sec\\theta = -\\sec 34^\\circ < 0\\)。由 ASTC，\\(\\sec\\theta\\)（与 \\(\\cos\\theta\\)）为负的象限是**第二象限**与**第三象限**，且相伴锐角为 \\(34^\\circ\\)。因此：<br>第二象限：\\(\\theta = 180^\\circ - 34^\\circ = 146^\\circ\\)；<br>第三象限：\\(\\theta = 180^\\circ + 34^\\circ = 214^\\circ\\)。"
+          ],
+          "answer": "(1) \\(\\frac{-3 + \\sqrt{3}}{2}\\)；(2) \\(\\theta = 146^\\circ\\) 或 \\(214^\\circ\\)。",
+          "markingPoints": [
+            "正确化简 \\(\\frac{25\\pi}{6}\\) 与 \\(-\\frac{25\\pi}{4}\\) 各项数值（2分）",
+            "合并得精确分数 \\(\\frac{-3 + \\sqrt{3}}{2}\\)（1分）",
+            "第(2)题锁定二、三象限并用 \\(180^\\circ \\mp 34^\\circ\\) 得两解（2分）"
+          ],
+          "verification": "对照教材 p.235 习题 9.1 第8(b)、10(c) 题官方答案完全一致。",
+          "pitfall": "在 (2) 中误以为 \\(\\sec\\theta = -\\sec 34^\\circ\\) 只有一个解 \\(\\theta = -34^\\circ\\)（首先 \\(\\sec(-34^\\circ)=+\\sec 34^\\circ\\) 符号就错了，且不在 \\([0^\\circ, 360^\\circ]\\) 内）。"
+        }
+      ],
+      "practice": [
+        {
+          "id": "math9-9.1-q1",
+          "tier": "L1",
+          "tierLabel": "L1 基础辨析",
+          "examStyle": "校内小测 选择题",
+          "q": "已知角 \\(\\theta\\) 的终边经过点 \\(P(-8, -6)\\)，则 \\(\\sin\\theta + \\cos\\theta\\) 的值为（　）",
+          "options": [
+            "A. \\(\\frac{7}{5}\\)",
+            "B. \\(-\\frac{7}{5}\\)",
+            "C. \\(\\frac{1}{5}\\)",
+            "D. \\(-\\frac{1}{5}\\)"
+          ],
+          "correctOption": "B",
+          "clues": [
+            "先求 \\(r = \\sqrt{(-8)^2 + (-6)^2} > 0\\)"
+          ],
+          "given": "\\(x = -8, y = -6\\)",
+          "method": "坐标定义直接求 \\(r, \\sin\\theta, \\cos\\theta\\)",
+          "principle": "\\(\\sin\\theta = \\frac{y}{r},\\; \\cos\\theta = \\frac{x}{r}\\)。",
+          "steps": [
+            "\\(r = \\sqrt{(-8)^2 + (-6)^2} = \\sqrt{100} = 10\\)。",
+            "\\(\\sin\\theta = \\frac{-6}{10} = -\\frac{3}{5}\\)，\\(\\cos\\theta = \\frac{-8}{10} = -\\frac{4}{5}\\)。",
+            "\\(\\sin\\theta + \\cos\\theta = -\\frac{3}{5} - \\frac{4}{5} = -\\frac{7}{5}\\)，选 B。"
+          ],
+          "ans": "B",
+          "markingPoints": [
+            "正确保留 \\(x, y\\) 负号并求得 \\(-\\frac{7}{5}\\)（1分）"
+          ],
+          "verification": "第三象限角正弦与余弦皆负。",
+          "pitfall": "算完绝对值忘记第三象限负号错选 A。"
+        },
+        {
+          "id": "math9-9.1-q2",
+          "tier": "L2",
+          "tierLabel": "L2 期末高频",
+          "examStyle": "期末考 选择题",
+          "q": "若 \\(\\frac{\\sin\\theta}{\\cot\\theta} < 0\\) 且 \\(\\cos\\theta \\cdot \\operatorname{cosec}\\theta < 0\\)，则角 \\(\\theta\\) 属于第几象限？（　）",
+          "options": [
+            "A. 第一象限",
+            "B. 第二象限",
+            "C. 第三象限",
+            "D. 第四象限"
+          ],
+          "correctOption": "B",
+          "clues": [
+            "先结合两不等式各自代表哪两个象限，再取交集"
+          ],
+          "given": "\\(\\frac{\\sin\\theta}{\\cot\\theta} < 0\\) 且 \\(\\cos\\theta \\cdot \\operatorname{cosec}\\theta < 0\\)",
+          "method": "ASTC 象限交集排除法",
+          "principle": "\\(\\cot\\theta\\) 与 \\(\\tan\\theta\\) 同号，\\(\\operatorname{cosec}\\theta\\) 与 \\(\\sin\\theta\\) 同号。",
+          "steps": [
+            "由 \\(\\frac{\\sin\\theta}{\\cot\\theta} < 0\\) 知 \\(\\sin\\theta\\) 与 \\(\\tan\\theta\\) 异号（一象限同正，四象限同负，故必在**第二或第三象限**）。",
+            "由 \\(\\cos\\theta \\cdot \\operatorname{cosec}\\theta < 0\\) 知 \\(\\cos\\theta\\) 与 \\(\\sin\\theta\\) 异号（必在**第二或第四象限**）。",
+            "取两者公共象限：第二象限，选 B。"
+          ],
+          "ans": "B",
+          "markingPoints": [
+            "分别求出两不等式对应的两象限并取交集得第二象限（2分）"
+          ],
+          "verification": "验证二象限：\\(\\sin > 0, \\cos < 0, \\cot < 0, \\operatorname{cosec} > 0\\)，两式均负，吻合。",
+          "pitfall": "错把第三象限的 \\(\\sin < 0, \\cot > 0\\) 当成异号而选 C（忽略第二条件里三象限 \\(\\cos\\theta\\) 与 \\(\\operatorname{cosec}\\theta\\) 同负相乘为正）。"
+        },
+        {
+          "id": "math9-9.1-q3",
+          "tier": "L3",
+          "tierLabel": "L3 多象限分类",
+          "examStyle": "Paper 2 / 期末大题",
+          "q": "（改编自教材 p.60 总复习题9 第4–5题）<br>(1) 已知 \\(4\\tan\\theta = -3\\)，且 \\(\\cos\\theta < 0\\)，在不求出角 \\(\\theta\\) 的条件下，求 \\(\\frac{5\\sin\\theta + 4\\sec\\theta}{3\\cot\\theta + 10\\cos\\theta}\\) 的值；<br>(2) 若 \\(\\sin\\alpha = -\\frac{5}{13}\\)（未指明象限），求 \\(\\cos\\alpha\\) 及 \\(\\tan\\alpha\\) 的所有可能值。",
+          "clues": [
+            "(1) 先定象限再取终边点坐标 \\(P(x, y)\\) 代入计算",
+            "(2) 未指明象限，\\(\\sin\\alpha < 0\\) 对应第三与第四象限"
+          ],
+          "given": "(1) \\(\\tan\\theta = -\\frac{3}{4}, \\cos\\theta < 0\\)；(2) \\(\\sin\\alpha = -\\frac{5}{13}\\)",
+          "method": "象限定位 + 勾股定坐标 + 分类讨论",
+          "principle": "坐标定义下，只需知道象限与一个函数值即可求出其余五函数值。",
+          "steps": [
+            "对 (1)：由 \\(\\tan\\theta = -\\frac{3}{4} < 0\\) 且 \\(\\cos\\theta < 0\\)，知 \\(\\theta\\) 在**第二象限**（\\(x < 0, y > 0\\)）。取 \\(x = -4, y = 3\\)，则 \\(r = \\sqrt{(-4)^2 + 3^2} = 5\\)。从而 \\(\\sin\\theta = \\frac{3}{5},\\; \\cos\\theta = -\\frac{4}{5},\\; \\sec\\theta = -\\frac{5}{4},\\; \\cot\\theta = -\\frac{4}{3}\\)。代入原式：分子 \\(= 5(\\frac{3}{5}) + 4(-\\frac{5}{4}) = 3 - 5 = -2\\)；分母 \\(= 3(-\\frac{4}{3}) + 10(-\\frac{4}{5}) = -4 - 8 = -12\\)。故原式 \\(= \\frac{-2}{-12} = \\frac{1}{6}\\)。",
+            "对 (2)：因为 \\(\\sin\\alpha = -\\frac{5}{13} < 0\\)，所以 \\(\\alpha\\) 属于**第三或第四象限**。取 \\(y = -5, r = 13\\)，则 \\(|x| = \\sqrt{13^2 - (-5)^2} = 12\\)。<br>① 若 \\(\\alpha\\) 在第三象限，\\(x = -12\\)，得 \\(\\cos\\alpha = -\\frac{12}{13},\\; \\tan\\alpha = \\frac{5}{12}\\)；<br>② 若 \\(\\alpha\\) 在第四象限，\\(x = 12\\)，得 \\(\\cos\\alpha = \\frac{12}{13},\\; \\tan\\alpha = -\\frac{5}{12}\\)。"
+          ],
+          "ans": "(1) \\(\\frac{1}{6}\\)；(2) \\(\\cos\\alpha = -\\frac{12}{13},\\; \\tan\\alpha = \\frac{5}{12}\\) 或 \\(\\cos\\alpha = \\frac{12}{13},\\; \\tan\\alpha = -\\frac{5}{12}\\)。",
+          "markingPoints": [
+            "第(1)题锁定第二象限求得各函数值并化简得 \\(\\frac{1}{6}\\)（3分）",
+            "第(2)题完整分第三与第四象限写出两组答案（2分）"
+          ],
+          "verification": "对照教材 p.238 总复习题9 第5题答案 \\(\\frac{1}{6}\\) 完全一致。",
+          "pitfall": "在 (1) 中误取第四象限 \\((4, -3)\\)；在 (2) 中漏掉第三象限负 \\(\\cos\\alpha\\)。"
+        },
+        {
+          "id": "math9-9.1-q4",
+          "tier": "L4",
+          "tierLabel": "L4 压轴探究",
+          "examStyle": "方程与象限综合大题",
+          "q": "（改编自教材 p.60 总复习题9 第6、9题）<br>(1) 已知 \\(\\frac{13\\cos x + 1}{2 - 4\\cos x} = 3\\)，且 \\(\\tan x < 0\\)，在不求出角 \\(x\\) 的条件下，求 \\(\\sin x\\) 与 \\(\\operatorname{cosec} x\\) 的值；<br>(2) 已知直角 \\(\\triangle ABC\\) 中 \\(\\angle C = 90^\\circ\\)，\\(BC = 2\\)，点 \\(D\\) 在 \\(AC\\) 边上且 \\(DC = t\\)（\\(t > 0\\)），延长 \\(AD\\) 至 \\(C\\) 构成钝角 \\(\\angle BDA\\)，用 \\(t\\) 表示 \\(\\sin\\angle BDA\\) 及 \\(\\cot\\angle BDA\\) 的值。",
+          "clues": [
+            "(1) 先解关于 \\(\\cos x\\) 的一次方程，看其正负后再结合 \\(\\tan x < 0\\) 唯一锁定象限",
+            "(2) \\(\\angle BDA = 180^\\circ - \\angle BDC\\)，利用邻补角关系求钝角正弦与余切！"
+          ],
+          "given": "(1) 分式方程与 \\(\\tan x < 0\\)；(2) \\(\\text{Rt}\\triangle BCD\\) 中 \\(BC=2, DC=t\\)",
+          "method": "解方程定三角比 → ASTC 锁象限；构造直角 \\(\\triangle BCD\\) 用互补角转换",
+          "principle": "邻补角 \\(\\sin(180^\\circ - \\beta) = \\sin\\beta\\)，\\(\\cot(180^\\circ - \\beta) = -\\cot\\beta\\)。",
+          "steps": [
+            "1. 对 (1)：去分母得 \\(13\\cos x + 1 = 3(2 - 4\\cos x) = 6 - 12\\cos x\\)，移项得 \\(25\\cos x = 5 \\implies \\cos x = \\frac{1}{5} > 0\\)（且满足分母 \\(2 - \\frac{4}{5} \\ne 0\\)）。",
+            "2. 因为 \\(\\cos x > 0\\) 且 \\(\\tan x < 0\\)，故 \\(x\\) 属于**第四象限**，因此 \\(\\sin x < 0\\)。取 \\(x_P = 1, r = 5\\)，得 \\(y_P = -\\sqrt{25 - 1} = -2\\sqrt{6}\\)，故 \\(\\sin x = -\\frac{2\\sqrt{6}}{5}\\)，\\(\\operatorname{cosec} x = -\\frac{5\\sqrt{6}}{12}\\)。",
+            "3. 对 (2)：在 \\(\\text{Rt}\\triangle BCD\\) 中，斜边 \\(BD = \\sqrt{t^2 + 4}\\)，锐角 \\(\\angle BDC\\) 满足 \\(\\sin\\angle BDC = \\frac{2}{\\sqrt{t^2+4}}\\)，\\(\\cot\\angle BDC = \\frac{t}{2}\\)。因为 \\(\\angle BDA = 180^\\circ - \\angle BDC\\) 为第二象限钝角，相伴锐角即 \\(\\angle BDC\\)，故 \\(\\sin\\angle BDA = \\frac{2}{\\sqrt{t^2+4}}\\)（正），\\(\\cot\\angle BDA = -\\frac{t}{2}\\)（负）。"
+          ],
+          "ans": "(1) \\(\\sin x = -\\frac{2\\sqrt{6}}{5}\\)，\\(\\operatorname{cosec} x = -\\frac{5\\sqrt{6}}{12}\\)；(2) \\(\\sin\\angle BDA = \\frac{2}{\\sqrt{t^2+4}}\\)，\\(\\cot\\angle BDA = -\\frac{t}{2}\\)。",
+          "markingPoints": [
+            "解分式方程得 \\(\\cos x = \\frac{1}{5}\\) 并锁第四象限（2分）",
+            "求得 \\(\\sin x = -\\frac{2\\sqrt{6}}{5}\\) 与有理化余割值（1分）",
+            "在 (2) 中准确识别钝角 \\(\\angle BDA\\) 余切取负号 \\(-\\frac{t}{2}\\)（2分）"
+          ],
+          "verification": "对照教材 p.235 习题 9.1 第9题及 p.238 总复习题9 第6题官方答案完全一致。",
+          "pitfall": "在 (2) 中忽略 \\(\\angle BDA\\) 是钝角，把 \\(\\cot\\angle BDA\\) 错写成正数 \\(\\frac{t}{2}\\)。"
+        }
+      ],
+      "cheatSheet": [
+        "坐标定义：\\(r = \\sqrt{x^2+y^2} > 0\\)，\\(\\sin\\theta = \\frac{y}{r},\\; \\cos\\theta = \\frac{x}{r},\\; \\tan\\theta = \\frac{y}{x}\\)；单位圆交点即 \\((\\cos\\theta, \\sin\\theta)\\)。",
+        "ASTC 口诀：**I 全正、II sin 正、III tan 正、IV cos 正**；缺象限条件必分两象限作答！",
+        "相伴锐角永远夹在**终边与 \\(x\\) 轴**之间；轴线角分母为零直接写“没有定义”。"
+      ],
+      "quiz": {
+        "q": "不使用计算器，求 \\(\\sin 300^\\circ\\)、\\(\\tan(-150^\\circ)\\) 与 \\(\\sec 180^\\circ\\) 的值。",
+        "given": "三个任意角函数值",
+        "method": "利用象限 ASTC 定符号 + 相伴锐角（或单位圆交点）求值",
+        "principle": "任意角三角函数值等于相伴锐角函数值附带原象限 ASTC 符号。",
+        "steps": [
+          "\\(300^\\circ\\) 在第四象限，相伴锐角 \\(60^\\circ\\)，故 \\(\\sin 300^\\circ = -\\sin 60^\\circ = -\\frac{\\sqrt{3}}{2}\\)。",
+          "\\(-150^\\circ\\) 在第三象限，相伴锐角 \\(30^\\circ\\)，故 \\(\\tan(-150^\\circ) = +\\tan 30^\\circ = \\frac{\\sqrt{3}}{3}\\)。",
+          "\\(180^\\circ\\) 落在负 \\(x\\) 轴，单位圆交点 \\((-1, 0)\\)，故 \\(\\sec 180^\\circ = \\frac{1}{\\cos 180^\\circ} = -1\\)。"
+        ],
+        "ans": "\\(\\sin 300^\\circ = -\\frac{\\sqrt{3}}{2}\\)；\\(\\tan(-150^\\circ) = \\frac{\\sqrt{3}}{3}\\)；\\(\\sec 180^\\circ = -1\\)。"
+      },
+      "kbEntryIds": [
+        "math-s1-ch09-01"
+      ],
+      "diagrams": [
+        {
+          "src": "assets/fig/v2/math09-unit-circle-astc.svg",
+          "alt": "单位圆三角函数定义、ASTC四象限正负符号与诱导公式口诀图",
+          "caption": "图 9.1 单位圆坐标定义、ASTC 四象限符号分布与“奇变偶不变，符号看象限”流程",
+          "pageRef": "高一下 第9章 9.1 & 9.2"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "t": "三角函数的诱导公式",
+      "anchor": {
+        "pages": "高一下 第9章 p.35–40",
+        "syllabus": "9.2 三角函数的诱导公式",
+        "examScopes": [
+          "sem1_final",
+          "pre_exam",
+          "sem2_final",
+          "uec"
+        ],
+        "examWeight": "高数 II 第 10 热门 · 校内期末必考大题（负角/半周/直角诱导化简、字母代换与三角形内角恒等）",
+        "terms": [
+          "诱导公式 (reduction formulas)",
+          "余函数 (cofunction)",
+          "奇变偶不变，符号看象限"
+        ],
+        "prerequisites": [
+          "9.1 任意角三角函数坐标定义与 ASTC 四象限符号"
+        ],
+        "goals": [
+          "掌握负角、\\(90^\\circ \\pm \\theta\\)、\\(180^\\circ \\pm \\theta\\)、\\(270^\\circ \\pm \\theta\\) 共七组核心诱导公式的推导与互化",
+          "熟练运用“奇变偶不变，符号看象限”通则秒杀任意 \\(k \\cdot 90^\\circ \\pm \\theta\\)（或 \\(k\\cdot\\frac{\\pi}{2} \\pm \\theta\\)）形式",
+          "能在 \\(\\triangle ABC\\) 内角和 \\(180^\\circ\\) 约束与字母代换题（如已知 \\(\\sin 10^\\circ = k\\)）中灵活匹配诱导角度"
+        ]
+      },
+      "concepts": [
+        {
+          "kind": "law",
+          "title": "通则本质：“奇变偶不变，符号看象限”",
+          "pageRef": "高一下 p.36–37",
+          "body": [
+            "任何形如 \\(k \\cdot 90^\\circ \\pm \\theta\\) 或 \\(k\\cdot\\frac{\\pi}{2} \\pm \\theta\\)（\\(k \\in \\mathbb{Z}\\)）的三角函数化简，都可以浓缩为十个字——**“奇变偶不变，符号看象限”**：",
+            "① **奇变偶不变（看 \\(k\\)）**：若 \\(k\\) 是**偶数**（如 \\(0^\\circ, 180^\\circ, 360^\\circ\\) 或 \\(\\pi, 2\\pi\\)），函数名称保持不变；若 \\(k\\) 是**奇数**（如 \\(90^\\circ, 270^\\circ\\) 或 \\(\\frac{\\pi}{2}, \\frac{3\\pi}{2}\\)），则变为对应的**余函数**（\\(\\sin \\leftrightarrow \\cos\\)，\\(\\tan \\leftrightarrow \\cot\\)，\\(\\sec \\leftrightarrow \\operatorname{cosec}\\)）。",
+            "② **符号看象限（看原角、原函数）**：在推公式时，一律**假定 \\(\\theta\\) 为第一象限锐角**，判断原角 \\(k\\cdot 90^\\circ \\pm \\theta\\) 落在第几象限，再看**变化前的原函数**在该象限的 ASTC 正负号，加在等号右边！"
+          ],
+          "takeaway": "绝对铁律：正负号永远由**变化前的原函数**决定（例如算 \\(\\cos(90^\\circ+\\theta)\\) 时，\\(90^\\circ+\\theta\\) 在第 II 象限，是原函数 \\(\\cos\\) 为负，所以结果是 \\(-\\sin\\theta\\)，绝不是看变形后的 \\(\\sin\\)！）。"
+        },
+        {
+          "kind": "mechanism",
+          "title": "负角（-θ）与大角先化简策略 & 三角形内角转化",
+          "pageRef": "高一下 p.37–39",
+          "body": [
+            "**负角与反序角处理（教材例7(b)）**：遇到 \\(\\tan(-\\theta - 180^\\circ)\\) 或 \\(\\operatorname{cosec}(-\\theta - \\frac{3\\pi}{2})\\) 这类“\\(-\\theta\\) 在前”的式子，先在括号内提负号利用奇偶性（\\(\\cos(-\\alpha) = \\cos\\alpha\\)，其余五个皆提负号 \\(f(-\\alpha) = -f(\\alpha)\\)），或直接给角加上 \\(2\\pi\\) / \\(360^\\circ\\) 的整数倍（例如 \\(-\\theta - 180^\\circ + 360^\\circ = 180^\\circ - \\theta\\)），立刻化回正的 \\(k\\cdot 90^\\circ \\pm \\theta\\)！",
+            "**三角形内角诱导（教材例8、随堂 9.2b）**：在 \\(\\triangle ABC\\) 中有 \\(A + B + C = 180^\\circ\\)（即 \\(\\pi\\)），由此衍生高频转化：\\(\\sin(A+B) = \\sin C\\)，\\(\\cos(A+B) = -\\cos C\\)，\\(\\tan(A+B) = -\\tan C\\)；半角则互余：\\(\\sin\\frac{A+B}{2} = \\cos\\frac{C}{2}\\)，\\(\\cot\\frac{B+C}{2} = \\tan\\frac{A}{2}\\)。"
+          ],
+          "takeaway": "遇到 \\((-\\theta - 180^\\circ)\\) 这种倒序角，直接加 \\(360^\\circ\\) 变成 \\((180^\\circ - \\theta)\\)，零失误不绕弯！"
+        },
+        {
+          "kind": "table",
+          "title": "9.2 题目特征 -> 第一步动作 触发器速查表",
+          "pageRef": "高一下 p.35–40",
+          "body": [
+            "面对各种伪装的诱导公式题，照下表秒定第一步："
+          ],
+          "table": {
+            "headers": [
+              "题目特征",
+              "易错陷阱",
+              "第一步动作"
+            ],
+            "rows": [
+              [
+                "括号内含负角或超过 \\(360^\\circ / 2\\pi\\)（如 \\(\\sec(\\frac{7\\pi}{2} - \\theta)\\)、\\(\\operatorname{cosec}(-\\theta - \\frac{3\\pi}{2})\\)）",
+                "直接数 \\(k\\) 时正负号和 \\(\\pm\\theta\\) 符号一起看晕",
+                "先在角内部**加上 \\(2\\pi k\\)（或 \\(360^\\circ k\\)）**使其主轴落在 \\(0, \\frac{\\pi}{2}, \\pi, \\frac{3\\pi}{2}\\)，再套口诀"
+              ],
+              [
+                "已知某个特定小角值（如 \\(\\sin 10^\\circ = k\\) 或 \\(\\cos 140^\\circ = k\\)），用字母表示大角",
+                "不知如何拆角，或者求异名函数时漏判所求角正负",
+                "把目标角写成 \\(n\\cdot 90^\\circ \\pm \\alpha\\)（\\(\\alpha\\) 为已知锐角或小角）；若需 \\(\\sin \\leftrightarrow \\cos\\) 转化则先画锐角直角三角形再用原角象限加负号"
+              ],
+              [
+                "已知某诱导复合角值如 \\(\\cos(\\theta + \\frac{2\\pi}{5}) = p\\)，求 \\(\\cos(\\frac{3\\pi}{5} - \\theta)\\)（总复习第12题）",
+                "硬拆两角和差公式，算半天陷入死胡同",
+                "**把两个角相加或相减**凑出 \\(\\pi\\) 或 \\(\\frac{\\pi}{2}\\)！这里 \\((\\theta + \\frac{2\\pi}{5}) + (\\frac{3\\pi}{5} - \\theta) = \\pi\\)，即互补！"
+              ],
+              [
+                "出现互补/互余成对角度（如 \\(\\tan 75^\\circ \\tan 15^\\circ\\) 或 \\(\\sin 68^\\circ \\sin 22^\\circ + \\cos 112^\\circ \\sin 428^\\circ\\)）",
+                "死算数值或套错二倍角",
+                "把大角或余角统一化成小角（\\(75^\\circ = 90^\\circ - 15^\\circ \\implies \\tan 75^\\circ = \\cot 15^\\circ\\)），立刻互消或凑 \\(\\sin^2 + \\cos^2 = 1\\)"
+              ]
+            ]
+          },
+          "takeaway": "双角代数代换题（如总复习9 第12题）永远先做“**两角相加、两角相减**”找 \\(\\frac{\\pi}{2}\\) 或 \\(\\pi\\) 关系！"
+        }
+      ],
+      "formulas": [
+        {
+          "title": "负角公式与半周（π ± θ）诱导公式（偶不变）",
+          "tex": "\\sin(-\\theta) = -\\sin\\theta, \\quad \\cos(-\\theta) = \\cos\\theta, \\quad \\sin(\\pi + \\theta) = -\\sin\\theta, \\quad \\cos(\\pi - \\theta) = -\\cos\\theta, \\quad \\tan(\\pi + \\theta) = \\tan\\theta",
+          "plain": "负角余弦不变、正弦正切提负号；加减 π（180°）函数名不变，符号按原角所在象限 ASTC 定。",
+          "conditions": "θ 为任意使函数有意义的角。",
+          "note": "同终边公式 \\(\\sin(\\theta + 2k\\pi) = \\sin\\theta\\) 常作降角第一步。",
+          "pageRef": "高一下 p.35, 37"
+        },
+        {
+          "title": "直角半整数倍（π/2 ± θ 与 3π/2 ± θ）诱导公式（奇变）",
+          "tex": "\\sin\\left(\\frac{\\pi}{2} \\pm \\theta\\right) = \\cos\\theta, \\quad \\cos\\left(\\frac{\\pi}{2} + \\theta\\right) = -\\sin\\theta, \\quad \\sin\\left(\\frac{3\\pi}{2} \\pm \\theta\\right) = -\\cos\\theta, \\quad \\tan\\left(\\frac{3\\pi}{2} - \\theta\\right) = \\cot\\theta",
+          "plain": "k = 1 或 k = 3（奇数倍 90°）时，函数名变余函数（sin↔cos, tan↔cot），符号仍由原函数在原角象限的正负决定。",
+          "conditions": "推导与记忆时一律先假定 θ 为锐角。",
+          "note": "验证技巧：取 \\(\\theta = 10^\\circ\\) 代入，例如 \\(90^\\circ + 10^\\circ = 100^\\circ\\)（II 象限），\\(\\cos 100^\\circ < 0\\)，故 \\(\\cos(90^\\circ + \\theta) = -\\sin\\theta\\)。",
+          "pageRef": "高一下 p.37"
+        }
+      ],
+      "pitfalls": [
+        {
+          "title": "“符号看象限”看成变化后的新函数，导致符号正负反了",
+          "wrong": "化简 \\(\\cos(270^\\circ - \\theta)\\) 时，先把 \\(\\cos\\) 变成 \\(\\sin\\)，然后看 \\(270^\\circ - \\theta\\) 在第三象限，想“第三象限 \\(\\sin\\) 负，对了”；但遇到 \\(\\cos(90^\\circ + \\theta)\\) 时，变成 \\(\\sin\\) 后看第二象限 \\(\\sin\\) 为正，错写成 \\(+\\sin\\theta\\)！",
+          "diagnosis": "正负号必须看**变形前的原函数**（即题目给出的 \\(\\cos\\)）在原角象限的正负，与变形后的 \\(\\sin\\) 无关！",
+          "right": "对 \\(\\cos(90^\\circ + \\theta)\\)：原角 \\(90^\\circ + \\theta\\) 在第二象限，**原函数 \\(\\cos\\)** 在第二象限为负，奇数倍 \\(90^\\circ\\) 变余函数，故结果为 **\\(-\\sin\\theta\\)**。",
+          "checkRule": "牢记顺序：**先判原函数原象限正负定号，再变或不变函数名**！"
+        },
+        {
+          "title": "已知 \\(\\theta\\) 本身为钝角/第三象限角时，用诱导公式时把 \\(\\theta\\) 自身象限代进去",
+          "wrong": "题干说“已知 \\(\\frac{\\pi}{2} < \\theta < \\pi\\)”，化简 \\(\\sin(\\pi + \\theta)\\) 时心想“\\(\\theta\\) 是第二象限角，那 \\(\\pi + \\theta\\) 就在第四象限，所以……”或者重复加两次负号。",
+          "diagnosis": "诱导公式 \\(\\sin(\\pi + \\theta) = -\\sin\\theta\\) 是对**任意角 \\(\\theta\\)** 恒成立的恒等式！口诀里“把 \\(\\theta\\) 看成锐角”只是为了确定公式本身写 \\(+\\) 还是 \\(-\\) 的助记手段，和题目里 \\(\\theta\\) 实际在第几象限无关。",
+          "right": "第一步先无条件用恒等式把 \\(\\sin(\\pi + \\theta)\\) 写成 \\(-\\sin\\theta\\)；第二步求具体数值时，才代入题设 \\(\\frac{\\pi}{2} < \\theta < \\pi\\) 确定 \\(\\sin\\theta > 0\\)。",
+          "checkRule": "恒等化简阶段**一律把 \\(\\theta\\) 当锐角**，化简完只剩纯 \\(\\theta\\) 后再用象限求值！"
+        }
+      ],
+      "examples": [
+        {
+          "label": "例 9.2.1",
+          "tier": "L2",
+          "tierLabel": "L2 教材诱导化简精讲",
+          "title": "诱导公式复合分式化简与非计算器抵消求值",
+          "prompt": "（改编自教材 p.40 习题 9.2 第1(c)题 & p.61 总复习题9 第8(e)题）化简下列各式：<br>(1) \\(\\frac{\\cot\\left(\\frac{3\\pi}{2} - \\theta\\right) + \\tan(3\\pi + \\theta)}{\\sin(2\\pi + \\theta)\\operatorname{cosec}\\left(\\frac{\\pi}{2} - \\theta\\right)}\\)；<br>(2) \\(\\frac{\\sin^2(\\alpha + \\pi)\\cos(\\pi + \\alpha)\\cot(\\alpha - 2\\pi)}{\\tan(\\pi + \\alpha)\\cos^3(-\\alpha - \\pi)}\\)。",
+          "clues": [
+            "遇到 \\(3\\pi + \\theta\\) 先减 \\(2\\pi\\) 化为 \\(\\pi + \\theta\\)；遇到 \\((-\\alpha - \\pi)\\) 先加 \\(2\\pi\\) 化为 \\(\\pi - \\alpha\\)",
+            "利用 \\(\\sin\\) 与 \\(\\operatorname{cosec}\\)、\\(\\tan\\) 与 \\(\\cot\\) 的商倒关系化简"
+          ],
+          "given": "两个含诱导角的多项三角分式",
+          "strategy": "逐个模块用“先减 \\(2k\\pi\\) + 奇变偶不变，符号看象限”化简成单一角 \\(\\theta\\) 或 \\(\\alpha\\)，再代数约分。",
+          "principle": "平方项 \\(\\sin^2(\\alpha+\\pi) = (-\\sin\\alpha)^2 = \\sin^2\\alpha\\) 恒消去外侧负号；三次方则保留负号。",
+          "steps": [
+            "对 (1)：<br>• \\(\\cot(\\frac{3\\pi}{2} - \\theta) = \\tan\\theta\\)（\\(k=3\\) 奇变，III 象限 cot 正）；<br>• \\(\\tan(3\\pi + \\theta) = \\tan(\\pi + \\theta) = \\tan\\theta\\)（周期 \\(\\pi\\)）；<br>• \\(\\sin(2\\pi + \\theta) = \\sin\\theta\\)；\\(\\operatorname{cosec}(\\frac{\\pi}{2} - \\theta) = \\sec\\theta = \\frac{1}{\\cos\\theta}\\)。<br>代入原式 \\(= \\frac{\\tan\\theta + \\tan\\theta}{\\sin\\theta \\cdot \\frac{1}{\\cos\\theta}} = \\frac{2\\tan\\theta}{\\tan\\theta} = 2\\)。",
+            "对 (2)：<br>• \\(\\sin(\\alpha + \\pi) = -\\sin\\alpha \\implies \\sin^2(\\alpha+\\pi) = \\sin^2\\alpha\\)；<br>• \\(\\cos(\\pi + \\alpha) = -\\cos\\alpha\\)；<br>• \\(\\cot(\\alpha - 2\\pi) = \\cot\\alpha\\)；<br>• \\(\\tan(\\pi + \\alpha) = \\tan\\alpha\\)；<br>• \\(\\cos(-\\alpha - \\pi) = \\cos(\\alpha + \\pi) = -\\cos\\alpha \\implies \\cos^3(-\\alpha-\\pi) = -\\cos^3\\alpha\\)。<br>代入原式 \\(= \\frac{(\\sin^2\\alpha)(-\\cos\\alpha)(\\frac{\\cos\\alpha}{\\sin\\alpha})}{(\\frac{\\sin\\alpha}{\\cos\\alpha})(-\\cos^3\\alpha)} = \\frac{-\\sin\\alpha\\cos^2\\alpha}{-\\sin\\alpha\\cos^2\\alpha} = 1\\)。"
+          ],
+          "answer": "(1) \\(2\\)；(2) \\(1\\)。",
+          "markingPoints": [
+            "准确化简 (1) 分子 \\(2\\tan\\theta\\) 与分母 \\(\\tan\\theta\\) 得 \\(2\\)（2分）",
+            "准确保留 (2) 中 \\(\\cos^3(-\\alpha-\\pi) = -\\cos^3\\alpha\\) 的负号（2分）",
+            "商倒化简约分得 \\(1\\)（1分）"
+          ],
+          "verification": "代入特殊角 \\(\\theta = \\frac{\\pi}{4}\\) 与 \\(\\alpha = \\frac{\\pi}{6}\\) 核对：式(1) \\(\\frac{1+1}{\\frac{\\sqrt{2}}{2}\\cdot\\sqrt{2}} = 2\\)；式(2) 分子分母同号相等为 \\(1\\)。",
+          "pitfall": "在 (2) 中把 \\(\\cos^3(-\\alpha-\\pi)\\) 的奇次幂负号弄丢，算成 \\(-1\\)。"
+        },
+        {
+          "label": "例 9.2.2",
+          "tier": "L3",
+          "tierLabel": "L3 诱导与字母代换（教材压轴）",
+          "title": "非锐角条件诱导求值 & 两角互补/互余代数代换",
+          "prompt": "（教材 p.40 习题 9.2 第5题 & p.61 总复习题9 第12题）<br>(1) 已知 \\(\\frac{\\sec(\\pi - \\theta)}{3\\cot(\\frac{\\pi}{2} + \\theta)} = \\frac{1}{2}\\)，且 \\(\\frac{\\pi}{2} < \\theta < \\pi\\)，不求出角 \\(\\theta\\)，求 \\(\\cos\\theta\\) 的值；<br>(2) 已知 \\(\\frac{\\pi}{10} < \\theta < \\frac{3\\pi}{5}\\) 且 \\(\\cos\\left(\\theta + \\frac{2\\pi}{5}\\right) = p\\)，以 \\(p\\) 表示 \\(\\cos\\left(\\frac{3\\pi}{5} - \\theta\\right)\\)。",
+          "clues": [
+            "(1) 先用诱导公式把 \\(\\sec(\\pi-\\theta)\\) 与 \\(\\cot(\\frac{\\pi}{2}+\\theta)\\) 化简为纯 \\(\\theta\\) 的函数再解方程",
+            "(2) 注意 \\(\\left(\\theta + \\frac{2\\pi}{5}\\right) + \\left(\\frac{3\\pi}{5} - \\theta\\right) = \\pi\\)，两角之和恰好为 \\(\\pi\\)！"
+          ],
+          "given": "(1) 诱导分式方程，\\(\\theta\\) 在 II 象限；(2) \\(\\cos(\\theta + \\frac{2\\pi}{5}) = p\\)",
+          "strategy": "先消诱导结构，再利用三角关系或互补角公式 \\(\\cos(\\pi - \\alpha) = -\\cos\\alpha\\) 一步代换。",
+          "principle": "互补两角余弦互为相反数：\\(\\cos(\\pi - \\alpha) = -\\cos\\alpha\\)。",
+          "steps": [
+            "对 (1)：由诱导公式，\\(\\sec(\\pi - \\theta) = -\\sec\\theta = -\\frac{1}{\\cos\\theta}\\)；\\(\\cot(\\frac{\\pi}{2} + \\theta) = -\\tan\\theta = -\\frac{\\sin\\theta}{\\cos\\theta}\\)。代入原方程得：\\(\\frac{-1/\\cos\\theta}{3(-\\sin\\theta/\\cos\\theta)} = \\frac{1}{3\\sin\\theta} = \\frac{1}{2} \\implies \\sin\\theta = \\frac{2}{3}\\)。又因 \\(\\frac{\\pi}{2} < \\theta < \\pi\\)（第二象限），故 \\(\\cos\\theta < 0\\)，于是 \\(\\cos\\theta = -\\sqrt{1 - \\sin^2\\theta} = -\\sqrt{1 - \\frac{4}{9}} = -\\frac{\\sqrt{5}}{3}\\)。",
+            "对 (2)：观察角度结构，令 \\(\\alpha = \\theta + \\frac{2\\pi}{5}\\)，则所求角为 \\(\\frac{3\\pi}{5} - \\theta = \\pi - \\left(\\theta + \\frac{2\\pi}{5}\\right) = \\pi - \\alpha\\)。因此，直接应用互补诱导公式：\\(\\cos\\left(\\frac{3\\pi}{5} - \\theta\\right) = \\cos(\\pi - \\alpha) = -\\cos\\alpha = -p\\)。"
+          ],
+          "answer": "(1) \\(-\\frac{\\sqrt{5}}{3}\\)；(2) \\(-p\\)。",
+          "markingPoints": [
+            "第(1)题化简得 \\(\\frac{1}{3\\sin\\theta} = \\frac{1}{2} \\implies \\sin\\theta = \\frac{2}{3}\\)（2分）",
+            "由第二象限取负值算出 \\(\\cos\\theta = -\\frac{\\sqrt{5}}{3}\\)（1分）",
+            "第(2)题发现两角互补关系 \\(\\frac{3\\pi}{5} - \\theta = \\pi - (\\theta + \\frac{2\\pi}{5})\\) 并得出 \\(-p\\)（2分）"
+          ],
+          "verification": "对照教材 p.235 习题 9.2 第5题及 p.238 总复习题9 第12题答案完全一致。",
+          "pitfall": "在 (1) 中求出 \\(\\sin\\theta = \\frac{2}{3}\\) 后漏掉第二象限负号写出 \\(+\\frac{\\sqrt{5}}{3}\\)；在 (2) 中盲目用 \\(\\sqrt{1-p^2}\\) 走偏。"
+        }
+      ],
+      "practice": [
+        {
+          "id": "math9-9.2-q1",
+          "tier": "L1",
+          "tierLabel": "L1 基础化简",
+          "examStyle": "校内小测 选择题",
+          "q": "化简 \\(\\cos(270^\\circ + \\theta) + \\sin(180^\\circ + \\theta)\\) 的结果是（　）",
+          "options": [
+            "A. \\(2\\sin\\theta\\)",
+            "B. \\(-2\\sin\\theta\\)",
+            "C. \\(0\\)",
+            "D. \\(2\\cos\\theta\\)"
+          ],
+          "correctOption": "C",
+          "clues": [
+            "分别使用“奇变偶不变，符号看象限”化简两项"
+          ],
+          "given": "\\(\\cos(270^\\circ + \\theta) + \\sin(180^\\circ + \\theta)\\)",
+          "method": "诱导公式逐项化简",
+          "principle": "IV 象限 \\(\\cos\\) 正且 \\(270^\\circ\\) 变函数；III 象限 \\(\\sin\\) 负且 \\(180^\\circ\\) 不变函数。",
+          "steps": [
+            "\\(\\cos(270^\\circ + \\theta) = +\\sin\\theta\\)（IV 象限 \\(\\cos > 0\\)，奇变）。",
+            "\\(\\sin(180^\\circ + \\theta) = -\\sin\\theta\\)（III 象限 \\(\\sin < 0\\)，偶不变）。",
+            "相加得 \\(\\sin\\theta - \\sin\\theta = 0\\)，选 C。"
+          ],
+          "ans": "C",
+          "markingPoints": [
+            "两项符号与函数名变化均正确得 0（1分）"
+          ],
+          "verification": "令 \\(\\theta = 30^\\circ\\)：\\(\\cos 300^\\circ + \\sin 210^\\circ = \\frac{1}{2} - \\frac{1}{2} = 0\\)。",
+          "pitfall": "误将 \\(\\cos(270^\\circ + \\theta)\\) 写成 \\(-\\sin\\theta\\)。"
+        },
+        {
+          "id": "math9-9.2-q2",
+          "tier": "L2",
+          "tierLabel": "L2 期末高频",
+          "examStyle": "期末考 选择题",
+          "q": "已知 \\(\\cos 140^\\circ = k\\)（\\(k < 0\\)），则 \\(\\tan 40^\\circ\\) 用 \\(k\\) 表示为（　）",
+          "options": [
+            "A. \\(\\frac{\\sqrt{1 - k^2}}{k}\\)",
+            "B. \\(-\\frac{\\sqrt{1 - k^2}}{k}\\)",
+            "C. \\(\\frac{k}{\\sqrt{1 - k^2}}\\)",
+            "D. \\(-\\frac{k}{\\sqrt{1 - k^2}}\\)"
+          ],
+          "correctOption": "B",
+          "clues": [
+            "先由 \\(\\cos 140^\\circ = -\\cos 40^\\circ\\) 求出 \\(\\cos 40^\\circ = -k > 0\\)！"
+          ],
+          "given": "\\(\\cos 140^\\circ = k < 0\\)",
+          "method": "补角诱导转 \\(40^\\circ\\)，再结合 \\(k < 0\\) 检验表达式正负号",
+          "principle": "\\(\\tan 40^\\circ > 0\\)，且 \\(\\cos 40^\\circ = -k > 0\\)。",
+          "steps": [
+            "\\(\\cos 140^\\circ = \\cos(180^\\circ - 40^\\circ) = -\\cos 40^\\circ = k \\implies \\cos 40^\\circ = -k > 0\\)。",
+            "因为 \\(40^\\circ\\) 是锐角，\\(\\sin 40^\\circ = +\\sqrt{1 - \\cos^2 40^\\circ} = \\sqrt{1 - k^2} > 0\\)。",
+            "因此 \\(\\tan 40^\\circ = \\frac{\\sin 40^\\circ}{\\cos 40^\\circ} = \\frac{\\sqrt{1 - k^2}}{-k} = -\\frac{\\sqrt{1 - k^2}}{k}\\)，选 B。"
+          ],
+          "ans": "B",
+          "markingPoints": [
+            "正确利用 \\(\\cos 40^\\circ = -k\\) 且 \\(\\sin 40^\\circ = \\sqrt{1-k^2}\\)（1分）",
+            "比出 \\(-\\frac{\\sqrt{1-k^2}}{k}\\)（正值）选 B（1分）"
+          ],
+          "verification": "对照教材 p.60 总复习题9 第7题答案一致；因 \\(k < 0\\)，所以 \\(-\\frac{\\sqrt{1-k^2}}{k} > 0\\)，完全吻合 \\(\\tan 40^\\circ > 0\\)！",
+          "pitfall": "错选 A（忘了 \\(k\\) 本身是负数，\\(\\frac{\\sqrt{1-k^2}}{k}\\) 是负值！）。"
+        },
+        {
+          "id": "math9-9.2-q3",
+          "tier": "L3",
+          "tierLabel": "L3 诱导证明与计算",
+          "examStyle": "Paper 2 / 期末大题",
+          "q": "(1) 不用计算器，计算 \\(\\sin 420^\\circ \\cos 750^\\circ + \\sin(-330^\\circ)\\cos(-660^\\circ)\\)；<br>(2) 已知 \\(A, B, C\\) 是 \\(\\triangle ABC\\) 的三个内角，求证：\\(\\tan\\frac{A + C}{4} = -\\tan\\frac{3\\pi + B}{4}\\)。",
+          "clues": [
+            "(1) 先对所有角度加减 \\(360^\\circ\\) 的倍数化入 \\([0^\\circ, 360^\\circ)\\)",
+            "(2) 利用 \\(A + C = \\pi - B\\) 消去 \\(A, C\\)，看括号内与 \\(\\pi\\) 的差"
+          ],
+          "given": "(1) 角度积和式；(2) \\(A + B + C = \\pi\\)",
+          "method": "同终边降角 + 负角转正；内角和代换 + \\(\\pi\\) 诱导公式",
+          "principle": "\\(\\tan(\\pi - \\alpha) = -\\tan\\alpha\\)。",
+          "steps": [
+            "1. 对 (1)：\\(\\sin 420^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\)；\\(\\cos 750^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}\\)；\\(\\sin(-330^\\circ) = \\sin 30^\\circ = \\frac{1}{2}\\)；\\(\\cos(-660^\\circ) = \\cos 60^\\circ = \\frac{1}{2}\\)。原式 \\(= \\frac{\\sqrt{3}}{2}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{2}\\cdot\\frac{1}{2} = \\frac{3}{4} + \\frac{1}{4} = 1\\)。",
+            "2. 对 (2)：在 \\(\\triangle ABC\\) 中，\\(A + B + C = \\pi \\implies A + C = \\pi - B\\)。",
+            "3. 左式 \\(= \\tan\\frac{\\pi - B}{4}\\)。观察右式内角 \\(\\frac{3\\pi + B}{4} = \\pi - \\frac{\\pi - B}{4}\\)。",
+            "4. 因此 \\(-\\tan\\frac{3\\pi + B}{4} = -\\tan\\left(\\pi - \\frac{\\pi - B}{4}\\right) = -\\left(-\\tan\\frac{\\pi - B}{4}\\right) = \\tan\\frac{A + C}{4}\\)，左式 = 右式，得证。"
+          ],
+          "ans": "(1) \\(1\\)；(2) 证明如上。",
+          "markingPoints": [
+            "正确化简 (1) 四个大角/负角并算得 \\(1\\)（2分）",
+            "在 (2) 中用 \\(A+C = \\pi - B\\) 并凑出 \\(\\frac{3\\pi+B}{4} = \\pi - \\frac{\\pi-B}{4}\\)（2分）",
+            "正确应用 \\(\\tan(\\pi - \\alpha) = -\\tan\\alpha\\) 完成证明（1分）"
+          ],
+          "verification": "对照教材 p.61 总复习题9 第8(a) 与第10题完全一致。",
+          "pitfall": "在 (2) 中写 \\(A + B + C = 180^\\circ\\) 时把分母的 \\(4\\) 忘了跟着除（误写成 \\(\\frac{\\pi}{2}\\)）。"
+        },
+        {
+          "id": "math9-9.2-q4",
+          "tier": "L4",
+          "tierLabel": "L4 压轴综合",
+          "examStyle": "高数 II 统考压轴",
+          "q": "（教材 p.61 总复习题9 第9题）已知函数 \\(f(\\theta) = \\frac{2\\sin^3\\theta + \\cos^2\\left(\\theta + \\frac{\\pi}{2}\\right) + 2\\sin(-\\theta - \\pi)}{2 + 2\\sin^2\\theta - \\sin(-\\theta)}\\)。不使用计算器，化简 \\(f(\\theta)\\) 并求 \\(f\\left(\\frac{2030\\pi}{3}\\right)\\) 的值。",
+          "clues": [
+            "先用诱导公式分别化简 \\(\\cos(\\theta + \\frac{\\pi}{2})\\)、\\(\\sin(-\\theta - \\pi)\\) 与 \\(\\sin(-\\theta)\\)",
+            "分子提出公因式 \\(\\sin\\theta\\) 后看是否能与分母约分！最后再把 \\(\\frac{2030\\pi}{3}\\) 化入 \\([0, 2\\pi)\\)"
+          ],
+          "given": "\\(f(\\theta)\\) 诱导有理分式，自变量 \\(\\frac{2030\\pi}{3}\\)",
+          "method": "诱导公式化简 → 分子提取公因式因式分解约分 → 周期降角求值",
+          "principle": "\\(\\cos(\\theta + \\frac{\\pi}{2}) = -\\sin\\theta\\)；\\(\\sin(-\\theta - \\pi) = \\sin(\\theta + \\pi - 2\\pi) = \\sin\\theta\\)（或 \\(-\\sin(\\pi+\\theta) = \\sin\\theta\\)）。",
+          "steps": [
+            "1. 逐项诱导化简：<br>• \\(\\cos^2\\left(\\theta + \\frac{\\pi}{2}\\right) = (-\\sin\\theta)^2 = \\sin^2\\theta\\)；<br>• \\(\\sin(-\\theta - \\pi) = -\\sin(\\pi + \\theta) = \\sin\\theta\\)；<br>• \\(\\sin(-\\theta) = -\\sin\\theta\\)。",
+            "2. 代入 \\(f(\\theta)\\) 并因式分解：<br>\\(f(\\theta) = \\frac{2\\sin^3\\theta + \\sin^2\\theta + 2\\sin\\theta}{2 + 2\\sin^2\\theta + \\sin\\theta} = \\frac{\\sin\\theta(2\\sin^2\\theta + \\sin\\theta + 2)}{2\\sin^2\\theta + \\sin\\theta + 2}\\)。",
+            "3. 因为 \\(2\\sin^2\\theta + \\sin\\theta + 2 = 2\\left(\\sin\\theta + \\frac{1}{4}\\right)^2 + \\frac{15}{8} > 0\\) 恒不为零，可直接约分得：\\(f(\\theta) = \\sin\\theta\\)。",
+            "4. 周期降角：\\(\\frac{2030\\pi}{3} = \\frac{2028\\pi + 2\\pi}{3} = 676\\pi + \\frac{2\\pi}{3}\\)（注意 \\(676\\) 是偶数，即 \\(338 \\times 2\\pi\\)！）。",
+            "5. 求值：\\(f\\left(\\frac{2030\\pi}{3}\\right) = \\sin\\left(676\\pi + \\frac{2\\pi}{3}\\right) = \\sin\\frac{2\\pi}{3} = \\frac{\\sqrt{3}}{2}\\)。"
+          ],
+          "ans": "\\(f(\\theta) = \\sin\\theta\\)；\\(f\\left(\\frac{2030\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}\\)。",
+          "markingPoints": [
+            "全部三项诱导公式化简正确（2分）",
+            "分子提 \\(\\sin\\theta\\) 与分母约分化简得 \\(f(\\theta) = \\sin\\theta\\)（2分）",
+            "将 \\(\\frac{2030\\pi}{3}\\) 拆为 \\(676\\pi + \\frac{2\\pi}{3}\\) 求得 \\(\\frac{\\sqrt{3}}{2}\\)（2分）"
+          ],
+          "verification": "对照教材 p.238 总复习题9 第9题官方答案 \\(\\frac{\\sqrt{3}}{2}\\) 完全一致！",
+          "pitfall": "在诱导步把 \\(\\sin(-\\theta - \\pi)\\) 错化为 \\(-\\sin\\theta\\) 导致分子无法与分母约分；或者把 \\(676\\pi\\) 看错成奇数倍 \\(\\pi\\)。"
+        }
+      ],
+      "cheatSheet": [
+        "终极十字诀：**奇变偶不变（看 \\(k\\)），符号看象限（看原角下原函数 ASTC）**。",
+        "遇倒序负角（如 \\(-\\theta - \\pi\\)）先加 \\(2\\pi\\) 化为 \\(\\pi - \\theta\\)；求双角代换先算“两角之和/差”。",
+        "三角形内角关系：\\(\\sin(A+B) = \\sin C\\)，\\(\\cos(A+B) = -\\cos C\\)，\\(\\sin\\frac{A+B}{2} = \\cos\\frac{C}{2}\\)。"
+      ],
+      "quiz": {
+        "q": "化简 \\(\\frac{\\sin(180^\\circ + \\alpha)\\cos(90^\\circ - \\alpha)}{\\tan(360^\\circ - \\alpha)\\sin(270^\\circ + \\alpha)}\\)。",
+        "given": "四项诱导角",
+        "method": "逐项套用“奇变偶不变，符号看象限”",
+        "principle": "180°, 360° 不变名；90°, 270° 变余函数。",
+        "steps": [
+          "\\(\\sin(180^\\circ + \\alpha) = -\\sin\\alpha\\)；\\(\\cos(90^\\circ - \\alpha) = \\sin\\alpha\\)。",
+          "\\(\\tan(360^\\circ - \\alpha) = -\\tan\\alpha\\)；\\(\\sin(270^\\circ + \\alpha) = -\\cos\\alpha\\)。",
+          "原式 \\(= \\frac{(-\\sin\\alpha)(\\sin\\alpha)}{(-\\frac{\\sin\\alpha}{\\cos\\alpha})(-\\cos\\alpha)} = \\frac{-\\sin^2\\alpha}{\\sin\\alpha} = -\\sin\\alpha\\)。"
+        ],
+        "ans": "\\(-\\sin\\alpha\\)。"
+      },
+      "kbEntryIds": [
+        "math-s1-ch09-02"
+      ],
+      "diagrams": [
+        {
+          "src": "assets/fig/v2/math09-unit-circle-astc.svg",
+          "alt": "诱导公式奇变偶不变符号看象限流程图",
+          "caption": "图 9.2 诱导公式三步执行流程及 ASTC 象限符号速查",
+          "pageRef": "高一下 第9章 9.2"
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "t": "三角函数的图像",
+      "anchor": {
+        "pages": "高一下 第9章 p.41–53",
+        "syllabus": "9.3 三角函数的图像与变换",
+        "examScopes": [
+          "sem1_final",
+          "pre_exam",
+          "sem2_final",
+          "uec"
+        ],
+        "examWeight": "高数 II 第 10 热门 & 期末作图/读图核心（周期振幅求参、复合图像变换顺序及实际周期波建模）",
+        "terms": [
+          "周期函数 (periodic function)",
+          "周期 (period)",
+          "波幅 / 振幅 (amplitude)",
+          "渐近线 (asymptote)"
+        ],
+        "prerequisites": [
+          "5.3 函数的平移、反射与伸缩变换通式",
+          "9.1–9.2 特殊角与诱导对称性"
+        ],
+        "goals": [
+          "熟记 \\(\\sin x\\)、\\(\\cos x\\) 与 \\(\\tan x\\) 的定义域、值域、最小正周期、渐近线及“五点作图法”",
+          "精准掌握 \\(y = a\\sin(bx + c) + d\\) 中参数 \\(a, b, c, d\\) 对振幅、周期、水平与垂直平移的几何意义",
+          "能根据给定波形图像或物理最值/周期数据逆向求出解析式 \\(y = a\\sin(bx + c) + d\\)（含潮汐、交流电、弹簧振动应用）"
+        ]
+      },
+      "concepts": [
+        {
+          "kind": "definition",
+          "title": "三大基本三角函数的图像与核心性质对照",
+          "pageRef": "高一下 p.41–44",
+          "body": [
+            "**正弦 \\(y = \\sin x\\) 与余弦 \\(y = \\cos x\\)**：定义域均为 \\(\\mathbb{R}\\)，值域均为 \\([-1, 1]\\)（最大值 \\(1\\)，最小值 \\(-1\\)），最小正周期均为 \\(2\\pi\\)，波幅（图像离开平衡线 \\(x\\) 轴的最大距离）均为 \\(1\\)。将 \\(y = \\sin x\\) 图像**向左平移 \\(\\frac{\\pi}{2}\\)** 即得 \\(y = \\cos x\\)（对应 \\(\\sin(x + \\frac{\\pi}{2}) = \\cos x\\)）。",
+            "**正切 \\(y = \\tan x\\)**：最小正周期为 **\\(\\pi\\)**（不是 \\(2\\pi\\)！），定义域为 \\(\\{x \\mid x \\ne k\\pi + \\frac{\\pi}{2},\\; k \\in \\mathbb{Z}\\}\\)，在这些间断点处有垂直**渐近线** \\(x = k\\pi + \\frac{\\pi}{2}\\)；值域为 **\\(\\mathbb{R}\\)**，故正切函数**没有最大值、没有最小值，也没有波幅**。"
+          ],
+          "takeaway": "三大性质绝不混：**\\(\\sin/\\cos\\) 周期 \\(2\\pi\\)、值域 \\([-1,1]\\)；\\(\\tan\\) 周期 \\(\\pi\\)、值域 \\(\\mathbb{R}\\)、有渐近线无波幅**！"
+        },
+        {
+          "kind": "law",
+          "title": "y = a sin(bx + c) + d 的参数含义与先伸缩后平移法则",
+          "pageRef": "高一下 p.45–51",
+          "body": [
+            "对于广义正弦/余弦型函数 \\(y = a\\sin(bx + c) + d\\)（\\(a \\ne 0, b > 0\\)）：<br>• **波幅 \\(= |a|\\)**（注意若 \\(a < 0\\) 图像先关于 \\(x\\) 轴反射，但波幅仍取正数 \\(|a|\\)！）；<br>• **最小正周期 \\(T = \\frac{2\\pi}{b}\\)**（正切型 \\(y = a\\tan(bx+c)+d\\) 周期为 \\(\\frac{\\pi}{b}\\)）；<br>• **垂直平移 \\(d\\)**（平衡位置直线 \\(y = d\\)），值域为 \\([d - |a|,\\; d + |a|]\\)；<br>• **水平相移（必考陷阱！）**：必须先把 \\(b\\) 提出来写成 \\(b\\left(x + \\frac{c}{b}\\right)\\)！从 \\(y = \\sin bx\\) 到 \\(y = \\sin(bx + c)\\)，横坐标是向左（\\(c > 0\\)）或向右（\\(c < 0\\)）平移 **\\(\\frac{|c|}{b}\\)** 个单位，绝不是 \\(|c|\\)！"
+          ],
+          "takeaway": "求水平平移距离前，永远先提取 \\(x\\) 的系数 \\(b\\)：\\(\\sin(2x + \\frac{\\pi}{3}) = \\sin 2(x + \\frac{\\pi}{6})\\)，左移 **\\(\\frac{\\pi}{6}\\)** 而不是 \\(\\frac{\\pi}{3}\\)！"
+        },
+        {
+          "kind": "table",
+          "title": "9.3 题目特征 -> 第一步动作 触发器速查表",
+          "pageRef": "高一下 p.41–53",
+          "body": [
+            "遇到图像作图、最值求值域与读图反推解析式题，按表执行："
+          ],
+          "table": {
+            "headers": [
+              "题目特征",
+              "高频失分点",
+              "第一步动作"
+            ],
+            "rows": [
+              [
+                "问由 \\(y = \\sin x\\) 怎样变换得到 \\(y = \\sin(2x + \\frac{\\pi}{3})\\)（例11）",
+                "先横向压缩 \\(\\frac{1}{2}\\) 后却直接左移 \\(\\frac{\\pi}{3}\\)（错算成 \\(\\sin(2x+\\frac{2\\pi}{3})\\)）",
+                "**先提系数 \\(b\\)**：写成 \\(\\sin\\left[2(x + \\frac{\\pi}{6})\\right]\\)，或按“先左移 \\(\\frac{\\pi}{3}\\)，再横坐标缩为 \\(\\frac{1}{2}\\)”"
+              ],
+              [
+                "给波浪图（已知最高点 \\(y_{\\max}\\)、最低点 \\(y_{\\min}\\) 与周期特征）求 \\(a, b, c, d\\)",
+                "波幅忘记除以 \\(2\\)，或把半个周期当成一个整周期",
+                "先算 \\(d = \\frac{y_{\\max}+y_{\\min}}{2}\\) 与 \\(|a| = \\frac{y_{\\max}-y_{\\min}}{2}\\)；再从波峰到相邻波谷距离 \\(\\times 2\\) 定周期 \\(T = \\frac{2\\pi}{b}\\)；最后代最高/最低点求 \\(c\\)"
+              ],
+              [
+                "求含三角的分式函数值域如 \\(f(x) = \\frac{6}{3 - \\sin x}\\)（习题 9.3 第2(b)题）",
+                "以为分母最小时函数最小",
+                "先定 \\(-1 \\le \\sin x \\le 1\\)，算出分母范围 \\([2, 4]\\)（全正），再反号取倒数得 \\([\\frac{3}{2}, 3]\\)"
+              ],
+              [
+                "画带绝对值的图像如 \\(y = |\\sin x|\\) 或 \\(y = |2\\cos(2x + \\frac{\\pi}{3})|\\)",
+                "只会擦掉 \\(x\\) 轴下方部分忘了往上翻折，或周期判错",
+                "先画去绝对值原波，再把 **\\(x\\) 轴下方曲线沿 \\(x\\) 轴翻折上去**；注意 \\(|\\sin x|\\) 周期减半变为 \\(\\pi\\)！"
+              ]
+            ]
+          },
+          "takeaway": "读波形图四步顺序：**d（中线）→ |a|（半高）→ b（由 T）→ c（代顶点）**，一步不乱！"
+        }
+      ],
+      "formulas": [
+        {
+          "title": "广义正余弦与正切函数的波幅、周期与值域公式",
+          "tex": "|a| = \\frac{y_{\\max} - y_{\\min}}{2}, \\quad d = \\frac{y_{\\max} + y_{\\min}}{2}, \\quad T_{\\sin/\\cos} = \\frac{2\\pi}{|b|}, \\quad T_{\\tan} = \\frac{\\pi}{|b|}",
+          "plain": "振幅为最值差的一半，中线为最值均值；正余弦周期 2π/|b|，正切周期 π/|b|。",
+          "conditions": "适用于 y = a sin(bx + c) + d、y = a cos(bx + c) + d（a ≠ 0, b ≠ 0）及 y = a tan(bx + c) + d。",
+          "note": "切记波幅永远非负；若 \\(f(x) = |a\\sin bx|\\)，则其最小正周期减半为 \\(\\frac{\\pi}{|b|}\\)！",
+          "pageRef": "高一下 p.44–51"
+        },
+        {
+          "title": "复合变换的因式分解提取基准公式",
+          "tex": "y = a\\sin(bx + c) + d = a\\sin\\left[b\\left(x + \\frac{c}{b}\\right)\\right] + d \\quad (b > 0)",
+          "plain": "先压缩横坐标为 1/b，再向左平移 c/b（c > 0）或向右平移 |c|/b（c < 0）个单位。",
+          "conditions": "当 b < 0 时（如习题 9.3 第7(c) 题），先用诱导公式把负号提至三角函数外再读取平移与反射。",
+          "note": "例如 \\(\\tan(\\frac{\\pi}{4} - \\frac{x}{3}) = -\\tan(\\frac{x}{3} - \\frac{\\pi}{4}) = -\\tan\\left[\\frac{1}{3}(x - \\frac{3\\pi}{4})\\right]\\)，即伸长 3 倍、右移 \\(\\frac{3\\pi}{4}\\) 再对 \\(x\\) 轴反射！",
+          "pageRef": "高一下 p.48–50"
+        }
+      ],
+      "pitfalls": [
+        {
+          "title": "未提取 \\(b\\) 直接用 \\(c\\) 当作平移距离，或 \\(b < 0\\) 时平移方向看反",
+          "wrong": "由 \\(y = \\tan x\\) 变到 \\(y = \\tan\\left(\\frac{\\pi}{4} - \\frac{x}{3}\\right)\\) 时，答“向左平移 \\(\\frac{\\pi}{4}\\) 个单位，横坐标伸长 3 倍”。",
+          "diagnosis": "第一错在没处理负号 \\(-\\frac{x}{3}\\)，导致左右平移方向完全看反；第二错在没提取系数 \\(\\frac{1}{3}\\)，少乘了 3 倍。",
+          "right": "先用诱导负角公式化正 \\(x\\) 系数：\\(\\tan\\left(\\frac{\\pi}{4} - \\frac{x}{3}\\right) = -\\tan\\left(\\frac{x}{3} - \\frac{\\pi}{4}\\right) = -\\tan\\left[\\frac{1}{3}\\left(x - \\frac{3\\pi}{4}\\right)\\right]\\)。故先横向伸长到 \\(3\\) 倍，再**向右平移 \\(\\frac{3\\pi}{4}\\)** 个单位，最后关于 \\(x\\) 轴反射（教材习题 9.3 第7(c) 题）。",
+          "checkRule": "凡是变换题看到括号里 \\(x\\) 前面有系数（或负号），**必须先把正系数 \\(b\\) 提出小括号外**再写平移！"
+        },
+        {
+          "title": "直接凭 \\(\\sin x \\in [-1,1], \\cos x \\in [-1,1]\\) 拼凑 \\(\\sin x - \\cos x = 2\\) 为“可能成立”",
+          "wrong": "教材随堂 9.3b(c)：问 \\(\\sin x - \\cos x = 2\\) 能不能成立？错答“能，因为 \\(\\sin x\\) 最大是 1，\\(\\cos x\\) 最小是 -1，\\(1 - (-1) = 2\\)”。",
+          "diagnosis": "\\(\\sin x\\) 与 \\(\\cos x\\) 的自变量是**同一个角 \\(x\\)**，当 \\(\\sin x = 1\\) 时 \\(\\cos x = 0\\)（而不是 \\(-1\\)），两者不可能同时取得反向极值！",
+          "right": "不能成立（事实上由图像或第11章合角公式知 \\(\\sin x - \\cos x = \\sqrt{2}\\sin(x - \\frac{\\pi}{4}) \\in [-\\sqrt{2}, \\sqrt{2}]\\)，最大值仅为 \\(\\sqrt{2} \\approx 1.414 < 2\\)）。",
+          "checkRule": "同一未知角 \\(x\\) 的两个三角函数不可各自独立取极值，必须检查是否在同一 \\(x\\) 处同时取到！"
+        }
+      ],
+      "examples": [
+        {
+          "label": "例 9.3.1",
+          "tier": "L2",
+          "tierLabel": "L2 教材读图求参精讲",
+          "title": "由三角波形图像反求解析式 \\(y = a\\cos(bx + c) + d\\)",
+          "prompt": "（综合教材 p.51 例13 & p.52 习题 9.3 第4题）<br>(1) 已知某余弦函数 \\(y = a\\cos bx + c\\)（\\(b > 0\\)）的图像在 \\(y = 1\\) 与 \\(y = -3\\) 之间波动，经过点 \\((0, 1)\\)，且在 \\([0, \\frac{4\\pi}{3}]\\) 内恰好完成一个完整周期。求 \\(a, b, c\\) 的值；<br>(2) 已知正弦函数 \\(y = a\\sin bx + c\\)（\\(a > 0, b > 0\\)）的最大值是 \\(4\\)，最小值是 \\(-2\\)，且最小正周期是 \\(\\frac{\\pi}{2}\\)，求 \\(a, b, c\\) 的值。",
+          "clues": [
+            "利用最值和差先分别算出中线 \\(c\\)（即偏移量 \\(d\\)）与振幅 \\(|a|\\)",
+            "注意 (1) 中 \\((0, 1)\\) 是最高点（波峰），决定 \\(a\\) 取正还是取负"
+          ],
+          "given": "(1) \\(y_{\\max}=1, y_{\\min}=-3, T=\\frac{4\\pi}{3}\\), 过 \\((0,1)\\)；(2) \\(y_{\\max}=4, y_{\\min}=-2, T=\\frac{\\pi}{2}\\)",
+          "strategy": "固定四步：算中线 → 算振幅绝对值并代 \\(x=0\\) 定正负 → 算周期定 \\(b\\) → 回代验证。",
+          "principle": "\\(|a| = \\frac{y_{\\max}-y_{\\min}}{2}\\)，偏移 \\(= \\frac{y_{\\max}+y_{\\min}}{2}\\)，\\(b = \\frac{2\\pi}{T}\\)。",
+          "steps": [
+            "对 (1)：<br>• 垂直偏移 \\(c = \\frac{1 + (-3)}{2} = -1\\)；<br>• 波幅 \\(|a| = \\frac{1 - (-3)}{2} = 2\\)。又因当 \\(x = 0\\) 时，\\(y = a\\cos 0 + (-1) = a - 1 = 1 \\implies a = 2\\)；<br>• 最小正周期 \\(T = \\frac{4\\pi}{3} = \\frac{2\\pi}{b} \\implies b = \\frac{3}{2}\\)。故函数为 \\(y = 2\\cos\\frac{3}{2}x - 1\\)。",
+            "对 (2)：<br>• 因 \\(a > 0\\)，\\(a = \\frac{4 - (-2)}{2} = 3\\)；<br>• 垂直偏移 \\(c = \\frac{4 + (-2)}{2} = 1\\)；<br>• 由周期 \\(\\frac{2\\pi}{b} = \\frac{\\pi}{2}\\) 且 \\(b > 0\\)，解得 \\(b = 4\\)。"
+          ],
+          "answer": "(1) \\(a = 2,\\; b = \\frac{3}{2},\\; c = -1\\)（即 \\(y = 2\\cos\\frac{3}{2}x - 1\\)）；(2) \\(a = 3,\\; b = 4,\\; c = 1\\)。",
+          "markingPoints": [
+            "利用最值均值求得中线偏移量（2分）",
+            "利用半波高与初始点求得 \\(a\\)（2分）",
+            "由 \\(T = \\frac{2\\pi}{b}\\) 解出 \\(b\\)（1分）"
+          ],
+          "verification": "对照教材 p.234 习题 9.3 第4、5题官方答案完全一致。",
+          "pitfall": "在 (1) 中误把波峰减波谷的总高度 \\(4\\) 当成振幅 \\(a\\)（忘了除以 \\(2\\)）。"
+        },
+        {
+          "label": "例 9.3.2",
+          "tier": "L4",
+          "tierLabel": "L4 潮汐真实数据建模（教材压轴）",
+          "title": "利用浮罗交怡潮汐周期图像建立三角函数模型",
+          "prompt": "（改编自教材 p.62 总复习题9 第17题）某海域连续测量潮汐高度 \\(y\\text{ (m)}\\) 随时间 \\(t\\)（小时，设第一天凌晨 0:00 为 \\(t = 0\\)）的变化，近似呈正弦波 \\(y = a\\sin(bt + c) + d\\)（\\(a > 0, b > 0\\)）。已知相邻高潮出现在上午 \\(12:12\\)（水深 \\(3.0\\text{ m}\\)）与次日凌晨 \\(1:06\\)（水深 \\(2.9\\text{ m}\\)，近似取高潮均值 \\(3.0\\text{ m}\\)），低潮出现在上午 \\(6:05\\)（水深 \\(1.0\\text{ m}\\)）与傍晚 \\(6:35\\)（水深 \\(0.7\\text{ m}\\)）。取近似高潮水深 \\(3.0\\text{ m}\\)、低潮水深 \\(0.8\\text{ m}\\)，高潮周期约 \\(12.5\\) 小时，且 \\(t = 0.6\\) 小时（凌晨 \\(0:36\\)）为高潮时刻。试求该潮汐模型的 \\(a, b, c, d\\) 近似表达式。",
+          "clues": [
+            "由高潮 \\(3.0\\text{ m}\\) 与低潮 \\(0.8\\text{ m}\\) 先定 \\(d\\) 与 \\(a\\)",
+            "用 \\(\\sin\\) 模型在最高点处相位为 \\(\\frac{\\pi}{2}\\)（即 \\(b(0.6) + c = \\frac{\\pi}{2}\\)）来求初相 \\(c\\)"
+          ],
+          "given": "高潮 \\(3.0\\text{ m}\\)，低潮 \\(0.8\\text{ m}\\)，周期 \\(T = 12.5\\text{ h}\\)，\\(t = 0.6\\text{ h}\\) 为高潮",
+          "strategy": "套用波形四参数反求法：\\(d\\) 与 \\(a\\) 由极值确定，\\(b = \\frac{2\\pi}{T}\\)，\\(c\\) 由最高点相位 \\(\\frac{\\pi}{2}\\) 定。",
+          "principle": "对 \\(y = a\\sin(bt + c) + d\\)（\\(a > 0\\)），取最大值当且仅当 \\(bt + c = \\frac{\\pi}{2} + 2k\\pi\\)。",
+          "steps": [
+            "1. 求平衡水深 \\(d\\) 与潮差振幅 \\(a\\)：\\(d = \\frac{3.0 + 0.8}{2} = 1.9\\text{ m}\\)，\\(a = \\frac{3.0 - 0.8}{2} = 1.1\\text{ m}\\)。",
+            "2. 求角频率 \\(b\\)：由周期 \\(T = 12.5\\text{ h}\\)，得 \\(b = \\frac{2\\pi}{12.5} = \\frac{4\\pi}{25} \\approx 0.5027\\text{ rad/h}\\)。",
+            "3. 求初相 \\(c\\)：当 \\(t = 0.6\\) 时潮高达到最大值，故令 \\(0.5027(0.6) + c = \\frac{\\pi}{2}\\)，解得 \\(c \\approx 1.5708 - 0.3016 = 1.2692\\text{ rad}\\)。",
+            "4. 模型表达式为：\\(y = 1.1\\sin(0.5027t + 1.2692) + 1.9\\)。"
+          ],
+          "answer": "\\(y = 1.1\\sin(0.5027t + 1.2692) + 1.9\\)（以 \\(\\pi\\) 表示：\\(b = \\frac{4\\pi}{25},\\; c = \\frac{101\\pi}{250}\\)）。",
+          "markingPoints": [
+            "正确由潮汐最值算出 \\(d = 1.9\\) 与 \\(a = 1.1\\)（2分）",
+            "由高潮间隔 \\(T = 12.5\\text{ h}\\) 算出 \\(b = \\frac{4\\pi}{25}\\)（1分）",
+            "代入高潮时刻相位 \\(\\frac{\\pi}{2}\\) 解出 \\(c \\approx 1.2692\\)（2分）"
+          ],
+          "verification": "令 \\(t = 0.6 + 6.25 = 6.85\\text{ h}\\)（约 6:51 a.m.），相位为 \\(\\frac{\\pi}{2} + \\pi = \\frac{3\\pi}{2}\\)，水深 \\(y = 1.9 - 1.1 = 0.8\\text{ m}\\) 低潮，高度贴合！",
+          "pitfall": "在“\\(\\sin\\) 模型”中错把最高点相位当成 \\(0\\)（最高点相位 \\(0\\) 是 \\(\\cos\\) 模型，\\(\\sin\\) 模型最高点相位必须是 \\(\\frac{\\pi}{2}\\)！）。"
+        }
+      ],
+      "practice": [
+        {
+          "id": "math9-9.3-q1",
+          "tier": "L1",
+          "tierLabel": "L1 基础性质",
+          "examStyle": "校内小测 选择题",
+          "q": "函数 \\(y = 3\\tan\\left(2x - \\frac{\\pi}{4}\\right)\\) 的最小正周期与定义域外渐近线之间的水平间距（即周期）是（　）",
+          "options": [
+            "A. \\(\\pi\\)",
+            "B. \\(\\frac{\\pi}{2}\\)",
+            "C. \\(2\\pi\\)",
+            "D. \\(\\frac{\\pi}{4}\\)"
+          ],
+          "correctOption": "B",
+          "clues": [
+            "正切函数的基础最小正周期是 \\(\\pi\\)，不是 \\(2\\pi\\)！"
+          ],
+          "given": "\\(y = 3\\tan(2x - \\frac{\\pi}{4})\\)",
+          "method": "正切周期公式 \\(T = \\frac{\\pi}{|b|}\\)",
+          "principle": "\\(y = a\\tan(bx+c)\\) 的最小正周期为 \\(\\frac{\\pi}{|b|}\\)。",
+          "steps": [
+            "此函数 \\(b = 2\\)，正切最小正周期 \\(T = \\frac{\\pi}{2}\\)，选 B。"
+          ],
+          "ans": "B",
+          "markingPoints": [
+            "选用 \\(\\frac{\\pi}{|b|}\\) 算得 \\(\\frac{\\pi}{2}\\)（1分）"
+          ],
+          "verification": "当 \\(x\\) 增加 \\(\\frac{\\pi}{2}\\) 时，\\(2x\\) 增加 \\(\\pi\\)，\\(\\tan\\) 值完整重复。",
+          "pitfall": "错套正弦公式 \\(\\frac{2\\pi}{2} = \\pi\\) 选 A。"
+        },
+        {
+          "id": "math9-9.3-q2",
+          "tier": "L2",
+          "tierLabel": "L2 期末高频",
+          "examStyle": "期末考 选择题",
+          "q": "要得到函数 \\(y = \\sin\\left(2x - \\frac{\\pi}{3}\\right)\\) 的图像，只需将函数 \\(y = \\sin 2x\\) 的图像（　）",
+          "options": [
+            "A. 向左平移 \\(\\frac{\\pi}{3}\\) 个单位",
+            "B. 向右平移 \\(\\frac{\\pi}{3}\\) 个单位",
+            "C. 向左平移 \\(\\frac{\\pi}{6}\\) 个单位",
+            "D. 向右平移 \\(\\frac{\\pi}{6}\\) 个单位"
+          ],
+          "correctOption": "D",
+          "clues": [
+            "先把 \\(2x - \\frac{\\pi}{3}\\) 中的 \\(2\\) 提出来！"
+          ],
+          "given": "\\(y = \\sin 2x\\) 变到 \\(y = \\sin(2x - \\frac{\\pi}{3})\\)",
+          "method": "提取 \\(x\\) 系数后套用“左加右减”",
+          "principle": "\\(f(2(x - h))\\) 是 \\(f(2x)\\) 向右平移 \\(h\\) 个单位。",
+          "steps": [
+            "改写：\\(y = \\sin\\left(2x - \\frac{\\pi}{3}\\right) = \\sin\\left[2\\left(x - \\frac{\\pi}{6}\\right)\\right]\\)。",
+            "对照 \\(y = \\sin 2x\\)，把 \\(x\\) 替换为 \\(x - \\frac{\\pi}{6}\\)，即向右平移 \\(\\frac{\\pi}{6}\\) 个单位，选 D。"
+          ],
+          "ans": "D",
+          "markingPoints": [
+            "提系数 \\(2\\) 得 \\(x - \\frac{\\pi}{6}\\) 并判断向右移（2分）"
+          ],
+          "verification": "把 \\(x = \\frac{\\pi}{6}\\) 代入目标函数得 \\(\\sin 0 = 0\\)，正是原 \\(\\sin 2x\\) 在 \\(x = 0\\) 处的起点向右移了 \\(\\frac{\\pi}{6}\\)！",
+          "pitfall": "未提取系数 \\(2\\) 错选 B。"
+        },
+        {
+          "id": "math9-9.3-q3",
+          "tier": "L3",
+          "tierLabel": "L3 值域与实际模型",
+          "examStyle": "Paper 2 / 期末大题",
+          "q": "（教材 p.52 习题 9.3 第2(b)题 & p.62 第16题综合）<br>(1) 求函数 \\(f(x) = \\frac{6}{3 - \\sin x}\\)（\\(x \\in \\mathbb{R}\\)）的最大值与最小值；<br>(2) 弹簧挂着的小球作上下振动，它在 \\(t\\) 秒内离开平衡位置的距离 \\(s\\text{ (cm)}\\) 由 \\(s = 2\\sin\\left(t + \\frac{\\pi}{4}\\right)\\) 定义。求：(i) 小球的初始位置（\\(t = 0\\)）；(ii) 小球的最高与最低位置；(iii) 小球重复振动一次所需的时间。",
+          "clues": [
+            "(1) 先求分母 \\(3 - \\sin x\\) 的取值范围，再取倒数乘 6",
+            "(2) “重复振动一次所需时间”即最小正周期 \\(T = \\frac{2\\pi}{b}\\)"
+          ],
+          "given": "(1) \\(f(x) = \\frac{6}{3 - \\sin x}\\)；(2) \\(s = 2\\sin(t + \\frac{\\pi}{4})\\)",
+          "method": "利用有界性 \\(-1 \\le \\sin x \\le 1\\) 逐层放缩；读取简谐振动三参数",
+          "principle": "正值区间取倒数不等号反转；简谐波周期 \\(T = \\frac{2\\pi}{\\omega}\\)。",
+          "steps": [
+            "1. 对 (1)：因为 \\(-1 \\le \\sin x \\le 1\\)，所以 \\(-1 \\le -\\sin x \\le 1\\)，加上 \\(3\\) 得分母范围 \\(2 \\le 3 - \\sin x \\le 4\\)。因为分母恒正，取倒数乘 6 得 \\(\\frac{6}{4} \\le \\frac{6}{3 - \\sin x} \\le \\frac{6}{2}\\)，即 \\(\\frac{3}{2} \\le f(x) \\le 3\\)。故最大值为 \\(3\\)，最小值为 \\(\\frac{3}{2}\\)。",
+            "2. 对 (2)(i)：令 \\(t = 0\\)，初始位置 \\(s = 2\\sin\\frac{\\pi}{4} = 2 \\times \\frac{\\sqrt{2}}{2} = \\sqrt{2}\\text{ cm}\\)。",
+            "3. 对 (2)(ii)：由波幅 \\(2\\)，最高位置为 \\(+2\\text{ cm}\\)，最低位置为 \\(-2\\text{ cm}\\)。",
+            "4. 对 (2)(iii)：此处角速度 \\(b = 1\\)，故周期 \\(T = \\frac{2\\pi}{1} = 2\\pi\\text{ s}\\)。"
+          ],
+          "ans": "(1) 最大值 \\(3\\)，最小值 \\(\\frac{3}{2}\\)；(2)(i) \\(\\sqrt{2}\\text{ cm}\\)；(ii) 最高 \\(+2\\text{ cm}\\)、最低 \\(-2\\text{ cm}\\)；(iii) \\(2\\pi\\text{ s}\\)。",
+          "markingPoints": [
+            "第(1)题正确求出分母范围 \\([2, 4]\\) 并倒数得最大值 \\(3\\)、最小值 \\(\\frac{3}{2}\\)（2分）",
+            "第(2)题求得初位置 \\(\\sqrt{2}\\text{ cm}\\)、极值 \\(\\pm 2\\text{ cm}\\) 与周期 \\(2\\pi\\text{ s}\\)（3分）"
+          ],
+          "verification": "对照教材 p.236 习题 9.3 第2(b) 及 p.238 总复习题9 第16题官方答案完全一致。",
+          "pitfall": "在 (1) 中未注意 \\(3 - \\sin x\\) 恒正直接乱代，或把最大值和最小值答反。"
+        },
+        {
+          "id": "math9-9.3-q4",
+          "tier": "L4",
+          "tierLabel": "L4 压轴探究",
+          "examStyle": "变换与绝对值综合题",
+          "q": "已知函数 \\(f(x) = \\left|2\\cos\\left(2x + \\frac{\\pi}{3}\\right)\\right|\\)（教材 p.61 总复习题9 第13(d) 题），定义在区间 \\(0 \\le x \\le 4\\pi\\) 上。<br>(1) 写出由 \\(y = \\cos x\\) 依次变换得到 \\(y = f(x)\\) 的四步几何变换过程；<br>(2) 求 \\(f(x)\\) 的值域及最小正周期；<br>(3) 求方程 \\(f(x) = 1\\) 在区间 \\([0, 2\\pi]\\) 内解的个数。",
+          "clues": [
+            "先化 \\(2\\cos\\left[2(x + \\frac{\\pi}{6})\\right]\\)，再加绝对值翻折 \\(x\\) 轴下方部分",
+            "\\(|\\cos u|\\) 的最小正周期比 \\(\\cos u\\) 减半！"
+          ],
+          "given": "\\(f(x) = |2\\cos(2x + \\frac{\\pi}{3})|\\)",
+          "method": "提取系数写变换 → 绝对值折半周期 → 数形结合数交点",
+          "principle": "翻折绝对值使波谷翻至波峰，周期减半且值域下界归零。",
+          "steps": [
+            "1. 变换过程：① 将 \\(y = \\cos x\\) 横坐标压缩为原来的 \\(\\frac{1}{2}\\) 得 \\(y = \\cos 2x\\)；② 向左平移 \\(\\frac{\\pi}{6}\\) 个单位得 \\(y = \\cos(2x + \\frac{\\pi}{3})\\)；③ 纵坐标伸长为原来的 \\(2\\) 倍得 \\(y = 2\\cos(2x + \\frac{\\pi}{3})\\)；④ 将 \\(x\\) 轴下方图像沿 \\(x\\) 轴向上翻折即得 \\(f(x)\\)。",
+            "2. 值域与周期：去绝对值前值域为 \\([-2, 2]\\)、周期为 \\(\\pi\\)；翻折后负半轴翻成 \\([0, 2]\\)，故值域为 \\([0, 2]\\)，最小正周期减半为 \\(\\frac{\\pi}{2}\\)。",
+            "3. 解的个数：令 \\(u = 2x + \\frac{\\pi}{3}\\)，当 \\(x \\in [0, 2\\pi]\\) 时，\\(u \\in [\\frac{\\pi}{3}, \\frac{13\\pi}{3}]\\)（恰好横跨 \\(4\\pi\\)，即 4 个 \\(|\\cos u|\\) 的完整周期 \\(\\pi\\)）。在每个开区间周期内 \\(|\\cos u| = \\frac{1}{2}\\) 有 2 个解；又因为两个闭区间端点 \\(u = \\frac{\\pi}{3}\\) 与 \\(u = \\frac{13\\pi}{3}\\)（对应 \\(x = 0\\) 与 \\(x = 2\\pi\\)）均满足 \\(\\cos u = \\frac{1}{2}\\)，故除了 4 个周期内的 8 个解外，还须计入右端点 \\(x = 2\\pi\\)，总计 **9** 个解。"
+          ],
+          "ans": "(1) 缩横 \\(\\frac{1}{2}\\) → 左移 \\(\\frac{\\pi}{6}\\) → 纵伸 2 倍 → 下方对 \\(x\\) 轴反射；(2) 值域 \\([0, 2]\\)，最小正周期 \\(\\frac{\\pi}{2}\\)；(3) 共 **9** 个解。",
+          "markingPoints": [
+            "正确提取 2 写出左移 \\(\\frac{\\pi}{6}\\) 等四步变换（2分）",
+            "求出值域 \\([0, 2]\\) 与减半周期 \\(\\frac{\\pi}{2}\\)（2分）",
+            "精准验证闭区间两端点 \\(x = 0\\) 与 \\(x = 2\\pi\\) 均满足方程从而得出 9 个解（2分）"
+          ],
+          "verification": "直接解 \\(u = 2x + \\frac{\\pi}{3} \\in [\\frac{\\pi}{3}, \\frac{13\\pi}{3}]\\)：满足 \\(|\\cos u| = \\frac{1}{2}\\) 的 \\(u\\) 依次为 \\(\\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{5\\pi}{3}, \\frac{7\\pi}{3}, \\frac{8\\pi}{3}, \\frac{10\\pi}{3}, \\frac{11\\pi}{3}, \\frac{13\\pi}{3}\\)，共 9 个解。",
+          "pitfall": "在 (3) 中只用“周期数 \\(\\times 2 = 8\\)”估算而没检验闭区间两端点 \\(x = 0\\) 与 \\(x = 2\\pi\\) 是否刚好落在交点上，少算 1 个解！"
+        }
+      ],
+      "cheatSheet": [
+        "\\(y = \\sin x, \\cos x\\) 周期 \\(2\\pi\\)、值域 \\([-1,1]\\)；\\(y = \\tan x\\) 周期 \\(\\pi\\)、值域 \\(\\mathbb{R}\\)、渐近线 \\(x = k\\pi + \\frac{\\pi}{2}\\) 无振幅。",
+        "变换先提 \\(b\\)：\\(y = a\\sin\\left[b(x + \\frac{c}{b})\\right] + d\\)，左右平移量是 \\(\\frac{|c|}{b}\\) 不是 \\(|c|\\)！",
+        "看图求式四连击：\\(d = \\frac{M+m}{2}\\)、\\(|a| = \\frac{M-m}{2}\\)、\\(b = \\frac{2\\pi}{T}\\)、代点定 \\(c\\)。"
+      ],
+      "quiz": {
+        "q": "求函数 \\(y = -3\\sin\\left(4x + \\frac{\\pi}{2}\\right) + 5\\) 的波幅、最小正周期以及最大值与最小值。",
+        "given": "复合正弦型函数",
+        "method": "对照 \\(a, b, d\\) 参数公式",
+        "principle": "波幅取 \\(|a| > 0\\)，周期 \\(\\frac{2\\pi}{|b|}\\)，最值 \\(d \\pm |a|\\)。",
+        "steps": [
+          "波幅 \\(= |-3| = 3\\)。",
+          "最小正周期 \\(T = \\frac{2\\pi}{4} = \\frac{\\pi}{2}\\)。",
+          "因 \\(\\sin(\\dots) \\in [-1, 1]\\)，最大值 \\(= 5 + 3 = 8\\)，最小值 \\(= 5 - 3 = 2\\)。"
+        ],
+        "ans": "波幅为 \\(3\\)，最小正周期为 \\(\\frac{\\pi}{2}\\)，最大值为 \\(8\\)，最小值为 \\(2\\)。"
+      },
+      "kbEntryIds": [
+        "math-s1-ch09-03"
+      ],
+      "diagrams": [
+        {
+          "src": "assets/fig/v2/math09-trig-graphs-inverse.svg",
+          "alt": "三角函数图像振幅周期变换与反三角函数主值区间图",
+          "caption": "图 9.3 正弦函数振幅周期对比及反三角函数主值区间总览",
+          "pageRef": "高一下 第9章 9.3 & 9.4"
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "t": "反三角函数",
+      "anchor": {
+        "pages": "高一下 第9章 p.53–62",
+        "syllabus": "9.4 反三角函数",
+        "examScopes": [
+          "sem1_final",
+          "pre_exam",
+          "sem2_final",
+          "uec"
+        ],
+        "examWeight": "校内期末第 4 热门 & 高数 II 必会考点（主值区间限定、负值计算与非主值区间角还原）",
+        "terms": [
+          "反正弦函数 (inverse sine function, arcsin x / sin⁻¹ x)",
+          "反余弦函数 (inverse cosine function, arccos x / cos⁻¹ x)",
+          "反正切函数 (inverse tangent function, arctan x / tan⁻¹ x)"
+        ],
+        "prerequisites": [
+          "5.5–5.6 一一映成函数与反函数对称性（关于 \\(y = x\\) 对称）",
+          "9.3 三角函数的图像与单调区间"
+        ],
+        "goals": [
+          "理解为何必须限制三角函数的定义域使其成为一一映成函数，才能定义反三角函数",
+          "背熟 \\(\\sin^{-1}x\\)、\\(\\cos^{-1}x\\)、\\(\\tan^{-1}x\\) 的定义域、主值区间（值域）及开闭区间边界",
+          "熟练计算含负数自变量的反三角值（尤其是 \\(\\cos^{-1}(-x) = \\pi - \\cos^{-1}x\\)），并能用反三角函数表示落在任意象限内的角"
+        ]
+      },
+      "concepts": [
+        {
+          "kind": "definition",
+          "title": "三大反三角函数的限制区间、定义域与主值域",
+          "pageRef": "高一下 p.54–59",
+          "body": [
+            "由于三角函数是周期函数（水平线有无数交点），在 \\(\\mathbb{R}\\) 上**不是一一映成函数**，没有反函数。因此教材分别截取它们**靠近原点且包含锐角**的一个完整单调区间构造反函数（图像分别关于直线 \\(y = x\\) 对称）：",
+            "• **反正弦 \\(y = \\arcsin x\\)（或 \\(\\sin^{-1} x\\)）**：截取 \\(x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)，定义域 **\\([-1, 1]\\)**，主值域 **\\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)**（第 I、IV 象限闭区间，奇函数）。<br>• **反余弦 \\(y = \\arccos x\\)（或 \\(\\cos^{-1} x\\)）**：截取 \\(x \\in [0, \\pi]\\)，定义域 **\\([-1, 1]\\)**，主值域 **\\([0, \\pi]\\)**（第 I、II 象限闭区间，**非奇非偶**！）。<br>• **反正切 \\(y = \\arctan x\\)（或 \\(\\tan^{-1} x\\)）**：截取 \\(x \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)，定义域 **\\(\\mathbb{R}\\)**，主值域 **\\((-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)**（第 I、IV 象限**开区间**，奇函数）。"
+          ],
+          "takeaway": "警示：**\\(\\sin^{-1}x\\) 绝对不等于 \\(\\frac{1}{\\sin x}\\)（倒数是 \\(\\operatorname{cosec} x\\)）**；\\(\\tan^{-1}x\\) 值域是**开区间**，永远取不到 \\(\\pm\\frac{\\pi}{2}\\)！"
+        },
+        {
+          "kind": "mechanism",
+          "title": "负自变量求值 & 用反三角函数表示非主值象限角（例17）",
+          "pageRef": "高一下 p.56–60",
+          "body": [
+            "**负值规则**：\\(\\sin^{-1}(-x) = -\\sin^{-1}x\\) 与 \\(\\tan^{-1}(-x) = -\\tan^{-1}x\\) 可直接把负号提到前面；但 **\\(\\cos^{-1}(-x) = \\pi - \\cos^{-1}x\\)**（必须落在第 II 象限 \\((\\frac{\\pi}{2}, \\pi]\\) 内，绝不能直接提负号！）。",
+            "**如何用反三角表示非主值区间的角（教材例17、习题9.4 第3题）**？若角 \\(x\\) 落在主值域外，不能直接写 \\(x = \\sin^{-1}(\\sin x)\\) 或 \\(x = \\cos^{-1}(\\cos x)\\)！正确做法是：**先求相伴锐角 \\(\\alpha = \\sin^{-1}|k|\\)（或 \\(\\cos^{-1}|k|\\)），再依 \\(x\\) 所在象限写成 \\(\\pi - \\alpha\\)、\\(\\pi + \\alpha\\) 或 \\(2\\pi - \\alpha\\)**。"
+          ],
+          "takeaway": "负余弦找补角（\\(\\pi - \\cos^{-1}x\\)）；求 \\(\\tan^{-1}(\\tan\\alpha)\\) 先把 \\(\\alpha\\) 用周期 \\(\\pi\\) 拉回 \\((-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)！"
+        },
+        {
+          "kind": "table",
+          "title": "9.4 题目特征 -> 第一步动作 触发器速查表",
+          "pageRef": "高一下 p.53–62",
+          "body": [
+            "做反三角函数求值、有意义判定与象限表示题时，按表排查："
+          ],
+          "table": {
+            "headers": [
+              "题目特征",
+              "高频失分点",
+              "第一步动作"
+            ],
+            "rows": [
+              [
+                "判断 \\(\\sin^{-1}\\frac{\\pi}{3}\\)、\\(\\cos^{-1}\\sqrt{2}\\) 等是否有意义（习题 9.4 第2题）",
+                "看到 \\(\\frac{\\pi}{3}\\) 就当成 \\(60^\\circ\\) 的角直接算",
+                "核对内部数字是否落在 \\([-1, 1]\\)：\\(\\frac{\\pi}{3} \\approx 1.047 > 1\\)，\\(\\sqrt{2} \\approx 1.414 > 1\\)，**无意义**！"
+              ],
+              [
+                "计算 \\(\\cos^{-1}\\left(-\\frac{\\sqrt{2}}{2}\\right)\\) 等负输入值",
+                "顺手把负号提出去错写成 \\(-\\frac{\\pi}{4}\\)",
+                "立刻套 \\(\\cos^{-1}(-x) = \\pi - \\cos^{-1}x\\)，算出补角 \\(\\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}\\)"
+              ],
+              [
+                "计算复合式如 \\(\\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right)\\)（习题 9.4 第4(c)题）",
+                "机械抵消错写成 \\(\\frac{3\\pi}{4}\\)",
+                "先算内层值 \\(\\tan\\frac{3\\pi}{4} = -1\\)，再求主值区间 \\((-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\) 内的角 \\(\\tan^{-1}(-1) = -\\frac{\\pi}{4}\\)"
+              ],
+              [
+                "已知 \\(\\cos x = -\\frac{4}{5}\\) 且 \\(\\pi < x < 2\\pi\\)，用反三角表示 \\(x\\)（例17）",
+                "错写成 \\(x = \\cos^{-1}(-\\frac{4}{5})\\)（该值在 \\((0, \\pi)\\) 内，不在第三象限！）",
+                "定第三象限：先取锐角 \\(\\alpha = \\cos^{-1}\\frac{4}{5} \\in (0, \\frac{\\pi}{2})\\)，再写 \\(x = \\pi + \\cos^{-1}\\frac{4}{5}\\)"
+              ]
+            ]
+          },
+          "takeaway": "判断意义查 \\([-1,1]\\)，算反余弦负值用 \\(\\pi - \\cos^{-1}x\\)，复合反三角永远**先算内层、再回主值区间**！"
+        }
+      ],
+      "formulas": [
+        {
+          "title": "三大反三角函数定义域、值域（主值区间）与对称公式",
+          "tex": "\\sin^{-1}(-x) = -\\sin^{-1}x, \\qquad \\cos^{-1}(-x) = \\pi - \\cos^{-1}x, \\qquad \\tan^{-1}(-x) = -\\tan^{-1}x",
+          "plain": "arcsin 与 arctan 为奇函数可直接提负号；arccos(-x) 等于 π 减去 arccos x，值域为 [0, π]。",
+          "conditions": "前两式要求 x ∈ [-1, 1]，第三式对任意实数 x ∈ R 成立。",
+          "note": "值域对照：\\(\\sin^{-1}x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)，\\(\\cos^{-1}x \\in [0, \\pi]\\)，\\(\\tan^{-1}x \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)。",
+          "pageRef": "高一下 p.54–59"
+        },
+        {
+          "title": "反三角恒等还原与余角关系",
+          "tex": "\\sin(\\sin^{-1} x) = x \\;(|x|\\le 1), \\qquad \\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2} \\;(|x| \\le 1)",
+          "plain": "先反三角再正三角只要 x 在定义域内即可直接还原；同自变量的 arcsin x 与 arccos x 之和恒为 π/2。",
+          "conditions": "x ∈ [-1, 1]；注意反过来 sin⁻¹(sin θ) = θ 仅当 θ ∈ [-π/2, π/2] 才直接成立。",
+          "note": "求“\\(\\sin(\\cos^{-1}x)\\)”时可设 \\(\\alpha = \\cos^{-1}x \\in [0, \\pi]\\)，因 \\(\\sin\\alpha \\ge 0\\)，直接得 \\(\\sqrt{1 - x^2}\\)！",
+          "pageRef": "高一下 p.59"
+        }
+      ],
+      "pitfalls": [
+        {
+          "title": "把 \\(\\sin^{-1}x\\) 误当成 \\(\\frac{1}{\\sin x}\\)，或把 \\(\\pi/3\\) 当成角代入 \\(\\sin^{-1}\\) 定义域",
+          "wrong": "认为 \\(\\sin^{-1}\\left(\\frac{\\pi}{3}\\right) = \\sin^{-1}(60^\\circ)\\) 存在；或写 \\(\\sin^{-1}x = (\\sin x)^{-1} = \\operatorname{cosec} x\\)。",
+          "diagnosis": "\\(\\sin^{-1}x\\) 中的上标 \\(-1\\) 表示**反函数**而非指数 \\(-1\\) 次方；且 \\(\\sin^{-1}(\\dots)\\) 括号里面的数字是**三角比值**（必须在 \\([-1, 1]\\) 内），输出才是角！",
+          "right": "因为 \\(\\frac{\\pi}{3} \\approx 1.047 > 1\\)，不在 \\([-1, 1]\\) 内，所以 \\(\\sin^{-1}\\frac{\\pi}{3}\\) **无意义**（教材习题 9.4 第2(a)题）。",
+          "checkRule": "记住输入输出角色：**反三角括号里塞比值（\\([-1,1]\\)），等号右边吐出角**！"
+        },
+        {
+          "title": "对“\\(\\sin^{-1}(\\sin\\alpha)\\) / \\(\\tan^{-1}(\\tan\\alpha)\\)”直接约掉符号",
+          "wrong": "计算 \\(\\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right) = \\frac{3\\pi}{4}\\)，或 \\(\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right) = \\frac{2\\pi}{3}\\)。",
+          "diagnosis": "\\(\\tan^{-1}\\) 的输出被死死锁在 \\((-\\frac{\\pi}{2}, \\frac{\\pi}{2})\\)，\\(\\sin^{-1}\\) 的输出锁在 \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)，\\(\\frac{3\\pi}{4}\\) 与 \\(\\frac{2\\pi}{3}\\) 均已越界！",
+          "right": "\\(\\tan\\frac{3\\pi}{4} = -1\\)，回主值域得 \\(\\tan^{-1}(-1) = -\\frac{\\pi}{4}\\)；\\(\\sin\\frac{2\\pi}{3} = \\frac{\\sqrt{3}}{2}\\)，回主值域得 \\(\\sin^{-1}\\frac{\\sqrt{3}}{2} = \\frac{\\pi}{3}\\)。",
+          "checkRule": "遇到 \\(f^{-1}(f(\\alpha))\\) 问自己一句：**\\(\\alpha\\) 落在该反三角函数的值域内吗？** 不在就必须先算值再找主值角！"
+        }
+      ],
+      "examples": [
+        {
+          "label": "例 9.4.1",
+          "tier": "L2",
+          "tierLabel": "L2 教材主值与象限角表示",
+          "title": "用反三角函数准确表示非主值象限内的角",
+          "prompt": "（教材 p.59 例17 & p.60 习题 9.4 第3题）<br>(1) 用反三角函数形式表示满足 \\(\\cos x = -\\frac{4}{5}\\) 且 \\(\\pi < x < 2\\pi\\) 的角 \\(x\\)；<br>(2) 若 \\(\\sin\\frac{2\\pi}{3} = \\frac{\\sqrt{3}}{2}\\)，如何仅用 \\(\\sin^{-1}\\) 表示 \\(\\frac{2\\pi}{3}\\)？（若改为用 \\(\\cos^{-1}\\) 表示 \\(\\frac{3\\pi}{4}\\) 呢？）",
+          "clues": [
+            "\\(\\cos x = -\\frac{4}{5} < 0\\) 且 \\(\\pi < x < 2\\pi\\) 说明 \\(x\\) 必在第三象限",
+            "先用正数 \\(\\frac{4}{5}\\) 构造第一象限相伴锐角 \\(\\alpha = \\cos^{-1}\\frac{4}{5}\\)"
+          ],
+          "given": "(1) \\(\\cos x = -\\frac{4}{5}, \\pi < x < 2\\pi\\)；(2) \\(\\frac{2\\pi}{3}\\) 与 \\(\\frac{3\\pi}{4}\\)",
+          "strategy": "由 ASTC 定位象限，构造锐角 \\(\\alpha\\) 后利用 \\(\\pi \\pm \\alpha\\) 或 \\(2\\pi - \\alpha\\) 还原到指定区间。",
+          "principle": "第三象限角 \\(= \\pi + \\alpha\\)；第二象限角 \\(= \\pi - \\alpha\\)。",
+          "steps": [
+            "1. 对 (1)：因为 \\(\\cos x = -\\frac{4}{5} < 0\\) 且 \\(\\pi < x < 2\\pi\\)，故 \\(x\\) 必在**第三象限**。设相伴锐角为 \\(\\alpha\\)，则 \\(\\cos\\alpha = \\frac{4}{5}\\)，即 \\(\\alpha = \\cos^{-1}\\frac{4}{5} \\in \\left(0, \\frac{\\pi}{2}\\right)\\)。因此第三象限角 \\(x = \\pi + \\alpha = \\pi + \\cos^{-1}\\frac{4}{5}\\)。",
+            "2. 对 (2)：因为 \\(\\frac{2\\pi}{3}\\) 在第二象限而 \\(\\sin^{-1}\\frac{\\sqrt{3}}{2} = \\frac{\\pi}{3}\\)（第一象限），故 \\(\\frac{2\\pi}{3} = \\pi - \\frac{\\pi}{3} = \\pi - \\sin^{-1}\\frac{\\sqrt{3}}{2}\\)。而 \\(\\frac{3\\pi}{4} \\in [0, \\pi]\\) 恰好在反余弦主值域内，故直接有 \\(\\frac{3\\pi}{4} = \\cos^{-1}\\left(-\\frac{\\sqrt{2}}{2}\\right)\\)。"
+          ],
+          "answer": "(1) \\(x = \\pi + \\cos^{-1}\\frac{4}{5}\\)；(2) \\(\\frac{2\\pi}{3} = \\pi - \\sin^{-1}\\frac{\\sqrt{3}}{2}\\)，\\(\\frac{3\\pi}{4} = \\cos^{-1}\\left(-\\frac{\\sqrt{2}}{2}\\right)\\)。",
+          "markingPoints": [
+            "准确判定 (1) 中 \\(x\\) 在第三象限，避免错答 \\(\\cos^{-1}(-\\frac{4}{5})\\)（2分）",
+            "写出 \\(\\pi + \\cos^{-1}\\frac{4}{5}\\)（1分）",
+            "正确用补角转换表示 \\(\\frac{2\\pi}{3}\\) 与直接写出 \\(\\frac{3\\pi}{4}\\)（2分）"
+          ],
+          "verification": "对照教材 p.59 例17 与 p.237–238 习题 9.4 第3(b)(c) 题答案完全一致。",
+          "pitfall": "在 (1) 中错写成 \\(x = \\cos^{-1}(-\\frac{4}{5})\\) 或 \\(x = 2\\pi - \\cos^{-1}\\frac{4}{5}\\)（那是第四象限正余弦了！）。"
+        },
+        {
+          "label": "例 9.4.2",
+          "tier": "L3",
+          "tierLabel": "L3 图像变换与反三角复合",
+          "title": "反三角函数平移后的定义域、值域与复合三角求值",
+          "prompt": "（改编自教材 p.61 总复习题9 第14题）<br>(1) 求函数 \\(y = \\cos^{-1} x - \\frac{\\pi}{2}\\) 的定义域与值域，并说明其图像与 \\(y = \\cos^{-1} x\\) 的关系；<br>(2) 不使用计算器，求 \\(\\tan\\left(\\cos^{-1}\\left(-\\frac{3}{5}\\right)\\right)\\) 的精确值。",
+          "clues": [
+            "(1) 减去 \\(\\frac{\\pi}{2}\\) 属于垂直向下平移，不改定义域，只将值域整体减 \\(\\frac{\\pi}{2}\\)",
+            "(2) 设 \\(\\theta = \\cos^{-1}(-\\frac{3}{5})\\)，先确定 \\(\\theta\\) 在第几象限再求 \\(\\tan\\theta\\)"
+          ],
+          "given": "(1) \\(y = \\cos^{-1}x - \\frac{\\pi}{2}\\)；(2) \\(\\tan(\\cos^{-1}(-\\frac{3}{5}))\\)",
+          "strategy": "利用主值区间垂直平移求值域；用换元法“设角 \\(\\theta\\) → 定象限 → 勾股求比”计算嵌套式。",
+          "principle": "\\(\\cos^{-1}(-\\frac{3}{5}) \\in (\\frac{\\pi}{2}, \\pi]\\) 属第二象限角。",
+          "steps": [
+            "1. 对 (1)：\\(y = \\cos^{-1} x\\) 的定义域为 \\([-1, 1]\\)，值域为 \\([0, \\pi]\\)。将图像**向下平移 \\(\\frac{\\pi}{2}\\) 个单位**得 \\(y = \\cos^{-1} x - \\frac{\\pi}{2}\\)，故定义域仍为 **\\([-1, 1]\\)**，值域变为 \\([0 - \\frac{\\pi}{2},\\; \\pi - \\frac{\\pi}{2}] = \\left[-\\frac{\\pi}{2},\\; \\frac{\\pi}{2}\\right]\\)。",
+            "2. 对 (2)：令 \\(\\theta = \\cos^{-1}\\left(-\\frac{3}{5}\\right)\\)，则 \\(\\cos\\theta = -\\frac{3}{5}\\) 且 \\(\\theta \\in [0, \\pi]\\)。因余弦为负，\\(\\theta\\) 位于**第二象限**（\\(x = -3, r = 5, y = +4\\)）。",
+            "3. 因此 \\(\\tan\\theta = \\frac{y}{x} = \\frac{4}{-3} = -\\frac{4}{3}\\)。"
+          ],
+          "answer": "(1) 定义域 \\([-1, 1]\\)，值域 \\(\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，图像由 \\(y = \\cos^{-1} x\\) 向下平移 \\(\\frac{\\pi}{2}\\) 个单位得到；(2) \\(-\\frac{4}{3}\\)。",
+          "markingPoints": [
+            "第(1)题准确求出定义域 \\([-1,1]\\) 与平移后值域 \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)（2分）",
+            "第(2)题令 \\(\\theta = \\cos^{-1}(-\\frac{3}{5})\\) 并准确锁定第二象限（2分）",
+            "算出 \\(\\tan\\theta = -\\frac{4}{3}\\)（1分）"
+          ],
+          "verification": "对照教材 p.238 总复习题9 第14题一致（顺带一提，\\(\\cos^{-1}x - \\frac{\\pi}{2} = -\\sin^{-1}x\\)，所以图像和 \\(y = -\\sin^{-1}x\\) 完全重合！）。",
+          "pitfall": "在 (2) 中直接用勾股 \\(3-4-5\\) 算成正数 \\(\\frac{4}{3}\\) 而忘记第二象限 \\(\\tan\\theta < 0\\)。"
+        }
+      ],
+      "practice": [
+        {
+          "id": "math9-9.4-q1",
+          "tier": "L1",
+          "tierLabel": "L1 基础主值",
+          "examStyle": "校内小测 选择题",
+          "q": "计算 \\(\\sin^{-1}\\left(-\\frac{1}{2}\\right) + \\cos^{-1}\\left(-\\frac{1}{2}\\right)\\) 的值为（　）",
+          "options": [
+            "A. \\(0\\)",
+            "B. \\(\\frac{\\pi}{2}\\)",
+            "C. \\(\\frac{\\pi}{3}\\)",
+            "D. \\(\\frac{5\\pi}{6}\\)"
+          ],
+          "correctOption": "B",
+          "clues": [
+            "分别求两项主值再相加，或套用恒等式 \\(\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}\\)"
+          ],
+          "given": "\\(x = -\\frac{1}{2}\\)",
+          "method": "主值定义逐项计算",
+          "principle": "\\(\\sin^{-1}x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\)，\\(\\cos^{-1}x \\in [0, \\pi]\\)。",
+          "steps": [
+            "\\(\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}\\)；\\(\\cos^{-1}(-\\frac{1}{2}) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}\\)。",
+            "相加：\\(-\\frac{\\pi}{6} + \\frac{2\\pi}{3} = \\frac{3\\pi}{6} = \\frac{\\pi}{2}\\)，选 B。"
+          ],
+          "ans": "B",
+          "markingPoints": [
+            "准确算出 \\(-\\frac{\\pi}{6}\\) 与 \\(\\frac{2\\pi}{3}\\) 并相加得 \\(\\frac{\\pi}{2}\\)（1分）"
+          ],
+          "verification": "满足恒等式 \\(\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}\\)。",
+          "pitfall": "把 \\(\\cos^{-1}(-\\frac{1}{2})\\) 错算成 \\(-\\frac{\\pi}{3}\\) 而误选负值。"
+        },
+        {
+          "id": "math9-9.4-q2",
+          "tier": "L2",
+          "tierLabel": "L2 期末高频",
+          "examStyle": "期末考 选择题",
+          "q": "下列式子中，运算结果等于 \\(\\frac{\\pi}{4}\\) 的是（　）",
+          "options": [
+            "A. \\(\\sin^{-1}\\left(\\sin\\frac{3\\pi}{4}\\right)\\)",
+            "B. \\(\\cos^{-1}\\left(\\cos\\frac{5\\pi}{4}\\right)\\)",
+            "C. \\(\\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right)\\)",
+            "D. \\(\\cos^{-1}\\left(-\\frac{\\sqrt{2}}{2}\\right)\\)"
+          ],
+          "correctOption": "A",
+          "clues": [
+            "反三角函数的值必须落在各自的主值区间内，不能直接把 \\(f^{-1}(f(x))\\) 抵消成 \\(x\\)"
+          ],
+          "given": "四个反三角函数复合或求值表达式",
+          "method": "逐项先计算内层三角函数值，再在对应主值区间内求反三角函数值",
+          "principle": "\\(\\sin^{-1}y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，\\(\\cos^{-1}y \\in [0, \\pi]\\)，\\(\\tan^{-1}y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)\\)",
+          "steps": [
+            "A：\\(\\sin\\frac{3\\pi}{4} = \\frac{\\sqrt{2}}{2}\\)，而 \\(\\frac{\\pi}{4} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，故 \\(\\sin^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\frac{\\pi}{4}\\)，正确。",
+            "B：\\(\\cos\\frac{5\\pi}{4} = -\\frac{\\sqrt{2}}{2}\\)，主值区间 \\([0, \\pi]\\) 中余弦为 \\(-\\frac{\\sqrt{2}}{2}\\) 的角是 \\(\\frac{3\\pi}{4} \\ne \\frac{\\pi}{4}\\)。",
+            "C：\\(\\tan\\frac{3\\pi}{4} = -1\\)，主值区间 \\(\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)\\) 中正切为 \\(-1\\) 的角是 \\(-\\frac{\\pi}{4} \\ne \\frac{\\pi}{4}\\)。",
+            "D：\\(\\cos^{-1}\\left(-\\frac{\\sqrt{2}}{2}\\right) = \\frac{3\\pi}{4} \\ne \\frac{\\pi}{4}\\)。"
+          ],
+          "ans": "A",
+          "markingPoints": [
+            "准确求出各选项内层三角函数值并比对主值区间（2分）",
+            "得出唯一正确选项 A（1分）"
+          ],
+          "verification": "检验 \\(\\sin\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2} = \\sin\\frac{3\\pi}{4}\\) 且 \\(\\frac{\\pi}{4} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，成立。",
+          "pitfall": "误以为 \\(\\sin^{-1}(\\sin\\theta) = \\theta\\) 对任意 \\(\\theta\\) 成立，或把 \\(\\cos^{-1}\\) 的主值区间误当成 \\(\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)。"
+        },
+        {
+          "id": "math9-9.4-q3",
+          "tier": "L3",
+          "tierLabel": "L3 统考标准",
+          "examStyle": "统考 作答题",
+          "q": "已知 \\(\\alpha = \\sin^{-1}\\frac{3}{5}\\)，\\(\\beta = \\cos^{-1}\\left(-\\frac{5}{13}\\right)\\)，求 \\(\\sin(\\alpha + \\beta)\\) 与 \\(\\cos(\\alpha - \\beta)\\) 的准确值。",
+          "clues": [
+            "先由主值区间确定 \\(\\alpha\\) 与 \\(\\beta\\) 各自所在的象限，再决定另一个三角函数的正负号",
+            "利用诱导或勾股三角形求 \\(\\cos\\alpha\\) 与 \\(\\sin\\beta\\)，再用和差角公式展开"
+          ],
+          "given": "\\(\\alpha = \\sin^{-1}\\frac{3}{5}\\)，\\(\\beta = \\cos^{-1}\\left(-\\frac{5}{13}\\right)\\)",
+          "method": "主值定象限 -> 勾股关系求余弦与正弦 -> 两角和差公式求值",
+          "principle": "\\(\\sin^{-1}\\) 取正值必在第一象限，\\(\\cos^{-1}\\) 取负值必在第二象限",
+          "steps": [
+            "由 \\(\\sin\\alpha = \\frac{3}{5} > 0\\) 且 \\(\\alpha \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，得 \\(\\alpha \\in \\left(0, \\frac{\\pi}{2}\\right)\\)（第一象限），故 \\(\\cos\\alpha = \\sqrt{1 - \\left(\\frac{3}{5}\\right)^2} = \\frac{4}{5}\\)。",
+            "由 \\(\\cos\\beta = -\\frac{5}{13} < 0\\) 且 \\(\\beta \\in [0, \\pi]\\)，得 \\(\\beta \\in \\left(\\frac{\\pi}{2}, \\pi\\right)\\)（第二象限），故 \\(\\sin\\beta = \\sqrt{1 - \\left(-\\frac{5}{13}\\right)^2} = \\frac{12}{13}\\)。",
+            "\\(\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta = \\frac{3}{5}\\left(-\\frac{5}{13}\\right) + \\frac{4}{5}\\left(\\frac{12}{13}\\right) = \\frac{-15 + 48}{65} = \\frac{33}{65}\\)。",
+            "\\(\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta = \\frac{4}{5}\\left(-\\frac{5}{13}\\right) + \\frac{3}{5}\\left(\\frac{12}{13}\\right) = \\frac{-20 + 36}{65} = \\frac{16}{65}\\)。"
+          ],
+          "ans": "\\(\\sin(\\alpha + \\beta) = \\frac{33}{65}\\)，\\(\\cos(\\alpha - \\beta) = \\frac{16}{65}\\)",
+          "markingPoints": [
+            "正确判断 \\(\\alpha\\) 在第一象限、\\(\\beta\\) 在第二象限并求出 \\(\\cos\\alpha = \\frac{4}{5}\\)，\\(\\sin\\beta = \\frac{12}{13}\\)（2分）",
+            "正确运用两角和正弦公式算出 \\(\\frac{33}{65}\\)（2分）",
+            "正确运用两角差余弦公式算出 \\(\\frac{16}{65}\\)（2分）"
+          ],
+          "verification": "检查范围：\\(\\left|\\frac{33}{65}\\right| \\le 1\\) 且 \\(\\left|\\frac{16}{65}\\right| \\le 1\\)；同时 \\(\\alpha\\approx 36.87^\\circ, \\beta\\approx 112.62^\\circ\\)，\\(\\alpha+\\beta\\approx 149.49^\\circ\\)（第二象限正弦为正），符号无误。",
+          "pitfall": "在求 \\(\\sin\\beta\\) 时漏看 \\(\\cos^{-1}\\) 的主值区间是 \\([0, \\pi]\\)，或误把 \\(\\cos\\beta < 0\\) 放到第三象限导致 \\(\\sin\\beta\\) 错取负号。"
+        },
+        {
+          "id": "math9-9.4-q4",
+          "tier": "L4",
+          "tierLabel": "L4 压轴探究",
+          "examStyle": "统考综合 压轴",
+          "q": "已知函数 \\(f(x) = \\sin^{-1}(2x - 1) + \\cos^{-1}\\left(x - \\frac{1}{2}\\right)\\)。(1) 求 \\(f(x)\\) 的定义域；(2) 解方程 \\(\\sin^{-1}(2x - 1) = \\cos^{-1} x\\)。",
+          "clues": [
+            "同时满足两个反三角函数内层代数式落在 \\([-1, 1]\\) 之内",
+            "解反三角方程时，可设 \\(\\theta = \\cos^{-1} x\\) 并取正弦转化为代数方程，务必检验 \\(\\theta\\) 是否同时满足两个主值区间交集"
+          ],
+          "given": "\\(f(x) = \\sin^{-1}(2x - 1) + \\cos^{-1}\\left(x - \\frac{1}{2}\\right)\\) 及方程 \\(\\sin^{-1}(2x - 1) = \\cos^{-1} x\\)",
+          "method": "由内层有界性联立不等式求定义域；通过主值区间交集限制解方程并验根",
+          "principle": "\\(\\sin^{-1} u\\) 与 \\(\\cos^{-1} v\\) 的定义域均为 \\([-1, 1]\\)，相等时公共角必落在 \\(\\left[0, \\frac{\\pi}{2}\\right]\\)",
+          "steps": [
+            "(1) 依题意须同时满足 \\(-1 \\le 2x - 1 \\le 1\\) 与 \\(-1 \\le x - \\frac{1}{2} \\le 1\\)。",
+            "解第一个不等式得 \\(0 \\le x \\le 1\\)；解第二个不等式得 \\(-\\frac{1}{2} \\le x \\le \\frac{3}{2}\\)。",
+            "取交集得 \\(f(x)\\) 的定义域为 \\([0, 1]\\)。",
+            "(2) 设 \\(\\theta = \\sin^{-1}(2x - 1) = \\cos^{-1} x\\)。因 \\(\\theta \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\cap [0, \\pi] = \\left[0, \\frac{\\pi}{2}\\right]\\)，必有 \\(\\sin\\theta = 2x - 1 \\ge 0\\) 且 \\(\\cos\\theta = x \\ge 0\\)，即 \\(x \\ge \\frac{1}{2}\\) 且 \\(x \\le 1\\)。",
+            "由 \\(\\sin^2\\theta + \\cos^2\\theta = 1\\) 得 \\((2x - 1)^2 + x^2 = 1\\)，展开为 \\(5x^2 - 4x = 0\\)，解得 \\(x = 0\\) 或 \\(x = \\frac{4}{5}\\)。",
+            "检验：当 \\(x = 0\\) 时，左边 \\(\\sin^{-1}(-1) = -\\frac{\\pi}{2}\\)，右边 \\(\\cos^{-1}(0) = \\frac{\\pi}{2}\\)，不相等，舍去；当 \\(x = \\frac{4}{5}\\) 时，\\(\\frac{4}{5} \\in \\left[\\frac{1}{2}, 1\\right]\\)，\\(\\sin\\theta = \\frac{3}{5}, \\cos\\theta = \\frac{4}{5}\\) 且均在 \\(\\left[0, \\frac{\\pi}{2}\\right]\\)，故成立。唯一解为 \\(x = \\frac{4}{5}\\)。"
+          ],
+          "ans": "(1) \\([0, 1]\\)；(2) \\(x = \\frac{4}{5}\\)",
+          "markingPoints": [
+            "正确列出定义域不等式组并求交集得 \\([0, 1]\\)（2分）",
+            "由主值区间交集 \\(\\left[0, \\frac{\\pi}{2}\\right]\\) 确定 \\(x \\ge \\frac{1}{2}\\) 或后续严格验根（2分）",
+            "代入 \\(\\sin^2\\theta + \\cos^2\\theta = 1\\) 解出并舍去增根 \\(x=0\\)，得 \\(x = \\frac{4}{5}\\)（3分）"
+          ],
+          "verification": "代入 \\(x = \\frac{4}{5}\\)：令 \\(\\theta\\) 为 \\(3\\text{-}4\\text{-}5\\) 直角三角形中对边为 \\(3\\)、邻边为 \\(4\\) 的锐角，则 \\(\\sin\\theta = \\frac{3}{5} = 2\\left(\\frac{4}{5}\\right) - 1\\) 且 \\(\\cos\\theta = \\frac{4}{5}\\)，两边同等于该锐角 \\(\\theta\\)。",
+          "pitfall": "解 \\((2x - 1)^2 + x^2 = 1\\) 后直接保留 \\(x = 0\\)，忽略了 \\(x = 0\\) 会令 \\(\\sin^{-1}(-1) = -\\frac{\\pi}{2} \\ne \\frac{\\pi}{2} = \\cos^{-1}(0)\\)。"
+        }
+      ],
+      "cheatSheet": [
+        "三大主值区间必背：\\(\\sin^{-1}x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\)，\\(\\cos^{-1}x \\in [0, \\pi]\\)，\\(\\tan^{-1}x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)\\)。",
+        "化简 \\(f^{-1}(f(\\theta))\\) 先看 \\(\\theta\\) 是否在主值区间；不在则先用诱导公式求数值，再取主值区间内的对应角。",
+        "已知 \\(\\alpha = \\sin^{-1}a\\) 或 \\(\\beta = \\cos^{-1}b\\) 求其他三角函数值：先用主值区间定象限符号，再用勾股三角形算边长。",
+        "重要恒等式与负角性质：\\(\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}\\)（\\(x\\in[-1,1]\\)），\\(\\sin^{-1}(-x) = -\\sin^{-1}x\\)，\\(\\cos^{-1}(-x) = \\pi - \\cos^{-1}x\\)。"
+      ],
+      "quiz": {
+        "q": "计算 \\(\\tan\\left(\\cos^{-1}\\left(-\\frac{3}{5}\\right)\\right)\\) 与 \\(\\sin^{-1}\\left(\\sin\\frac{5\\pi}{6}\\right)\\) 的值。",
+        "ans": "\\(-\\frac{4}{3}\\)；\\(\\frac{\\pi}{6}\\)",
+        "steps": [
+          "设 \\(\\theta = \\cos^{-1}\\left(-\\frac{3}{5}\\right)\\)，因 \\(\\theta \\in [0, \\pi]\\) 且 \\(\\cos\\theta < 0\\)，故 \\(\\theta\\) 在第二象限，\\(\\sin\\theta = \\frac{4}{5}\\)，于是 \\(\\tan\\theta = \\frac{4/5}{-3/5} = -\\frac{4}{3}\\)。",
+          "\\(\\sin\\frac{5\\pi}{6} = \\frac{1}{2}\\)，在主值区间 \\(\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]\\) 内正弦为 \\(\\frac{1}{2}\\) 的角是 \\(\\frac{\\pi}{6}\\)，故 \\(\\sin^{-1}\\left(\\sin\\frac{5\\pi}{6}\\right) = \\frac{\\pi}{6}\\)。"
+        ]
+      },
+      "kbEntryIds": [
+        "math-s1-ch09-04"
+      ],
+      "diagrams": [
+        {
+          "src": "assets/fig/v2/math09-trig-graphs-inverse.svg",
+          "alt": "三角函数图像振幅周期变换与反三角函数主值区间图",
+          "caption": "图 9.4 反三角函数主值区间（arcsin/arccos/arctan）与原三角单调支对应图",
+          "pageRef": "高一下 第9章 9.4"
+        }
+      ]
+    }
+  ]
+}

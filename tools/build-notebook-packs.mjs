@@ -98,6 +98,7 @@ const chapters = files.map(f => ({ file: f, data: JSON.parse(fs.readFileSync(pat
 
 fs.mkdirSync(path.join(outDir, 'chem'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'phys'), { recursive: true });
+fs.mkdirSync(path.join(outDir, 'math'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'bundles'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'scopes'), { recursive: true });
 
@@ -105,21 +106,22 @@ const index = { generatedAt: new Date().toISOString(), chapters: [], bundles: []
 
 for (const { file, data } of chapters) {
   const base = file.replace(/\.json$/, '.md');
-  const subDir = data.courseCode === 'physics' ? 'phys' : 'chem';
+  const subDir = data.courseCode === 'physics' ? 'phys' : (String(data.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem');
   const rel = `${subDir}/${base}`;
   const md = chapterToMarkdown(data);
   fs.writeFileSync(path.join(outDir, rel), md, 'utf8');
   index.chapters.push({ lessonKey: data.lessonKey, courseCode: data.courseCode, chapter: data.chapter, title: data.title, path: rel, bytes: Buffer.byteLength(md) });
 }
 
-// Bundles: Chem S1 (1-16), Chem S2 (17-25), Chem S3 (26-35), and Physics S1 (1-11)
+// Bundles: Chem S1-3, Phys S1-3, Adv Maths S1
 const bundles = [
   { id: 'chem-s1', title: '高中化学（上册）第1–16章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 1 && ch.chapter <= 16 },
   { id: 'chem-s2', title: '高中化学（中册）第17–25章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 17 && ch.chapter <= 25 },
   { id: 'chem-s3', title: '高中化学（下册）第26–35章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 26 && ch.chapter <= 35 },
   { id: 'phys-s1', title: '高中物理（上册）第1–11章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 1 && ch.chapter <= 11 },
   { id: 'phys-s2', title: '高中物理（中册）第12–20章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 12 && ch.chapter <= 20 },
-  { id: 'phys-s3', title: '高中物理（下册）第21–27章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 21 && ch.chapter <= 27 }
+  { id: 'phys-s3', title: '高中物理（下册）第21–27章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 21 && ch.chapter <= 27 },
+  { id: 'math-s1', title: '高中高级数学（高一上·下册）第1–13章完整知识包', filter: ch => String(ch.courseCode || '').startsWith('adv_math_') && ch.chapter >= 1 && ch.chapter <= 13 }
 ];
 for (const b of bundles) {
   const subset = chapters.filter(c => b.filter(c.data));
