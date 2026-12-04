@@ -1,29 +1,459 @@
-/* Three independent question boards. Charts and detailed source evidence load on demand. */
-(()=>{'use strict';const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let mode='old',sort='rank',code='uec_math_i',instances=[],generation=0,library,evidence,resize;
-const names={old:'旧制历史榜',new:'2026新制榜',combined:'全历年综合榜'},statusNames={verified_topic_population:'题面及年份可计数',year_unconfirmed:'年份未确认',partial_paper:'缺少完整卷别',mapping_pending:'主章待核',missing_paper:'未提供原卷'};
-const pct=v=>v===null?'—':(100*v).toFixed(2)+'%';
-function data(c){return MATH_HEAT.exam_types.find(x=>x.exam_type===c);}
-function ordered(st){const b=st.boards[mode];return [...b.entries].sort((a,b)=>sort==='marks'?(b.printed_marks??-1)-(a.printed_marks??-1)||a.chapter-b.chapter:sort==='years'?(b.appearance_count??-1)-(a.appearance_count??-1)||a.rank-b.rank||a.chapter-b.chapter:sort==='count'?(b.question_count??-1)-(a.question_count??-1)||a.chapter-b.chapter:(a.rank??99)-(b.rank??99)||a.chapter-b.chapter);}
-function render(c){code=c;const st=data(c),b=st.boards[mode],rs=ordered(st),years=st.annual;
-return `<section class="panel heat-intro"><div class="heat-eyebrow">EVIDENCE / CHAPTER ATLAS</div><h2>过去考什么，清楚看见</h2><p>按独立大题题号计数，小问与次章节另列。五类考试分别分析；不把历史热度等同于你的学习优先级。</p><div class="heat-metrics"><div><strong>${MATH_HEAT.independent_questions}</strong><span>全部来源独立题目</span></div><div><strong>${b.years.length}</strong><span>本榜有效年份</span></div><div><strong>${st.annual.filter(x=>!x.valid).length}</strong><span>缺卷／年份待核</span></div></div><div class="heat-tabs" role="group" aria-label="冷热机制">${Object.entries(names).map(([k,n])=>`<button data-heat-mode="${k}" aria-pressed="${mode===k}">${n}</button>`).join('')}</div><p class="exam-warning">${mode==='new'?'只分析2026一个新制样本。非零章按当年题数的三分位线分为高／中／低，零题仅标「本年未考」；同题数不拆层，可能有空层，不能据此预测未来。':mode==='combined'?'先计算各年章节题数÷当年总题数，再对有效年份等权平均；不会让旧制较多题目压过新制。':'纳入全部可确认且题面完整的≤2025来源年份，不限近三年；按独立题数排名。'}</p><p>有效年份：${b.years.join('、')||'无；不以其他考试代替'}。版本 ${e(MATH_HEAT.version)}。</p><label>考试类别<select id="research-exam-type">${MATH_HEAT.exam_types.map(x=>`<option value="${x.exam_type}" ${x.exam_type===c?'selected':''}>${e(x.title)}</option>`).join('')}</select></label><details><summary>统计可信度、主章规则与资料缺口</summary><ul>${st.limits.map(x=>`<li>${e(x)}</li>`).join('')}</ul><p>跨章主章采用已印小问分值合计最大者，平分取首个主任务。分值仅用于分类和辅助展示，主排名仍每大题一票；不是官方章标或实际选答分数。</p><p>年份状态：${years.map(y=>`${y.year}：${statusNames[y.status]}`).join('；')}。</p><p>所有47份PDF共257页已阅读；完整历史答案、选项和评分细则尚未全量核验。<a href="reports/math-exams/HEAT_METHOD.md" target="_blank" rel="noopener">方法与边界</a> · <a href="reports/math-exams/GAP_REGISTER.json" target="_blank" rel="noopener">逐原卷缺口</a></p></details></section>
-<section class="panel"><div class="panel-heading"><h2>章节 × 年份</h2><button data-heat-export="heat">导出热力图 PNG</button></div><p class="muted">点击格子查看该章原卷题号和PDF页码。灰色为缺卷／年份待核；数值0才是真实零题。2026单独标注新制。手机可点选，表格提供相同证据入口。</p><div id="heat-chart" class="heat-chart" role="img" aria-label="章节与年份独立题数热力图"></div><p id="heat-chart-status" role="status">正在按需加载图表…</p><section id="heat-evidence" class="heat-evidence" tabindex="-1" aria-live="polite"><p>点选格子或表格中的题数，查看来源。</p></section></section>
-<div class="heat-chart-grid"><section class="panel"><div class="panel-heading"><h2>${names[mode]} · 前12章</h2><button data-heat-export="rank">导出排名 PNG</button></div><div id="rank-chart" class="heat-rank-chart" role="img" aria-label="章节排名"></div></section><section class="panel"><div class="panel-heading"><h2>旧制均值 → 2026</h2><button data-heat-export="change">导出对比 PNG</button></div><p class="muted">标准化独立题数占比；2026仅一年，不能解释为趋势预测。</p><div id="change-chart" class="heat-rank-chart" role="img" aria-label="新旧制标准化占比对比"></div></section></div>
-<section class="panel"><div class="panel-heading"><h2>主榜与逐年题数</h2><button data-heat-csv>导出统计 CSV</button></div><label>排序<select id="heat-sort">${[['rank','主榜排名'],['count','独立题数'],['marks','已确认印刷分值'],['years','出现年份数']].map(([v,n])=>`<option value="${v}" ${sort===v?'selected':''}>${n}</option>`).join('')}</select></label><p>综合榜主指标为每年等权份额；题数与印刷分值是辅助排序。小问仅作教学覆盖，未进入独立题数。</p><div class="exam-table-scroll"><table class="heat-table"><thead><tr><th>排名／原章</th><th>独立题数／小问</th><th>份额／出现年</th><th>印刷分／题型</th><th>新旧描述</th>${years.map(y=>`<th>${y.year}${y.year===2026?'<small>新制</small>':''}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>{const change=st.changes.find(x=>x.chapter===r.chapter);return `<tr><th>${r.rank??'—'} · ${r.chapter} ${e(r.title)}${r.scope_conflict?'<small>超当前I章域；原卷保留</small>':''}</th><td>${r.question_count??'—'}／${r.subquestion_count??'—'}${mode==='new'&&r.intensity?`<small>${r.intensity==='本年未考'?r.intensity:r.intensity+'考查强度'}</small>`:''}</td><td>${pct(r.mean_annual_share)}<small>${r.appearance_count??'—'}/${r.year_denominator}年 · ${pct(r.frequency)}</small></td><td>${r.printed_marks??'未完全核实'}<small>选${r.mcq_count}／答${r.written_count}</small></td><td>${change.tags.map(t=>`<span class="heat-tag">${t}</span>`).join('')}<small>${change.delta===null?'无可比样本':(change.delta>=0?'+':'')+(change.delta*100).toFixed(2)+'个百分点'}</small></td>${years.map(y=>{const cell=y.cells.find(x=>x.chapter===r.chapter);return `<td><button data-heat-cell="${y.year}:${r.chapter}" aria-label="${y.year}年第${r.chapter}章${y.valid?cell.count+'题':statusNames[y.status]}">${y.valid?cell.count:'待核'}${!y.valid&&cell.observed_count?'<small>已见'+cell.observed_count+'</small>':''}</button></td>`;}).join('')}</tr>`;}).join('')}</tbody></table></div></section>`;}
-function loadCharts(){if(window.UECCharts)return Promise.resolve(window.UECCharts);if(!library)library=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='vendor/echarts/exam-charts.js';s.onload=()=>resolve(window.UECCharts);s.onerror=()=>{s.remove();library=null;reject(Error('图表资源加载失败；下方表格仍可使用。'));};document.head.append(s);});return library;}
-function cleanup(){generation++;instances.forEach(x=>x.dispose());instances=[];resize?.disconnect();resize=null;}
-async function mount(c){cleanup();if(!c||!document.getElementById('heat-chart'))return;code=c;const token=generation;try{const C=await loadCharts();if(token!==generation||!document.getElementById('heat-chart'))return;const st=data(c),dark=document.documentElement.dataset.theme==='dark',color=dark?'#d6ebe4':'#264b43',line=dark?'#36534a':'#dbe7e2',bg=dark?'#142b2b':'#ffffff',small=innerWidth<700;
- const create=(id,option)=>{const node=document.getElementById(id);if(!node)return null;const chart=C.init(node,null,{renderer:'canvas'});chart.setOption({backgroundColor:bg,textStyle:{color,fontFamily:'system-ui,sans-serif'},animation:false,aria:{enabled:true},...option});instances.push(chart);return chart;};
- const cells=st.annual.flatMap((y,i)=>y.cells.map((v,j)=>[i,j,y.valid?v.count:-1]));const max=Math.max(1,...cells.map(v=>v[2]));
- const heat=create('heat-chart',{grid:{left:small?112:156,right:12,top:18,bottom:88},tooltip:{trigger:'item',renderMode:'richText',confine:true,formatter:p=>{const y=st.annual[p.value[0]],v=y.cells[p.value[1]];return `${y.year}${y.year===2026?' 新制':''} · 第${v.chapter}章\n${y.valid?v.count+'道独立题':statusNames[y.status]+'（已见'+v.observed_count+'题）'}\n点击查看原题号与页码`;}},xAxis:{type:'category',data:st.annual.map(y=>y.year+(y.year===2026?'\n新制':'')),axisLabel:{color,fontSize:small?9:12,interval:0},splitArea:{show:true}},yAxis:{type:'category',inverse:true,data:MATH_HEAT.exam_types[0].boards.old.entries.map(x=>x.chapter+' '+x.title),axisLabel:{color,fontSize:small?9:11,width:small?104:145,overflow:'truncate'},axisTick:{show:false}},visualMap:{type:'piecewise',orient:'horizontal',left:small?4:'center',bottom:0,itemWidth:small?12:20,itemHeight:small?9:14,itemGap:small?8:10,textStyle:{color,fontSize:small?10:12},pieces:[{value:-1,label:small?'待核':'缺卷／未确认',color:'#c4ceca'},{value:0,label:'0题',color:dark?'#213932':'#edf3ef'},{min:1,max:1,label:'1题',color:'#a4d8c2'},{min:2,max:2,label:'2题',color:'#52b28e'},{min:3,max:Math.max(3,max),label:'≥3题',color:'#127d61'}]},series:[{type:'heatmap',data:cells,label:{show:true,color:dark?'#f5fff9':'#173a30',formatter:p=>p.value[2]<0?'—':p.value[2],fontSize:10},itemStyle:{borderColor:bg,borderWidth:2},emphasis:{itemStyle:{borderColor:'#ddab52',borderWidth:2}}}]});
- heat.on('click',p=>{if(p.componentType==='series'){const y=st.annual[p.value[0]],v=y.cells[p.value[1]];showCell(y.year,v.chapter);}});
- const rs=ordered(st).slice(0,12);create('rank-chart',{grid:{left:small?110:150,right:40,top:20,bottom:38},tooltip:{trigger:'axis',renderMode:'richText',confine:true},xAxis:{type:'value',axisLabel:{color,formatter:v=>mode==='combined'?(v*100).toFixed(0)+'%':v},splitLine:{lineStyle:{color:line}}},yAxis:{type:'category',inverse:true,data:rs.map(r=>r.chapter+' '+r.title),axisLabel:{color,width:small?103:140,overflow:'truncate',fontSize:11}},series:[{type:'bar',name:mode==='combined'?'年均标准化份额':'独立题数',data:rs.map(r=>mode==='combined'?r.mean_annual_share:r.question_count),itemStyle:{color:'#16876c',borderRadius:[0,5,5,0]}}]});
- const cs=[...st.changes].filter(x=>x.old_share!==null&&x.new_share!==null).sort((a,b)=>(b.new_share+b.old_share)-(a.new_share+a.old_share)).slice(0,10);create('change-chart',{grid:{left:70,right:22,top:45,bottom:35},legend:{data:['旧制年均','2026新制'],textStyle:{color}},tooltip:{trigger:'axis',renderMode:'richText',confine:true,valueFormatter:v=>Number(v).toFixed(2)+'%'},xAxis:{type:'value',axisLabel:{color,formatter:'{value}%'},splitLine:{lineStyle:{color:line}}},yAxis:{type:'category',inverse:true,data:cs.map(x=>'第'+x.chapter+'章'),axisLabel:{color}},series:[{type:'bar',name:'旧制年均',data:cs.map(x=>100*x.old_share),itemStyle:{color:'#91bcae'}},{type:'bar',name:'2026新制',data:cs.map(x=>100*x.new_share),itemStyle:{color:'#16876c'}}],graphic:cs.length?[]:[{type:'text',left:'center',top:'middle',style:{text:'缺少2026原卷，保留空白',fill:color}}]});
- resize=new ResizeObserver(()=>instances.forEach(c=>c.resize()));for(const id of ['heat-chart','rank-chart','change-chart'])resize.observe(document.getElementById(id));document.getElementById('heat-chart-status').textContent='图表已加载 · 独立题号计数 · Apache ECharts '+(window.UECCharts?'6.1.0':'');
- }catch(error){const n=document.getElementById('heat-chart-status');if(n)n.textContent=error.message;}}
-async function showCell(year,chapter){const st=data(code),y=st.annual.find(v=>v.year===year),v=y.cells.find(x=>x.chapter===chapter),node=document.getElementById('heat-evidence'),token=generation;node.textContent='正在读取原卷证据…';try{if(!evidence)evidence=fetch(MATH_HEAT.evidence_url).then(r=>{if(!r.ok)throw Error('原卷证据加载失败');return r.json();}).catch(e=>{evidence=null;throw e;});const qs=await evidence;if(token!==generation||!node.isConnected)return;const show=(ids,secondary=false)=>ids.map(id=>{const q=qs.find(x=>x.id===id);return `<details><summary>${q.paper==='mcq'?'选择':'作答'}第${q.number}题 · 主章${q.primary_chapter} · 次章${q.secondary_chapters.join('、')||'无'}${secondary?'（本格为次章，不入主数）':''}</summary><p>${q.primary_basis.startsWith('single')?'所审小问归属同一章（作者教学分类）':'跨章题按已印小问分值主导，平分取首主任务（作者教学分类）'}；印刷${q.printed_marks??'待核'}分；答案记录${q.answer_recorded_units}/${q.scoring_units}${q.answer_issue?'；条件／选项待核':''}。</p><ul>${q.references.map(r=>{const file=MATH_EXAM_RESEARCH.inventory.find(f=>f.source_id===r.pdf);return `<li><b>${e(file?.filename||r.pdf)}</b>，PDF第${r.page}页，${e(r.subquestion)}：${e(r.topic)}<small>来源ID ${e(r.pdf)} · ${e(r.unit_id)} <a href="#view=past-papers&amp;source=${encodeURIComponent(r.pdf)}&amp;page=${r.page}">在历届考试资料中查阅</a></small><p><span class="exam-inline-tex" data-exam-tex="${e(r.formula)}"></span></p><p>${e(r.figure)}</p>${r.options?'<p>四选项：'+Object.entries(r.options).map(([k,v])=>k+' '+e(v)).join('；')+'</p>':''}${r.options_representation?'<p>图形选项为语义转录；原选项图形尚未复刻，须对照原页。</p>':''}${r.answer?'<p>作者核算答案：'+e(r.answer)+'（非官方答案认证）</p>':''}${r.solution_steps?'<ol>'+r.solution_steps.map(s=>'<li>'+e(s)+'</li>').join('')+'</ol>':''}${r.marking_points?'<p>评分点：'+r.marking_points.map(s=>e(s.description)+' · '+s.marks+'分').join('；')+'。官方评分细则未核实。</p>':''}${r.notes?'<p>'+e(r.notes)+'</p>':''}</li>`;}).join('')}</ul></details>`;}).join('');node.innerHTML=`<h3>${year}年 · 第${chapter}章${year===2026?' · 新制':''}</h3><p>${y.valid?'独立主问题'+v.count+'题；小问'+v.subquestion_count+'项。':statusNames[y.status]+'；已见主问题'+v.observed_count+'题，仅作下界，不进主榜。'}</p>${v.question_ids.length?show(v.question_ids):'<p>'+ (y.valid?'该年完整题面未见主考此章；不等于长期冷门。':'资料未确认，不能称零题。')+'</p>'}${v.secondary_question_ids.length?'<h4>次章节覆盖（不重复计入主榜）</h4>'+show(v.secondary_question_ids,true):''}<p><a href="#view=adaptive">结合我的到期复习与失分，查看今日学习建议 →</a></p><p class="muted">历史热度不是个人掌握度；建议先处理基础诊断、到期项目与失分，再参考章节频率。原PDF由用户持有；此处提供文件名、原页和字段记录，未公开复制原卷。独立答案及官方评分细则尚未全量认证。</p>`;window.MathExamTypeset?.();node.focus({preventScroll:true});node.scrollIntoView({behavior:'smooth',block:'nearest'});}catch(error){node.textContent=error.message;}}
-function download(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);}
-document.addEventListener('click',ev=>{const b=ev.target.closest('[data-heat-mode],[data-heat-cell],[data-heat-export],[data-heat-csv]');if(!b)return;if(b.dataset.heatMode){mode=b.dataset.heatMode;renderPage();}else if(b.dataset.heatCell){const [y,c]=b.dataset.heatCell.split(':').map(Number);showCell(y,c);}else if(b.dataset.heatExport){const C=window.UECCharts,chart=C?.getInstanceByDom(document.getElementById(b.dataset.heatExport+'-chart'));if(chart){const a=document.createElement('a');a.download=code+'-'+mode+'-'+b.dataset.heatExport+'.png';a.href=chart.getDataURL({type:'png',pixelRatio:2});a.click();}}else{const st=data(code),lines=[['考试','机制','章','年份','主问题数','状态','小问','次章问题数','每年标准化份额','印刷分值','原题IDs']];for(const y of st.annual)for(const c of y.cells)lines.push([code,mode,c.chapter,y.year,c.count??'',c.status,c.subquestion_count,c.secondary_question_count,c.normalized_share??'',c.printed_marks??'',c.question_ids.join(';')]);download(new Blob(['\ufeff'+lines.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')],{type:'text/csv;charset=utf-8'}),code+'-heat-audit.csv');}});
-function renderPage(){window.render();}document.addEventListener('change',e=>{if(e.target.id==='heat-sort'){sort=e.target.value;renderPage();}});
-window.MathHeatViews={render,mount,cleanup,showCell};
+/* Actionable Exam Score Radar & Unified Math Chapter Heat API (replaces heavy ECharts grid). */
+(() => {
+  'use strict';
+
+  const e = v => (window.esc ? window.esc(String(v ?? '')) : String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
+
+  const EXAM_META = {
+    uec_math_i: { label: '统考高数 I', short: '高数 I', pill: '🎯 统考高数 I (Ch 1–29)', maxCh: 29, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（不考 Ch 30–35）' },
+    uec_math_ii: { label: '统考高数 II', short: '高数 II', pill: '🎯 统考高数 II (Ch 1–35)', maxCh: 35, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（Ch 30–35 占逾 4 成）' },
+    semester_final: { label: '高三上半年期末', short: '校内期末', pill: '🏫 高三上半年期末', maxCh: 35, formatNote: '校内 2026 新制：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（复数/微积分二/积分法/数学方法为主力）' },
+    preexam_math_ii: { label: '高三预试', short: '预试', pill: '📝 高三预试', maxCh: 35, formatNote: '高三全范围冲刺模拟：重点检视大题建模与压轴抢分点' },
+    graduation_math_ii: { label: '高三毕业考', short: '毕业考', pill: '🎓 高三毕业考', maxCh: 35, formatNote: '高中三年全范围总检阅：巩固高数 I+II 核心大题' }
+  };
+
+  let activeExam = 'uec_math_i';
+  let activeChapter = 0;
+  let activeYearFilter = 0;
+  let metaCache = null;
+  let evidencePromise = null;
+  const cardPayload = new Map();
+
+  function heatRoot() {
+    return window.MATH_HEAT || window.ExamRegistry?.getHeatData?.('math') || null;
+  }
+
+  function examEntry(type, ch) {
+    const t = heatRoot()?.exam_types?.find(x => x.exam_type === type);
+    const comb = t?.boards?.combined?.entries?.find(x => x.chapter === ch) || null;
+    const oldB = t?.boards?.old?.entries?.find(x => x.chapter === ch) || null;
+    const newB = t?.boards?.new?.entries?.find(x => x.chapter === ch) || null;
+    return { t, comb, oldB, newB };
+  }
+
+  function buildMetaCache() {
+    if (metaCache) return metaCache;
+    metaCache = new Map();
+    const dRows = (window.D || []).filter(x => x[0] === '数学');
+    for (let ch = 1; ch <= 35; ch++) {
+      const row = dRows.find(x => x[2] === ch);
+      const i = examEntry('uec_math_i', ch);
+      const ii = examEntry('uec_math_ii', ch);
+      const sem1 = examEntry('semester_final', ch);
+      const pre = examEntry('preexam_math_ii', ch);
+      const grad = examEntry('graduation_math_ii', ch);
+
+      const iCount = i.comb?.question_count || 0;
+      const iiCount = ii.comb?.question_count || 0;
+      const sem1Count = sem1.comb?.question_count || 0;
+      const iRank = iCount > 0 ? (i.comb?.rank || 99) : 99;
+      const iiRank = iiCount > 0 ? (ii.comb?.rank || 99) : 99;
+      const sem1Rank = sem1Count > 0 ? (sem1.comb?.rank || 99) : 99;
+
+      let badge = '⚪ 防爆雷基础';
+      let tone = 'muted';
+      if (iRank <= 8 && iiRank <= 8) {
+        badge = '🔥 I·II双料必考';
+        tone = 'hot';
+      } else if (iRank <= 5) {
+        badge = '🔴 高数I必抢';
+        tone = 'red';
+      } else if (iiRank <= 5) {
+        badge = '🟣 高数II必抢';
+        tone = 'purple';
+      } else if (sem1Rank <= 5 && sem1Count > 0) {
+        badge = '⚡ 校内期末主力';
+        tone = 'amber';
+      } else if (ch >= 30) {
+        badge = '📘 高数II专属';
+        tone = 'blue';
+      } else if (iiCount === 0 && iCount > 0) {
+        badge = '🟢 高数I专属';
+        tone = 'green';
+      } else if (iRank <= 14 || iiRank <= 14) {
+        badge = '🟠 高频稳拿';
+        tone = 'warm';
+      }
+
+      const parts = [];
+      if (ch <= 29) parts.push(iCount > 0 ? `I #${iRank}` : 'I 低频');
+      else parts.push('仅高数II');
+      parts.push(iiCount > 0 ? `II #${iiRank}` : 'II 低频');
+      if (sem1Rank <= 6 && sem1Count > 0) parts.push('期末主力');
+
+      metaCache.set(ch, {
+        ch,
+        title: row?.[3] || i.comb?.title || ii.comb?.title || `第${ch}章`,
+        inI: ch <= 29,
+        iRank,
+        iShare: i.comb?.mean_annual_share || 0,
+        iCount,
+        iYears: i.comb?.appearance_count || 0,
+        iYearDenom: i.comb?.year_denominator || 0,
+        i2026: i.newB?.question_count ?? null,
+        iiRank,
+        iiShare: ii.comb?.mean_annual_share || 0,
+        iiCount,
+        iiYears: ii.comb?.appearance_count || 0,
+        iiYearDenom: ii.comb?.year_denominator || 0,
+        ii2026: ii.newB?.question_count ?? null,
+        sem1Rank,
+        sem1Count,
+        sem12026: sem1.newB?.question_count ?? null,
+        preCount: pre.comb?.question_count || 0,
+        gradCount: grad.comb?.question_count || 0,
+        totalCount: iCount + iiCount + sem1Count + (pre.comb?.question_count || 0) + (grad.comb?.question_count || 0),
+        badge,
+        tone,
+        shortStat: parts.join(' · ')
+      });
+    }
+    return metaCache;
+  }
+
+  function chapterMeta(ch) {
+    return buildMetaCache().get(Number(ch)) || null;
+  }
+
+  function tiersForExam(examType) {
+    const t = heatRoot()?.exam_types?.find(x => x.exam_type === examType);
+    const meta = EXAM_META[examType] || EXAM_META.uec_math_ii;
+    const maxCh = meta.maxCh;
+    const combEntries = (t?.boards?.combined?.entries || []).filter(x => x.chapter <= maxCh && !x.scope_conflict);
+    const newMap = new Map((t?.boards?.new?.entries || []).map(x => [x.chapter, x]));
+
+    const sorted = [...combEntries].sort((a, b) =>
+      (b.mean_annual_share || 0) - (a.mean_annual_share || 0)
+      || (b.question_count || 0) - (a.question_count || 0)
+      || a.chapter - b.chapter
+    );
+
+    const maxShare = Math.max(0.01, ...sorted.map(x => x.mean_annual_share || 0));
+    const S = [];
+    const A = [];
+    const B = [];
+    const C = [];
+
+    let rankIdx = 0;
+    for (const entry of sorted) {
+      const ch = entry.chapter;
+      const qCount = entry.question_count || 0;
+      const newEntry = newMap.get(ch);
+      const q2026 = newEntry ? (newEntry.question_count || 0) : null;
+      const chInfo = chapterMeta(ch);
+      const barPct = qCount > 0 ? Math.max(12, Math.round(((entry.mean_annual_share || 0) / maxShare) * 100)) : 4;
+      const row = {
+        ch,
+        title: chInfo?.title || entry.title,
+        entry,
+        qCount,
+        q2026,
+        mcqCount: entry.mcq_count || 0,
+        writtenCount: entry.written_count || 0,
+        yearsShown: entry.appearance_count || 0,
+        yearDenom: entry.year_denominator || 0,
+        sharePct: entry.mean_annual_share ? (entry.mean_annual_share * 100).toFixed(1) + '%' : '0%',
+        barPct,
+        badge: chInfo?.badge || '',
+        tone: chInfo?.tone || 'muted'
+      };
+
+      if (qCount > 0) {
+        rankIdx++;
+        if (rankIdx <= 6) S.push(row);
+        else if (rankIdx <= 14) A.push(row);
+        else if (qCount >= 2 || (q2026 !== null && q2026 > 0)) B.push(row);
+        else C.push(row);
+      } else {
+        C.push(row);
+      }
+    }
+
+    return { S, A, B, C, typeData: t, meta };
+  }
+
+  function loadEvidence() {
+    if (!evidencePromise) {
+      const url = heatRoot()?.evidence_url || 'data/math-exams/independent-questions.json';
+      evidencePromise = fetch(url)
+        .then(r => {
+          if (!r.ok) throw Error('真题索引加载失败');
+          return r.json();
+        })
+        .catch(err => {
+          evidencePromise = null;
+          throw err;
+        });
+    }
+    return evidencePromise;
+  }
+
+  function renderInlineTex(v) {
+    return e(v).replace(/\\\(([\s\S]*?)\\\)/g, (_, t) => `<span class="exam-inline-tex" data-exam-tex="${t}"></span>`);
+  }
+
+  function renderFormulaTex(tex) {
+    if (!tex) return '';
+    return `<span class="exam-inline-tex" data-exam-tex="${e(tex)}"></span>`;
+  }
+
+  function registerPayload(id, ch, qText, paperNo) {
+    cardPayload.set(id, { c: ch, q: qText, paper_no: paperNo ?? null });
+  }
+
+  function renderQuestionCards(items, opts = {}) {
+    if (!items.length) return '<p class="muted">该筛选条件下暂无题目。</p>';
+    const inv = window.MATH_EXAM_RESEARCH?.inventory || [];
+    const examTitles = {
+      uec_math_i: '统考高数 I',
+      uec_math_ii: '统考高数 II',
+      semester_final: '上半年期末',
+      preexam_math_ii: '预试',
+      graduation_math_ii: '毕业考'
+    };
+
+    return items.map(item => {
+      if (item._isOriginal || item.question_origin === 'original_generated') {
+        const ch = item.primary_chapter;
+        const pid = `orig:${item.id}`;
+        registerPayload(pid, ch, item.stem, item.kind === 'mcq' ? 1 : 2);
+        const ansText = item.kind === 'mcq'
+          ? `${'ABCD'[item.correct_option]}　${item.options?.[item.correct_option]?.text || item.answer || ''}`
+          : (item.answer || '');
+        return `<article class="pp-q-card is-original">
+          <div class="pp-q-head">
+            <span class="pp-q-badge is-orig">2026新制高仿原创 · ${e(item.id)}</span>
+            <span class="pp-q-meta">第${ch}章 · ${item.kind === 'mcq' ? '选择题' : '作答题'} · ${item.marks}分 · ${{ basic: '基础', medium: '中等', hard: '较难' }[item.difficulty] || '标准'}</span>
+          </div>
+          <p class="pp-q-topic">${e(item.topic || '')}</p>
+          <div class="pp-q-stem">${renderInlineTex(item.stem)}</div>
+          ${item.figure ? `<figure class="exam-figure"><img src="${e(item.figure)}" alt="试题配图"></figure>` : ''}
+          ${item.options ? `<div class="exam-options">${item.options.map((o, i) => `<p>${'ABCD'[i]}. ${renderInlineTex(o.text)}</p>`).join('')}</div>` : ''}
+          <details class="pp-q-sol">
+            <summary>查看完整解析与评分点</summary>
+            <p><b>答案：</b>${renderInlineTex(ansText)}</p>
+            ${item.solution_steps?.length ? `<ol>${item.solution_steps.map(s => `<li>${renderInlineTex(s)}</li>`).join('')}</ol>` : ''}
+            ${item.marking_points?.length ? `<p class="muted"><b>教学评分点：</b>${item.marking_points.map(p => `${renderInlineTex(p.description)}（${p.marks}分）`).join('；')}</p>` : ''}
+            ${item.common_error ? `<p class="muted"><b>易错提醒：</b>${renderInlineTex(item.common_error)}</p>` : ''}
+          </details>
+          <div class="pp-q-actions">
+            <button type="button" data-radar-add-err="${e(pid)}">+ 记入错题本</button>
+            ${opts.hideNoteLink ? '' : `<a class="text-button" href="#subject=adv_math_ii&chapter=${ch}">看第${ch}章笔记 →</a>`}
+          </div>
+        </article>`;
+      }
+
+      const refs = item.references || [];
+      const firstRef = refs[0] || {};
+      const ch = item.primary_chapter;
+      const examLabel = examTitles[item.exam_type] || item.exam_type;
+      const paperLabel = item.paper === 'mcq' ? '卷一选择' : '卷二作答';
+      const qTitle = `${item.year} ${examLabel} ${paperLabel} 第${item.number}题`;
+      const formulaPlain = refs.map(r => r.topic + (r.formula ? '：' + r.formula : '')).filter(Boolean).join('；');
+      const pid = `hist:${item.id}`;
+      registerPayload(pid, ch, `[${qTitle}] ${formulaPlain}`, item.paper === 'mcq' ? 1 : 2);
+      const hasAnswer = refs.some(r => r.answer || r.solution_steps?.length);
+
+      return `<article class="pp-q-card">
+        <div class="pp-q-head">
+          <span class="pp-q-badge">${e(qTitle)}</span>
+          <span class="pp-q-meta">第${ch}章${item.secondary_chapters?.length ? `（涉第${item.secondary_chapters.join('、')}章）` : ''} · ${item.printed_marks ? item.printed_marks + '分' : '分值待核'}${hasAnswer ? ' · ✅ 有答案/解析' : ''}</span>
+        </div>
+        <div class="pp-q-refs">
+          ${refs.map(r => {
+            const file = inv.find(f => f.source_id === r.pdf);
+            const subLabel = r.subquestion && r.subquestion !== 'whole' ? `(${r.subquestion}) ` : '';
+            return `<div class="pp-q-ref">
+              <div class="pp-q-topic"><b>${e(subLabel + (r.topic || '真题考点'))}</b>${r.printed_marks ? ` <small class="muted">(${r.printed_marks}分)</small>` : ''}</div>
+              ${r.formula ? `<div class="pp-q-formula">${renderFormulaTex(r.formula)}</div>` : ''}
+              ${r.options ? `<div class="exam-options">${Object.entries(r.options).map(([k, v]) => `<p>${e(k)}. ${renderInlineTex(v)}</p>`).join('')}</div>` : ''}
+              ${r.figure && !String(r.figure).includes('无图形依赖') ? `<p class="muted"><small>原图提示：${e(r.figure)}</small></p>` : ''}
+              ${(r.answer || r.solution_steps?.length || r.marking_points?.length) ? `<details class="pp-q-sol">
+                <summary>查看核算答案${r.solution_steps?.length ? '与逐步解析' : ''}</summary>
+                ${r.answer ? `<p><b>答案：</b>${renderInlineTex(r.answer)}</p>` : ''}
+                ${r.solution_steps?.length ? `<ol>${r.solution_steps.map(s => `<li>${renderInlineTex(s)}</li>`).join('')}</ol>` : ''}
+                ${r.marking_points?.length ? `<p class="muted"><b>教学评分点：</b>${r.marking_points.map(p => `${renderInlineTex(p.description)}（${p.marks}分）`).join('；')}</p>` : ''}
+              </details>` : `<p class="muted"><small>来源索引：${e(file?.filename || r.pdf)} 第${r.page}页</small></p>`}
+            </div>`;
+          }).join('')}
+        </div>
+        <div class="pp-q-actions">
+          <button type="button" data-radar-add-err="${e(pid)}">+ 记入错题本</button>
+          ${opts.hideNoteLink ? '' : `<a class="text-button" href="#subject=adv_math_ii&chapter=${ch}">看第${ch}章笔记 →</a>`}
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  function tierSection(key, title, subtitle, list, collapsed = false) {
+    if (!list.length) return '';
+    const grid = `<div class="radar-grid">${list.map(item => {
+      const st = window.StudyApp?.state?.('adv_math_ii', item.ch) || {};
+      const learned = !!st.learned_at;
+      const countText = item.qCount > 0
+        ? `${item.yearsShown}/${item.yearDenom}年出题 · 共${item.qCount}题（选${item.mcqCount}/答${item.writtenCount}）`
+        : '历年几乎未主考';
+      const newBadge = item.q2026 !== null
+        ? (item.q2026 > 0 ? `<span class="radar-2026-pill on">2026考 ${item.q2026}题</span>` : `<span class="radar-2026-pill">2026未出</span>`)
+        : '';
+      return `<article class="radar-ch-card ${learned ? 'is-learned' : ''}">
+        <div class="radar-ch-top">
+          <span class="radar-ch-num">Ch ${String(item.ch).padStart(2, '0')}</span>
+          <b>${e(item.title)}</b>
+          <span class="radar-status-pill ${learned ? 'done' : ''}">${learned ? '✓ 已学' : '待学'}</span>
+        </div>
+        <div class="radar-ch-stats">
+          <span>${countText}</span>
+          ${newBadge}
+        </div>
+        <div class="radar-bar" aria-hidden="true"><span style="width:${item.barPct}%"></span></div>
+        <div class="radar-ch-actions">
+          <a class="radar-btn-note" href="#subject=adv_math_ii&chapter=${item.ch}">看笔记</a>
+          <button type="button" class="radar-btn-drill" data-radar-chapter="${item.ch}">直接刷真题</button>
+        </div>
+      </article>`;
+    }).join('')}</div>`;
+
+    if (collapsed) {
+      return `<details class="panel radar-tier radar-tier-${key}">
+        <summary><span><b>${title}</b>（${list.length} 章）</span><small class="muted">${subtitle} · 点击展开</small></summary>
+        ${grid}
+      </details>`;
+    }
+    return `<section class="panel radar-tier radar-tier-${key}">
+      <div class="panel-heading"><h2>${title} <span class="count-pill">${list.length}章</span></h2><span class="muted">${subtitle}</span></div>
+      ${grid}
+    </section>`;
+  }
+
+  function render(examType) {
+    if (examType && EXAM_META[examType]) activeExam = examType;
+    const { S, A, B, C, meta } = tiersForExam(activeExam);
+    const coreList = [...S, ...A];
+    const coreLearned = coreList.filter(x => window.StudyApp?.state?.('adv_math_ii', x.ch)?.learned_at).length;
+
+    return `<section class="panel radar-hero-panel">
+      <div class="radar-exam-pills" role="group" aria-label="切换备考战场">
+        ${Object.entries(EXAM_META).map(([k, v]) => `<button type="button" data-radar-exam="${k}" aria-pressed="${activeExam === k}">${v.pill}</button>`).join('')}
+      </div>
+      <div class="radar-budget-strip">
+        <div>
+          <strong>${meta.label} · 2026新制卷二全必答配分</strong>
+          <p class="muted">${meta.formatNote}</p>
+        </div>
+        <div class="radar-budget-kpis">
+          <div><b>${coreLearned}/${coreList.length}</b><span>S+A级高频已学</span></div>
+          <a class="primary" href="#view=past-papers">免下载真题直刷室 →</a>
+        </div>
+      </div>
+    </section>
+    ${tierSection('s', '🔴 S 级 · 必抢大户', '年年常考、分值最重，决定你能不能冲上 75–85+', S)}
+    ${tierSection('a', '🟠 A 级 · 高频稳拿', '卷一选择 + 卷二 4/6 分主力，投入产出比最高', A)}
+    ${tierSection('b', '🟡 B 级 · 轮考防爆雷', '新制 12 题全部必答，不能留彻底空白的章节', B)}
+    ${tierSection('c', '⚪ C 级 · 本卷低频 / 极少考', '时间紧张时排在最后', C, true)}
+    <section id="radar-evidence" class="panel radar-evidence-box" tabindex="-1">
+      ${activeChapter ? '<p class="muted">正在读取第' + activeChapter + '章历届真题与高仿题…</p>' : '<p class="muted">👆 点击上方任意章节的「直接刷真题」，无需下载 PDF，立刻在下面刷历届真题并核对答案。</p>'}
+    </section>`;
+  }
+
+  async function showChapter(ch, year = 0) {
+    activeChapter = Number(ch);
+    activeYearFilter = Number(year) || 0;
+    const node = document.getElementById('radar-evidence');
+    if (!node) return;
+    const chInfo = chapterMeta(activeChapter);
+    node.innerHTML = `<p role="status">正在加载第${activeChapter}章 ${e(chInfo?.title || '')} 的真题…</p>`;
+    try {
+      const qs = await loadEvidence();
+      if (!node.isConnected) return;
+      const hist = qs
+        .filter(q => q.primary_chapter === activeChapter || (q.secondary_chapters || []).includes(activeChapter))
+        .filter(q => !activeYearFilter || q.year === activeYearFilter)
+        .sort((a, b) => (b.exam_type === activeExam ? 1 : 0) - (a.exam_type === activeExam ? 1 : 0) || b.year - a.year || a.number - b.number);
+      const orig = (window.MATH_EXAM_BANK?.items || [])
+        .filter(q => q.primary_chapter === activeChapter)
+        .map(q => ({ ...q, _isOriginal: true }));
+
+      node.innerHTML = `<div class="panel-heading">
+        <h2>第${activeChapter}章 ${e(chInfo?.title || '')} · 真题直刷（${hist.length} 历届 + ${orig.length} 原创）</h2>
+        <div class="row" style="gap:8px">
+          <a href="#subject=adv_math_ii&chapter=${activeChapter}">进入本章笔记 →</a>
+          <a class="primary" href="#view=past-papers&chapter=${activeChapter}">在真题室全屏刷本章 →</a>
+        </div>
+      </div>
+      ${renderQuestionCards([...orig, ...hist.slice(0, 18)], { hideNoteLink: true })}
+      ${hist.length > 18 ? `<p class="muted">此处展示前 18 题，共 ${hist.length} 道历届真题 —— <a href="#view=past-papers&chapter=${activeChapter}">点此查看本章全部真题 →</a></p>` : ''}`;
+      window.MathExamTypeset?.();
+      node.focus({ preventScroll: true });
+      node.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (err) {
+      node.innerHTML = `<p class="muted">${e(err.message)}</p>`;
+    }
+  }
+
+  function showCell(year, chapter) {
+    return showChapter(chapter, year);
+  }
+
+  function mount(type) {
+    if (type === null || type === false) return;
+    if (typeof type === 'string' && EXAM_META[type]) activeExam = type;
+    window.MathExamTypeset?.();
+    if (activeChapter && document.getElementById('radar-evidence')) {
+      showChapter(activeChapter, activeYearFilter);
+    }
+  }
+
+  function cleanup() {}
+
+  document.addEventListener('click', ev => {
+    const examBtn = ev.target.closest('[data-radar-exam]');
+    if (examBtn) {
+      activeExam = examBtn.dataset.radarExam;
+      activeChapter = 0;
+      activeYearFilter = 0;
+      window.render?.();
+      return;
+    }
+    const chBtn = ev.target.closest('[data-radar-chapter]');
+    if (chBtn) {
+      showChapter(chBtn.dataset.radarChapter);
+      return;
+    }
+    const errBtn = ev.target.closest('[data-radar-add-err]');
+    if (errBtn) {
+      const payload = cardPayload.get(errBtn.dataset.radarAddErr);
+      if (!payload || !window.S?.err) return;
+      const dup = window.S.err.some(x => x.q === payload.q && Number(x.c) === Number(payload.c));
+      if (!dup) {
+        window.S.err.push({
+          s: 'adv_math_ii',
+          subject_code: 'adv_math_ii',
+          c: payload.c,
+          q: payload.q,
+          w: '概念不懂',
+          st: 0,
+          last: '',
+          d: typeof window.today === 'function' ? window.today() : new Date().toISOString().slice(0, 10),
+          paper_no: payload.paper_no
+        });
+        window.StudyApp?.recordErrorAdded?.();
+        window.save?.();
+      }
+      errBtn.textContent = dup ? '已在错题本 ✓' : '已加入错题本 ✓';
+      errBtn.disabled = true;
+      window.studyToast?.(dup ? '此题已在错题本中' : '已加入高级数学错题本');
+    }
+  });
+
+  window.MathRadar = {
+    EXAM_META,
+    chapterMeta,
+    tiersForExam,
+    loadEvidence,
+    renderInlineTex,
+    renderFormulaTex,
+    renderQuestionCards
+  };
+  window.MathHeatViews = { render, mount, cleanup, showCell, showChapter };
 })();

@@ -234,6 +234,65 @@
 
   const SCOPE_MAP = { sem1_final: '上半年期末考', pre_exam: '预试', sem2_final: '毕业考', uec: 'UEC 统考' };
 
+  function buildHeroBlock(v2, k, extraBadgesHtml = '') {
+    const scopeHtml = (v2.examScopes || []).map(sc => `<span class="note-v2-pill is-scope">${SCOPE_MAP[sc] || sc}</span>`).join('');
+    const treeHtml = window.InteractiveBlocks?.renderConceptMindmap
+      ? window.InteractiveBlocks.renderConceptMindmap(v2)
+      : (v2.chapterOverview?.conceptTree
+        ? `<div class="note-v2-overview-tree">${v2.chapterOverview.conceptTree.map(b => `<div class="note-v2-tree-branch"><b>${safeEsc(b.branch)}</b><ul>${b.items.map(it => `<li>${safeEsc(it)}</li>`).join('')}</ul></div>`).join('')}</div>`
+        : '');
+    const pastPapersHtml = Array.isArray(v2.pastPapers) && v2.pastPapers.length
+      ? `<h5>2018–2025 UEC 历届真题直达（按本章模型筛选）</h5>
+         <p class="mu">逆向提分用法：先自己画图列式，卡住超过 3 分钟只点开网站里的「一句话提示」，不要直接看完整解答。</p>
+         <ul>${v2.pastPapers.map(p => `<li><a href="${safeEsc(p.url)}" target="_blank" rel="noopener"><b>${safeEsc(p.year)} ${safeEsc(p.paper)} ${safeEsc(p.qno)}</b> · ${safeEsc(p.model)}</a>${p.hint ? ` <small class="mu">（提示：${safeEsc(p.hint)}）</small>` : ''}</li>`).join('')}</ul>`
+      : '';
+    const examGuideHtml = `
+      ${v2.paperFocus?.length ? `<h5>命题结构对齐</h5>${richList(v2.paperFocus)}` : ''}
+      ${v2.solvingWorkflow?.length ? `<h5>标准解题流</h5>${richList(v2.solvingWorkflow, true)}` : ''}
+      ${v2.questionTypes?.length ? `<h5>高频题型</h5>${richList(v2.questionTypes)}` : ''}
+      ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}
+      ${pastPapersHtml}`;
+
+    const clozeOn = typeof document !== 'undefined' && document.body?.classList?.contains('cloze-mode');
+    const sprintOn = typeof document !== 'undefined' && document.body?.classList?.contains('sprint-review-mode');
+
+    return `
+      <div class="note-v2-badge-row">
+        <span class="note-v2-pill">UEC 教材精校 V2 · 8模块</span>
+        <span class="note-v2-pill is-source">${safeEsc(v2.bookCitation)}</span>
+        ${extraBadgesHtml}
+        ${scopeHtml}
+      </div>
+      <div class="note-v2-actions" role="toolbar" aria-label="本章高效学习工具">
+        <button type="button" data-a="reader-v2-sprint" aria-pressed="${Boolean(sprintOn)}" title="只展开公式、陷阱与60秒速记">${sprintOn ? '退出速览' : '考前速览'}</button>
+        <button type="button" data-a="reader-v2-toggle-sections">折叠全部小节</button>
+        <button type="button" data-a="reader-v2-cloze" aria-pressed="${Boolean(clozeOn)}" title="快捷键 Space">挖空背诵</button>
+        <button type="button" data-a="fsrs-open-chapter" data-key="${safeEsc(k)}">60秒滑卡</button>
+        <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook ↗</button>
+        <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">AI 私教</button>
+        <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿</button>
+        <button type="button" data-a="reader-v2-print">打印 PDF</button>
+      </div>
+      <div class="note-v2-hero-tabs" role="tablist" aria-label="章节导览切换">
+        <button type="button" class="note-v2-hero-tab is-active" role="tab" aria-selected="true" data-a="reader-v2-hero-tab" data-pane="content">正文精讲</button>
+        <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="mindmap">概念导图</button>
+        <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="exam">考情与踩分攻略</button>
+      </div>
+      <div class="note-v2-hero-pane" data-hero-pane="mindmap">
+        ${v2.chapterOverview?.summary ? `<p>${richText(v2.chapterOverview.summary)}</p>` : ''}
+        ${treeHtml}
+      </div>
+      <div class="note-v2-hero-pane" data-hero-pane="exam">
+        ${examGuideHtml}
+      </div>`;
+  }
+
+  function renderMathHero(k, headerHtml = '', extraBadgesHtml = '') {
+    const v2 = window.NOTES_V2?.[k];
+    if (!v2) return '';
+    return `<section class="card note-v2-hero">${headerHtml}${buildHeroBlock(v2, k, extraBadgesHtml)}</section>`;
+  }
+
   // Wrap vLesson to render compact V2 chapter hero, tabbed metadata, unwritten syllabus card, and strip duplicate legacy dumps.
   const prevVLesson = window.vLesson;
   if (typeof prevVLesson === 'function') {
@@ -286,56 +345,8 @@
             el.remove();
           }
         });
-        const scopeHtml = (v2.examScopes || []).map(sc => `<span class="note-v2-pill is-scope">${SCOPE_MAP[sc] || sc}</span>`).join('');
-        const treeHtml = window.InteractiveBlocks?.renderConceptMindmap
-          ? window.InteractiveBlocks.renderConceptMindmap(v2)
-          : (v2.chapterOverview?.conceptTree
-            ? `<div class="note-v2-overview-tree">${v2.chapterOverview.conceptTree.map(b => `<div class="note-v2-tree-branch"><b>${safeEsc(b.branch)}</b><ul>${b.items.map(it => `<li>${safeEsc(it)}</li>`).join('')}</ul></div>`).join('')}</div>`
-            : '');
-        const pastPapersHtml = Array.isArray(v2.pastPapers) && v2.pastPapers.length
-          ? `<h5>2018–2025 UEC 历届真题直达（按本章模型筛选）</h5>
-             <p class="mu">逆向提分用法：先自己画图列式，卡住超过 3 分钟只点开网站里的「一句话提示」，不要直接看完整解答。</p>
-             <ul>${v2.pastPapers.map(p => `<li><a href="${safeEsc(p.url)}" target="_blank" rel="noopener"><b>${safeEsc(p.year)} ${safeEsc(p.paper)} ${safeEsc(p.qno)}</b> · ${safeEsc(p.model)}</a>${p.hint ? ` <small class="mu">（提示：${safeEsc(p.hint)}）</small>` : ''}</li>`).join('')}</ul>`
-          : '';
-        const examGuideHtml = `
-          ${v2.paperFocus?.length ? `<h5>命题结构对齐</h5>${richList(v2.paperFocus)}` : ''}
-          ${v2.solvingWorkflow?.length ? `<h5>标准解题流</h5>${richList(v2.solvingWorkflow, true)}` : ''}
-          ${v2.questionTypes?.length ? `<h5>高频题型</h5>${richList(v2.questionTypes)}` : ''}
-          ${v2.scoringNotes?.length ? `<h5>Paper 2 采分要点</h5>${richList(v2.scoringNotes)}` : ''}
-          ${pastPapersHtml}`;
-
-        const clozeOn = document.body?.classList?.contains('cloze-mode');
-        const sprintOn = document.body?.classList?.contains('sprint-review-mode');
-
         const compactBar = document.createElement('div');
-        compactBar.innerHTML = `
-          <div class="note-v2-badge-row">
-            <span class="note-v2-pill">UEC 教材精校 V2 · 8模块</span>
-            <span class="note-v2-pill is-source">${safeEsc(v2.bookCitation)}</span>
-            ${scopeHtml}
-          </div>
-          <div class="note-v2-actions" role="toolbar" aria-label="本章高效学习工具">
-            <button type="button" data-a="reader-v2-sprint" aria-pressed="${Boolean(sprintOn)}" title="只展开公式、陷阱与60秒速记">${sprintOn ? '退出速览' : '考前速览'}</button>
-            <button type="button" data-a="reader-v2-toggle-sections">折叠全部小节</button>
-            <button type="button" data-a="reader-v2-cloze" aria-pressed="${Boolean(clozeOn)}" title="快捷键 Space">挖空背诵</button>
-            <button type="button" data-a="fsrs-open-chapter" data-key="${safeEsc(k)}">60秒滑卡</button>
-            <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook ↗</button>
-            <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">AI 私教</button>
-            <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿</button>
-            <button type="button" data-a="reader-v2-print">打印 PDF</button>
-          </div>
-          <div class="note-v2-hero-tabs" role="tablist" aria-label="章节导览切换">
-            <button type="button" class="note-v2-hero-tab is-active" role="tab" aria-selected="true" data-a="reader-v2-hero-tab" data-pane="content">正文精讲</button>
-            <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="mindmap">概念导图</button>
-            <button type="button" class="note-v2-hero-tab" role="tab" aria-selected="false" data-a="reader-v2-hero-tab" data-pane="exam">考情与踩分攻略</button>
-          </div>
-          <div class="note-v2-hero-pane" data-hero-pane="mindmap">
-            ${v2.chapterOverview?.summary ? `<p>${richText(v2.chapterOverview.summary)}</p>` : ''}
-            ${treeHtml}
-          </div>
-          <div class="note-v2-hero-pane" data-hero-pane="exam">
-            ${examGuideHtml}
-          </div>`;
+        compactBar.innerHTML = buildHeroBlock(v2, k);
         topCard.append(compactBar);
       }
 
@@ -463,8 +474,10 @@
         }
       } else if (act === 'reader-v2-add-error') {
         if (!window.S) return;
-        const code = btn.dataset.course || 'chemistry';
-        const legacy = (window.SUBJECTS || []).find(s => s.code === code)?.legacy || '化学';
+        const rawCode = btn.dataset.course || 'chemistry';
+        const isMath = rawCode === 'math_shared' || rawCode.startsWith('adv_math_');
+        const code = isMath ? 'adv_math_ii' : rawCode;
+        const legacy = isMath ? 'adv_math_ii' : ((window.SUBJECTS || []).find(s => s.code === code)?.legacy || '化学');
         const ch = Number(btn.dataset.chapter) || 0;
         const qText = btn.dataset.q || '章节练习错题';
         const qid = btn.dataset.qid || '';
@@ -577,6 +590,7 @@
     MODULE_TITLES: MODULE_TITLES_V2,
     richText,
     renderQuestion: renderQuestionV2,
-    renderSection: renderSectionV2
+    renderSection: renderSectionV2,
+    renderMathHero
   };
 })();

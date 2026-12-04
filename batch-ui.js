@@ -12,17 +12,38 @@ function examPanels(code){
  const e=EXAM_SOURCES[code];if(!e)return '<p>旧数学未完成科目映射，不套用任一科目范围。</p>';
  return `<section class="card"><h3>兴华校内备考安排</h3><p class="mu">12/11/2026学校文件，第${e.page}页；适用于兴华2027校内。学校重点不用于删减课程。</p>${ul(e.school)}<p class="mu">原件由用户提供；逐页审核与摘要差异见 <a href="reports/SCHOOL_SOURCE_REVIEW.md">学校核对记录</a>。</p></section><section class="card"><h3>UEC正式统考资料</h3><p class="mu">以下为官网当前公开的2026文件，尚未确认2027继续适用。</p>${ul(e.official)}<p><a href="https://uec.dongzong.my/wp-content/uploads/2026/07/${e.file}" target="_blank" rel="noopener">董总${e.file}</a> · <a href="reports/SOURCE_AUDIT.csv">来源台账</a></p></section>`;
 }
-const subjectButtons=()=>'<div class="row subject-links">'+SUBJECT_LIST.map(s=>`<button data-a="subject" data-k="${s.code}">${s.name}</button>`).join('')+'</div>';
+const subjectButtons=()=>{
+ const list=window.StudyApp?.uiCourses?window.StudyApp.uiCourses():SUBJECT_LIST.filter(s=>s.code!=='math_pending');
+ return '<div class="row subject-links">'+list.map(s=>`<button data-a="subject" data-k="${s.code}">${s.name}</button>`).join('')+'</div>';
+};
 function subjectLessons(code){const s=subjectByCode(code);return s?.legacy?D.filter(d=>d[0]===s.legacy):[];}
 function mathState(code,chapter){stateExtras();const st=S.mathSubjects[code];st.chapters=st.chapters||{};return st.chapters[chapter]=st.chapters[chapter]||{learned_at:'',rv:[],mastery:0};}
 function mathCourseView(code){
- const config=window.MATH_COURSES[code],st=S.mathSubjects[code],units=D.filter(d=>d[0]==='数学'&&d[2]>=config.first&&d[2]<=config.last);
- const chapters=st.chapters||{},done=units.filter(d=>chapters[d[2]]?.learned_at).length;
- let h=`<section class="card" id="subject-notes"><h3>第${config.first}–${config.last}章</h3><p>${esc(config.source)}。沿用原章号、名称和顺序；共用笔记内容，I、II分别记录掌握度、完成日期和间隔复习。旧记录已按范围整合；已有本科独立记录优先，迁移前数据保存在完整备份中。</p><p class="mu">这是用户确认的课程对应；2027正式统考适用性仍按考试资料栏核实。每科分别有试卷一、试卷二。</p>${units.map(d=>`<div class="row"><a href="#subject=${code}&chapter=${d[2]}">第${d[2]}章 ${esc(d[3])}</a><span class="mu">${LS(K(d))?'已有笔记':'笔记待写'}${chapters[d[2]]?.learned_at?' · 已学 '+esc(chapters[d[2]].learned_at):''}</span></div>`).join('')}</section>`;
- if(units.some(d=>d[2]===mathChapter)){const key='数学'+mathChapter,L=LS(key),c=chapters[mathChapter]||{},d=find(key);h+=`<section class="card"><h3>${esc(subjectByCode(code).name)} 第${mathChapter}章 ${esc(d[3])}</h3><p>本科记录：${c.learned_at?'已学 '+esc(c.learned_at):'未登记学完'}</p><button data-a="subject-math-learn" data-k="${mathChapter}">今天学完，开始本科间隔复习</button><div class="row">${['待学习','需复习','已掌握'].map((x,i)=>`<button data-a="subject-math-mastery" data-k="${mathChapter}" data-v="${i}" aria-pressed="${(c.mastery||0)===i}">${x}</button>`).join('')}</div></section>`;
- h+=L?L.sections.map(x=>renderSection(x,key,code+':'+key)||'<p>本节内容待补齐。</p>').join(''):`<section class="syllabus-action-card"><h4>${esc(subjectByCode(code).name)} 第${mathChapter}章 · 考纲作战卡</h4><p>本章保留原目录，笔记尚待编写；未建立虚构课本小节。</p><div class="syllabus-meta-grid"><div class="syllabus-meta-box"><b>考纲与阶段</b><p>${esc(d?.[4]||'对照 UEC 高级数学考纲')}</p></div><div class="syllabus-meta-box"><b>备考备注</b><p>${esc(d?.[7]||'可先用下方 AI 提示词预习或使用随手草稿纸推导。')}</p></div></div><div class="note-v2-actions"><button type="button" class="primary" data-a="nb-open-chapter" data-key="${esc(key)}">打开 Gemini Notebook ↗</button><button type="button" data-a="ai-open-chapter" data-key="${esc(key)}">AI 私教提问</button><button type="button" data-a="scratch-open-chapter" data-key="${esc(key)}">随手草稿纸</button></div></section>`;}
- h+=`<section class="card" id="subject-progress"><h3>本科独立学习记录</h3><p>已学${done}/${units.length}章。</p><label>累计学习分钟 <input type="number" min="0" step="1" value="${st.study_minutes}" data-math="study_minutes" aria-label="累计学习分钟"></label><label class="block">个人复习笔记<textarea data-math="study_note" rows="5">${esc(st.study_note)}</textarea></label>`;
- for(const d of units){const c=chapters[d[2]];if(!c?.learned_at)continue;const due=IV.filter(v=>!(c.rv||[]).includes(v)&&days(c.learned_at,today())>=v);if(due.length)h+=`<p>第${d[2]}章待回忆：${due.map(v=>`<button data-a="subject-math-review" data-k="${d[2]}" data-v="${v}">第${v}天回忆完成</button>`).join('')}</p>`;}
+ const activeCode=String(code||'adv_math_ii').startsWith('adv_math_')?code:'adv_math_ii';
+ const config=window.MATH_COURSES[activeCode]||window.MATH_COURSES.adv_math_ii,st=S.mathSubjects[activeCode]||S.mathSubjects.adv_math_ii;
+ const units=D.filter(d=>d[0]==='数学'&&d[2]>=config.first&&d[2]<=config.last);
+ const chapters=st.chapters||{},done=units.filter(d=>(window.StudyApp?.mergedMathState?.(d[2])||chapters[d[2]])?.learned_at).length;
+ let h=`<section class="card" id="subject-notes"><h3>高级数学 · 第${config.first}–${config.last}章</h3><p class="mu">统考高数 I（第 1–29 章）与高数 II（第 1–35 章）已合并为统一笔记体系，按章节标签直标两科与校内考情重点。</p>${units.map(d=>{const mst=window.StudyApp?.mergedMathState?.(d[2])||chapters[d[2]]||{};const meta=window.MathRadar?.chapterMeta?.(d[2]);return `<div class="row"><a href="#subject=${activeCode}&chapter=${d[2]}">第${d[2]}章 ${esc(d[3])}</a><span class="mu">${meta?`<span class="math-heat-badge is-${meta.tone}">${esc(meta.badge)}</span> `:''}${LS(K(d))?(window.NOTES_V2?.[K(d)]?'V2精校':'已有笔记'):'笔记待写'}${mst.learned_at?' · 已学 '+esc(mst.learned_at):''}</span></div>`;}).join('')}</section>`;
+ if(units.some(d=>d[2]===mathChapter)){
+  const key='数学'+mathChapter,L=LS(key),c=window.StudyApp?.mergedMathState?.(mathChapter)||chapters[mathChapter]||{},d=find(key);
+  const meta=window.MathRadar?.chapterMeta?.(mathChapter);
+  const scopeTag=mathChapter<=29?'高数 I &amp; II 共考':'高数 II 专属 (30–35)';
+  const heroHead=`<div class="note-v2-hero-header-bar"><button data-a="dash-nav" data-tab="map">← 课程笔记</button><span class="note-v2-pill">${scopeTag}</span>${meta?`<span class="math-heat-badge is-${meta.tone}">${esc(meta.badge)} · ${esc(meta.shortStat)}</span>`:''}</div>
+   <h3>高级数学 第${mathChapter}章 ${esc(d[3])}</h3>
+   <div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">
+     <button data-a="subject-math-learn" data-k="${mathChapter}">${c.learned_at?'✓ 已学 '+esc(c.learned_at):'今天学完，加入复习'}</button>
+     ${['待学习','需复习','已掌握'].map((x,i)=>`<button data-a="subject-math-mastery" data-k="${mathChapter}" data-v="${i}" aria-pressed="${(c.mastery||0)===i}">${x}</button>`).join('')}
+     <a class="primary" href="#view=past-papers&chapter=${mathChapter}">刷本章历届真题 (${meta?meta.totalCount:0}题) →</a>
+   </div>`;
+  if(window.NOTES_V2?.[key]&&window.NoteV2?.renderMathHero){
+   h+=window.NoteV2.renderMathHero(key,heroHead);
+  }else{
+   h+=`<section class="card">${heroHead}</section>`;
+  }
+  h+=L?L.sections.map(x=>renderSection(x,key,activeCode+':'+key)||'<p>本节内容待补齐。</p>').join(''):`<section class="syllabus-action-card"><h4>高级数学 第${mathChapter}章 · 考纲作战卡</h4><p>本章保留原目录，Note V2 笔记待补齐；你可以直接下方刷本章历届真题或用 Notebook 预习。</p><div class="syllabus-meta-grid"><div class="syllabus-meta-box"><b>考纲与阶段</b><p>${esc(d?.[4]||'对照 UEC 高级数学考纲')}</p></div><div class="syllabus-meta-box"><b>考情雷达</b><p>${meta?`${esc(meta.badge)}（${esc(meta.shortStat)}）`:'对照 UEC 考纲'}</p></div></div><div class="note-v2-actions"><a class="primary" href="#view=past-papers&chapter=${mathChapter}">刷本章历届真题 →</a><button type="button" data-a="nb-open-chapter" data-key="${esc(key)}">打开 Gemini Notebook ↗</button><button type="button" data-a="ai-open-chapter" data-key="${esc(key)}">AI 私教提问</button><button type="button" data-a="scratch-open-chapter" data-key="${esc(key)}">随手草稿纸</button></div></section>`;
+ }
+ h+=`<section class="card" id="subject-progress"><h3>高级数学学习记录</h3><p>已学 ${done}/${units.length} 章。</p><label>累计学习分钟 <input type="number" min="0" step="1" value="${st.study_minutes}" data-math="study_minutes" aria-label="累计学习分钟"></label><label class="block">个人复习笔记<textarea data-math="study_note" rows="5">${esc(st.study_note)}</textarea></label>`;
+ for(const d of units){const c=window.StudyApp?.mergedMathState?.(d[2])||chapters[d[2]];if(!c?.learned_at)continue;const due=IV.filter(v=>!(c.rv||[]).includes(v)&&days(c.learned_at,today())>=v);if(due.length)h+=`<p>第${d[2]}章待回忆：${due.map(v=>`<button data-a="subject-math-review" data-k="${d[2]}" data-v="${v}">第${v}天回忆完成</button>`).join('')}</p>`;}
  return h+'</section>';
 }
 function vSubject(){
@@ -37,8 +58,8 @@ const errorCode=e=>e.subject_code||SUBJECT_LIST.find(s=>s.legacy===e.s)?.code||e
 function questionBank(){
  const out=[];for(const [key,ss] of Object.entries(window.BATCH_NOTES||{}))for(const [id,u] of Object.entries(ss))for(const [i,q] of u.practice.entries())out.push({...q,key,id,number:i+1});return out;
 }
-function questionBelongs(q,code){if(q.subject_code===code)return true;const range=window.MATH_COURSES?.[code];return q.subject_code==='math_shared'&&!!range&&q.chapter_id>=range.first&&q.chapter_id<=range.last;}
-function questionLessonLinks(q){if(q.subject_code!=='math_shared')return `<a href="#lesson=${encodeURIComponent(q.key)}&section=${q.id}">回到本节</a>`;return ['adv_math_i','adv_math_ii'].filter(c=>(bankFilter==='all'||bankFilter===c)&&questionBelongs(q,c)).map(c=>`<a href="#subject=${c}&chapter=${q.chapter_id}&section=${q.id}">回到${esc(subjectByCode(c).name)}本章</a>`).join(' · ');}
+function questionBelongs(q,code){if(q.subject_code===code||(code==='adv_math_ii'&&q.subject_code==='adv_math_i'))return true;const range=window.MATH_COURSES?.[code];return q.subject_code==='math_shared'&&!!range&&q.chapter_id>=range.first&&q.chapter_id<=range.last;}
+function questionLessonLinks(q){if(q.subject_code!=='math_shared')return `<a href="#lesson=${encodeURIComponent(q.key)}&section=${q.id}">回到本节</a>`;return `<a href="#subject=adv_math_ii&chapter=${q.chapter_id}&section=${q.id}">回到高级数学第${q.chapter_id}章</a>`;}
 function vBank(){
  const questions=questionBank().filter(q=>(bankFilter==='all'||questionBelongs(q,bankFilter))&&(!bankQuery||[q.q,q.ans,q.id,find(q.key)?.[3]].join(' ').includes(bankQuery)));
  return `<section class="card"><h2>题库与练习</h2><div class="row"><select id="bank-subject" aria-label="题库科目"><option value="all">全部科目</option>${SUBJECT_LIST.map(s=>`<option value="${s.code}" ${bankFilter===s.code?'selected':''}>${s.name}</option>`).join('')}</select><input id="bank-query" value="${esc(bankQuery)}" placeholder="搜索题干、答案或小节" aria-label="搜索题库"><button data-a="bank-search">搜索</button></div><p class="mu">${questions.length}题；新增题均为原创，非官方。科目独立于卷别；没有给原创题冒设官方卷号。旧章级练习仍保留在各章底部。</p></section>`+(questions.length?questions.map(q=>`<section class="card"><p>${q.subject_code==='math_shared'?SN.math_shared:SN[find(q.key)[0]]} ${q.id} · 练习${q.number}</p>${renderQuestion(q)}${questionLessonLinks(q)}</section>`).join(''):'<section class="card">暂无符合筛选条件的题目。可调整科目或搜索词，原有章级练习仍保留。</section>');
@@ -99,11 +120,15 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a==='goal-check'){S.goalChecks=S.goalChecks||{};S.goalChecks[b.dataset.k]=b.dataset.v;save();const article=b.closest('article');article.querySelectorAll('[data-a="goal-check"]').forEach(x=>{const on=x===b;x.setAttribute('aria-pressed',String(on));x.textContent=x.textContent.replace(' ✓','')+(on?' ✓':'');});if(b.dataset.v==='review')article.querySelector('details:last-of-type').open=true;}
  else if(a==='subject'){subjectView=b.dataset.k;mathChapter=0;tab='subject';location.hash='subject='+subjectView;render();scrollTo(0,0);}
  else if(a==='les'){history.replaceState(null,'','#lesson='+encodeURIComponent(b.dataset.k));}
- else if(a==='bank'||a==='subject-bank'){bankFilter=a==='bank'?'all':subjectView;tab='bank';render();}
+ else if(a==='bank'||a==='subject-bank'){bankFilter=a==='bank'?'all':(subjectView.startsWith('adv_math_')?'adv_math_ii':subjectView);tab='bank';render();}
  else if(a==='bank-search'){bankFilter=$('#bank-subject').value;bankQuery=$('#bank-query').value.trim();render();}
  else if(a==='section-check'){stateExtras();S.checks[b.dataset.k]=+b.dataset.v;save();b.parentElement.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.textContent=x.textContent.replace(' ✓','')+(on?' ✓':'');});}
- else if(a==='subject-math-learn'||a==='subject-math-review'||a==='subject-math-mastery'){const st=mathState(subjectView,Number(b.dataset.k));if(a==='subject-math-learn'){st.learned_at=today();st.rv=[];}else if(a==='subject-math-review'){st.rv=st.rv||[];if(!st.rv.includes(Number(b.dataset.v)))st.rv.push(Number(b.dataset.v));}else st.mastery=Number(b.dataset.v);save();render();}
- else if(a==='subject-error-add'){tab='err';render();$('#es').value=subjectByCode(subjectView).legacy||subjectView;}
+ else if(a==='subject-math-learn'||a==='subject-math-review'||a==='subject-math-mastery'){
+  const targets=subjectView==='adv_math_ii'&&Number(b.dataset.k)<=29?['adv_math_ii','adv_math_i']:[subjectView];
+  for(const tc of targets){const st=mathState(tc,Number(b.dataset.k));if(a==='subject-math-learn'){st.learned_at=today();st.rv=[];}else if(a==='subject-math-review'){st.rv=st.rv||[];if(!st.rv.includes(Number(b.dataset.v)))st.rv.push(Number(b.dataset.v));}else st.mastery=Number(b.dataset.v);}
+  save();render();
+ }
+ else if(a==='subject-error-add'){tab='err';render();$('#es').value=subjectView.startsWith('adv_math_')?'adv_math_ii':(subjectByCode(subjectView).legacy||subjectView);}
  else if(a.startsWith('subject-'))document.getElementById(a)?.scrollIntoView();
  if(a==='eadd'&&S.err.length){const last=S.err[S.err.length-1];if(!last.subject_code){last.subject_code=errorCode(last);last.paper_no=null;save();}}
 });

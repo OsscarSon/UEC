@@ -71,3 +71,34 @@ html{scroll-padding-top:0}.focus-reading .note-module,.focus-reading .lesson-sec
 .exam-subject-tabs a:hover{color:var(--ac);background:var(--ac2)}
 .exam-subject-tabs a[aria-current="page"]{background:var(--ac2);border-color:var(--ac);color:var(--ac);font-weight:650}
 @media(max-width:650px){.backup-reminder-banner{padding:12px;gap:10px}.backup-reminder-actions{width:100%}.backup-reminder-actions .primary{flex:1}}
+
+/* Unified Math Radar Badges & Sub-filters */
+.math-sub-filters{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 16px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:6px 13px;min-height:32px;border-radius:99px;border:1px solid var(--bd);background:var(--bg);color:var(--mu);font-size:12px;cursor:pointer}
+.chip:hover{color:var(--ac);border-color:var(--ac)}
+.chip.on{background:var(--ac2);color:var(--ac);border-color:var(--ac);font-weight:650}
+.chapter-radar-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:4px 0 3px}
+.chapter-radar-line small{color:var(--mu);font-size:11px}
+.math-heat-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
+.math-heat-badge.is-hot{background:#fee2e2;color:#991b1b}
+.math-heat-badge.is-red{background:#ffedd5;color:#9a3412}
+.math-heat-badge.is-purple{background:#f3e8ff;color:#6b21a8}
+.math-heat-badge.is-amber{background:#fef3c7;color:#92400e}
+.math-heat-badge.is-blue{background:#dbeafe;color:#1e40af}
+.math-heat-badge.is-green{background:#dcfce7;color:#166534}
+.math-heat-badge.is-warm{background:var(--ac2);color:var(--ac)}
+.math-heat-badge.is-muted{background:var(--bg);color:var(--mu);border:1px solid var(--bd)}
+:root[data-theme="dark"] .math-heat-badge.is-hot{background:#4c1d1d;color:#fca5a5}
+:root[data-theme="dark"] .math-heat-badge.is-red{background:#432010;color:#fdba74}
+:root[data-theme="dark"] .math-heat-badge.is-purple{background:#3b1f54;color:#d8b4fe}
+:root[data-theme="dark"] .math-heat-badge.is-amber{background:#452c0c;color:#fcd34d}
+:root[data-theme="dark"] .math-heat-badge.is-blue{background:#172d54;color:#93c5fd}
+:root[data-theme="dark"] .math-heat-badge.is-green{background:#143825;color:#86efac}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme="light"]) .math-heat-badge.is-hot{background:#4c1d1d;color:#fca5a5}
+ :root:not([data-theme="light"]) .math-heat-badge.is-red{background:#432010;color:#fdba74}
+ :root:not([data-theme="light"]) .math-heat-badge.is-purple{background:#3b1f54;color:#d8b4fe}
+ :root:not([data-theme="light"]) .math-heat-badge.is-amber{background:#452c0c;color:#fcd34d}
+ :root:not([data-theme="light"]) .math-heat-badge.is-blue{background:#172d54;color:#93c5fd}
+ :root:not([data-theme="light"]) .math-heat-badge.is-green{background:#143825;color:#86efac}
+}

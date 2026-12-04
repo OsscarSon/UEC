@@ -2,6 +2,19 @@
 (()=>{
 const clone=x=>JSON.parse(JSON.stringify(x)),math=['adv_math_i','adv_math_ii'];
 const courses=()=>SUBJECT_LIST.filter(s=>s.code!=='math_pending');
+const uiCourses=()=>[
+ ...SUBJECT_LIST.filter(s=>!s.code.startsWith('adv_math_')&&s.code!=='math_pending'),
+ {code:'adv_math_ii',name:'高级数学',official:'SC06 / SC07 · 高数 I & II'}
+];
+const displayName=code=>String(code||'').startsWith('adv_math_')?'高级数学':(subjectByCode(code)?.name||code);
+function mergedMathState(ch){
+ const s1=S.mathSubjects?.adv_math_i?.chapters?.[ch]||{},s2=S.mathSubjects?.adv_math_ii?.chapters?.[ch]||{};
+ const rv=[...new Set([...(s2.rv||[]),...(s1.rv||[])])].sort((a,b)=>a-b);
+ const learned_at=s2.learned_at||s1.learned_at||'';
+ const mastery=Math.max(Number(s2.mastery)||0,Number(s1.mastery)||0);
+ const legacy_mastery=s2.legacy_mastery??s1.legacy_mastery;
+ return {learned_at,rv,mastery,...(legacy_mastery!==undefined?{legacy_mastery}:{})};
+}
 function ensure(){
  stateExtras();S.dashboard=S.dashboard||{};const d=S.dashboard;
  d.plans=d.plans||{};d.events=d.events||[];d.favorites=d.favorites||{};d.preferences=d.preferences||{};
@@ -26,7 +39,7 @@ function ensure(){
  return d;
 }
 function units(code){const s=courses().find(s=>s.code===code);if(!s)return[];return D.filter(d=>s.legacy?d[0]===s.legacy:d[0]==='数学'&&d[2]<=MATH_COURSES[code].last);}
-function state(code,ch){return code.startsWith('adv_math_')?S.mathSubjects[code]?.chapters?.[ch]||{}:{learned_at:S.learn[(subjectByCode(code)?.legacy||'')+ch],rv:S.rv[(subjectByCode(code)?.legacy||'')+ch]||[],legacy_mastery:S.mast[(subjectByCode(code)?.legacy||'')+ch]};}
+function state(code,ch){if(code==='adv_math_ii')return mergedMathState(ch);return code.startsWith('adv_math_')?S.mathSubjects[code]?.chapters?.[ch]||{}:{learned_at:S.learn[(subjectByCode(code)?.legacy||'')+ch],rv:S.rv[(subjectByCode(code)?.legacy||'')+ch]||[],legacy_mastery:S.mast[(subjectByCode(code)?.legacy||'')+ch]};}
 function href(code,ch,section=''){return code.startsWith('adv_math_')?'#subject='+code+(ch?'&chapter='+ch:'')+(section?'&section='+section:''):'#lesson='+encodeURIComponent((subjectByCode(code)?.legacy||'')+ch)+(section?'&section='+section:'');}
 function record(type,detail={}){const d=ensure();d.events.push({type,date:today(),at:Date.now(),...detail});save();}
 function plan(){const d=ensure(),date=today(),scope=window.ExamScopeHelper?.getCurrentScope?.()||'all';
@@ -46,10 +59,10 @@ function plan(){const d=ensure(),date=today(),scope=window.ExamScopeHelper?.getC
   save();
  }
  return d.plans[date];}
-function due(){const out=[];for(const course of courses())for(const d of units(course.code)){const st=state(course.code,d[2]);if(!st.learned_at)continue;const elapsed=days(st.learned_at,today()),interval=IV.find(v=>!(st.rv||[]).includes(v)&&elapsed>=v);if(interval)out.push({course:course.code,chapter:d[2],title:d[3],interval,overdue:elapsed-interval});}return out.sort((a,b)=>b.overdue-a.overdue);}
+function due(){const out=[];for(const course of uiCourses())for(const d of units(course.code)){const st=state(course.code,d[2]);if(!st.learned_at)continue;const elapsed=days(st.learned_at,today()),interval=IV.find(v=>!(st.rv||[]).includes(v)&&elapsed>=v);if(interval)out.push({course:course.code,chapter:d[2],title:d[3],interval,overdue:elapsed-interval});}return out.sort((a,b)=>b.overdue-a.overdue);}
 function activeErrors(){return S.err.map((e,index)=>({e,index})).filter(({e})=>!(e.s==='数学'&&!e.subject_code));}
 function contextFromKey(key){const m=key.match(/^(?:(adv_math_i|adv_math_ii):)?((?:数学|物理|化学|生物)(\d+)):(\d+(?:\.\d+)+)/);if(!m||(!m[1]&&m[2].startsWith('数学')))return null;const course=m[1]||SUBJECT_LIST.find(s=>s.legacy===m[2].replace(/\d+$/,''))?.code;const section=LS(m[2])?.sections.find(s=>s.id===m[4]);return section?{course,key:m[2],chapter:Number(m[3]),section:m[4],title:section.t}:null;}
-function weak(){const out=new Map();for(const [key,v] of Object.entries(S.checks||{}))if(v<2){const c=contextFromKey(key);if(c)out.set(c.course+key,{...c,reason:v===0?'自评：需重学':'自评：依赖解析'});}for(const [key,v] of Object.entries(S.goalChecks||{}))if(v==='review'){const c=contextFromKey(key);if(c)out.set(c.course+c.key+c.section,{...c,reason:'学习目标需复习'});}return [...out.values()];}
+function weak(){const out=new Map();for(const [key,v] of Object.entries(S.checks||{}))if(v<2){const c=contextFromKey(key);if(c){const norm=c.course.startsWith('adv_math_')?'adv_math_ii':c.course;out.set(norm+':'+c.key+':'+c.section,{...c,course:norm,reason:v===0?'自评：需重学':'自评：依赖解析'});}}for(const [key,v] of Object.entries(S.goalChecks||{}))if(v==='review'){const c=contextFromKey(key);if(c){const norm=c.course.startsWith('adv_math_')?'adv_math_ii':c.course;out.set(norm+':'+c.key+':'+c.section,{...c,course:norm,reason:'学习目标需复习'});}}return [...out.values()];}
 function stats(){const d=ensure(),date=today(),dt=new Date(date+'T12:00'),wd=(dt.getDay()+6)%7;dt.setDate(dt.getDate()-wd);const monday=iso(dt);let weekDone=0;const activity=new Map();const add=(date,n=1)=>{if(/^\d{4}-\d{2}-\d{2}$/.test(date))activity.set(date,(activity.get(date)||0)+n);};
  for(const [date,list] of Object.entries(d.plans)){weekDone+=date>=monday&&date<=today()?list.filter(x=>x.done).length:0;for(const t of list)if(t.done)add(date);}
  d.events.forEach(e=>add(e.date));for(const [k,date] of Object.entries(S.learn))if(!k.startsWith('数学'))add(date);for(const code of math)for(const st of Object.values(S.mathSubjects[code]?.chapters||{}))if(st.learned_at)add(st.learned_at);
@@ -103,5 +116,5 @@ function backupReminderStatus(now=Date.now()){
  if(overdueByErrors)reasons.push(`自上次备份以来已新增 ${newErrorsSinceExport} 条错题（超过 20 条）`);
  return {needed:overdueByDays||overdueByErrors,overdueByDays,overdueByErrors,daysSinceExport,newErrorsSinceExport,reasons,snoozed:(meta.snoozedUntil||0)>now,lastExportAt:meta.lastExportAt||0};
 }
-window.StudyApp={ensure,courses,units,state,href,record,plan,due,activeErrors,weak,stats,contextFromKey,recordErrorAdded,markBackupExported,snoozeBackupReminder,backupReminderStatus};window.prepareDashboardState=()=>{ensure();window.pauseImportedFocus?.();};ensure();
+window.StudyApp={ensure,courses,uiCourses,displayName,mergedMathState,units,state,href,record,plan,due,activeErrors,weak,stats,contextFromKey,recordErrorAdded,markBackupExported,snoozeBackupReminder,backupReminderStatus};window.prepareDashboardState=()=>{ensure();window.pauseImportedFocus?.();};ensure();
 })();

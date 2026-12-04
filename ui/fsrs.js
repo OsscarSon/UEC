@@ -253,7 +253,8 @@
     if (!window.StudyApp || !window.D) return [];
     const results = [];
     const scopeWeight = { uec: 1.3, pre_exam: 1.2, sem2_final: 1.15, sem1_final: 1.25 };
-    for (const course of StudyApp.courses()) {
+    const courseList = StudyApp.uiCourses ? StudyApp.uiCourses() : StudyApp.courses();
+    for (const course of courseList) {
       for (const d of StudyApp.units(course.code)) {
         const scopes = window.ExamScopeHelper?.scopesFor?.(course.code, d[2]) || [];
         if (scope !== 'all' && !scopes.includes(scope)) continue;
@@ -261,13 +262,16 @@
         const learned = !!st.learned_at;
         const prioBase = d[6] === 'P1' ? 40 : d[6] === 'P2' ? 30 : d[6] === 'P3' ? 25 : 15;
         const examMult = scope !== 'all' ? (scopeWeight[scope] || 1) : (1 + scopes.length * 0.12);
-        const errBoost = (window.S?.err || []).filter(e => e.st < 2 && e.c === d[2] && (e.subject_code === course.code || e.s === d[0])).length * 14;
+        const isMath = course.code.startsWith('adv_math_');
+        const errBoost = (window.S?.err || []).filter(e => e.st < 2 && e.c === d[2] && (e.subject_code === course.code || (isMath && e.subject_code === 'adv_math_i') || e.s === d[0])).length * 14;
         const masteryPenalty = learned ? (st.mastery === 2 ? 0.25 : 0.6) : 1.0;
         const hasV2 = !!window.NOTES_V2?.[d[0] + d[2]];
-        const score = Math.round((prioBase * examMult * masteryPenalty) + errBoost + (hasV2 ? 6 : 0));
+        const radarMeta = isMath ? window.MathRadar?.chapterMeta?.(d[2]) : null;
+        const radarBoost = radarMeta ? ((radarMeta.iRank <= 8 || radarMeta.iiRank <= 8) ? 8 : (radarMeta.sem1Rank <= 6 ? 5 : 0)) : 0;
+        const score = Math.round((prioBase * examMult * masteryPenalty) + errBoost + (hasV2 ? 6 : 0) + radarBoost);
         results.push({
           course: course.code,
-          courseName: course.name,
+          courseName: StudyApp.displayName ? StudyApp.displayName(course.code) : course.name,
           chapter: d[2],
           title: d[3],
           priority: d[6],
