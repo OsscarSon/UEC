@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第25章核心图解（一）：五数概括、箱线图、IQR 异常值界限与偏态分布</text>
+  <line x1="22" y1="44" x2="858" y2="44" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Top Panel: Boxplot & 1.5 IQR Fences -->
+  <rect x="20" y="54" width="840" height="218" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="440" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、箱线图结构与 1.5 × IQR 异常值（离群点）判别</text>
+
+  <!-- Fences dashed vertical lines -->
+  <!-- x_lower_fence = 155, x_min = 215, x_Q1 = 335, x_Q2 = 435, x_Q3 = 565, x_max = 680, x_upper_fence = 745 -->
+  <line x1="155" y1="96" x2="155" y2="218" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <line x1="745" y1="96" x2="745" y2="218" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/>
+
+  <!-- Fence labels -->
+  <text x="155" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">下围栏 Q₁ - 1.5×IQR</text>
+  <text x="745" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">上围栏 Q₃ + 1.5×IQR</text>
+
+  <!-- Outlier dots -->
+  <circle cx="88" cy="150" r="5" fill="#dc2626"/>
+  <text x="88" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">异常低值</text>
+  <circle cx="806" cy="150" r="5" fill="#dc2626"/>
+  <text x="806" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">异常高值</text>
+
+  <!-- Whiskers -->
+  <line x1="215" y1="150" x2="335" y2="150" stroke="#0f766e" stroke-width="2.4"/>
+  <line x1="215" y1="136" x2="215" y2="164" stroke="#0f766e" stroke-width="2.4"/>
+  <line x1="565" y1="150" x2="680" y2="150" stroke="#0f766e" stroke-width="2.4"/>
+  <line x1="680" y1="136" x2="680" y2="164" stroke="#0f766e" stroke-width="2.4"/>
+
+  <!-- Box Q1 to Q3 -->
+  <rect x="335" y="122" width="230" height="56" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2" rx="3"/>
+  <!-- Median line Q2 -->
+  <line x1="435" y1="122" x2="435" y2="178" stroke="#dc2626" stroke-width="3"/>
+
+  <!-- IQR bracket above box -->
+  <path d="M 335 114 L 335 106 L 565 106 L 565 114" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="450" y="102" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">IQR = Q₃ - Q₁（容纳中间 50% 数据）</text>
+
+  <!-- Five-number labels below boxplot -->
+  <line x1="60" y1="205" x2="830" y2="205" stroke="#64748b" stroke-width="1.2"/>
+  <text x="215" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">最小值 (围栏内)</text>
+  <text x="335" y="222" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Q₁ (25%)</text>
+  <text x="435" y="222" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#dc2626">中位数 Q₂ (50%)</text>
+  <text x="565" y="222" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Q₃ (75%)</text>
+  <text x="680" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">最大值 (围栏内)</text>
+
+  <!-- Key Rule Bar -->
+  <rect x="38" y="234" width="804" height="28" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="440" y="252" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">防坑要点：超出 [Q₁ - 1.5×IQR, Q₃ + 1.5×IQR] 的点单独标为“×”或“•”异常值，胡须只连到围栏内最远正常数据！</text>
+
+  <!-- Bottom Panel: 3 Skewness Cards -->
+  <text x="440" y="294" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0f172a">二、箱线图偏态判别对照（看中位数在箱内位置 + 两侧胡须长度）</text>
+
+  <!-- Card 1: Left Skewed -->
+  <rect x="20" y="306" width="268" height="114" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="154" y="326" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#92400e">左偏（负偏）分布</text>
+  <!-- Mini boxplot: long left whisker, Q2 near Q3 -->
+  <line x1="46" y1="350" x2="132" y2="350" stroke="#92400e" stroke-width="1.8"/>
+  <line x1="46" y1="342" x2="46" y2="358" stroke="#92400e" stroke-width="1.8"/>
+  <rect x="132" y="338" width="90" height="24" fill="#fde68a" stroke="#b45309" stroke-width="1.6"/>
+  <line x1="198" y1="338" x2="198" y2="362" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="222" y1="350" x2="258" y2="350" stroke="#92400e" stroke-width="1.8"/>
+  <line x1="258" y1="342" x2="258" y2="358" stroke="#92400e" stroke-width="1.8"/>
+  <text x="154" y="384" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#78350f">左侧长尾：Q₂ - Q₁ &gt; Q₃ - Q₂</text>
+  <text x="154" y="404" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#92400e">均值被极小值拉低：平均数 &lt; 中位数</text>
+
+  <!-- Card 2: Symmetric -->
+  <rect x="306" y="306" width="268" height="114" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="440" y="326" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#065f46">对称分布</text>
+  <!-- Mini boxplot: balanced -->
+  <line x1="346" y1="350" x2="395" y2="350" stroke="#065f46" stroke-width="1.8"/>
+  <line x1="346" y1="342" x2="346" y2="358" stroke="#065f46" stroke-width="1.8"/>
+  <rect x="395" y="338" width="90" height="24" fill="#a7f3d0" stroke="#0f766e" stroke-width="1.6"/>
+  <line x1="440" y1="338" x2="440" y2="362" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="485" y1="350" x2="534" y2="350" stroke="#065f46" stroke-width="1.8"/>
+  <line x1="534" y1="342" x2="534" y2="358" stroke="#065f46" stroke-width="1.8"/>
+  <text x="440" y="384" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">左右均衡：Q₂ - Q₁ ≈ Q₃ - Q₂</text>
+  <text x="440" y="404" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#047857">三心合一：平均数 ≈ 中位数 ≈ 众数</text>
+
+  <!-- Card 3: Right Skewed -->
+  <rect x="592" y="306" width="268" height="114" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="726" y="326" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">右偏（正偏）分布</text>
+  <!-- Mini boxplot: Q2 near Q1, long right whisker -->
+  <line x1="622" y1="350" x2="658" y2="350" stroke="#1e3a8a" stroke-width="1.8"/>
+  <line x1="622" y1="342" x2="622" y2="358" stroke="#1e3a8a" stroke-width="1.8"/>
+  <rect x="658" y="338" width="90" height="24" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="682" y1="338" x2="682" y2="362" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="748" y1="350" x2="834" y2="350" stroke="#1e3a8a" stroke-width="1.8"/>
+  <line x1="834" y1="342" x2="834" y2="358" stroke="#1e3a8a" stroke-width="1.8"/>
+  <text x="726" y="384" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a">右侧长尾：Q₃ - Q₂ &gt; Q₂ - Q₁</text>
+  <text x="726" y="404" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1d4ed8">均值被极大值拉高：平均数 &gt; 中位数</text>
+</svg>

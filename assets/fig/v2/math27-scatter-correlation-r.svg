@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <rect width="880" height="420" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="404" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第27章核心图解（一）：皮尔逊相关系数 r 五档散点图谱与判读要点</text>
+  <line x1="20" y1="40" x2="860" y2="40" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Top Row: 3 panels -->
+  <!-- Panel 1: r = +1 -->
+  <rect x="20" y="50" width="266" height="168" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="153" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#147d6b">1. 完全正相关：r = +1</text>
+  <rect x="34" y="80" width="238" height="106" fill="#ffffff" stroke="#e2e8f0" rx="4"/>
+  <line x1="50" y1="172" x2="256" y2="172" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="50" y1="172" x2="50" y2="90" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="65" y1="162" x2="235" y2="96" stroke="#147d6b" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="72" cy="159" r="3.5" fill="#147d6b"/>
+  <circle cx="102" cy="148" r="3.5" fill="#147d6b"/>
+  <circle cx="132" cy="136" r="3.5" fill="#147d6b"/>
+  <circle cx="162" cy="124" r="3.5" fill="#147d6b"/>
+  <circle cx="192" cy="113" r="3.5" fill="#147d6b"/>
+  <circle cx="222" cy="101" r="3.5" fill="#147d6b"/>
+  <text x="153" y="205" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#065f46">所有点严格落在向上倾斜的同一直线上</text>
+
+  <!-- Panel 2: strong positive r ~ +0.88 -->
+  <rect x="307" y="50" width="266" height="168" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="440" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">2. 强正相关：0.7 &lt; r &lt; 1</text>
+  <rect x="321" y="80" width="238" height="106" fill="#ffffff" stroke="#e2e8f0" rx="4"/>
+  <line x1="337" y1="172" x2="543" y2="172" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="337" y1="172" x2="337" y2="90" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="352" y1="162" x2="522" y2="98" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="362" cy="154" r="3.2" fill="#1d4ed8"/>
+  <circle cx="380" cy="158" r="3.2" fill="#1d4ed8"/>
+  <circle cx="398" cy="138" r="3.2" fill="#1d4ed8"/>
+  <circle cx="418" cy="142" r="3.2" fill="#1d4ed8"/>
+  <circle cx="436" cy="124" r="3.2" fill="#1d4ed8"/>
+  <circle cx="454" cy="128" r="3.2" fill="#1d4ed8"/>
+  <circle cx="476" cy="110" r="3.2" fill="#1d4ed8"/>
+  <circle cx="496" cy="114" r="3.2" fill="#1d4ed8"/>
+  <circle cx="514" cy="96" r="3.2" fill="#1d4ed8"/>
+  <text x="440" y="205" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e3a8a">点群紧密围绕正斜率直线向右上聚集</text>
+
+  <!-- Panel 3: no linear correlation r ~ 0 -->
+  <rect x="594" y="50" width="266" height="168" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="727" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#475569">3. 无线性相关：r ≈ 0</text>
+  <rect x="608" y="80" width="238" height="106" fill="#ffffff" stroke="#e2e8f0" rx="4"/>
+  <line x1="624" y1="172" x2="830" y2="172" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="624" y1="172" x2="624" y2="90" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="652" cy="108" r="3.2" fill="#64748b"/>
+  <circle cx="668" cy="154" r="3.2" fill="#64748b"/>
+  <circle cx="690" cy="128" r="3.2" fill="#64748b"/>
+  <circle cx="712" cy="102" r="3.2" fill="#64748b"/>
+  <circle cx="728" cy="158" r="3.2" fill="#64748b"/>
+  <circle cx="752" cy="122" r="3.2" fill="#64748b"/>
+  <circle cx="774" cy="148" r="3.2" fill="#64748b"/>
+  <circle cx="792" cy="106" r="3.2" fill="#64748b"/>
+  <circle cx="810" cy="136" r="3.2" fill="#64748b"/>
+  <text x="727" y="205" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">杂乱无章分散，无明显上升或下降趋势</text>
+
+  <!-- Bottom Row: 2 panels + Summary Rules -->
+  <!-- Panel 4: Nonlinear (parabola) r ~ 0 -->
+  <rect x="20" y="232" width="266" height="168" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="153" y="252" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#dc2626">4. 非线性关系（陷阱）：r ≈ 0</text>
+  <rect x="34" y="262" width="238" height="106" fill="#ffffff" stroke="#fecaca" rx="4"/>
+  <line x1="50" y1="354" x2="256" y2="354" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="50" y1="354" x2="50" y2="272" stroke="#64748b" stroke-width="1.2"/>
+  <path d="M 76 284 Q 153 398, 230 284" fill="none" stroke="#fca5a5" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <circle cx="78" cy="286" r="3.2" fill="#dc2626"/>
+  <circle cx="98" cy="312" r="3.2" fill="#dc2626"/>
+  <circle cx="122" cy="332" r="3.2" fill="#dc2626"/>
+  <circle cx="153" cy="340" r="3.2" fill="#dc2626"/>
+  <circle cx="184" cy="332" r="3.2" fill="#dc2626"/>
+  <circle cx="208" cy="312" r="3.2" fill="#dc2626"/>
+  <circle cx="228" cy="286" r="3.2" fill="#dc2626"/>
+  <text x="153" y="387" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#991b1b">r = 0 仅表示“无线性关系”，未必无函数关系！</text>
+
+  <!-- Panel 5: strong negative r ~ -0.90 -->
+  <rect x="307" y="232" width="266" height="168" rx="8" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="440" y="252" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#7c3aed">5. 强负相关：-1 &lt; r &lt; -0.7</text>
+  <rect x="321" y="262" width="238" height="106" fill="#ffffff" stroke="#e2e8f0" rx="4"/>
+  <line x1="337" y1="354" x2="543" y2="354" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="337" y1="354" x2="337" y2="272" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="355" y1="280" x2="525" y2="344" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="362" cy="284" r="3.2" fill="#7c3aed"/>
+  <circle cx="382" cy="288" r="3.2" fill="#7c3aed"/>
+  <circle cx="400" cy="302" r="3.2" fill="#7c3aed"/>
+  <circle cx="422" cy="304" r="3.2" fill="#7c3aed"/>
+  <circle cx="442" cy="318" r="3.2" fill="#7c3aed"/>
+  <circle cx="464" cy="316" r="3.2" fill="#7c3aed"/>
+  <circle cx="484" cy="332" r="3.2" fill="#7c3aed"/>
+  <circle cx="504" cy="334" r="3.2" fill="#7c3aed"/>
+  <circle cx="520" cy="346" r="3.2" fill="#7c3aed"/>
+  <text x="440" y="387" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#5b21b6">点群紧密围绕负斜率直线向右下聚集</text>
+
+  <!-- Panel 6: Rules & Formula Card -->
+  <rect x="594" y="232" width="266" height="168" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="727" y="254" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">相关系数核心公式与铁律</text>
+  <line x1="608" y1="264" x2="846" y2="264" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="608" y="284" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#1e40af">公式：r = S_xy / √(S_xx · S_yy)</text>
+  <text x="608" y="306" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">• 范围：恒满足 -1 ≤ r ≤ 1</text>
+  <text x="608" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">• 强度：|r| 越靠近 1 线性越强</text>
+  <text x="608" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">• 铁律：相关 ≠ 因果（谨防混淆因素）</text>
+  <text x="608" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 线性变换：符号看斜率乘积之号，</text>
+  <text x="608" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">  平移与等比缩放不改变 |r| 大小！</text>
+</svg>

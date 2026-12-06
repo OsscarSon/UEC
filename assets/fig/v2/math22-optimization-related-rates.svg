@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#147d6b"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">第22章图解（三）：函数最值建模（闭区间比端点）与相关变率链式传递</text>
+  <line x1="20" y1="44" x2="860" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Left Panel: Absolute Max/Min & Optimization -->
+  <rect x="20" y="54" width="410" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="225" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、闭区间最值与几何优化建模</text>
+
+  <!-- Mini graph: closed interval [a, b] where endpoint f(b) > local max f(c1) -->
+  <rect x="34" y="88" width="382" height="148" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="60" y1="212" x2="394" y2="212" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="74" y1="222" x2="74" y2="100" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+
+  <!-- Curve on [a=105, b=365] -->
+  <path d="M 105 180 C 138 124 176 124 205 154 C 234 184 268 202 300 176 C 325 156 346 120 365 106" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+  <!-- Dashed vertical lines at a, c1, c2, b -->
+  <line x1="105" y1="180" x2="105" y2="212" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="160" y1="138" x2="160" y2="212" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="270" y1="188" x2="270" y2="212" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="365" y1="106" x2="365" y2="212" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <circle cx="105" cy="180" r="4" fill="#475569"/>
+  <circle cx="160" cy="138" r="4" fill="#1d4ed8"/>
+  <circle cx="270" cy="188" r="4.5" fill="#147d6b"/>
+  <circle cx="365" cy="106" r="5" fill="#dc2626"/>
+
+  <text x="105" y="226" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#334155">a</text>
+  <text x="160" y="226" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#1d4ed8">c₁</text>
+  <text x="270" y="226" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#147d6b">c₂</text>
+  <text x="365" y="226" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#dc2626">b</text>
+
+  <text x="160" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">极大 f(c₁)</text>
+  <text x="270" y="178" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#147d6b">极小=最小值</text>
+  <text x="342" y="102" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">最大值在端点 f(b)!</text>
+
+  <!-- 4-step workflow boxes -->
+  <rect x="34" y="246" width="382" height="160" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="48" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">最值实战四步曲（闭区间 + 几何应用）：</text>
+  <text x="48" y="290" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">1. 写目标与约束：如周长定长 L ⇒ 消元成单变量 V(x) 或 A(x)</text>
+  <text x="48" y="312" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">2. 标定义域：几何长度 &gt; 0，截角盒子 0 &lt; x &lt; L/2</text>
+  <text x="48" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">3. 闭区间 [a,b] 必比：临界点 f(cᵢ) 与两端点 f(a), f(b) 全部值！</text>
+  <text x="48" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">4. 开区间应用题：用 f''(c) 验唯一极值即最值，最后回代求尺寸</text>
+  <text x="48" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">防坑：切勿把“极大值”直接当“最大值”，一定要对比端点！</text>
+
+  <!-- Right Panel: Related Rates -->
+  <rect x="450" y="54" width="410" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="655" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#147d6b">二、相关变率（Related Rates）时间链式传递</text>
+
+  <!-- Conical tank illustration -->
+  <rect x="464" y="88" width="382" height="148" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Cone outline -->
+  <ellipse cx="556" cy="112" rx="54" ry="12" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <line x1="502" y1="112" x2="556" y2="218" stroke="#334155" stroke-width="1.8"/>
+  <line x1="610" y1="112" x2="556" y2="218" stroke="#334155" stroke-width="1.8"/>
+  <!-- Water surface inside cone -->
+  <polygon points="522,152 590,152 556,218" fill="#dbeafe" opacity="0.75"/>
+  <ellipse cx="556" cy="152" rx="34" ry="8" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Dimension labels -->
+  <line x1="556" y1="152" x2="590" y2="152" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="573" y="147" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">r</text>
+  <line x1="556" y1="152" x2="556" y2="218" stroke="#147d6b" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="546" y="186" text-anchor="end" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#147d6b">h</text>
+  <text x="596" y="178" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#475569">R, H (定值)</text>
+
+  <!-- Chain transfer arrows inside top right -->
+  <rect x="652" y="102" width="180" height="32" rx="5" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="742" y="122" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">1. 相似消元: r/h = R/H</text>
+
+  <line x1="742" y1="134" x2="742" y2="150" stroke="#147d6b" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="652" y="152" width="180" height="32" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="742" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a">2. 写公式: V = (1/3)πr²h</text>
+
+  <line x1="742" y1="184" x2="742" y2="198" stroke="#147d6b" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="652" y="200" width="180" height="28" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="742" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#92400e">3. 对 t 求导 → 4. 代入瞬时值</text>
+
+  <!-- Related rates rules box -->
+  <rect x="464" y="246" width="382" height="160" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="478" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">链式求导核心公式（视所有变量为时间 t 的函数）：</text>
+  <text x="655" y="292" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">dV/dt = (dV/dr)·(dr/dt)  |  x² + y² = L² ⇒ 2x(dx/dt) + 2y(dy/dt) = 0</text>
+  <text x="476" y="318" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#065f46">• 正负号口诀：量在增加 ⇒ 导数为正 (+); 量在减少/漏水/下滑 ⇒ 导数为负 (-)</text>
+  <rect x="476" y="334" width="358" height="58" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="655" y="355" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">绝对禁止：先代入瞬时数值（如 r = 5, h = 10）再求导！</text>
+  <text x="655" y="376" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#7f1d1d">必须“先对 t 求导建立变率方程”，最后一步才代入此刻数值！</text>
+</svg>

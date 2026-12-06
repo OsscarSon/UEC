@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">第22章图解（二）：f'(x) 符号变化表与极值点、水平驻点判别</text>
+  <line x1="20" y1="44" x2="860" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Top Curve Panel -->
+  <rect x="24" y="54" width="832" height="196" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <!-- x-axis -->
+  <line x1="56" y1="226" x2="836" y2="226" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="842" y="230" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#334155">x</text>
+
+  <!-- Vertical alignment guide lines for x1=210, x2=440, x3=670 -->
+  <line x1="210" y1="96" x2="210" y2="352" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="440" y1="186" x2="440" y2="352" stroke="#147d6b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="670" y1="128" x2="670" y2="352" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Smooth function curve with:
+       - rising from (80, 200) to local max (210, 96)
+       - falling from (210, 96) to local min (440, 186)
+       - rising from (440, 186) to horizontal inflection (670, 128)
+       - rising from (670, 128) to (800, 68)
+  -->
+  <path d="M 80 202 C 125 180 155 96 210 96 C 265 96 385 186 440 186 C 495 186 585 128 670 128 C 755 128 775 94 805 68" fill="none" stroke="#1d4ed8" stroke-width="2.8"/>
+
+  <!-- Horizontal tangent segments at the three stationary points -->
+  <line x1="176" y1="96" x2="244" y2="96" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="406" y1="186" x2="474" y2="186" stroke="#147d6b" stroke-width="1.8"/>
+  <line x1="632" y1="128" x2="708" y2="128" stroke="#d97706" stroke-width="1.8"/>
+
+  <!-- Critical points markers and labels -->
+  <circle cx="210" cy="96" r="5" fill="#dc2626"/>
+  <text x="210" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">极大值点 (f': + → 0 → -)</text>
+
+  <circle cx="440" cy="186" r="5" fill="#147d6b"/>
+  <text x="440" y="210" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#147d6b">极小值点 (f': - → 0 → +)</text>
+
+  <circle cx="670" cy="128" r="5" fill="#d97706"/>
+  <text x="670" y="106" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b45309">水平拐点 / 非极值 (f': + → 0 → +)</text>
+
+  <!-- Interval slope signs on curve -->
+  <text x="135" y="140" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ f'&gt;0</text>
+  <text x="325" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↘ f'&lt;0</text>
+  <text x="548" y="150" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ f'&gt;0</text>
+  <text x="765" y="114" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ f'&gt;0</text>
+
+  <!-- x labels on axis -->
+  <text x="210" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#dc2626">x₁</text>
+  <text x="440" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#147d6b">x₂</text>
+  <text x="670" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#b45309">x₃</text>
+
+  <!-- Middle Sign Chart Table (x=24..856, y=260..356) -->
+  <rect x="24" y="260" width="832" height="96" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3" rx="6"/>
+  <!-- Horizontal dividers -->
+  <line x1="24" y1="292" x2="856" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="24" y1="324" x2="856" y2="324" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Left label column divider -->
+  <line x1="94" y1="260" x2="94" y2="356" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="24" y="260" width="70" height="96" fill="#f1f5f9" rx="0"/>
+  <line x1="24" y1="292" x2="94" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="24" y1="324" x2="94" y2="324" stroke="#cbd5e1" stroke-width="1"/>
+
+  <text x="59" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#0f172a">x 区间</text>
+  <text x="59" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#0f172a">f'(x)</text>
+  <text x="59" y="344" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#0f172a">f(x)</text>
+
+  <!-- Highlight columns at x1, x2, x3 -->
+  <rect x="184" y="261" width="52" height="94" fill="#fef2f2" opacity="0.85"/>
+  <rect x="414" y="261" width="52" height="94" fill="#ecfdf5" opacity="0.85"/>
+  <rect x="644" y="261" width="52" height="94" fill="#fffbeb" opacity="0.9"/>
+
+  <!-- Column headers (x intervals) -->
+  <text x="139" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" fill="#334155">x &lt; x₁</text>
+  <text x="210" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#dc2626">x₁</text>
+  <text x="325" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" fill="#334155">x₁ &lt; x &lt; x₂</text>
+  <text x="440" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#147d6b">x₂</text>
+  <text x="555" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" fill="#334155">x₂ &lt; x &lt; x₃</text>
+  <text x="670" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#b45309">x₃</text>
+  <text x="776" y="280" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" fill="#334155">x &gt; x₃</text>
+
+  <!-- Row 2: f'(x) signs -->
+  <text x="139" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#147d6b">+</text>
+  <text x="210" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#dc2626">0</text>
+  <text x="325" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="14" font-weight="700" fill="#dc2626">-</text>
+  <text x="440" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#147d6b">0</text>
+  <text x="555" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#147d6b">+</text>
+  <text x="670" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#b45309">0</text>
+  <text x="776" y="312" text-anchor="middle" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#147d6b">+</text>
+
+  <!-- Row 3: f(x) trend -->
+  <text x="139" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ 递增</text>
+  <text x="210" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#dc2626">极大值</text>
+  <text x="325" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↘ 递减</text>
+  <text x="440" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#147d6b">极小值</text>
+  <text x="555" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ 递增</text>
+  <text x="670" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">非极值</text>
+  <text x="776" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">↗ 递增</text>
+
+  <!-- Bottom Comparison Cards -->
+  <rect x="24" y="366" width="406" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="38" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">一阶导数判别法（先定临界点 f'=0 或 f' 不存在）</text>
+  <text x="38" y="406" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">左正右负 ⇒ 极大；左负右正 ⇒ 极小；两侧同号 ⇒ 不是极值（如 x³ 在 x=0）</text>
+
+  <rect x="450" y="366" width="406" height="54" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="464" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">二阶导数判别法（仅当 f'(x₀) = 0 且 f''(x₀) 存在）</text>
+  <text x="464" y="406" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#7f1d1d">f''&lt;0 极大；f''&gt;0 极小；若 f''(x₀)=0 则失效，必须回退符号表！</text>
+</svg>

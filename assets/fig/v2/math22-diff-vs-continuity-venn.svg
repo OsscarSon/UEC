@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">第22章图解（四）：可导性、连续性与极限存在包含关系及不可导反例</text>
+  <line x1="20" y1="44" x2="860" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Left Panel: Nested Venn Diagram -->
+  <rect x="20" y="54" width="396" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="218" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、可导 ⊂ 连续 ⊂ 极限存在（嵌套关系）</text>
+
+  <!-- Outer ellipse: Limit exists -->
+  <ellipse cx="218" cy="196" rx="172" ry="104" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="218" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">极限存在：lim(x→a⁻) f = lim(x→a⁺) f</text>
+
+  <!-- Middle ellipse: Continuous -->
+  <ellipse cx="218" cy="212" rx="136" ry="74" fill="#ecfdf5" stroke="#147d6b" stroke-width="2"/>
+  <text x="218" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#065f46">函数连续：lim(x→a) f(x) = f(a)</text>
+
+  <!-- Inner ellipse: Differentiable -->
+  <ellipse cx="218" cy="226" rx="92" ry="42" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="218" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">在 x=a 可导</text>
+  <text x="218" y="240" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#b45309">f'₋(a) = f'₊(a) ∈ R</text>
+
+  <!-- Counterexample dots in outer rings -->
+  <circle cx="96" cy="226" r="3.5" fill="#dc2626"/>
+  <text x="86" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">可去间断</text>
+
+  <circle cx="332" cy="224" r="3.5" fill="#dc2626"/>
+  <text x="334" y="242" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">y = |x|</text>
+
+  <!-- Logic rule box -->
+  <rect x="34" y="316" width="368" height="90" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="48" y="336" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#147d6b">✓ 真命题：可导 ⇒ 连续（且局部光滑无尖角）</text>
+  <text x="48" y="357" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">✓ 逆否秒杀：不连续 ⇒ 必定不可导（无需再求导！）</text>
+  <text x="48" y="378" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">✗ 逆命题假：连续未必可导（尖点、尖刺、铅直切线）</text>
+  <text x="48" y="397" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">提示：若题目问“可导”，先验 f(a⁻)=f(a⁺)=f(a)，再验 f'₋(a)=f'₊(a)</text>
+
+  <!-- Right Panel: 3 Classic Non-Differentiable Cases -->
+  <rect x="434" y="54" width="426" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="647" y="76" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#dc2626">二、连续但不可导的三大几何反例</text>
+
+  <!-- Case 1: Corner y = |x| -->
+  <rect x="448" y="88" width="194" height="148" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="545" y="106" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">1. 尖角 / 折点：y = |x|</text>
+  <line x1="472" y1="192" x2="618" y2="192" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="545" y1="206" x2="545" y2="118" stroke="#64748b" stroke-width="1.2"/>
+  <polyline points="485,132 545,192 605,132" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="545" cy="192" r="4" fill="#dc2626"/>
+  <text x="545" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#991b1b">f'₋(0) = -1 ≠ f'₊(0) = +1</text>
+
+  <!-- Case 2: Cusp y = x^(2/3) -->
+  <rect x="652" y="88" width="194" height="148" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="749" y="106" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">2. 尖刺（Cusp）：y = x^(2/3)</text>
+  <line x1="676" y1="192" x2="822" y2="192" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="749" y1="206" x2="749" y2="118" stroke="#64748b" stroke-width="1.2"/>
+  <path d="M 684 132 Q 736 144 749 192 Q 762 144 814 132" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <circle cx="749" cy="192" r="4" fill="#d97706"/>
+  <text x="749" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">左导 -∞，右导 +∞（无切斜率）</text>
+
+  <!-- Case 3: Vertical Tangent + Discontinuous comparison -->
+  <rect x="448" y="246" width="194" height="160" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="545" y="264" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">3. 铅直切线：y = x^(1/3)</text>
+  <line x1="472" y1="326" x2="618" y2="326" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="545" y1="378" x2="545" y2="274" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 484 366 Q 536 356 545 326 Q 554 296 606 286" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="545" cy="326" r="4" fill="#1d4ed8"/>
+  <text x="545" y="394" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e40af">切线铅直 x=0，斜率 ∞ 不可导</text>
+
+  <!-- Checklist Card -->
+  <rect x="652" y="246" width="194" height="160" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="749" y="268" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">分段函数可导判别二步法</text>
+  <text x="664" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">第一步：先判连续</text>
+  <text x="664" y="313" font-family="Cambria Math, serif" font-size="10.5" fill="#065f46">f(a⁻) = f(a⁺) = f(a) ?</text>
+  <text x="664" y="331" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626">若不等 ⇒ 直接判不可导！</text>
+  <text x="664" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">第二步：再比左右导数</text>
+  <text x="664" y="375" font-family="Cambria Math, serif" font-size="10.5" fill="#065f46">f'₋(a) = f'₊(a) ∈ R ?</text>
+  <text x="664" y="394" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e40af">切忌只求两边导数不验连续！</text>
+</svg>

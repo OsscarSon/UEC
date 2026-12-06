@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:09:18.744Z",
+  "generatedAt": "2026-12-06T13:19:16.622Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -442,6 +442,62 @@
       "bytes": 12484
     },
     {
+      "lessonKey": "数学21",
+      "courseCode": "adv_math_ii",
+      "chapter": 21,
+      "title": "极限",
+      "path": "math/math21.md",
+      "bytes": 26559
+    },
+    {
+      "lessonKey": "数学22",
+      "courseCode": "adv_math_ii",
+      "chapter": 22,
+      "title": "微分及其应用（一）",
+      "path": "math/math22.md",
+      "bytes": 52007
+    },
+    {
+      "lessonKey": "数学23",
+      "courseCode": "adv_math_ii",
+      "chapter": 23,
+      "title": "不定积分及其应用",
+      "path": "math/math23.md",
+      "bytes": 25502
+    },
+    {
+      "lessonKey": "数学24",
+      "courseCode": "adv_math_ii",
+      "chapter": 24,
+      "title": "定积分及其应用",
+      "path": "math/math24.md",
+      "bytes": 30396
+    },
+    {
+      "lessonKey": "数学25",
+      "courseCode": "adv_math_ii",
+      "chapter": 25,
+      "title": "统计学",
+      "path": "math/math25.md",
+      "bytes": 26349
+    },
+    {
+      "lessonKey": "数学26",
+      "courseCode": "adv_math_ii",
+      "chapter": 26,
+      "title": "概率",
+      "path": "math/math26.md",
+      "bytes": 42523
+    },
+    {
+      "lessonKey": "数学27",
+      "courseCode": "adv_math_ii",
+      "chapter": 27,
+      "title": "线性回归",
+      "path": "math/math27.md",
+      "bytes": 14695
+    },
+    {
       "lessonKey": "物理1",
       "courseCode": "physics",
       "chapter": 1,
@@ -709,11 +765,11 @@
       "bytes": 364719
     },
     {
-      "id": "math-s2a",
-      "title": "高中高级数学（高二上册）第14–20章完整知识包",
-      "path": "bundles/math-s2a.md",
-      "chapters": 7,
-      "bytes": 161070
+      "id": "math-s2",
+      "title": "高中高级数学（高二上·下册）第14–27章完整知识包",
+      "path": "bundles/math-s2.md",
+      "chapters": 14,
+      "bytes": 379120
     }
   ],
   "scopes": [
@@ -721,25 +777,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 1278778
+      "bytes": 1496816
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 2138906
+      "bytes": 2356944
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 2565407
+      "bytes": 2783445
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 2609700
+      "bytes": 2827738
     }
   ]
 }

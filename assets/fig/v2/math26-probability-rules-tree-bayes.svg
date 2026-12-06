@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <clipPath id="clip-A">
+      <circle cx="174" cy="170" r="64"/>
+    </clipPath>
+  </defs>
+
+  <rect width="880" height="430" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="414" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第26章核心图解（一）：加法原理（文氏图）与条件概率树状图（全概率 / 贝叶斯逆推）</text>
+  <line x1="20" y1="41" x2="860" y2="41" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel: Venn Diagram & Addition Law -->
+  <rect x="18" y="50" width="406" height="362" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="221" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、加法原理与集合关系（文氏图）</text>
+
+  <!-- Sample Space Omega -->
+  <rect x="42" y="84" width="358" height="172" fill="#ffffff" stroke="#64748b" stroke-width="1.6" rx="8"/>
+  <text x="54" y="102" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#334155">Ω（样本空间）</text>
+
+  <!-- Circle A and B fills -->
+  <circle cx="174" cy="170" r="64" fill="#dbeafe" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="268" cy="170" r="64" fill="#d1fae5" fill-opacity="0.7" stroke="#147d6b" stroke-width="2.2"/>
+  <!-- Intersection highlight -->
+  <circle cx="268" cy="170" r="64" fill="#fde68a" fill-opacity="0.82" clip-path="url(#clip-A)"/>
+  <circle cx="174" cy="170" r="64" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="268" cy="170" r="64" fill="none" stroke="#147d6b" stroke-width="2.2"/>
+
+  <text x="136" y="166" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">A ∩ B'</text>
+  <text x="136" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e40af">仅 A 发生</text>
+
+  <text x="221" y="166" text-anchor="middle" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#b45309">A ∩ B</text>
+  <text x="221" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#92400e">交集（减一次）</text>
+
+  <text x="306" y="166" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#065f46">A' ∩ B</text>
+  <text x="306" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#047857">仅 B 发生</text>
+
+  <text x="122" y="114" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#1d4ed8">A</text>
+  <text x="316" y="114" font-family="Cambria Math, serif" font-size="13" font-weight="700" fill="#147d6b">B</text>
+  <text x="390" y="246" text-anchor="end" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.5" font-weight="700" fill="#475569">外部：(A ∪ B)' = A' ∩ B'</text>
+
+  <!-- Addition Law Cards -->
+  <rect x="32" y="268" width="378" height="132" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="44" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">1. 一般加法公式：P(A ∪ B) = P(A) + P(B) - P(A ∩ B)</text>
+  <text x="44" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#065f46">2. 互斥事件（A ∩ B = ∅）：P(A ∪ B) = P(A) + P(B)</text>
+  <text x="44" y="332" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">3. 对立事件（补集）：P(A') = 1 - P(A)</text>
+  <text x="44" y="354" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#6d28d9">4. 德摩根律：P(A' ∩ B') = 1 - P(A ∪ B)</text>
+  <text x="44" y="382" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">口诀：互斥看“不能同发生”（交集=0）；独立看“互不影响”（积=交集）。</text>
+
+  <!-- Right Panel: Tree Diagram, Total Probability & Bayes -->
+  <rect x="436" y="50" width="426" height="362" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="649" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#147d6b">二、树状图：乘法原理、全概率与贝叶斯逆推</text>
+
+  <!-- Tree Canvas -->
+  <rect x="448" y="84" width="402" height="172" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="6"/>
+
+  <!-- Root -->
+  <circle cx="472" cy="170" r="6" fill="#0f172a"/>
+  <text x="472" y="191" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f172a">起点</text>
+
+  <!-- Level 1 Branches -->
+  <line x1="478" y1="167" x2="554" y2="122" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+  <line x1="478" y1="173" x2="554" y2="218" stroke="#147d6b" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+  <text x="510" y="136" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">P(A₁)</text>
+  <text x="510" y="213" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#147d6b">P(A₂)</text>
+
+  <!-- Level 1 Nodes -->
+  <circle cx="564" cy="118" r="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="564" y="122" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#1e3a8a">A₁</text>
+  <circle cx="564" cy="222" r="11" fill="#d1fae5" stroke="#147d6b" stroke-width="1.8"/>
+  <text x="564" y="226" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#065f46">A₂</text>
+
+  <!-- Level 2 Branches from A1 -->
+  <line x1="575" y1="115" x2="660" y2="97" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="575" y1="121" x2="660" y2="140" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="618" y="99" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#dc2626">P(B|A₁)</text>
+  <text x="618" y="143" text-anchor="middle" font-family="Cambria Math, serif" font-size="9.5" fill="#64748b">P(B'|A₁)</text>
+
+  <!-- Level 2 Branches from A2 -->
+  <line x1="575" y1="219" x2="660" y2="198" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="575" y1="225" x2="660" y2="241" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="618" y="200" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#dc2626">P(B|A₂)</text>
+  <text x="618" y="245" text-anchor="middle" font-family="Cambria Math, serif" font-size="9.5" fill="#64748b">P(B'|A₂)</text>
+
+  <!-- Leaves -->
+  <rect x="665" y="86" width="176" height="22" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="753" y="101" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#991b1b">B : P(A₁∩B) = P(A₁)P(B|A₁)</text>
+
+  <text x="676" y="144" font-family="Cambria Math, serif" font-size="10" fill="#64748b">B' : P(A₁∩B')</text>
+
+  <rect x="665" y="186" width="176" height="22" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="753" y="201" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#991b1b">B : P(A₂∩B) = P(A₂)P(B|A₂)</text>
+
+  <text x="676" y="245" font-family="Cambria Math, serif" font-size="10" fill="#64748b">B' : P(A₂∩B')</text>
+
+  <!-- Bayes backward dashed arrow -->
+  <path d="M 768 111 C 805 162, 622 174, 574 128" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arr-purple)"/>
+  <text x="702" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">贝叶斯逆推 P(A₁|B)</text>
+
+  <!-- Tree & Bayes Formulas Card -->
+  <rect x="448" y="268" width="402" height="132" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="460" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">1. 条件与乘法：P(A ∩ B) = P(A) · P(B|A)（顺树干相乘）</text>
+  <text x="460" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#991b1b">2. 全概率公式：P(B) = P(A₁)P(B|A₁) + P(A₂)P(B|A₂)（红框相加）</text>
+  <text x="460" y="332" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#6d28d9">3. 贝叶斯定理：P(A₁|B) = P(A₁)P(B|A₁) / P(B)（该分支 ÷ 总结果）</text>
+  <text x="460" y="354" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#1e3a8a">4. 独立事件判别：P(A ∩ B) = P(A)·P(B)  ⇔  P(B|A) = P(B)</text>
+  <text x="460" y="382" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">解题流程：先画树状图算各条红色路径，全概率求和做分母，目标路径做分子。</text>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="430" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="414" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第26章核心图解（二）：二项分布 B(n, p) 柱状图与常态分布 N(μ, σ²) 标准化 Z 曲线</text>
+  <line x1="20" y1="41" x2="860" y2="41" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel: Binomial Distribution B(6, 0.5) -->
+  <rect x="18" y="50" width="406" height="362" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="221" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、二项分布柱状图：以 X ~ B(6, 0.5) 为例</text>
+
+  <!-- Chart background -->
+  <rect x="34" y="84" width="374" height="176" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="6"/>
+  <!-- Grid & Axes -->
+  <line x1="66" y1="234" x2="394" y2="234" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="234" x2="66" y2="96" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="66" y1="194" x2="388" y2="194" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="66" y1="154" x2="388" y2="154" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="66" y1="114" x2="388" y2="114" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <text x="60" y="237" text-anchor="end" font-family="Cambria Math, serif" font-size="9.5" fill="#475569">0</text>
+  <text x="60" y="197" text-anchor="end" font-family="Cambria Math, serif" font-size="9.5" fill="#475569">0.1</text>
+  <text x="60" y="157" text-anchor="end" font-family="Cambria Math, serif" font-size="9.5" fill="#475569">0.2</text>
+  <text x="60" y="117" text-anchor="end" font-family="Cambria Math, serif" font-size="9.5" fill="#475569">0.3</text>
+  <text x="72" y="102" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#0f172a">P(X=k)</text>
+  <text x="394" y="248" text-anchor="end" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#0f172a">k</text>
+
+  <!-- Bars: scale 0.1 = 40px, y_base = 234 -->
+  <!-- k=0: 0.0156 -> 6px -->
+  <rect x="82" y="228" width="28" height="6" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="96" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">0</text>
+  <!-- k=1: 0.0938 -> 37.5px -->
+  <rect x="126" y="196.5" width="28" height="37.5" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="140" y="192" text-anchor="middle" font-family="Cambria Math, serif" font-size="8.5" fill="#1e40af">0.094</text>
+  <text x="140" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">1</text>
+  <!-- k=2: 0.2344 -> 93.8px -->
+  <rect x="170" y="140.2" width="28" height="93.8" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="184" y="135" text-anchor="middle" font-family="Cambria Math, serif" font-size="8.5" fill="#1e40af">0.234</text>
+  <text x="184" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">2</text>
+  <!-- k=3: 0.3125 -> 125px (mean highlight) -->
+  <rect x="214" y="109" width="28" height="125" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+  <text x="228" y="103" text-anchor="middle" font-family="Cambria Math, serif" font-size="9" font-weight="700" fill="#dc2626">0.313</text>
+  <text x="228" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#dc2626">3</text>
+  <!-- k=4: 0.2344 -> 93.8px -->
+  <rect x="258" y="140.2" width="28" height="93.8" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="272" y="135" text-anchor="middle" font-family="Cambria Math, serif" font-size="8.5" fill="#1e40af">0.234</text>
+  <text x="272" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">4</text>
+  <!-- k=5: 0.0938 -> 37.5px -->
+  <rect x="302" y="196.5" width="28" height="37.5" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="316" y="192" text-anchor="middle" font-family="Cambria Math, serif" font-size="8.5" fill="#1e40af">0.094</text>
+  <text x="316" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">5</text>
+  <!-- k=6: 0.0156 -> 6px -->
+  <rect x="346" y="228" width="28" height="6" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="360" y="248" text-anchor="middle" font-family="Cambria Math, serif" font-size="10" fill="#334155">6</text>
+
+  <text x="328" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">均值 E(X) = np = 3</text>
+
+  <!-- Binomial Summary Box -->
+  <rect x="34" y="272" width="374" height="128" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="46" y="293" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">1. 概率公式：P(X = r) = C(n, r) · p^r · (1 - p)^(n - r)</text>
+  <text x="46" y="316" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#065f46">2. 期望与方差：E(X) = np，Var(X) = npq（q = 1 - p）</text>
+  <text x="46" y="339" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">3. 标准差：σ = √(npq)</text>
+  <text x="46" y="365" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 离散随机变量，只取整数 0, 1, ..., n；至少一次发生用 1 - P(X=0)。</text>
+  <text x="46" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 当 p = 0.5 时图像左右完全对称；p ≠ 0.5 时图像偏斜。</text>
+
+  <!-- Right Panel: Normal Distribution & Standardization -->
+  <rect x="436" y="50" width="426" height="362" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="649" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#147d6b">二、常态分布标准化 Z = (X - μ) / σ 与对称面积</text>
+
+  <!-- Curve background -->
+  <rect x="448" y="84" width="402" height="176" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="6"/>
+
+  <!-- Left tail shaded z <= -1.5 (x from 468 to 574) -->
+  <path d="M 468 226 L 495 225 L 520 223 L 545 217 L 574 195 L 574 226 Z" fill="#fecaca" fill-opacity="0.85"/>
+  <!-- Right tail shaded z >= +1.5 (x from 724 to 830) -->
+  <path d="M 724 195 L 753 217 L 778 223 L 803 225 L 830 226 L 724 226 Z" fill="#fecaca" fill-opacity="0.85"/>
+  <!-- Central shaded -1.5 <= z <= 1.5 -->
+  <path d="M 574 195 L 599 162 L 624 123 L 649 106 L 674 123 L 699 162 L 724 195 L 724 226 L 574 226 Z" fill="#d1fae5" fill-opacity="0.6"/>
+
+  <!-- Smooth Bell Curve centered at x=649 (sigma = 50px) -->
+  <path d="M 468 226 C 510 225, 548 220, 574 195 C 600 168, 622 106, 649 106 C 676 106, 698 168, 724 195 C 750 220, 788 225, 830 226" fill="none" stroke="#147d6b" stroke-width="2.5"/>
+
+  <!-- Base axis & symmetry line -->
+  <line x1="460" y1="226" x2="838" y2="226" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="649" y1="96" x2="649" y2="226" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="574" y1="195" x2="574" y2="226" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <line x1="724" y1="195" x2="724" y2="226" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+  <!-- Labels on curve -->
+  <text x="649" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#065f46">中间对称区域</text>
+  <text x="649" y="185" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#065f46">1 - 2P(Z &gt; a)</text>
+
+  <text x="530" y="185" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#991b1b">左尾 P(Z &lt; -a)</text>
+  <text x="530" y="199" text-anchor="middle" font-family="Cambria Math, serif" font-size="9.5" font-weight="700" fill="#dc2626">= 0.0668</text>
+
+  <text x="768" y="185" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#991b1b">右尾 P(Z &gt; a)</text>
+  <text x="768" y="199" text-anchor="middle" font-family="Cambria Math, serif" font-size="9.5" font-weight="700" fill="#dc2626">= 0.0668</text>
+
+  <text x="574" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">-a (-1.5)</text>
+  <text x="649" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#0f172a">0 (μ)</text>
+  <text x="724" y="242" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">+a (+1.5)</text>
+  <text x="838" y="242" text-anchor="end" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#0f172a">Z</text>
+
+  <!-- Standardization badge -->
+  <rect x="462" y="92" width="128" height="32" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="526" y="112" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#1e3a8a">Z = (X - μ) / σ</text>
+
+  <!-- Normal Summary Box -->
+  <rect x="448" y="272" width="402" height="128" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="460" y="293" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">1. 标准化转换：X ~ N(μ, σ²)  ⇒  Z = (X - μ) / σ ~ N(0, 1)</text>
+  <text x="460" y="316" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#991b1b">2. 左右对称：P(Z &lt; -a) = P(Z &gt; a) ； P(Z &gt; -a) = 1 - P(Z &gt; a)</text>
+  <text x="460" y="339" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#1e3a8a">3. 经验法则：μ±σ 占 68.3%，μ±2σ 占 95.4%，μ±3σ 占 99.7%</text>
+  <text x="460" y="365" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 防坑1：题目写 N(50, 16) 时，方差 σ² = 16，故标准差 σ = 4（不是 16）！</text>
+  <text x="460" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 防坑2：连续分布单点概率为 0，P(X ≤ k) 与 P(X &lt; k) 完全相等。</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="420" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="404" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第27章核心图解（二）：最小二乘法回归直线 ŷ = a + bx、残差与质心性质</text>
+  <line x1="20" y1="40" x2="860" y2="40" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel: Scatter, Regression Line, Residuals, Centroid, Interpolation vs Extrapolation -->
+  <rect x="18" y="50" width="504" height="352" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="270" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">一、最小二乘拟合、竖直残差 eᵢ 与内插 / 外推区间</text>
+
+  <rect x="30" y="80" width="480" height="310" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="6"/>
+
+  <!-- Interpolation zone [100, 390] & Extrapolation zone [390, 490] -->
+  <rect x="100" y="96" width="290" height="252" fill="#ecfdf5" fill-opacity="0.7"/>
+  <rect x="390" y="96" width="100" height="252" fill="#fef3c7" fill-opacity="0.7"/>
+  <text x="245" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">内插区间（观测范围内：预测较可靠）</text>
+  <text x="440" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">外推区间（谨慎！）</text>
+
+  <!-- Axes -->
+  <line x1="56" y1="348" x2="495" y2="348" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="56" y1="348" x2="56" y2="94" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <text x="498" y="364" text-anchor="end" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#0f172a">x</text>
+  <text x="48" y="102" text-anchor="end" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#0f172a">y</text>
+
+  <!-- Regression line: y_svg = 338 - 0.45 * (x_svg - 56) -->
+  <!-- At x=76: y=329; at x=390: y=187.7; at x=475: y=149.45 -->
+  <line x1="76" y1="329" x2="390" y2="187.7" stroke="#147d6b" stroke-width="2.5"/>
+  <line x1="390" y1="187.7" x2="475" y2="149.5" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <text x="470" y="140" text-anchor="end" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#065f46">ŷ = a + bx</text>
+
+  <!-- Vertical residual segments (dashed red) and data points -->
+  <!-- Pt 1: x=105, y_line=316, y_pt=294 (above) -->
+  <line x1="105" y1="294" x2="105" y2="316" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="105" cy="294" r="4.5" fill="#1d4ed8"/>
+  <!-- Pt 2: x=160, y_line=291.2, y_pt=312 (below) -->
+  <line x1="160" y1="291.2" x2="160" y2="312" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="160" cy="312" r="4.5" fill="#1d4ed8"/>
+  <!-- Pt 3: x=215, y_line=266.5, y_pt=242 (above) -->
+  <line x1="215" y1="242" x2="215" y2="266.5" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="215" cy="242" r="4.5" fill="#1d4ed8"/>
+  <text x="167" y="308" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#dc2626">残差 eᵢ = yᵢ - ŷᵢ</text>
+  <!-- Pt 4: x=275, y_line=239.5, y_pt=262 (below) -->
+  <line x1="275" y1="239.5" x2="275" y2="262" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="275" cy="262" r="4.5" fill="#1d4ed8"/>
+  <!-- Pt 5: x=330, y_line=214.7, y_pt=195 (above) -->
+  <line x1="330" y1="195" x2="330" y2="214.7" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="330" cy="195" r="4.5" fill="#1d4ed8"/>
+  <!-- Pt 6: x=385, y_line=190, y_pt=202 (below) -->
+  <line x1="385" y1="190" x2="385" y2="202" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="385" cy="202" r="4.5" fill="#1d4ed8"/>
+
+  <!-- Centroid (x_bar, y_bar) at x=245, y_line=253 -->
+  <line x1="245" y1="253" x2="245" y2="348" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="56" y1="253" x2="245" y2="253" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="245" cy="253" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="238" y="230" text-anchor="end" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#991b1b">质心 M(x̄, ȳ)</text>
+  <text x="245" y="364" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">x̄</text>
+  <text x="48" y="257" text-anchor="end" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">ȳ</text>
+
+  <text x="270" y="381" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">关键：最小化的是“竖直方向”残差平方和 ∑(yᵢ - ŷᵢ)²，而不是点到直线的垂直距离！</text>
+
+  <!-- Right Panel: Formula Cards -->
+  <rect x="534" y="50" width="328" height="352" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="698" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#147d6b">二、回归直线公式链与检验铁律</text>
+
+  <!-- Card 1 -->
+  <rect x="546" y="84" width="304" height="84" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="558" y="103" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Step 1 · 计算离差平方和与乘积和</text>
+  <text x="558" y="124" font-family="Cambria Math, serif" font-size="11" fill="#1e40af">S_xx = ∑x² - (∑x)² / n</text>
+  <text x="558" y="143" font-family="Cambria Math, serif" font-size="11" fill="#1e40af">S_xy = ∑xy - (∑x)(∑y) / n</text>
+  <text x="558" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">（先求 ∑x, ∑y, ∑x², ∑xy，再套公式最稳）</text>
+
+  <!-- Card 2 -->
+  <rect x="546" y="178" width="304" height="82" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="558" y="197" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#065f46">Step 2 · 求回归系数 b 与截距 a</text>
+  <text x="558" y="218" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#047857">斜率：b = S_xy / S_xx</text>
+  <text x="558" y="238" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#047857">截距：a = ȳ - b · x̄</text>
+  <text x="558" y="253" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">直线方程写为 ŷ = a + bx（x 系数切勿算反！）</text>
+
+  <!-- Card 3 -->
+  <rect x="546" y="270" width="304" height="68" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="558" y="289" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">Step 3 · 考场必查两条性质</text>
+  <text x="558" y="309" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#7f1d1d">① 质心 (x̄, ȳ) 必在直线上：a + b·x̄ = ȳ</text>
+  <text x="558" y="327" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#7f1d1d">② 斜率 b 与相关系数 r 必然同号（同正或同负）</text>
+
+  <!-- Card 4 -->
+  <rect x="546" y="346" width="304" height="44" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="558" y="364" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">预测铁律：内插（范围内）有效；外推（范围外）</text>
+  <text x="558" y="381" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#92400e">可能因线性趋势失效而产生巨大误差！</text>
+</svg>
