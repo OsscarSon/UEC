@@ -20,7 +20,7 @@ vm.createContext(katexCtx);
 vm.runInContext(fs.readFileSync(path.join(root, 'vendor', 'katex', 'katex.min.js'), 'utf8'), katexCtx);
 const katex = katexCtx.katex;
 
-C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Maths SM1 and match kb-bundle.js', () => {
+C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Maths SM1-SM2A and match kb-bundle.js', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'manifest.json'), 'utf8'));
   const sm1 = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm1-chemistry-2017.json'), 'utf8'));
   const sm2 = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-chemistry-2018.json'), 'utf8'));
@@ -29,7 +29,8 @@ C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Ma
   const sm2Phys = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-physics-2018.json'), 'utf8'));
   const sm3Phys = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm3-physics-2020.json'), 'utf8'));
   const sm1Math = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm1-advmaths-2023.json'), 'utf8'));
-  assert.equal(manifest.books.length, 7);
+  const sm2Math = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-advmaths-2024.json'), 'utf8'));
+  assert.equal(manifest.books.length, 8);
   assert.equal(manifest.books[0].status, 'complete_16_chapters');
   assert.equal(manifest.books[0].chaptersIndexed.length, 16);
   assert.equal(sm1.toc.length, 17); // Ch 1-16 + 附录
@@ -78,6 +79,13 @@ C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Ma
   assert.ok(sm1Math.toc.every(c => c.indexed === true));
   assert.ok(sm1Math.entries.length >= 39, `Expected >= 39 SM1 Math KB entries across 13 chapters, got ${sm1Math.entries.length}`);
 
+  assert.equal(manifest.books[7].id, 'sm2-advmaths-2024');
+  assert.equal(manifest.books[7].status, 'complete_upper_7_chapters');
+  assert.deepEqual(manifest.books[7].chaptersIndexed, [14, 15, 16, 17, 18, 19, 20]);
+  assert.equal(sm2Math.toc.length, 7); // Ch 14-20
+  assert.ok(sm2Math.toc.every(c => c.indexed === true));
+  assert.ok(sm2Math.entries.length >= 21, `Expected >= 21 SM2 Math KB entries across 7 chapters, got ${sm2Math.entries.length}`);
+
   const filesInBooks = fs.readdirSync(path.join(root, 'data', 'knowledge-base', 'books'));
   assert.ok(!filesInBooks.some(f => f.startsWith('_part_')), 'Temporary _part_* files must be cleaned up');
 
@@ -86,7 +94,7 @@ C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Ma
   vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(root, 'vendor', 'knowledge-base', 'kb-bundle.js'), 'utf8'), ctx);
   const bundled = JSON.parse(JSON.stringify(ctx.UEC_KNOWLEDGE_BASE));
-  assert.equal(bundled.books.length, 7);
+  assert.equal(bundled.books.length, 8);
   assert.equal(bundled.tocByBook['sm1-chemistry-2017'].length, 17);
   assert.equal(bundled.tocByBook['sm2-chemistry-2018'].length, 10);
   assert.equal(bundled.tocByBook['sm3-chemistry-2019'].length, 11);
@@ -94,19 +102,20 @@ C('Knowledge Base manifest and book TOCs cover Chem SM1-3, Phys SM1-3 and Adv Ma
   assert.equal(bundled.tocByBook['sm2-physics-2018'].length, 9);
   assert.equal(bundled.tocByBook['sm3-physics-2020'].length, 7);
   assert.equal(bundled.tocByBook['sm1-advmaths-2023'].length, 13);
-  assert.equal(bundled.entries.length, sm1.entries.length + sm2.entries.length + sm3.entries.length + sm1Phys.entries.length + sm2Phys.entries.length + sm3Phys.entries.length + sm1Math.entries.length);
+  assert.equal(bundled.tocByBook['sm2-advmaths-2024'].length, 7);
+  assert.equal(bundled.entries.length, sm1.entries.length + sm2.entries.length + sm3.entries.length + sm1Phys.entries.length + sm2Phys.entries.length + sm3Phys.entries.length + sm1Math.entries.length + sm2Math.entries.length);
   for (let ch = 1; ch <= 35; ch++) {
     assert.ok((bundled.entriesByLesson[`化学${ch}`] || []).length >= 2, `Missing KB entries for 化学${ch}`);
   }
   for (let ch = 1; ch <= 27; ch++) {
     assert.ok((bundled.entriesByLesson[`物理${ch}`] || []).length >= 2, `Missing KB entries for 物理${ch}`);
   }
-  for (let ch = 1; ch <= 13; ch++) {
+  for (let ch = 1; ch <= 20; ch++) {
     assert.ok((bundled.entriesByLesson[`数学${ch}`] || []).length >= 2, `Missing KB entries for 数学${ch}`);
   }
 });
 
-C('All 35 Chem + 27 Phys + 13 SM1 Math chapters satisfy complete 8-module schema, L1-L4 practice, and valid SVGs', () => {
+C('All 35 Chem + 27 Phys + 20 SM1-SM2A Math chapters satisfy complete 8-module schema, L1-L4 practice, and valid SVGs', () => {
   const sm1 = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm1-chemistry-2017.json'), 'utf8'));
   const sm2 = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-chemistry-2018.json'), 'utf8'));
   const sm3 = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm3-chemistry-2019.json'), 'utf8'));
@@ -114,7 +123,8 @@ C('All 35 Chem + 27 Phys + 13 SM1 Math chapters satisfy complete 8-module schema
   const sm2Phys = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-physics-2018.json'), 'utf8'));
   const sm3Phys = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm3-physics-2020.json'), 'utf8'));
   const sm1Math = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm1-advmaths-2023.json'), 'utf8'));
-  const kbIds = new Set([...sm1.entries, ...sm2.entries, ...sm3.entries, ...sm1Phys.entries, ...sm2Phys.entries, ...sm3Phys.entries, ...sm1Math.entries].map(e => e.id));
+  const sm2Math = JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', 'sm2-advmaths-2024.json'), 'utf8'));
+  const kbIds = new Set([...sm1.entries, ...sm2.entries, ...sm3.entries, ...sm1Phys.entries, ...sm2Phys.entries, ...sm3Phys.entries, ...sm1Math.entries, ...sm2Math.entries].map(e => e.id));
   let totalSections = 0;
   let totalPractice = 0;
   const svgPaths = new Set();
@@ -132,11 +142,11 @@ C('All 35 Chem + 27 Phys + 13 SM1 Math chapters satisfy complete 8-module schema
       chapter: i + 1,
       bookId: i + 1 <= 11 ? 'sm1-physics-2017' : i + 1 <= 20 ? 'sm2-physics-2018' : 'sm3-physics-2020'
     })),
-    ...Array.from({ length: 13 }, (_, i) => ({
+    ...Array.from({ length: 20 }, (_, i) => ({
       file: `math${String(i + 1).padStart(2, '0')}.json`,
       lessonKey: `数学${i + 1}`,
       chapter: i + 1,
-      bookId: 'sm1-advmaths-2023'
+      bookId: i + 1 <= 13 ? 'sm1-advmaths-2023' : 'sm2-advmaths-2024'
     }))
   ];
 
@@ -188,12 +198,12 @@ C('All 35 Chem + 27 Phys + 13 SM1 Math chapters satisfy complete 8-module schema
     assert.ok(svg.includes('<svg') && svg.includes('</svg>'), `Malformed SVG: ${rel}`);
     assert.ok(!svg.includes('<script') && !svg.includes('<foreignObject'), `Forbidden element in SVG: ${rel}`);
   }
-  assert.ok(svgPaths.size >= 130, `Expected >= 130 bespoke SVG diagrams across 75 chapters, got ${svgPaths.size}`);
-  assert.ok(totalPractice >= 1415, `Expected >= 1415 practice questions across 75 chapters, got ${totalPractice}`);
-  console.log(`Schema summary: 75 chapters (35 Chem + 27 Phys + 13 Math), ${totalSections} sections, ${totalPractice} practice questions, ${svgPaths.size} SVG diagrams.`);
+  assert.ok(svgPaths.size >= 144, `Expected >= 144 bespoke SVG diagrams across 82 chapters, got ${svgPaths.size}`);
+  assert.ok(totalPractice >= 1520, `Expected >= 1520 practice questions across 82 chapters, got ${totalPractice}`);
+  console.log(`Schema summary: 82 chapters (35 Chem + 27 Phys + 20 Math), ${totalSections} sections, ${totalPractice} practice questions, ${svgPaths.size} SVG diagrams.`);
 });
 
-C('Every single TeX expression across all 75 Chem+Phys+Math chapters and all 7 KB books passes strict KaTeX rendering', () => {
+C('Every single TeX expression across all 82 Chem+Phys+Math chapters and all 8 KB books passes strict KaTeX rendering', () => {
   let count = 0;
   function checkStr(s, loc) {
     if (typeof s !== 'string') return;
@@ -233,14 +243,14 @@ C('Every single TeX expression across all 75 Chem+Phys+Math chapters and all 7 K
     const fname = `phys${String(ch).padStart(2, '0')}.json`;
     walk(JSON.parse(fs.readFileSync(path.join(root, 'data', 'notes-v2', fname), 'utf8')), fname);
   }
-  for (let ch = 1; ch <= 13; ch++) {
+  for (let ch = 1; ch <= 20; ch++) {
     const fname = `math${String(ch).padStart(2, '0')}.json`;
     walk(JSON.parse(fs.readFileSync(path.join(root, 'data', 'notes-v2', fname), 'utf8')), fname);
   }
-  for (const kbFile of ['sm1-chemistry-2017.json', 'sm2-chemistry-2018.json', 'sm3-chemistry-2019.json', 'sm1-physics-2017.json', 'sm2-physics-2018.json', 'sm3-physics-2020.json', 'sm1-advmaths-2023.json']) {
+  for (const kbFile of ['sm1-chemistry-2017.json', 'sm2-chemistry-2018.json', 'sm3-chemistry-2019.json', 'sm1-physics-2017.json', 'sm2-physics-2018.json', 'sm3-physics-2020.json', 'sm1-advmaths-2023.json', 'sm2-advmaths-2024.json']) {
     walk(JSON.parse(fs.readFileSync(path.join(root, 'data', 'knowledge-base', 'books', kbFile), 'utf8')), kbFile);
   }
-  assert.ok(count >= 1600, `Expected >= 1600 KaTeX expressions across all 75 chapters & 7 KB books, got ${count}`);
+  assert.ok(count >= 2100, `Expected >= 2100 KaTeX expressions across all 82 chapters & 8 KB books, got ${count}`);
   console.log(`Strict KaTeX verified ${count} expressions.`);
 });
 
@@ -340,7 +350,7 @@ C('UI cleanup & runtime integration: redundant tabs removed, math-research-entry
     const v2Mods = html.match(/class="note-module note-module-v2"/g) || [];
     assert.equal(v2Mods.length, 8, `${key} section[0] should render 8 V2 modules`);
   }
-  for (let ch = 1; ch <= 13; ch++) {
+  for (let ch = 1; ch <= 20; ch++) {
     const key = `数学${ch}`;
     assert.ok(ctx.NOTES_V2[key], `Missing NOTES_V2[${key}]`);
     const html = ctx.renderSection(ctx.LESSONS[key].sections[0], key);
@@ -356,8 +366,8 @@ C('UI cleanup & runtime integration: redundant tabs removed, math-research-entry
   assert.ok(chemBank.length >= 620, `Expected >= 620 chemistry bank questions, got ${chemBank.length}`);
   const physBank = ctx.questionBank().filter(q => q.subject_code === 'physics' && q.chapter_id >= 1 && q.chapter_id <= 27);
   assert.ok(physBank.length >= 560, `Expected >= 560 physics bank questions, got ${physBank.length}`);
-  const mathBank = ctx.questionBank().filter(q => (q.subject_code === 'adv_math_ii' || q.subject_code === 'adv_math_i' || q.subject_code === 'math_shared') && q.chapter_id >= 1 && q.chapter_id <= 13);
-  assert.ok(mathBank.length >= 230, `Expected >= 230 SM1 math bank questions, got ${mathBank.length}`);
+  const mathBank = ctx.questionBank().filter(q => (q.subject_code === 'adv_math_ii' || q.subject_code === 'adv_math_i' || q.subject_code === 'math_shared') && q.chapter_id >= 1 && q.chapter_id <= 20);
+  assert.ok(mathBank.length >= 330, `Expected >= 330 SM1-SM2A math bank questions, got ${mathBank.length}`);
   const kbHtml = ctx.KnowledgeBaseUI.view();
   assert.ok(kbHtml.includes('sm1-chemistry-2017'));
   assert.ok(kbHtml.includes('sm2-chemistry-2018'));
@@ -366,6 +376,7 @@ C('UI cleanup & runtime integration: redundant tabs removed, math-research-entry
   assert.ok(kbHtml.includes('sm2-physics-2018'));
   assert.ok(kbHtml.includes('sm3-physics-2020'));
   assert.ok(kbHtml.includes('sm1-advmaths-2023'));
+  assert.ok(kbHtml.includes('sm2-advmaths-2024'));
 });
 
 for (const c of checks) console.log(`PASS: ${c.name}`);

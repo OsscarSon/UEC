@@ -1,0 +1,747 @@
+{
+  "book": {
+    "id": "sm2-advmaths-2024",
+    "subject": "数学",
+    "courseCode": "adv_math_ii",
+    "title": "马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册）",
+    "shortTitle": "高数二",
+    "volume": "高二上下",
+    "publisher": "董教总华文独中工委会统一课程委员会",
+    "edition": "2024年版",
+    "printedPages": 0,
+    "pdfPages": 0,
+    "pageOffset": 0,
+    "driveFileId": "",
+    "status": "complete_upper_7_chapters",
+    "chaptersIndexed": [14, 15, 16, 17, 18, 19, 20]
+  },
+  "toc": [
+    {
+      "chapter": 14,
+      "title": "行列式",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学14",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第14章",
+      "sections": [
+        { "id": "14.1", "title": "行列式", "page": "高二上 第14.1节" },
+        { "id": "14.2", "title": "行列式的性质", "page": "高二上 第14.2节" },
+        { "id": "14.3", "title": "克兰姆法则", "page": "高二上 第14.3节" }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "矩阵",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学15",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第15章",
+      "sections": [
+        { "id": "15.1", "title": "矩阵", "page": "高二上 第15.1节" },
+        { "id": "15.2", "title": "矩阵的运算", "page": "高二上 第15.2节" },
+        { "id": "15.3", "title": "逆矩阵及其应用", "page": "高二上 第15.3节" },
+        { "id": "15.4", "title": "线性方程组", "page": "高二上 第15.4节" }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "圆",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学16",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第16章",
+      "sections": [
+        { "id": "16.1", "title": "轨迹方程式", "page": "高二上 第16.1节" },
+        { "id": "16.2", "title": "圆的方程式", "page": "高二上 第16.2节" },
+        { "id": "16.3", "title": "点与圆的位置关系", "page": "高二上 第16.3节" },
+        { "id": "16.4", "title": "圆与直线的位置关系", "page": "高二上 第16.4节" },
+        { "id": "16.5", "title": "两圆的位置关系", "page": "高二上 第16.5节" }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "平面向量",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学17",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第17章",
+      "sections": [
+        { "id": "17.1", "title": "向量", "page": "高二上 第17.1节" },
+        { "id": "17.2", "title": "直角坐标系中的向量", "page": "高二上 第17.2节" },
+        { "id": "17.3", "title": "平面向量的简单应用", "page": "高二上 第17.3节" }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "立体几何",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学18",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第18章",
+      "sections": [
+        { "id": "18.1", "title": "立体图形", "page": "高二上 第18.1节" },
+        { "id": "18.2", "title": "直线与平面所成的角", "page": "高二上 第18.2节" },
+        { "id": "18.3", "title": "两个平面所成的角", "page": "高二上 第18.3节" },
+        { "id": "18.4", "title": "立体应用问题", "page": "高二上 第18.4节" }
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "排列组合",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学19",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第19章",
+      "sections": [
+        { "id": "19.1", "title": "加法原理与乘法原理", "page": "高二上 第19.1节" },
+        { "id": "19.2", "title": "排列与排列数公式", "page": "高二上 第19.2节" },
+        { "id": "19.3", "title": "相异元素可重复的排列", "page": "高二上 第19.3节" },
+        { "id": "19.4", "title": "相异元素的环形排列", "page": "高二上 第19.4节" },
+        { "id": "19.5", "title": "不尽相异元素的排列", "page": "高二上 第19.5节" },
+        { "id": "19.6", "title": "组合与组合数公式", "page": "高二上 第19.6节" }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "二项式定理",
+      "bookId": "sm2-advmaths-2024",
+      "indexed": true,
+      "noteKey": "数学20",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高二上 第20章",
+      "sections": [
+        { "id": "20.1", "title": "指数为自然数的二项式定理", "page": "高二上 第20.1节" },
+        { "id": "20.2", "title": "指数为有理数的二项式定理", "page": "高二上 第20.2节" }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "math-s2-ch14-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学14",
+      "chapter": 14,
+      "section": "14.1",
+      "page": "高二上 第14.1节",
+      "type": "formula",
+      "title": "二阶与三阶行列式展开及代数余子式",
+      "summary": "二阶行列式按主副对角线交叉相乘作差；三阶行列式可按余子式与代数余子式展开（或用对角线法则），其中代数余子式带符号 (-1)^{i+j}。",
+      "tex": "\\begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{vmatrix} = a_{11}a_{22} - a_{12}a_{21},\\qquad A_{ij} = (-1)^{i+j}M_{ij},\\qquad D = \\sum_{j=1}^{3} a_{ij}A_{ij}",
+      "points": [
+        "二阶行列式 = 主对角线乘积 - 副对角线乘积，切记是减号。",
+        "余子式 M_{ij} 是划去第 i 行和第 j 列后剩下的二阶行列式；代数余子式 A_{ij} 需再乘 (-1)^{i+j}。",
+        "三阶行列式可沿任意一行或一列展开，优先选取含 0 最多的行或列以减少计算量。",
+        "对角线法则仅适用于二阶和三阶行列式，四阶及以上行列式绝对不能用对角线法则！"
+      ],
+      "tags": ["二阶行列式", "三阶行列式", "余子式", "代数余子式", "按行展开"]
+    },
+    {
+      "id": "math-s2-ch14-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学14",
+      "chapter": 14,
+      "section": "14.2",
+      "page": "高二上 第14.2节",
+      "type": "law",
+      "title": "行列式七大基本性质与化上三角计算法",
+      "summary": "利用转置不变、互换变号、提公因子、倍加不变及分拆等性质，将高阶或含参行列式化为含较多零或上三角行列式后直接求值。",
+      "tex": "|A^T| = |A|,\\qquad |kA_n| = k^n |A_n|,\\qquad R_j \\leftarrow R_j + kR_i \\implies D' = D,\\qquad R_i \\leftrightarrow R_j \\implies D' = -D",
+      "points": [
+        "行列式转置后值不变（|A^T| = |A|），因此对行成立的所有性质对列同样成立。",
+        "交换任意两行（或两列），行列式的值变号；若两行（或两列）相同或成比例，则 D = 0。",
+        "某一行（或某一列）的公因子 k 可以提到行列式外；特别注意 n 阶方阵满足 |kA| = k^n |A|（不是 k|A|）。",
+        "把某一行（列）的 k 倍加到另一行（列），行列式的值不变；这是消零和化上三角的核心操作。",
+        "上（下）三角形行列式的值等于主对角线各元素之积。"
+      ],
+      "tags": ["行列式性质", "倍加变换", "上三角行列式", "因式分解", "零行列式"]
+    },
+    {
+      "id": "math-s2-ch14-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学14",
+      "chapter": 14,
+      "section": "14.3",
+      "page": "高二上 第14.3节",
+      "type": "formula",
+      "title": "克兰姆法则（Cramer's Rule）",
+      "summary": "当线性方程组的系数行列式 D 不等于零时，方程组有唯一解，且每个未知数等于将对应列替换为常数项列后的行列式除以 D。",
+      "tex": "D \\ne 0 \\implies x = \\frac{D_x}{D},\\quad y = \\frac{D_y}{D},\\quad z = \\frac{D_z}{D}",
+      "points": [
+        "列写 D、D_x、D_y、D_z 前，必须先将方程组整理为标准型 a_i x + b_i y + c_i z = d_i（常数项在等号右边，缺项系数补 0）。",
+        "D_x 是用常数项列替换系数行列式 D 的第 1 列（x 系数列），同理 D_y 换第 2 列，D_z 换第 3 列。",
+        "克兰姆法则只适用于未知数个数与方程个数相等且 D ≠ 0 的情况。"
+      ],
+      "tags": ["克兰姆法则", "系数行列式", "唯一解", "三元线性方程组"]
+    },
+    {
+      "id": "math-s2-ch14-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学14",
+      "chapter": 14,
+      "section": "14.3",
+      "page": "高二上 第14.3节",
+      "type": "table",
+      "title": "含参线性方程组解的判定法则（唯一解 / 无穷多解 / 无解）",
+      "summary": "结合系数行列式 D 与替换行列式 D_x, D_y, D_z 是否为零，判定非齐次与齐次线性方程组解的存在性与唯一性。",
+      "tex": "D = 0 \\implies \\begin{cases} \\exists\\; D_k \\ne 0 & \\text{(no solution)} \\\\ D_x = D_y = D_z = 0 & \\text{(check consistency / infinitely many solutions)} \\end{cases}",
+      "points": [
+        "D ≠ 0：必有唯一解（对二元和三元均成立）。",
+        "D = 0 且 D_x, D_y, D_z 中至少有一个不为 0：方程组必无解。",
+        "D = D_x = D_y = D_z = 0：二元方程组（非全零系数）必有无穷多解；三元方程组通常有无穷多解，但若出现平行不重合平面（如 x+y+z=1 与 x+y+z=2）仍可能无解，需回代或消元核实。",
+        "齐次线性方程组（常数项全为 0）总有零解；存在非零解的充要条件是系数行列式 D = 0。"
+      ],
+      "tags": ["含参方程组", "无解判定", "无穷多解", "齐次线性方程组"]
+    },
+    {
+      "id": "math-s2-ch15-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学15",
+      "chapter": 15,
+      "section": "15.1",
+      "page": "高二上 第15.1节",
+      "type": "definition",
+      "title": "矩阵的定义、阶数与特殊矩阵",
+      "summary": "由 m 行 n 列数排成的矩形数表称为 m×n 矩阵；掌握矩阵相等条件、零矩阵、方阵、对角矩阵、单位矩阵 I 与转置对称矩阵。",
+      "tex": "A = (a_{ij})_{m\\times n},\\qquad I_n = \\begin{pmatrix} 1 & 0 & \\cdots & 0 \\\\ 0 & 1 & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & 1 \\end{pmatrix},\\qquad A^T = A \\iff a_{ij} = a_{ji}",
+      "points": [
+        "矩阵的阶数永远是“行数 × 列数”（m × n），先横行后纵列，切勿颠倒。",
+        "两矩阵相等 A = B 的充要条件是阶数完全相同且对应位置元素一一相等。",
+        "单位矩阵 I_n 是主对角线元素全为 1、其余元素全为 0 的 n 阶方阵，满足 AI = IA = A。",
+        "对称矩阵满足 A^T = A（关于主对角线对称）；反对称矩阵满足 A^T = -A（主对角线元素必全为 0）。"
+      ],
+      "tags": ["矩阵阶数", "单位矩阵", "转置矩阵", "对称矩阵", "零矩阵"]
+    },
+    {
+      "id": "math-s2-ch15-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学15",
+      "chapter": 15,
+      "section": "15.2",
+      "page": "高二上 第15.2节",
+      "type": "law",
+      "title": "矩阵乘法维数匹配、行乘列法则与三大反直觉律",
+      "summary": "只有当左矩阵列数等于右矩阵行数时乘积 AB 才有定义；矩阵乘法满足结合律与分配律，但不满足交换律与消去律。",
+      "tex": "(AB)_{ij} = \\sum_{k=1}^{n} a_{ik}b_{kj},\\qquad A_{m\\times n} B_{n\\times p} = C_{m\\times p},\\qquad (AB)^T = B^T A^T",
+      "points": [
+        "维数匹配：m × n 矩阵乘 n × p 矩阵得 m × p 矩阵（内标相等才可乘，外标决定结果阶数）。",
+        "加减法与数乘：同阶矩阵才能加减；数乘 kA 是将矩阵的每一个元素都乘 k（切勿与行列式混淆）。",
+        "乘法不可交换：一般 AB ≠ BA，因此展开 (A+B)^2 必须写成 A^2 + AB + BA + B^2。",
+        "零因子与消去律失效：AB = O 不能推出 A = O 或 B = O；AB = AC (A ≠ O) 也不能随便消去 A。",
+        "穿脱原则：(AB)^T = B^T A^T，转置后前后次序要对调。"
+      ],
+      "tags": ["矩阵乘法", "不可交换性", "矩阵转置", "零因子"]
+    },
+    {
+      "id": "math-s2-ch15-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学15",
+      "chapter": 15,
+      "section": "15.3",
+      "page": "高二上 第15.3节",
+      "type": "formula",
+      "title": "逆矩阵存在条件、二阶速算公式与伴随矩阵法",
+      "summary": "方阵 A 可逆的充要条件是 |A| ≠ 0；二阶矩阵可用主对调副变号公式速算，三阶矩阵利用伴随矩阵（代数余子式矩阵的转置）除以 |A| 求逆。",
+      "tex": "A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\implies A^{-1} = \\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix},\\qquad A^{-1} = \\frac{1}{|A|}\\operatorname{adj}(A)",
+      "points": [
+        "可逆（非奇异）充要条件：|A| ≠ 0；若 |A| = 0，称为奇异矩阵，无逆矩阵。",
+        "二阶逆矩阵口诀：主对角线元素对调，副对角线元素变号，前面乘 1/(ad-bc)。",
+        "三阶伴随矩阵 adj(A) = [A_{ij}]^T：先求每个元素的代数余子式（注意棋盘正负号），最后一定要转置！",
+        "逆矩阵性质：AA^{-1} = A^{-1}A = I，(A^{-1})^{-1} = A，(AB)^{-1} = B^{-1}A^{-1}（穿脱原则），|A^{-1}| = 1/|A|。"
+      ],
+      "tags": ["逆矩阵", "伴随矩阵", "奇异矩阵", "二阶逆矩阵", "穿脱原则"]
+    },
+    {
+      "id": "math-s2-ch15-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学15",
+      "chapter": 15,
+      "section": "15.3",
+      "page": "高二上 第15.3节",
+      "type": "law",
+      "title": "矩阵方程 AX=B 与 XA=B 的左右乘消元法则",
+      "summary": "解矩阵方程时必须在等式两边同一侧乘以逆矩阵：左边的系数矩阵左乘其逆，右边的系数矩阵右乘其逆，绝对不可交换顺序。",
+      "tex": "AX = B \\implies X = A^{-1}B,\\qquad XA = B \\implies X = BA^{-1},\\qquad AXC = B \\implies X = A^{-1}BC^{-1}",
+      "points": [
+        "遇到 AX = B 且 |A| ≠ 0 时，等式两边同时左乘 A^{-1}，得 A^{-1}AX = A^{-1}B，即 X = A^{-1}B。",
+        "遇到 XA = B 且 |A| ≠ 0 时，等式两边同时右乘 A^{-1}，得 XAA^{-1} = BA^{-1}，即 X = BA^{-1}。",
+        "绝对禁止写“B/A”或把 A^{-1}B 与 BA^{-1} 混用，也必须先检验 A^{-1}B 的列数与行数是否匹配。"
+      ],
+      "tags": ["矩阵方程", "左乘逆矩阵", "右乘逆矩阵", "乘积顺序"]
+    },
+    {
+      "id": "math-s2-ch15-05",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学15",
+      "chapter": 15,
+      "section": "15.4",
+      "page": "高二上 第15.4节",
+      "type": "law",
+      "title": "逆矩阵法与高斯消元法解线性方程组",
+      "summary": "线性方程组可写成矩阵形式 AX = B；当 |A| ≠ 0 时可用 X = A^{-1}B 直接求解；利用增广矩阵 [A|B] 做初等行变换（高斯消元）可通解唯一解、无穷多解与无解情形。",
+      "tex": "AX = B \\implies X = A^{-1}B\\; (|A| \\ne 0),\\qquad [A \\mid B] \\xrightarrow{\\text{row ops}} \\text{row echelon form}",
+      "points": [
+        "逆矩阵法仅适用于方程数等于未知数数且 |A| ≠ 0 的唯一解情形；若题目先让你求 A^{-1} 再解方程组，必须沿用 X = A^{-1}B。",
+        "增广矩阵 [A|B] 的三种初等行变换（交换两行、非零常数乘某行、一行的倍数加到另一行）不改变方程组的解集。",
+        "高斯消元化为行阶梯形后：若出现 [0 0 ... 0 | k] (k ≠ 0) 则无解；若消去多余方程后主元个数少于未知数个数（如出现全零行 [0 0 ... 0 | 0]），则有无穷多解，需引入自由变量 t 表示通解。"
+      ],
+      "tags": ["线性方程组", "逆矩阵法", "增广矩阵", "高斯消元法", "初等行变换"]
+    },
+    {
+      "id": "math-s2-ch16-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.1",
+      "page": "高二上 第16.1节",
+      "type": "definition",
+      "title": "动点轨迹与轨迹方程式的五步求解法",
+      "summary": "满足给定几何条件的动点 P(x, y) 所构成的图形称为轨迹；将其几何约束翻译为 x 与 y 的代数方程并剔除多余点（或补齐边界），即得轨迹方程式。",
+      "tex": "\\sqrt{(x - a)^2 + (y - b)^2} = k \\sqrt{(x - c)^2 + (y - d)^2} \\quad (k > 0)",
+      "points": [
+        "五步规范：设动点 P(x, y) → 列几何关系式 → 坐标代数化 → 化简整理为最简方程 → 检验并剔除使条件失真的多余点（或限域）",
+        "涉及等距或比例距离（如 PA = PB 或 PA = k·PB）时，先两边平方去根号再化简，避免遗漏或增根",
+        "阿波罗尼斯圆规律：当 PA : PB = k (k > 0 且 k ≠ 1) 时，动点 P 的轨迹是一个圆；当 k = 1 时，轨迹是线段 AB 的垂直平分线",
+        "若用参数法求相关点轨迹（动点 Q(x₀, y₀) 在已知曲线上，求中点或分点 P(x, y) 的轨迹），核心是反解出 x₀, y₀ 关于 x, y 的表达式再代入原曲线方程"
+      ],
+      "tags": ["轨迹方程式", "五步法", "阿波罗尼斯圆", "参数相关点法"]
+    },
+    {
+      "id": "math-s2-ch16-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.2",
+      "page": "高二上 第16.2节",
+      "type": "formula",
+      "title": "圆的标准式、一般式与直径式方程",
+      "summary": "圆的方程有三种常用形式：已知圆心与半径用标准式，过三点待定系数用一般式，已知直径两端点用直径式。",
+      "tex": "(x - h)^2 + (y - k)^2 = r^2, \\qquad x^2 + y^2 + Dx + Ey + F = 0 \\quad (D^2 + E^2 - 4F > 0)",
+      "points": [
+        "标准式 (x - h)² + (y - k)² = r²：圆心为 C(h, k)，半径为 r（r > 0）",
+        "一般式 x² + y² + Dx + Ey + F = 0（须先将 x², y² 系数同除以首系数化为 1，且不含 xy 项）：圆心为 (-D/2, -E/2)，半径 r = (1/2)√(D² + E² - 4F)",
+        "二元二次方程表示真圆的充要条件：A = C ≠ 0，B = 0（无 xy 项），且 D² + E² - 4F > 0（若 = 0 则仅表一点，若 < 0 则无实图形）",
+        "直径式：若 A(x₁, y₁) 与 B(x₂, y₂) 为圆的直径两端点，则方程为 (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+      ],
+      "tags": ["圆的标准式", "圆的一般式", "直径式", "配方法"]
+    },
+    {
+      "id": "math-s2-ch16-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.3",
+      "page": "高二上 第16.3节",
+      "type": "law",
+      "title": "点与圆的位置关系及切线长公式",
+      "summary": "通过比较点 P(x₀, y₀) 到圆心 C 的距离 d 与半径 r 的大小（或直接代入圆的方程左侧判断符号），可确定点在圆内、圆上或圆外，并直接求出点到圆的切线长及最值距离。",
+      "tex": "S(x_0, y_0) = x_0^2 + y_0^2 + Dx_0 + Ey_0 + F, \\qquad L_{\\text{tan}} = \\sqrt{PC^2 - r^2} = \\sqrt{S(x_0, y_0)}",
+      "points": [
+        "代数判别（须先使 x², y² 系数为 +1）：令 S(x₀, y₀) = (x₀-h)² + (y₀-k)² - r² 或 x₀² + y₀² + Dx₀ + Ey₀ + F，则 > 0 点在圆外，= 0 点在圆上，< 0 点在圆内",
+        "点 P 到圆周上的最短距离与最长距离：圆外时 d_min = PC - r，d_max = PC + r；圆内时 d_min = r - PC，d_max = r + PC（即均为 |PC - r| 与 PC + r）",
+        "从圆外一点 P(x₀, y₀) 向圆引切线，切线长 PT = √(PC² - r²) = √(x₀² + y₀² + Dx₀ + Ey₀ + F)"
+      ],
+      "tags": ["点与圆位置关系", "切线长", "圆上点最值距离"]
+    },
+    {
+      "id": "math-s2-ch16-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.4",
+      "page": "高二上 第16.4节",
+      "type": "law",
+      "title": "直线与圆的位置关系判别（几何法 d 与 r 对比）",
+      "summary": "判断直线 Ax + By + C = 0 与圆 (x - h)² + (y - k)² = r² 的位置关系，几何法（算圆心到直线距离 d 与半径 r 比较）远比代数联立判别式 Δ 更简洁高效。",
+      "tex": "d = \\frac{|Ah + Bk + C|}{\\sqrt{A^2 + B^2}}, \\qquad d < r \\iff \\Delta > 0, \\quad d = r \\iff \\Delta = 0, \\quad d > r \\iff \\Delta < 0",
+      "points": [
+        "相交（2 个交点）：圆心到直线距离 d < r（等价于联立消元后判别式 Δ > 0）",
+        "相切（1 个交点）：圆心到直线距离 d = r（等价于 Δ = 0），切点处半径垂直于切线",
+        "相离（0 个交点）：圆心到直线距离 d > r（等价于 Δ < 0）；此时圆上点到直线距离最小值为 d - r，最大值为 d + r"
+      ],
+      "tags": ["直线与圆", "点到直线距离", "判别式"]
+    },
+    {
+      "id": "math-s2-ch16-05",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.4",
+      "page": "高二上 第16.4节",
+      "type": "formula",
+      "title": "圆的切线方程（半代换公式）与垂径弦长公式",
+      "summary": "过圆上一点的切线可用“半代换”秒写；过圆外一点引切线必有两条（谨防漏掉铅垂线）；直线截圆所得弦长首选垂径定理计算。",
+      "tex": "x x_0 + y y_0 + D\\frac{x + x_0}{2} + E\\frac{y + y_0}{2} + F = 0, \\qquad L_{\\text{chord}} = 2\\sqrt{r^2 - d^2}",
+      "points": [
+        "圆上一点 P(x₀, y₀) 处的切线方程：标准式用 (x-h)(x₀-h) + (y-k)(y₀-k) = r²；一般式用半代换 xx₀ + yy₀ + D(x+x₀)/2 + E(y+y₀)/2 + F = 0",
+        "过圆外一点 P(x₀, y₀) 求切线：设点斜式 y - y₀ = m(x - x₀) 并令 d = r；若关于 m 的方程退化成一次方程只得 1 解，则漏掉的另一条切线必是铅垂线 x = x₀",
+        "弦长公式（垂径定理）：L = 2√(r² - d²)，其中 d 为圆心到割线的距离；若已知弦长求直线方程，同样用 d = √(r² - (L/2)²)"
+      ],
+      "tags": ["圆的切线", "半代换公式", "弦长公式", "铅垂线漏解"]
+    },
+    {
+      "id": "math-s2-ch16-06",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学16",
+      "chapter": 16,
+      "section": "16.5",
+      "page": "高二上 第16.5节",
+      "type": "table",
+      "title": "两圆的五种位置关系、公切线条数与根轴（公共弦）",
+      "summary": "设两圆圆心距为 d，半径分别为 R, r (R ≥ r)，由 d 与 R + r 及 |R - r| 的比较决定两圆五种位置关系；两圆一般式相减即得根轴（相交时为公共弦所在直线）。",
+      "tex": "(D_1 - D_2)x + (E_1 - E_2)y + (F_1 - F_2) = 0, \\qquad L_{\\text{ext}} = \\sqrt{d^2 - (R-r)^2}, \\quad L_{\\text{int}} = \\sqrt{d^2 - (R+r)^2}",
+      "points": [
+        "五种位置关系与公切线条数：外离 d > R+r（4条）；外切 d = R+r（3条）；相交 |R-r| < d < R+r（2条）；内切 d = |R-r|（1条）；内含 0 ≤ d < |R-r|（0条）",
+        "求公共弦所在直线方程（根轴）：必须先保证两圆方程的 x², y² 系数均为 1，再两式相减 S₁ - S₂ = 0 消去二次项",
+        "求公共弦长：先求出公共弦直线方程，再用其中一圆的圆心到该直线的距离 d₁ 与半径 R 代入垂径公式 2√(R² - d₁²)",
+        "过两圆交点的圆系方程：S₁ + λS₂ = 0 (λ ≠ -1，不含圆 S₂)"
+      ],
+      "tags": ["两圆位置关系", "公切线", "公共弦", "根轴", "圆系方程"]
+    },
+    {
+      "id": "math-s2-ch17-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学17",
+      "chapter": 17,
+      "section": "17.1",
+      "page": "高二上 第17.1节",
+      "type": "definition",
+      "title": "向量的基本概念、加减法与共线基本定理",
+      "summary": "向量既有大小（模）又有方向，自由向量与起点无关；加法遵循三角形（首尾相连）或平行四边形法则，减法口诀为“共起点，指向被减向量”。",
+      "tex": "\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}, \\qquad \\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}, \\qquad \\vec{b} \\parallel \\vec{a} \\iff \\vec{b} = \\lambda \\vec{a}\\ (\\vec{a} \\ne \\vec{0})",
+      "points": [
+        "零向量 0 模为 0、方向任意，与任意向量平行；单位向量模为 1（与非零向量 a 同向的单位向量为 a / |a|）",
+        "三角不等式：||a| - |b|| ≤ |a + b| ≤ |a| + |b|",
+        "共线定理与三点共线：若 AB = λ AC，则 A, B, C 共线；若 OP = α OA + β OB 且 α + β = 1，则 P, A, B 三点共线",
+        "平面向量分解唯一性：若 p, q 不共线且 αp + βq = 0，则必有 α = β = 0"
+      ],
+      "tags": ["向量加减法", "共线定理", "单位向量", "基底唯一性"]
+    },
+    {
+      "id": "math-s2-ch17-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学17",
+      "chapter": 17,
+      "section": "17.1",
+      "page": "高二上 第17.1节",
+      "type": "formula",
+      "title": "定比分点向量公式、中点与三角形重心公式",
+      "summary": "若点 P 分线段 AB 的比例为 AP : PB = m : n，则位置向量 OP 由交叉相乘加权平均给出；当 m = n = 1 时退化为中点公式。",
+      "tex": "\\overrightarrow{OP} = \\frac{n\\overrightarrow{OA} + m\\overrightarrow{OB}}{m + n}, \\qquad \\overrightarrow{OM} = \\frac{1}{2}(\\overrightarrow{OA} + \\overrightarrow{OB}), \\qquad \\overrightarrow{OG} = \\frac{1}{3}(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC})",
+      "points": [
+        "记忆口诀“交叉相乘”：m 对应线段 AP，要乘以远端向量 OB；n 对应线段 PB，要乘以远端向量 OA",
+        "若 P 为线段 AB 的外分点，需结合方向将比例写成有向比或令其中一个分比取负号（如 AP : PB = m : (-n) 且 m ≠ n）",
+        "三角形重心 G 满足 GA + GB + GC = 0，等价于 OG = (OA + OB + OC) / 3"
+      ],
+      "tags": ["定比分点", "中点向量", "三角形重心"]
+    },
+    {
+      "id": "math-s2-ch17-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学17",
+      "chapter": 17,
+      "section": "17.2",
+      "page": "高二上 第17.2节",
+      "type": "formula",
+      "title": "平面向量的直角坐标表示与数量积（内积）",
+      "summary": "利用正交单位基向量 i, j 将平面向量坐标化为 (x, y) = xi + yj；数量积（内积）兼具几何夹角与代数坐标双表达，是判定垂直与求夹角的核心工具。",
+      "tex": "\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta = x_1 x_2 + y_1 y_2, \\qquad \\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}||\\vec{b}|}",
+      "points": [
+        "两点向量坐标：若 A(x₁, y₁), B(x₂, y₂)，则 AB = (x₂ - x₁, y₂ - y₁)（终点减起点），模长 |AB| = √[(x₂-x₁)² + (y₂-y₁)²]",
+        "平行与垂直坐标判定（记牢勿混）：a ∥ b ⇔ x₁y₂ - x₂y₁ = 0；a ⊥ b ⇔ x₁x₂ + y₁y₂ = 0",
+        "数量积运算律：a · a = |a|²；|a ± b|² = |a|² ± 2(a · b) + |b|²（求模长和差必先平方）",
+        "投影公式：a 在 b 方向上的数量投影为 |a|cosθ = (a · b) / |b|"
+      ],
+      "tags": ["向量坐标", "数量积", "夹角公式", "平行与垂直判定"]
+    },
+    {
+      "id": "math-s2-ch17-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学17",
+      "chapter": 17,
+      "section": "17.3",
+      "page": "高二上 第17.3节",
+      "type": "law",
+      "title": "平面向量在平面几何与力学合成中的简单应用",
+      "summary": "用向量法处理平面几何证明（平行、三点共线、垂直、面积与长度）及物理中的位移/速度/力合成与功计算，核心是“选基底或建坐标系 → 向量翻译 → 运算回译”。",
+      "tex": "\\vec{F}_{\\text{net}} = \\vec{F}_1 + \\vec{F}_2, \\qquad W = \\vec{F} \\cdot \\vec{s} = |\\vec{F}||\\vec{s}|\\cos\\theta",
+      "points": [
+        "几何证明四步曲：选定两个不共线基底向量（或建立直角坐标系）→ 用基底表示待证线段 → 利用数乘共线或内积为零证明平行、共线、垂直 → 回译为几何结论",
+        "经典向量几何结论：直径所对圆周角为直角（PA · PB = 0）、三角形垂心/重心/外心向量关系、三角形中位线定理",
+        "物理应用：合力 F_net = ∑ F_i 按正交分解 x 轴与 y 轴分别求和（∑ F_i cosα_i, ∑ F_i sinα_i）；恒力做功 W = F · s（标量）"
+      ],
+      "tags": ["向量几何应用", "力的合成与分解", "功的计算", "正交分解"]
+    },
+    {
+      "id": "math-s2-ch18-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学18",
+      "chapter": 18,
+      "section": "18.1",
+      "page": "高二上 第18.1节",
+      "type": "definition",
+      "title": "空间直线与平面的位置关系及判定",
+      "summary": "空间两直线有平行、相交与异面三种关系；线面有在平面内、平行与相交三种关系。判定线面垂直需直线垂直于平面内两条相交直线。",
+      "tex": "l \\perp a,\\; l \\perp b,\\; a \\subset \\alpha,\\; b \\subset \\alpha,\\; a \\cap b = P \\implies l \\perp \\alpha",
+      "points": [
+        "不共线的三点确定唯一平面；两相交或平行直线也可确定唯一平面。",
+        "异面直线既不平行也不相交，判断两线垂直或共面时不可套用平面直觉。",
+        "线面垂直判定必须满足直线垂直平面内“两条相交直线”（平行两条无效）。"
+      ],
+      "tags": ["立体几何", "线面垂直", "异面直线", "平面公理"]
+    },
+    {
+      "id": "math-s2-ch18-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学18",
+      "chapter": 18,
+      "section": "18.2",
+      "page": "高二上 第18.2节",
+      "type": "law",
+      "title": "线面角与三垂线定理及其逆定理",
+      "summary": "斜线与平面所成的角等于斜线与其在平面内射影所成的锐角，范围 0° 到 90°；三垂线定理在射影垂直与斜线垂直之间建立等价桥梁。",
+      "tex": "\\sin\\theta = \\frac{PO}{PA},\\quad \\tan\\theta = \\frac{PO}{OA},\\quad 0^\\circ \\le \\theta \\le 90^\\circ",
+      "points": [
+        "找线面角三步：定斜足 A → 作垂线 PO ⊥ α → 连射影 OA，得 ∠PAO = θ。",
+        "线面角是斜线与平面内所有直线所成角中的最小角。",
+        "三垂线定理：若 PA ⊥ α 且 AB ⊥ l (l ⊂ α)，则斜线 PB ⊥ l（逆定理亦真）。"
+      ],
+      "tags": ["线面角", "正射影", "三垂线定理", "高二上"]
+    },
+    {
+      "id": "math-s2-ch18-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学18",
+      "chapter": 18,
+      "section": "18.3",
+      "page": "高二上 第18.3节",
+      "type": "definition",
+      "title": "二面角的平面角、面面垂直及射影面积公式",
+      "summary": "二面角的大小由棱上一点在两半平面内分别作棱的垂线所成平面角度量，范围 0° 到 180°；面积射影法可直接求锐二面角余弦。",
+      "tex": "\\cos\\theta = \\frac{S'}{S},\\quad 0^\\circ \\le \\theta \\le 180^\\circ",
+      "points": [
+        "作二面角平面角的三要素：棱上取点 O，两射线分别在两半平面内且同时垂直于棱。",
+        "面面垂直判定：若一个平面经过另一个平面的一条垂线，则两平面互相垂直。",
+        "射影面积法适用于不易直接作平面角的截面与底面锐二面角计算。"
+      ],
+      "tags": ["二面角", "平面角", "面面垂直", "射影面积"]
+    },
+    {
+      "id": "math-s2-ch18-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学18",
+      "chapter": 18,
+      "section": "18.4",
+      "page": "高二上 第18.4节",
+      "type": "formula",
+      "title": "空间仰角、俯角与方位角立体三角模型",
+      "summary": "立体应用题常将垂直塔柱与水平地面三角网络结合，先在竖直直角三角形求水平投影距，再于水平面用正弦或余弦定理解方位角与距离。",
+      "tex": "d_1 = h \\cot\\alpha,\\quad d_2 = h \\cot\\beta,\\quad c^2 = d_1^2 + d_2^2 - 2 d_1 d_2 \\cos\\gamma",
+      "points": [
+        "把空间图形拆成“1 个水平底面三角形 + 若干竖直直角三角形”逐步求解。",
+        "俯角与仰角皆相对于过观测点的水平线而言，注意内错角相等。",
+        "三位数方位角（如 065°、240°）由正北顺时针量起，求夹角务必画北向标。"
+      ],
+      "tags": ["立体应用", "仰角俯角", "方位角", "解三角形"]
+    },
+    {
+      "id": "math-s2-ch19-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.1",
+      "page": "高二上 第19.1节",
+      "type": "law",
+      "title": "加法原理与乘法原理",
+      "summary": "完成一件事若有多类独立方案直接完成，用加法原理相加；若需依次经过多个必要步骤才能完成，用乘法原理相乘。",
+      "tex": "N_{\\text{add}} = \\sum_{i=1}^{k} m_i,\\qquad N_{\\text{mul}} = \\prod_{i=1}^{k} m_i",
+      "points": [
+        "分类不重不漏用加法：每一类自身已能直接达成最终目标。",
+        "分步依次相依用乘法：缺任何一步事件都尚未完成。",
+        "复杂计数题先分类再分步，且有限制条件的位置或数字最优先处理。"
+      ],
+      "tags": ["加法原理", "乘法原理", "分类", "分步"]
+    },
+    {
+      "id": "math-s2-ch19-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.2",
+      "page": "高二上 第19.2节",
+      "type": "formula",
+      "title": "相异元素无重复排列数公式及捆绑/插空模型",
+      "summary": "从 n 个相异元素中任取 r 个排成一列，排列数为 n!/(n-r)!；相邻问题用捆绑法（别忘内部排列），不相邻问题用插空法。",
+      "tex": "{}^{n}P_{r} = n(n-1)(n-2)\\cdots(n-r+1) = \\frac{n!}{(n-r)!},\\quad 0! = 1",
+      "points": [
+        "元素互换位置导致结果不同时，属于有序排列问题。",
+        "相邻捆绑法：先将必须相邻的元素视为一个大整体参与外排，再乘以内部全排列。",
+        "不相邻插空法：先排无限制元素形成空位（含两端），再将不相邻元素逐一插入空位。"
+      ],
+      "tags": ["排列数", "捆绑法", "插空法", "线排"]
+    },
+    {
+      "id": "math-s2-ch19-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.3",
+      "page": "高二上 第19.3节",
+      "type": "formula",
+      "title": "相异元素可重复排列数公式",
+      "summary": "从 n 个相异元素中有放回或可重复地依次填入 r 个有序位置，每个位置都有 n 种独立选择，总排列数为 n 的 r 次方。",
+      "tex": "N = n^r",
+      "points": [
+        "认准“谁去选谁”：以固定位置或去向为步骤，确保每个“位置/信件”必须做出唯一选择。",
+        "典型陷阱：4 封不同信投入 3 个邮筒，每封信有 3 个邮筒可选，故为 3^4 而非 4^3。",
+        "带首位限制的可重复排数（如密码、偶数、非零首位）必须逐位分步乘算。"
+      ],
+      "tags": ["可重复排列", "乘法原理", "信投邮筒"]
+    },
+    {
+      "id": "math-s2-ch19-04",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.4",
+      "page": "高二上 第19.4节",
+      "type": "formula",
+      "title": "相异元素环形排列数公式",
+      "summary": "n 个相异元素围成一圈，因旋转不变性消去 n 次重复，环形全排列数为 (n-1)!；选 r 个围圆排列数为 nPr/r。",
+      "tex": "{}^{n}Q_{n} = \\frac{{}^{n}P_{n}}{n} = (n-1)!,\\qquad {}^{n}Q_{r} = \\frac{{}^{n}P_{r}}{r}",
+      "points": [
+        "若圆桌座位事先编好号或朝向固定参照物，则退化为普通线排 n!。",
+        "环形排列含相邻捆绑时，捆后共有 k 个大整体围圈，外排用 (k-1)! 再乘内部排列。",
+        "串珠/项链若可正反翻转对称，需在环形排列数基础上再除以 2（至少 3 颗珠）。"
+      ],
+      "tags": ["环形排列", "圆桌问题", "项链模型"]
+    },
+    {
+      "id": "math-s2-ch19-05",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.5",
+      "page": "高二上 第19.5节",
+      "type": "formula",
+      "title": "不尽相异元素的全排列公式",
+      "summary": "n 个元素中含有若干组相同元素（个数分别为 p, q, r, ...）时，全排列数为 n! 除以各相同元素组内部排列数之积。",
+      "tex": "N = \\frac{n!}{p!\\, q!\\, r! \\cdots},\\quad p + q + r + \\cdots = n",
+      "points": [
+        "若只从不尽相异元素中取出部分（r < n）排列，不可直接套公式，须按重复元素选入个数分类。",
+        "组成多位数时若含数字 0，可先全排再减去 0 在首位的排法。",
+        "网格最短路径问题等价于向右步与向上步的不尽相异全排列。"
+      ],
+      "tags": ["不尽相异排列", "部分选排", "数字排数"]
+    },
+    {
+      "id": "math-s2-ch19-06",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学19",
+      "chapter": 19,
+      "section": "19.6",
+      "page": "高二上 第19.6节",
+      "type": "formula",
+      "title": "组合数公式、互补/帕斯卡性质与分组分配",
+      "summary": "组合不计顺序，nCr = nPr / r!；具有互补对称性 nCr = nC(n-r) 与帕斯卡递推式；平均分组时需除以组数阶乘以消除重复。",
+      "tex": "{}^{n}C_{r} = \\frac{n!}{r!(n-r)!} = {}^{n}C_{n-r},\\qquad {}^{n}C_{r} + {}^{n}C_{r-1} = {}^{n+1}C_{r}",
+      "points": [
+        "解组合方程 nCx = nCy 时，必须同时考虑 x = y 与 x + y = n 两种可能。",
+        "“至少/至多”问题常采用正难则反（总选法减去不合题意选法）。",
+        "平均分成 k 个无编号组要除以 k!；若再分给 k 个不同对象（定向分配）则勿除或再乘 k!。"
+      ],
+      "tags": ["组合数", "帕斯卡恒等式", "平均分组", "先选后排"]
+    },
+    {
+      "id": "math-s2-ch20-01",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学20",
+      "chapter": 20,
+      "section": "20.1",
+      "page": "高二上 第20.1节",
+      "type": "formula",
+      "title": "自然数指数二项式定理与通项公式",
+      "summary": "对于正整数 n，(a+b)^n 展开式共 n+1 项，第 r+1 项（通项）为 nCr · a^(n-r) · b^r，是求指定幂系数与常数项的核心工具。",
+      "tex": "(a+b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r,\\qquad T_{r+1} = \\binom{n}{r} a^{n-r} b^r",
+      "points": [
+        "第 k 项对应的指标是 r = k - 1，切勿直接代 r = k。",
+        "求常数项或 x^m 项时，写出 T_{r+1} 并把数字系数与 x 的总幂次分离，令总指数等于 0 或 m。",
+        "二项式有负号时（如 a - b），必须把负号连同底数放进 b 中（即 (-b)^r），否则符号全错。"
+      ],
+      "tags": ["二项式定理", "通项公式", "常数项", "指定幂系数"]
+    },
+    {
+      "id": "math-s2-ch20-02",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学20",
+      "chapter": 20,
+      "section": "20.1",
+      "page": "高二上 第20.1节",
+      "type": "law",
+      "title": "二项式系数性质与赋值法求系数和",
+      "summary": "区分“二项式系数” nCr 与“某项系数”；令 x = 1 可得所有项系数和，令 x = -1 可得奇偶项系数交错和。",
+      "tex": "\\sum_{r=0}^{n} \\binom{n}{r} = 2^n,\\qquad \\sum_{r=0}^{n} (-1)^r \\binom{n}{r} = 0",
+      "points": [
+        "二项式系数之和恒为 2^n；各展开项系数之和须把变量全代入 1（如 (2-3x)^n 系数和为 (-1)^n）。",
+        "偶次幂（或奇次幂）系数之和可用 [f(1) + f(-1)] / 2 与 [f(1) - f(-1)] / 2 迅速求出。",
+        "中间项规律：n 为偶数时唯一中间项为第 (n/2 + 1) 项；n 为奇数时有两个中间项。"
+      ],
+      "tags": ["二项式系数", "赋值法", "中间项", "系数和"]
+    },
+    {
+      "id": "math-s2-ch20-03",
+      "bookId": "sm2-advmaths-2024",
+      "shortTitle": "高数二",
+      "lessonKey": "数学20",
+      "chapter": 20,
+      "section": "20.2",
+      "page": "高二上 第20.2节",
+      "type": "formula",
+      "title": "有理数指数二项式展开与收敛条件",
+      "summary": "当指数 n 为负整数或分数时，(1+x)^n 展开为无穷幂级数，仅在 |x| < 1 时收敛有效；若首项不是 1，必须先提出首项的 n 次幂。",
+      "tex": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots,\\quad |x| < 1",
+      "points": [
+        "展开 (a + bx)^n 时必先变形为 a^n [1 + (b/a)x]^n，绝不可直接套公式。",
+        "收敛范围必须令括号内第二项绝对值小于 1：|(b/a)x| < 1，即 |x| < |a/b|。",
+        "用有理指数展开求根式或分式近似值时，应保证代入的 x 足够小且满足 |x| < 1。"
+      ],
+      "tags": ["有理指数", "无穷二项级数", "收敛范围", "近似计算"]
+    }
+  ]
+}

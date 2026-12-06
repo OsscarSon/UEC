@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "books": [
     {
       "id": "sm1-chemistry-2017",
@@ -146,6 +146,23 @@
       "status": "complete_13_chapters",
       "chaptersIndexed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
       "dataFile": "books/sm1-advmaths-2023.json"
+    },
+    {
+      "id": "sm2-advmaths-2024",
+      "subject": "数学",
+      "courseCode": "adv_math_ii",
+      "title": "马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册）",
+      "shortTitle": "高数二",
+      "volume": "高二上下",
+      "publisher": "董教总华文独中工委会统一课程委员会",
+      "edition": "2024年版",
+      "printedPages": 0,
+      "pdfPages": 0,
+      "pageOffset": 0,
+      "driveFileId": "",
+      "status": "complete_upper_7_chapters",
+      "chaptersIndexed": [14, 15, 16, 17, 18, 19, 20],
+      "dataFile": "books/sm2-advmaths-2024.json"
     }
   ]
 }

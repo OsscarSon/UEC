@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:55:32.645Z",
+  "generatedAt": "2026-12-06T12:09:18.744Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -386,6 +386,62 @@
       "bytes": 32201
     },
     {
+      "lessonKey": "数学14",
+      "courseCode": "adv_math_ii",
+      "chapter": 14,
+      "title": "行列式",
+      "path": "math/math14.md",
+      "bytes": 19194
+    },
+    {
+      "lessonKey": "数学15",
+      "courseCode": "adv_math_ii",
+      "chapter": 15,
+      "title": "矩阵",
+      "path": "math/math15.md",
+      "bytes": 25099
+    },
+    {
+      "lessonKey": "数学16",
+      "courseCode": "adv_math_ii",
+      "chapter": 16,
+      "title": "圆",
+      "path": "math/math16.md",
+      "bytes": 28479
+    },
+    {
+      "lessonKey": "数学17",
+      "courseCode": "adv_math_ii",
+      "chapter": 17,
+      "title": "平面向量",
+      "path": "math/math17.md",
+      "bytes": 20807
+    },
+    {
+      "lessonKey": "数学18",
+      "courseCode": "adv_math_ii",
+      "chapter": 18,
+      "title": "立体几何",
+      "path": "math/math18.md",
+      "bytes": 22135
+    },
+    {
+      "lessonKey": "数学19",
+      "courseCode": "adv_math_ii",
+      "chapter": 19,
+      "title": "排列组合",
+      "path": "math/math19.md",
+      "bytes": 32792
+    },
+    {
+      "lessonKey": "数学20",
+      "courseCode": "adv_math_ii",
+      "chapter": 20,
+      "title": "二项式定理",
+      "path": "math/math20.md",
+      "bytes": 12484
+    },
+    {
       "lessonKey": "物理1",
       "courseCode": "physics",
       "chapter": 1,
@@ -651,6 +707,13 @@
       "path": "bundles/math-s1.md",
       "chapters": 13,
       "bytes": 364719
+    },
+    {
+      "id": "math-s2a",
+      "title": "高中高级数学（高二上册）第14–20章完整知识包",
+      "path": "bundles/math-s2a.md",
+      "chapters": 7,
+      "bytes": 161070
     }
   ],
   "scopes": [
@@ -658,25 +721,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 1117781
+      "bytes": 1278778
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 1977909
+      "bytes": 2138906
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 2404410
+      "bytes": 2565407
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 2448703
+      "bytes": 2609700
     }
   ]
 }
