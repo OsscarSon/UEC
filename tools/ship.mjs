@@ -16,6 +16,7 @@ run('node', ['tools/build-notes-v2.mjs']);
 run('node', ['tools/build-knowledge-base.mjs']);
 run('node', ['tools/build-notebook-packs.mjs']);
 run('node', ['tests/notes-v2-kb.cjs']);
+run('node', ['tests/notebook-packs.cjs']);
 run('node', ['tests/arch-cleanup.cjs']);
 run('git', ['add', '.nojekyll', 'index.html', 'package.json', 'batch-ui.js', 'manifest.webmanifest', 'sw.js', 'ui', 'notebook-sources', 'data', 'assets/fig/v2', 'vendor', 'tests', 'tools', 'AGENTS.md']);
 
