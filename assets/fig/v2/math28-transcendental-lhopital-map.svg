@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#0f172a">第28章核心图解（一）：超越函数求导体系与洛必达法则决策图（28.1–28.5）</text>
+  <line x1="20" y1="45" x2="860" y2="45" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Column 1: 28.1 & 28.2 -->
+  <rect x="20" y="56" width="270" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="155" y="77" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、隐函数与三角函数微分（28.1–28.2）</text>
+
+  <rect x="30" y="88" width="250" height="84" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="155" y="106" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">隐函数求导三步法（28.1）</text>
+  <text x="40" y="125" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">1. 两边对 x 求导：d/dx[g(y)] = g'(y)·(dy/dx)</text>
+  <text x="40" y="143" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">2. 乘积项必拆：d/dx(xy) = x(dy/dx) + y</text>
+  <text x="40" y="161" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1d4ed8">3. 含 dy/dx 项移左边合并，解出 dy/dx</text>
+
+  <rect x="30" y="182" width="250" height="148" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="155" y="200" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">六大三角函数求导（弧度制，28.2）</text>
+  <text x="40" y="220" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#0f172a">(sin x)' = cos x</text>
+  <text x="160" y="220" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#dc2626">(cos x)' = -sin x</text>
+  <text x="40" y="242" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#0f172a">(tan x)' = sec²x</text>
+  <text x="160" y="242" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#dc2626">(cot x)' = -cosec²x</text>
+  <text x="40" y="264" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#0f172a">(sec x)' = sec x tan x</text>
+  <text x="40" y="286" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#dc2626">(cosec x)' = -cosec x cot x</text>
+  <text x="40" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#065f46">角度制先换弧度：(sin x°)' = (π/180) cos x°</text>
+  <text x="40" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">注：课本不用反三角求导，余割记作 cosec</text>
+
+  <rect x="30" y="340" width="250" height="72" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="155" y="358" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">两大核心重要极限（28.2 &amp; 28.3）</text>
+  <text x="155" y="378" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">lim(x→0) (sin x)/x = 1</text>
+  <text x="155" y="398" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">lim(x→∞) (1 + 1/x)^x = e ≈ 2.71828</text>
+
+  <!-- Column 2: 28.3 & 28.4 -->
+  <rect x="304" y="56" width="272" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="440" y="77" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#147d6b">二、对数与指数函数微分（28.3–28.4）</text>
+
+  <!-- Mini Graph Box -->
+  <rect x="314" y="88" width="252" height="148" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Axes inside graph box: origin (410, 185), scale 24px/unit -->
+  <line x1="330" y1="185" x2="550" y2="185" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <line x1="410" y1="228" x2="410" y2="96" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <text x="553" y="189" font-family="Cambria Math, serif" font-size="10.5" fill="#475569">x</text>
+  <text x="415" y="102" font-family="Cambria Math, serif" font-size="10.5" fill="#475569">y</text>
+  <!-- y = x dashed line -->
+  <line x1="374" y1="221" x2="500" y2="95" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="504" y="104" font-family="Cambria Math, serif" font-size="10" fill="#64748b">y = x</text>
+  <!-- y = e^x curve -->
+  <path d="M 350 183 C 378 181, 398 175, 410 161 C 422 147, 431 128, 439 102" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="443" y="112" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#dc2626">y = eˣ</text>
+  <circle cx="410" cy="161" r="3" fill="#dc2626"/>
+  <text x="383" y="156" font-family="Cambria Math, serif" font-size="9.5" fill="#dc2626">(0,1)</text>
+  <!-- y = ln x curve -->
+  <path d="M 412 225 C 415 205, 422 195, 434 185 C 450 171, 476 161, 520 152" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="502" y="144" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#1d4ed8">y = ln x</text>
+  <circle cx="434" cy="185" r="3" fill="#1d4ed8"/>
+  <text x="434" y="198" text-anchor="middle" font-family="Cambria Math, serif" font-size="9.5" fill="#1d4ed8">(1,0)</text>
+
+  <!-- Log and Exp Formula cards -->
+  <rect x="314" y="244" width="252" height="86" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="440" y="262" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">对数求导公式（28.3，用 ln x）</text>
+  <text x="326" y="282" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#0f172a">(ln x)' = 1/x，   (ln|x|)' = 1/x</text>
+  <text x="326" y="302" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">(logₐ x)' = 1 / (x ln a)  (a&gt;0, a≠1)</text>
+  <text x="326" y="320" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">先用换底/拆商幂性质化简再求导最稳！</text>
+
+  <rect x="314" y="338" width="252" height="74" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="440" y="356" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">指数求导公式（28.4）</text>
+  <text x="326" y="376" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#0f172a">(eˣ)' = eˣ，   (aˣ)' = aˣ ln a  (a&gt;0)</text>
+  <text x="326" y="396" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#991b1b">区分幂函数：(xᵃ)' = a·xᵃ⁻¹；课本不教 xˣ</text>
+
+  <!-- Column 3: 28.5 L'Hopital -->
+  <rect x="590" y="56" width="270" height="366" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="725" y="77" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#dc2626">三、洛必达法则流程（28.5）</text>
+
+  <rect x="615" y="88" width="220" height="38" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="725" y="105" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Step 1: 代入极限点判别型态</text>
+  <text x="725" y="120" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">先检验 lim f(x) 与 lim g(x)</text>
+
+  <line x1="725" y1="126" x2="725" y2="142" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="615" y="144" width="220" height="38" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="725" y="161" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#92400e">是否为 0/0 或 ∞/∞ 不定式？</text>
+  <text x="725" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#78350f">课本仅教此二型（含 x²e⁻ˣ → x²/eˣ）</text>
+
+  <!-- Branch No -->
+  <line x1="670" y1="182" x2="645" y2="205" stroke="#dc2626" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <text x="642" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">否</text>
+  <rect x="600" y="208" width="106" height="42" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="653" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#991b1b">严禁套用！</text>
+  <text x="653" y="241" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#7f1d1d">直接代入或化简</text>
+
+  <!-- Branch Yes -->
+  <line x1="780" y1="182" x2="795" y2="205" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <text x="798" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">是</text>
+  <rect x="716" y="208" width="134" height="42" rx="5" fill="#ecfdf5" stroke="#147d6b" stroke-width="1.2"/>
+  <text x="783" y="225" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">分子分母分别求导</text>
+  <text x="783" y="241" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#0f172a">lim f'(x) / g'(x)</text>
+
+  <line x1="783" y1="250" x2="783" y2="270" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="606" y="272" width="238" height="58" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
+  <text x="725" y="290" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Step 3: 检查新比值极限</text>
+  <text x="725" y="307" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#147d6b">• 得定值或 ±∞ ⇒ 即为原极限</text>
+  <text x="725" y="322" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1d4ed8">• 仍为 0/0 或 ∞/∞ ⇒ 连续求导</text>
+
+  <rect x="606" y="340" width="238" height="72" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="725" y="358" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#991b1b">防坑铁律（2025 课本约定）</text>
+  <text x="616" y="376" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f1d1d">1. 求 f'(x)/g'(x)，绝不可套用商导法则！</text>
+  <text x="616" y="392" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f1d1d">2. 1^∞ 型用 28.3 e 极限求解（非洛必达）</text>
+  <text x="616" y="407" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f1d1d">3. 指数阶 &gt; 多项式阶 &gt; 对数阶 (x→∞)</text>
+</svg>

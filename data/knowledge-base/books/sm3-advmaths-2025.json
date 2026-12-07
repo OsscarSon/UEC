@@ -1,0 +1,879 @@
+{
+  "book": {
+    "id": "sm3-advmaths-2025",
+    "subject": "数学",
+    "courseCode": "adv_math_ii",
+    "title": "马来西亚华文独中教科书 · 高中适用 · 高级数学（高三上·下册）",
+    "shortTitle": "高数三",
+    "volume": "高三上下",
+    "publisher": "董教总华文独中工委会统一课程委员会",
+    "edition": "2025年版",
+    "printedPages": 0,
+    "pdfPages": 0,
+    "pageOffset": 0,
+    "driveFileId": "",
+    "status": "complete_8_chapters",
+    "chaptersIndexed": [28, 29, 30, 31, 32, 33, 34, 35]
+  },
+  "toc": [
+    {
+      "chapter": 28,
+      "title": "微分及其应用（二）",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学28",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三上 P4–48",
+      "sections": [
+        { "id": "28.1", "title": "隐函数的微分法", "page": "高三上 P4–6" },
+        { "id": "28.2", "title": "三角函数的微分法", "page": "高三上 P7–16" },
+        { "id": "28.3", "title": "对数函数的微分法", "page": "高三上 P17–24" },
+        { "id": "28.4", "title": "指数函数的微分法", "page": "高三上 P25–27" },
+        { "id": "28.5", "title": "洛必达法则", "page": "高三上 P28–32" },
+        { "id": "28.6", "title": "曲线的作图法", "page": "高三上 P32–44" }
+      ]
+    },
+    {
+      "chapter": 29,
+      "title": "积分法",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学29",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三上 P52–93",
+      "sections": [
+        { "id": "29.1", "title": "利用原函数求积分", "page": "高三上 P52–60" },
+        { "id": "29.2", "title": "部分分式积分法", "page": "高三上 P60–66" },
+        { "id": "29.3", "title": "三角函数的积分法", "page": "高三上 P67–78" },
+        { "id": "29.4", "title": "三角代换法", "page": "高三上 P79–83" },
+        { "id": "29.5", "title": "分部积分法", "page": "高三上 P84–91" }
+      ]
+    },
+    {
+      "chapter": 30,
+      "title": "微分方程式",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学30",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三上 P96–120",
+      "sections": [
+        { "id": "30.1", "title": "微分方程与其解", "page": "高三上 P96–100" },
+        { "id": "30.2", "title": "变量可分离的微分方程", "page": "高三上 P100–104" },
+        { "id": "30.3", "title": "一阶线性微分方程", "page": "高三上 P104–107" },
+        { "id": "30.4", "title": "一阶常微分方程的应用", "page": "高三上 P108–118" }
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "数学方法",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学31",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三上 P124–149",
+      "sections": [
+        { "id": "31.1", "title": "数学归纳法", "page": "高三上 P124–128" },
+        { "id": "31.2", "title": "不等式的证明", "page": "高三上 P129–133" },
+        { "id": "31.3", "title": "反证法", "page": "高三上 P133–136" },
+        { "id": "31.4", "title": "数值方法", "page": "高三上 P137–147" }
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "坐标变换",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学32",
+      "examScopes": ["pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三下 P4–10",
+      "sections": [
+        { "id": "32.1", "title": "坐标轴的平移（移轴）", "page": "高三下 P4–6" },
+        { "id": "32.2", "title": "坐标系的旋转（转轴）", "page": "高三下 P6–9" }
+      ]
+    },
+    {
+      "chapter": 33,
+      "title": "圆锥曲线",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学33",
+      "examScopes": ["pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三下 P14–65",
+      "sections": [
+        { "id": "33.1", "title": "曲线的坐标表示", "page": "高三下 P14–22" },
+        { "id": "33.2", "title": "圆锥曲线", "page": "高三下 P23–28" },
+        { "id": "33.3", "title": "抛物线", "page": "高三下 P28–38" },
+        { "id": "33.4", "title": "椭圆", "page": "高三下 P38–49" },
+        { "id": "33.5", "title": "双曲线", "page": "高三下 P49–63" }
+      ]
+    },
+    {
+      "chapter": 34,
+      "title": "复数",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学34",
+      "examScopes": ["sem1_final", "pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三下 P68–104",
+      "sections": [
+        { "id": "34.1", "title": "复数", "page": "高三下 P68–76" },
+        { "id": "34.2", "title": "复平面及复数的模与幅角", "page": "高三下 P76–84" },
+        { "id": "34.3", "title": "复数的三角函数式", "page": "高三下 P85–92" },
+        { "id": "34.4", "title": "棣美弗定理", "page": "高三下 P92–98" },
+        { "id": "34.5", "title": "根的性质", "page": "高三下 P98–102" }
+      ]
+    },
+    {
+      "chapter": 35,
+      "title": "空间向量",
+      "bookId": "sm3-advmaths-2025",
+      "indexed": true,
+      "noteKey": "数学35",
+      "examScopes": ["pre_exam", "sem2_final", "uec"],
+      "pageRange": "高三下 P108–148",
+      "sections": [
+        { "id": "35.1", "title": "空间直角坐标系", "page": "高三下 P108–111" },
+        { "id": "35.2", "title": "空间向量几何", "page": "高三下 P112–118" },
+        { "id": "35.3", "title": "向量的内积", "page": "高三下 P118–127" },
+        { "id": "35.4", "title": "向量的外积", "page": "高三下 P127–132" },
+        { "id": "35.5", "title": "空间中的直线与平面方程式", "page": "高三下 P132–145" }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "math-s3-ch28-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.1",
+      "title": "隐函数的微分法",
+      "page": "高三上 P4–P6",
+      "type": "formula",
+      "summary": "方程两边同时对 \\(x\\) 求导并应用链导法 \\(\\frac{d}{dx}[g(y)] = g'(y)\\frac{dy}{dx}\\)，再将含 \\(\\frac{dy}{dx}\\) 的项移项合并求解（仅限代数隐函数的一阶导数及切线、法线方程）。",
+      "tex": "\\frac{d}{dx}[g(y)] = g'(y)\\frac{dy}{dx}, \\qquad \\frac{d}{dx}(xy) = x\\frac{dy}{dx} + y",
+      "points": [
+        "把 \\(y\\) 视为 \\(x\\) 的函数，对含 \\(y\\) 的项求导后务必乘上 \\(\\frac{dy}{dx}\\)。",
+        "遇到 \\(xy\\) 或 \\(x^2 y^3\\) 等乘积项必须使用乘积法则拆成两项之和。",
+        "求曲线在给定点 \\((x_0, y_0)\\) 处的切线斜率时，可在隐式求导后直接代入坐标值求解 \\(\\frac{dy}{dx}\\)，不必先化简成显式。",
+        "2025课本范围提示：本节仅考察代数隐方程的一阶导数与切线/法线方程，不考察隐函数二阶导数。"
+      ],
+      "tags": ["高三上", "第28章", "隐函数微分法", "链导法", "切线与法线"]
+    },
+    {
+      "id": "math-s3-ch28-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.2",
+      "title": "三角函数的微分法与重要三角极限",
+      "page": "高三上 P7–P16",
+      "type": "formula",
+      "summary": "利用单位圆面积不等式得出弧度制极限 \\(\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1\\)，并据此建立六大三角函数求导公式；角度制求导须先化为弧度制（乘以 \\(\\frac{\\pi}{180}\\)）。",
+      "tex": "\\lim_{x\\to 0}\\frac{\\sin x}{x}=1, \\quad (\\sin x)'=\\cos x, \\quad (\\cos x)'=-\\sin x, \\quad (\\tan x)'=\\sec^2 x, \\quad (\\cot x)'=-\\operatorname{cosec}^2 x, \\quad (\\sec x)'=\\sec x\\tan x, \\quad (\\operatorname{cosec} x)'=-\\operatorname{cosec} x\\cot x",
+      "points": [
+        "基本三角极限 \\(\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1\\) 仅在 \\(x\\) 为弧度制时成立，求解 \\(\\frac{1-\\cos kx}{x^2}\\) 常需乘共轭因子或用半角公式。",
+        "余割函数在课本中统一记为 \\(\\operatorname{cosec} x\\)；以 \\(c\\) 开头的三个函数（\\(\\cos, \\cot, \\operatorname{cosec}\\)）导数均带负号。",
+        "角度制转换：若 \\(f(x) = \\sin x^\\circ = \\sin\\left(\\frac{\\pi}{180}x\\right)\\)，则 \\(f'(x) = \\frac{\\pi}{180}\\cos x^\\circ\\)。",
+        "2025课本范围提示：本章及全章完全不涉及反三角函数的微分法。"
+      ],
+      "tags": ["高三上", "第28章", "三角函数求导", "重要三角极限", "弧度制"]
+    },
+    {
+      "id": "math-s3-ch28-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.3",
+      "title": "自然常数 e 的极限与对数函数求导",
+      "page": "高三上 P17–P24",
+      "type": "formula",
+      "summary": "掌握 \\(\\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x = e\\) 与 \\(\\lim_{y\\to 0}(1+y)^{\\frac{1}{y}} = e\\) 的配凑计算；掌握自然对数 \\(\\ln|x|\\) 与一般对数 \\(\\log_a x\\) 的求导公式。",
+      "tex": "\\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x = e, \\qquad \\frac{d}{dx}(\\ln|x|) = \\frac{1}{x}, \\qquad \\frac{d}{dx}(\\log_a x) = \\frac{1}{x\\ln a}",
+      "points": [
+        "课本统一用 \\(\\ln x\\) 表示自然对数（不用 \\(\\log_e x\\)），未标底数的 \\(\\log x\\) 表示以 \\(10\\) 为底的常用对数。",
+        "求 \\(\\log_a[f(x)]\\) 的导数时，先用换底公式化为 \\(\\frac{\\ln f(x)}{\\ln a}\\) 再应用链导法得 \\(\\frac{f'(x)}{f(x)\\ln a}\\)。",
+        "遇到复杂乘除或根式的对数（如 \\(\\log_5\\sqrt{\\frac{x-1}{x+1}}\\)），应先利用对数性质拆解为线性组合再求导。",
+        "2025课本范围提示：本节不教授对幂指函数 \\(y = [f(x)]^{g(x)}\\)（如 \\(x^x\\)）取对数求导。"
+      ],
+      "tags": ["高三上", "第28章", "自然常数e", "对数求导", "换底公式"]
+    },
+    {
+      "id": "math-s3-ch28-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.4",
+      "title": "指数函数的微分法",
+      "page": "高三上 P25–P27",
+      "type": "formula",
+      "summary": "通过两边取自然对数并隐式求导推导出 \\(\\frac{d}{dx}(e^x) = e^x\\) 与 \\(\\frac{d}{dx}(a^x) = a^x\\ln a\\)（\\(a > 0\\)），并严格区分指数函数 \\(a^x\\)、幂函数 \\(x^a\\) 与常数项（如 \\(4e^2\\)）。",
+      "tex": "\\frac{d}{dx}(e^x) = e^x, \\qquad \\frac{d}{dx}(a^x) = a^x\\ln a \\quad (a > 0), \\qquad \\frac{d}{dx}(e^{u}) = e^u \\frac{du}{dx}",
+      "points": [
+        "课本推导逻辑：设 \\(y = a^x\\)，取对数得 \\(\\ln y = x\\ln a\\)，隐式求导得 \\(\\frac{1}{y}\\frac{dy}{dx} = \\ln a \\Rightarrow \\frac{dy}{dx} = a^x\\ln a\\)。",
+        "常见陷阱对比：\\(\\frac{d}{dx}(x^e) = e x^{e-1}\\)（幂函数），\\(\\frac{d}{dx}(e^x) = e^x\\)（指数函数），\\(\\frac{d}{dx}(4e^2) = 0\\)（常数）。",
+        "复合函数 \\(a^{g(x)}\\) 求导别忘乘内层导数 \\(g'(x)\\) 与常数因子 \\(\\ln a\\)。",
+        "2025课本范围提示：不涉及底数与指数同含变量的函数，也不使用双曲函数。"
+      ],
+      "tags": ["高三上", "第28章", "指数函数求导", "自然指数", "链导法"]
+    },
+    {
+      "id": "math-s3-ch28-05",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.5",
+      "title": "洛必达法则",
+      "page": "高三上 P28–P32",
+      "type": "law",
+      "summary": "针对 \\(\\frac{0}{0}\\) 与 \\(\\frac{\\infty}{\\infty}\\) 两种不定式，若 \\(\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}\\) 存在，则原极限等于分子分母分别求导后的极限（适用于 \\(x\\to a\\) 及 \\(x\\to\\pm\\infty\\)）。",
+      "tex": "\\lim_{x\\to a}\\frac{f(x)}{g(x)} = \\lim_{x\\to a}\\frac{f'(x)}{g'(x)} \\quad \\left(\\frac{0}{0},\\; \\frac{\\infty}{\\infty}\\right)",
+      "points": [
+        "每次使用前必须先代入验证是否为 \\(\\frac{0}{0}\\) 或 \\(\\frac{\\infty}{\\infty}\\) 型不定式；非不定式严禁直接求导。",
+        "洛必达法则是“分子分母各自求导”，绝不可对 \\(\\frac{f(x)}{g(x)}\\) 使用商导法则。",
+        "若一次求导后仍为 \\(\\frac{0}{0}\\) 或 \\(\\frac{\\infty}{\\infty}\\)，可连续应用洛必达法则；也可结合 \\(\\lim_{x\\to 0}\\frac{\\sin x}{x}=1\\) 简化计算。",
+        "当 \\(x\\to\\infty\\) 时增长阶数结论：\\(\\lim_{x\\to\\infty}\\frac{\\ln x}{x} = 0\\)，\\(\\lim_{x\\to\\infty}\\frac{x^n}{e^{ax}} = 0\\)（\\(a>0\\)）。",
+        "2025课本范围提示：本节仅正式讲授 \\(\\frac{0}{0}\\) 与 \\(\\frac{\\infty}{\\infty}\\) 型（含直接化分式的 \\(x^2 e^{-x}\\)），不教 \\(1^\\infty, 0^0, \\infty^0\\) 等幂指型。"
+      ],
+      "tags": ["高三上", "第28章", "洛必达法则", "不定式", "极限"]
+    },
+    {
+      "id": "math-s3-ch28-06",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 28,
+      "lessonKey": "数学28",
+      "section": "28.6",
+      "title": "曲线的凹凸性、拐点、渐近线与作图法",
+      "page": "高三上 P32–P44",
+      "type": "definition",
+      "summary": "使用课本术语“上凸”（\\(f''(x)<0\\)，\\(f'(x)\\) 递减）与“下凸”（\\(f''(x)>0\\)，\\(f'(x)\\) 递增）判定凸向及拐点，结合对称性与水平/垂直渐近线按五步法作图。",
+      "tex": "f''(x) < 0 \\Rightarrow \\text{concave downward}, \\quad f''(x) > 0 \\Rightarrow \\text{concave upward}; \\quad y = \\lim_{x\\to\\pm\\infty}f(x)",
+      "points": [
+        "严格对齐 2025 课本中文术语：\\(f''(x) < 0\\) 称为“上凸”（切线在曲线上方）；\\(f''(x) > 0\\) 称为“下凸”（切线在曲线下方）。",
+        "拐点判定：必须满足 \\(f''(a) = 0\\) 且 \\(f''(x)\\) 在 \\(x = a\\) 左右两侧异号；若两侧同号（如 \\(x^4 - 1\\) 在 \\(x=0\\)）则不是拐点。",
+        "渐近线仅考水平渐近线（\\(x\\to\\pm\\infty\\) 时 \\(f(x)\\to b\\) 得 \\(y=b\\)）与垂直渐近线（\\(x\\to a^\\pm\\) 时 \\(f(x)\\to\\pm\\infty\\) 得 \\(x=a\\)），不考斜渐近线。",
+        "作图五步骤：对称性（奇/偶）→ 坐标轴交点 → \\(f'(x)\\) 单调性与极值 → \\(f''(x)\\) 凸向与拐点 → 渐近线。"
+      ],
+      "tags": ["高三上", "第28章", "曲线作图", "上凸下凸", "拐点", "渐近线"]
+    },
+    {
+      "id": "math-s3-ch29-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 29,
+      "lessonKey": "数学29",
+      "section": "29.1",
+      "title": "利用原函数求积分与换元积分法",
+      "page": "高三上 P52–P60",
+      "type": "formula",
+      "summary": "巩固 10 条基本积分公式（含 \\(\\int\\frac{1}{x}\\,dx = \\ln|x|+C\\) 与指数、三角导数逆运算），结合换元积分法推导 \\(\\int\\tan x\\,dx\\) 与 \\(\\int\\sec x\\,dx\\)，并掌握定积分换元必换限与对称区间代换。",
+      "tex": "\\int \\frac{1}{x}\\,dx = \\ln|x| + C, \\quad \\int \\tan x\\,dx = \\ln|\\sec x| + C, \\quad \\int \\sec x\\,dx = \\ln|\\sec x + \\tan x| + C",
+      "points": [
+        "基本积分公式中 \\(\\int\\frac{1}{x}\\,dx = \\ln|x|+C\\) 的绝对值保证结果在 \\(x>0\\) 与 \\(x<0\\) 均成立；\\(\\int a^x\\,dx = \\frac{a^x}{\\ln a}+C\\)。",
+        "定积分换元必须显式转换积分上下限（“当 \\(x = \\cdots\\) 时，\\(u = \\cdots\\)”），并用 \\([F(u)]_a^b\\) 记号求值。",
+        "通过 \\(u = \\sec x + \\tan x\\) 推导出 \\(\\int\\sec x\\,dx = \\ln|\\sec x + \\tan x|+C\\)，是后续三角代换（29.4）与分部积分（29.5）的必备工具。",
+        "对称定积分技巧：利用 \\(\\theta = \\frac{\\pi}{2} - \\alpha\\) 或 \\(\\theta = \\pi - \\alpha\\) 转换被积函数。"
+      ],
+      "tags": ["高三上", "第29章", "基本积分公式", "换元积分法", "定积分换限"]
+    },
+    {
+      "id": "math-s3-ch29-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 29,
+      "lessonKey": "数学29",
+      "section": "29.2",
+      "title": "部分分式积分法",
+      "page": "高三上 P60–P66",
+      "type": "formula",
+      "summary": "将有理函数拆解为简单部分分式再逐项积分：假分式务必先作多项式长除法，真分式按单一次因式、重复一次因式及不可分解二次因式三种情形设待定系数。",
+      "tex": "\\frac{P(x)}{(ax+b)^k} = \\sum_{i=1}^{k}\\frac{A_i}{(ax+b)^i}, \\qquad \\text{irreducible } ax^2+bx+c \\Rightarrow \\frac{Ax+B}{ax^2+bx+c}",
+      "points": [
+        "首要检查分子次数：若分子次数大于或等于分母次数（假分式），必须先用长除法化为“多项式 + 真分式”。",
+        "重因式 \\((ax+b)^k\\) 必须拆成从 1 次到 \\(k\\) 次的 \\(k\\) 项之和，不可漏项；纯高次幂如 \\((x-1)^3\\) 也可直接令 \\(u=x-1\\) 求解。",
+        "不可分解二次因式 \\(ax^2+bx+c\\) 分子设为一次式 \\(Ax+B\\)；2025 课本例题与练习的二次部分分式均通过 \\(\\ln\\) 或代换积分，无需 \\(\\tan^{-1}\\) 公式。",
+        "求待定系数可用“令根代入法”（最快求端项）结合“比较对应项系数法”。"
+      ],
+      "tags": ["高三上", "第29章", "部分分式", "长除法", "有理函数积分"]
+    },
+    {
+      "id": "math-s3-ch29-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 29,
+      "lessonKey": "数学29",
+      "section": "29.3",
+      "title": "三角函数的积分法",
+      "page": "高三上 P67–P78",
+      "type": "formula",
+      "summary": "按被积三角式结构分为三类：一次乘积用积化和差公式；\\(\\sin x, \\cos x\\) 高次幂按奇偶性拆分或半角降幂；\\(\\tan x, \\sec x\\)（及 \\(\\cot x, \\operatorname{cosec} x\\)）幂组合按奇偶性凑 \\(\\sec^2 x\\) 或 \\(\\sec x\\tan x\\)。",
+      "tex": "\\sin^2 x = \\frac{1-\\cos 2x}{2}, \\quad \\cos^2 x = \\frac{1+\\cos 2x}{2}, \\quad \\tan^2 x + 1 = \\sec^2 x, \\quad \\cot^2 x + 1 = \\operatorname{cosec}^2 x",
+      "points": [
+        "积化和差：针对 \\(\\sin\\alpha\\cos\\beta\\)、\\(\\cos\\alpha\\cos\\beta\\)、\\(\\sin\\alpha\\sin\\beta\\) 等一次乘积，化为和差后直接积分。",
+        "\\(\\sin^m x\\cos^n x\\)：若其中至少一个为奇数次，拆出 1 个配合 \\(dx\\)，其余用 \\(\\sin^2 x+\\cos^2 x=1\\) 换元；若全为偶数次，使用半角公式降幂。",
+        "\\(\\tan^m x\\sec^n x\\)：\\(n\\) 为偶数时保留 \\(\\sec^2 x\\,dx\\) 令 \\(u=\\tan x\\)；\\(m\\) 为奇数时保留 \\(\\sec x\\tan x\\,dx\\) 令 \\(u=\\sec x\\)；纯 \\(\\tan^k x\\) 拆出 \\(\\tan^2 x = \\sec^2 x - 1\\) 递降。",
+        "不同解法得到的原函数形式可能不同（如 \\(-\\frac{1}{2}\\cos x\\) 与 \\(\\sin^2\\frac{x}{2}\\)），但彼此仅相差一个积分常数 \\(C\\)。"
+      ],
+      "tags": ["高三上", "第29章", "三角积分", "积化和差", "降幂公式"]
+    },
+    {
+      "id": "math-s3-ch29-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 29,
+      "lessonKey": "数学29",
+      "section": "29.4",
+      "title": "三角代换法",
+      "page": "高三上 P79–P83",
+      "type": "formula",
+      "summary": "针对含有 \\(\\sqrt{a^2-x^2}\\)、\\(\\sqrt{a^2+x^2}\\) 或 \\(\\sqrt{x^2-a^2}\\) 的被积函数，分别作正弦、正切、正割代换消除根号，积分后借助直角三角形将结果还原为 \\(x\\) 的代数或 \\(\\sin^{-1}\\)、\\(\\ln\\) 表达式。",
+      "tex": "\\int \\sqrt{a^2-x^2}\\,dx = \\frac{a^2}{2}\\sin^{-1}\\frac{x}{a} + \\frac{1}{2}x\\sqrt{a^2-x^2} + C, \\qquad \\int \\frac{dx}{\\sqrt{x^2-1}} = \\ln\\left|x + \\sqrt{x^2-1}\\right| + C",
+      "points": [
+        "三大配对：\\(\\sqrt{a^2-x^2} \\Rightarrow x=a\\sin\\theta\\)；\\(\\sqrt{a^2+x^2} \\Rightarrow x=a\\tan\\theta\\)；\\(\\sqrt{x^2-a^2} \\Rightarrow x=a\\sec\\theta\\)。",
+        "若被积函数为 \\(\\sqrt{a^2 - b^2 x^2}\\) 等形式，可设 \\(bx = a\\sin\\theta\\) 或先提出系数 \\(b\\)。",
+        "不定积分必须画直角三角形标出对边、邻边与斜边，把结果中的三角函数精确还原回 \\(x\\)；定积分则可直接换限求值。",
+        "2025课本约定：反三角写为 \\(\\sin^{-1}\\frac{x}{a}\\)（不用 \\(\\arcsin\\)），\\(\\int\\frac{dx}{\\sqrt{x^2-1}}\\) 用对数形式表示，不用双曲函数。"
+      ],
+      "tags": ["高三上", "第29章", "三角代换", "直角三角形还原", "去根号"]
+    },
+    {
+      "id": "math-s3-ch29-05",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 29,
+      "lessonKey": "数学29",
+      "section": "29.5",
+      "title": "分部积分法",
+      "page": "高三上 P84–P91",
+      "type": "formula",
+      "summary": "由乘积求导法则导出 \\(\\int u\\,dv = uv - \\int v\\,du\\)，覆盖单次分部（含 \\(\\ln x\\)）、多次降幂、循环移项（\\(\\int e^x\\sin x\\,dx\\) 与 \\(\\int\\sec^3 x\\,dx\\)）以及三角幂的递推公式。",
+      "tex": "\\int u\\,dv = uv - \\int v\\,du, \\qquad \\int \\sec^3 x\\,dx = \\frac{1}{2}\\sec x\\tan x + \\frac{1}{2}\\ln|\\sec x + \\tan x| + C",
+      "points": [
+        "选取 \\(u\\) 与 \\(dv\\) 的核心目标：使 \\(\\int v\\,du\\) 比原积分更简单。遇 \\(\\ln x\\) 必设 \\(u=\\ln x\\)；遇 \\(x^n e^x\\) 或 \\(x^n\\sin x\\) 应设 \\(u=x^n\\) 逐次降幂。",
+        "循环型积分 \\(\\int e^{ax}\\sin bx\\,dx\\)：连续使用两次分部积分（保持同一类函数作 \\(u\\)），出现原积分后移项求解。",
+        "\\(\\int\\sec^3 x\\,dx\\) 经典技巧：令 \\(u=\\sec x, dv=\\sec^2 x\\,dx\\)，利用 \\(\\tan^2 x = \\sec^2 x - 1\\) 拆分并移项。",
+        "递推公式（\\(n \\ge 2, n\\in\\mathbf{Z}\\)）：\\(\\int\\sin^n x\\,dx = -\\frac{1}{n}\\sin^{n-1}x\\cos x + \\frac{n-1}{n}\\int\\sin^{n-2}x\\,dx\\)（\\(\\cos^n x\\) 同理）。"
+      ],
+      "tags": ["高三上", "第29章", "分部积分法", "循环积分", "递推公式", "sec^3 x"]
+    },
+    {
+      "id": "math-s3-ch30-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 30,
+      "lessonKey": "数学30",
+      "section": "30.1",
+      "title": "微分方程与其解（阶数、通解、特解与代入验证）",
+      "page": "高三上 P96-100",
+      "type": "definition",
+      "summary": "常微分方程只涉及一个自变量，方程中所含导函数的最高阶数称为阶（教材不引入次数 degree）。含独立任意常数的函数族为通解，代入初始条件 \\(y(x_0)=y_0\\) 确定常数后得特解；验证题须先求各阶导数并分别代入左右式证明恒等。",
+      "tex": "F\\left(x, y, \\frac{dy}{dx}, \\dots, \\frac{d^n y}{dx^n}\\right) = 0,\\qquad y(x_0) = y_0",
+      "points": [
+        "判阶只看最高阶导数记号（如 \\(\\left(\\frac{dy}{dx}\\right)^2\\) 仍为一阶，并非二阶）。",
+        "验证给定通解（含二阶方程如 \\(\\frac{d^2y}{dx^2}-9y=0\\)）时，须连续求导后分别代入左式与右式，严禁反推求解。",
+        "教材规定本章仅讨论一阶可分离方程与一阶线性方程的求解，自然对数一律记作 \\(\\ln\\)。"
+      ],
+      "tags": ["微分方程", "阶数", "通解与特解", "初始条件", "代入验证"]
+    },
+    {
+      "id": "math-s3-ch30-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 30,
+      "lessonKey": "数学30",
+      "section": "30.2",
+      "title": "变量可分离的微分方程（分离积分与常数合并）",
+      "page": "高三上 P100-104",
+      "type": "formula",
+      "summary": "能写为 \\(\\frac{dy}{dx}=f(x)g(y)\\) 的方程可用变量分离法化为 \\(\\int \\frac{1}{g(y)}\\,dy = \\int f(x)\\,dx\\) 求解；2025版教材明确不讨论除以 \\(g(y)\\) 产生的丢解问题，且不包含 \\(y=vx\\) 齐次换元。",
+      "tex": "\\frac{dy}{dx} = f(x)g(y) \\implies \\int \\frac{1}{g(y)}\\,dy = \\int f(x)\\,dx + C",
+      "points": [
+        "分离前预处理：分组因式分解（如 \\(1-x-y+xy=(1-x)(1-y)\\)）、拆指数（\\(10^{x+y}=10^x\\cdot 10^y\\)）、倍角化简（\\(1+\\cos 2x = 2\\cos^2 x\\)）。",
+        "有理分式积分遇假分式先拆项，遇 \\(\\frac{1}{y^2-1}\\) 须先做部分分式拆项再积分。",
+        "对数通解 \\(\\ln|y| = h(x) + C\\) 化为显式时记 \\(A = \\pm e^C\\)，即 \\(y = A e^{h(x)}\\)。"
+      ],
+      "tags": ["变量可分离", "部分分式", "常数合并", "因式分解"]
+    },
+    {
+      "id": "math-s3-ch30-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 30,
+      "lessonKey": "数学30",
+      "section": "30.3",
+      "title": "一阶线性微分方程与积分因子法",
+      "page": "高三上 P104-107",
+      "type": "formula",
+      "summary": "一阶线性微分方程须先化为首项系数为 \\(1\\) 的标准形 \\(\\frac{dy}{dx}+P(x)y=Q(x)\\)，算出积分因子 \\(I(x)=e^{\\int P(x)\\,dx}\\)，两边同乘后左边合成为 \\(\\frac{d}{dx}(I(x)y)\\)，再积分并整体除以 \\(I(x)\\)（切勿漏加 \\(+C\\)）。",
+      "tex": "\\frac{dy}{dx} + P(x)y = Q(x),\\quad I(x) = e^{\\int P(x)\\,dx} \\implies \\frac{d}{dx}\\bigl(I(x)y\\bigr) = I(x)Q(x)",
+      "points": [
+        "首项系数不为 \\(1\\)（如 \\(\\sin 2x\\) 或 \\(x^2+1\\)）时，必先整式同除化标准形再读 \\(P(x)\\)（含正负号）。",
+        "若积分因子含绝对值如 \\(e^{\\ln|\\sin x|} = |\\sin x|\\)，教材规范取简式 \\(\\sin x\\) 即可。",
+        "右端积分常结合分部积分法，积分所得 \\(+C\\) 必须放在括号内一起除以 \\(I(x)\\)。"
+      ],
+      "tags": ["一阶线性方程", "标准形", "积分因子", "分部积分"]
+    },
+    {
+      "id": "math-s3-ch30-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 30,
+      "lessonKey": "数学30",
+      "section": "30.4",
+      "title": "一阶常微分方程的应用模型",
+      "page": "高三上 P108-120",
+      "type": "formula",
+      "summary": "涵盖指数增长与放射性衰变（半衰期）、Logistic 有限增长、牛顿冷却定律、牛顿第二定律动力学（线性阻力终端速度、变推力、链式降阶 \\(a=v\\frac{dv}{dr}\\) 求第二宇宙速度、弹簧简谐引导降阶）、化学质量转化、几何切线斜率及 RL 电路 \\(E=Ri+L\\frac{di}{dt}\\)。",
+      "tex": "\\frac{dP}{dt}=kP,\\quad \\frac{dP}{dt}=kP(M-P),\\quad \\frac{d\\theta}{dt}=k(\\theta-\\theta_0),\\quad v\\frac{dv}{dr}=-g\\frac{R^2}{r^2}",
+      "points": [
+        "指数、冷却与 Logistic 模型求参数时，尽量保留精确底数幂（如 \\(\\left(\\frac{1}{2}\\right)^{t/5}\\)），避免过早对 \\(k\\) 舍入。",
+        "Logistic 模型 \\(\\frac{dP}{dt}=kP(M-P)\\) 用部分分式 \\(\\frac{1}{M}\\left(\\frac{1}{P}+\\frac{1}{M-P}\\right)\\) 积分，\\(t\\to\\infty\\) 时趋于上限 \\(M\\)。",
+        "第30章不含混合盐水箱、RC/RLC 电路、正交轨线专题、方向场或欧拉数值法。"
+      ],
+      "tags": ["指数增长", "半衰期", "Logistic模型", "牛顿冷却定律", "第二宇宙速度", "RL电路"]
+    },
+    {
+      "id": "math-s3-ch31-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 31,
+      "lessonKey": "数学31",
+      "section": "31.1",
+      "title": "数学归纳法原理与恒等式证明",
+      "page": "高三上 P124-128",
+      "type": "law",
+      "summary": "第一数学归纳法（含一般起点 \\(n\\ge n_0\\)）严格按五步书写：设命题 \\(P(n)\\) → 奠基步分算 \\(n_0\\) 左/右式 → 假设 \\(n=k\\) 成立 → 递推步从 \\(n=k+1\\) 左式代入假设化至右式 → 总结论；仅考恒等式证明。",
+      "tex": "P(n_0)\\text{ true} \\quad\\land\\quad \\bigl(P(k)\\text{ true} \\Rightarrow P(k+1)\\text{ true}\\bigr) \\implies \\forall n \\ge n_0,\\; P(n)\\text{ true}",
+      "points": [
+        "奠基步必须分开计算左式与右式，严禁直接使用待证等式（循环论证）。",
+        "题型覆盖：代数求和、裂项分式求和、\\(n\\ge 2\\) 连乘积、\\(\\sum\\) 记号、\\(2\\times 2\\) 旋转矩阵幂与三角级数和。",
+        "教材 31.1 不包含强归纳法、整除性归纳及不等式归纳证明。"
+      ],
+      "tags": ["数学归纳法", "恒等式证明", "矩阵幂", "三角求和"]
+    },
+    {
+      "id": "math-s3-ch31-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 31,
+      "lessonKey": "数学31",
+      "section": "31.2",
+      "title": "不等式的证明（作差配方、AM-GM 与平方叠加）",
+      "page": "高三上 P129-133",
+      "type": "formula",
+      "summary": "31.2 教授作差比较与配方法、二元与 \\(n\\) 元算术-几何不等式（AM-GM，含拆项凑定积求最小值）以及任意实数基本式 \\(a^2+b^2\\ge 2ab\\) 三式叠加法（如证 \\(ax+by+cz\\le 1\\)）；不引入柯西不等式或导数法。",
+      "tex": "\\frac{a_1 + a_2 + \\cdots + a_n}{n} \\ge \\sqrt[n]{a_1 a_2 \\cdots a_n}\\quad (a_i > 0),\\qquad a^2 + b^2 \\ge 2ab\\quad (a,b\\in R)",
+      "points": [
+        "AM-GM 必须确保各项全正（\\(a_i>0\\)），且等号成立当且仅当 \\(a_1=a_2=\\cdots=a_n\\)。",
+        "求如 \\(x + \\frac{4}{x^2}\\)（\\(x>0\\)）最值时，把 \\(x\\) 拆成 \\(\\frac{x}{2}+\\frac{x}{2}\\) 凑定积后用三元 AM-GM。",
+        "\\(a^2+b^2\\ge 2ab\\) 对任意实数均成立，三式相加可代替柯西不等式证明 \\(ax+by+cz\\le 1\\)。"
+      ],
+      "tags": ["不等式证明", "AM-GM", "配方法", "作差法", "最值"]
+    },
+    {
+      "id": "math-s3-ch31-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 31,
+      "lessonKey": "数学31",
+      "section": "31.3",
+      "title": "反证法与举反例",
+      "page": "高三上 P133-136",
+      "type": "law",
+      "summary": "反证法先假设原命题不成立，经有效推理导出逻辑矛盾从而证明原命题为真；重点涵盖奇偶矛盾、\\(\\sqrt{2}\\) 无理性、\\(S=\\{x\\mid x>0\\}\\) 无最小数、\\(2^r=5\\) 无有理根，以及用举反例证伪全称命题（不含欧几里得无穷质数证明）。",
+      "tex": "\\sqrt{2} = \\frac{m}{n}\\; (\\gcd(m,n)=1) \\implies m^2=2n^2,\\qquad 2^{p/q}=5 \\implies 2^p=5^q",
+      "points": [
+        "证明 \\(\\sqrt{2}\\) 无理数时必须写明 \\(m, n\\) 互质；证明正数集无最小数 \\(m\\) 时构造 \\(\\frac{m}{2}\\in S\\) 且 \\(\\frac{m}{2}<m\\)。",
+        "全称命题证假只需举一个反例（如 \\(f(x)=|x|\\) 在 \\(x=0\\) 连续不可导、\\(n^2+n+41\\) 取 \\(n=41\\)、\\(A^2=I\\)）。",
+        "存在命题证真只需举一个例子（如 \\(\\sqrt{2}+(-\\sqrt{2})=0\\) 证两无理数之和可为有理数）。"
+      ],
+      "tags": ["反证法", "无理数", "举反例", "全称命题", "存在命题"]
+    },
+    {
+      "id": "math-s3-ch31-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 31,
+      "lessonKey": "数学31",
+      "section": "31.4",
+      "title": "数值方法（一阶近似、牛顿法与梯形法）",
+      "page": "高三上 P137-147",
+      "type": "formula",
+      "summary": "31.4 仅教授三大数值方法：① 函数的一阶近似（\\(\\Delta y\\approx f'(x)\\Delta x\\)，角增量必化弧度）；② 牛顿法（配勘根定理 \\(f(a)f(b)<0\\)，中间步多保留至少一位小数）；③ 梯形法数值积分（不含二分法、不动点法或辛普森法）。",
+      "tex": "f(x_0+\\Delta x)\\approx f(x_0)+f'(x_0)\\Delta x,\\quad x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)},\\quad \\int_a^b f(x)\\,dx\\approx \\frac{b-a}{n}\\left(\\frac{y_0+y_n}{2}+\\sum_{i=1}^{n-1} y_i\\right)",
+      "points": [
+        "一阶近似涉及三角函数时角度增量必须乘 \\(\\frac{\\pi}{180}\\) 化为弧度；切线在曲线上方则高估。",
+        "牛顿法精确至 \\(k\\) 位小数时，中间运算保留至少 \\(k+1\\) 位小数，直到 \\(|x_n-x_{n-1}|<0.5\\times 10^{-k}\\)（如 3 位小数为 \\(0.0005\\)）。",
+        "梯形法仅首尾 \\(y_0, y_n\\) 除以 \\(2\\)；当曲线凹向上（弦在曲线上方）时梯形法结果为高估。"
+      ],
+      "tags": ["一阶近似", "牛顿法", "勘根定理", "梯形法", "数值积分"]
+    },
+    {
+      "id": "math-s3-ch32-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 32,
+      "lessonKey": "数学32",
+      "section": "32.1",
+      "title": "坐标轴的平移（移轴）",
+      "page": "高三下 P4-P6",
+      "type": "formula",
+      "summary": "在保持坐标轴方向和长度单位不变的前提下，将原点从 \\(O(0,0)\\) 移至新原点 \\(O'(h,k)\\)。原坐标系 \\(xOy\\) 与新坐标系 \\(x'O'y'\\) 满足移轴公式 \\(x = h + x',\\; y = k + y'\\)（逆变换为 \\(x' = x - h,\\; y' = y - k\\)）。主要应用于点坐标互求及通过配方法消去无 \\(xy\\) 项二次方程的一次项。",
+      "tex": "\\begin{cases} x = h + x' \\\\ y = k + y' \\end{cases}, \\qquad \\begin{cases} x' = x - h \\\\ y' = y - k \\end{cases}",
+      "points": [
+        "被动变换观点：几何点 \\(P\\) 本身静止不动，改变的是坐标系原点位置。",
+        "原原点 \\(O(0,0)\\) 在新坐标系 \\(x'O'y'\\) 中的坐标为 \\((-h,-k)\\)。",
+        "化简二次方程 \\(Ax^2 + Cy^2 + Dx + Ey + F = 0\\)（无 \\(xy\\) 项）时，先分别对 \\(x,y\\) 配方为 \\(A(x-h)^2 + C(y-k)^2 = K\\)，再移轴至 \\(O'(h,k)\\) 消去一次项。"
+      ],
+      "tags": ["坐标变换", "移轴公式", "配方法", "被动变换"]
+    },
+    {
+      "id": "math-s3-ch32-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 32,
+      "lessonKey": "数学32",
+      "section": "32.2",
+      "title": "坐标系的旋转（转轴）",
+      "page": "高三下 P6-P9",
+      "type": "formula",
+      "summary": "保持原点与长度单位不变，将坐标系绕原点逆时针旋转给定角 \\(\\theta\\)（顺时针为负角），得转轴公式 \\(x = x'\\cos\\theta - y'\\sin\\theta,\\; y = x'\\sin\\theta + y'\\cos\\theta\\)，亦可用圆括号旋转矩阵及其逆矩阵 \\(R^{-1}(\\theta) = R(-\\theta)\\) 互求新旧坐标与化简含 \\(xy\\) 项方程。",
+      "tex": "\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix} \\begin{pmatrix} x' \\\\ y' \\end{pmatrix}, \\qquad \\begin{pmatrix} x' \\\\ y' \\end{pmatrix} = \\begin{pmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}",
+      "points": [
+        "将已知方程变换到新系时，代入正向转轴公式 \\(x = x'\\cos\\theta - y'\\sin\\theta,\\; y = x'\\sin\\theta + y'\\cos\\theta\\)。",
+        "已知原坐标 \\((x,y)\\) 求新坐标 \\((x',y')\\) 时，使用逆旋转矩阵（相当于将转角 \\(\\theta\\) 换成 \\(-\\theta\\)）。",
+        "本教材中旋转角 \\(\\theta\\) 均由题目直接给出或由点落在新轴等几何条件反求，不教待定转角 \\(\\cot 2\\theta\\) 公式及 \\(B^2 - 4AC\\) 判别法。"
+      ],
+      "tags": ["坐标变换", "转轴公式", "旋转矩阵", "逆矩阵"]
+    },
+    {
+      "id": "math-s3-ch33-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 33,
+      "lessonKey": "数学33",
+      "section": "33.1",
+      "title": "曲线的坐标表示（极坐标与参数方程）",
+      "page": "高三下 P14-P22",
+      "type": "definition",
+      "summary": "极坐标系用 \\((r,\\theta)\\) 表示点的位置（允许 \\(r<0\\) 取反向延长线与负角，一点的极坐标不唯一），涵盖圆 \\(r=k\\)、过极点直线 \\(\\theta=\\alpha\\)、圆 \\(r=2a\\cos\\theta\\) 与螺线 \\(r=\\pm 2\\theta\\)。参数方程通过参变量 \\(t\\) 或 \\(\\theta\\) 表达 \\(x=f(t),\\; y=g(t)\\)，通过消去参数化为卡氏方程式并用于求动点轨迹。",
+      "tex": "r = 2a\\cos\\theta; \\qquad \\begin{cases} x = h + r\\cos\\theta \\\\ y = k + r\\sin\\theta \\end{cases}",
+      "points": [
+        "极点可表示为 \\((0,\\theta)\\)（\\(\\theta\\) 为任意角）；当 \\(r < 0\\) 时点在极角 \\(\\theta\\) 射线的反向延长线上。",
+        "圆心在 \\(C(h,k)\\)、半径为 \\(r\\) 的圆之参数方程为 \\(x = h + r\\cos\\theta,\\; y = k + r\\sin\\theta\\)；若圆心在原点则为 \\(x = r\\cos\\theta,\\; y = r\\sin\\theta\\)（教材作圆的参数方程，未列极直坐标互化公式）。",
+        "同一条曲线的参数方程不唯一；消参求卡氏方程时需注意参数取值范围对 \\(x,y\\) 范围的限制。"
+      ],
+      "tags": ["极坐标", "极坐标方程", "参数方程式", "卡氏方程式", "轨迹"]
+    },
+    {
+      "id": "math-s3-ch33-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 33,
+      "lessonKey": "数学33",
+      "section": "33.2",
+      "title": "圆锥曲线的统一定义与离心率分类",
+      "page": "高三下 P23-P28",
+      "type": "definition",
+      "summary": "用不经过圆锥顶点的平面截圆锥面可得圆、椭圆、抛物线与双曲线（不讨论退化情形）。三类圆锥曲线统一定义为动点 \\(P\\) 到定点（焦点 \\(F\\)）的距离 \\(PF\\) 与到定直线（准线 \\(l\\)，不过 \\(F\\)）的距离 \\(PQ\\) 之比为常数离心率 \\(e\\)，按 \\(e = 1\\)、\\(0 < e < 1\\)、\\(e > 1\\) 分类。",
+      "tex": "\\frac{PF}{PQ} = e \\quad (e > 0): \\quad e = 1 \\text{ (parabola)},\\; 0 < e < 1 \\text{ (ellipse)},\\; e > 1 \\text{ (hyperbola)}",
+      "points": [
+        "由 \\(PF = e \\cdot PQ\\) 结合点到直线距离公式，可直接求任意焦点与斜准线下的圆锥曲线方程。",
+        "当 \\(e = 1\\) 时轨迹为抛物线；当 \\(0 < e < 1\\) 时为椭圆；当 \\(e > 1\\) 时为双曲线（注意准线两侧均存在轨迹点）。",
+        "教材仅截不经顶点的圆锥面，不涉及退化圆锥曲线，亦不教一般二次方程 \\(B^2 - 4AC\\) 判别法。"
+      ],
+      "tags": ["圆锥曲线", "焦点", "准线", "离心率"]
+    },
+    {
+      "id": "math-s3-ch33-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 33,
+      "lessonKey": "数学33",
+      "section": "33.3",
+      "title": "抛物线的标准方程、正焦弦与切线光学性质",
+      "page": "高三下 P28-P38",
+      "type": "formula",
+      "summary": "教材统一采用参数 \\(a\\)（不使用 \\(p\\)）表示抛物线标准方程 \\(y^2 = 4ax\\) 与 \\(x^2 = 4ay\\)，正焦弦长为 \\(|4a|\\)（\\(a>0\\) 时为 \\(4a\\)）。涵盖一般二次式配方法平移定顶点、焦点、准线与对称轴，以及利用隐函数求导 \\(\\frac{dy}{dx} = \\frac{2a}{y}\\) 求点切线与法线光学反射性质。",
+      "tex": "y^2 = 4ax \\; [F(a,0),\\; x=-a], \\qquad x^2 = 4ay \\; [F(0,a),\\; y=-a], \\qquad y - y_0 = \\frac{2a}{y_0}(x - x_0)",
+      "points": [
+        "横轴型 \\(y^2 = 4ax\\)：焦点 \\((a,0)\\)，准线 \\(x + a = 0\\)，\\(a>0\\) 开口向右，\\(a<0\\) 开口向左；纵轴型 \\(x^2 = 4ay\\)：焦点 \\((0,a)\\)，准线 \\(y + a = 0\\)，\\(a>0\\) 向上，\\(a<0\\) 向下。",
+        "过焦点且垂直对称轴的弦叫做正焦弦，其端点为 \\((a, \\pm 2a)\\)，正焦弦长等于 \\(|4a|\\)。",
+        "抛物线 \\(y^2 = 4ax\\) 上点 \\(P(x_0, y_0)\\) 的切线交 \\(x\\) 轴于 \\((-x_0, 0)\\)，满足 \\(FS = FP = x_0 + a\\) 与 \\(\\angle FPN = \\angle QPN\\)（平行轴入射光线经反射必过焦点）。"
+      ],
+      "tags": ["抛物线", "标准方程", "正焦弦", "光学性质", "切线"]
+    },
+    {
+      "id": "math-s3-ch33-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 33,
+      "lessonKey": "数学33",
+      "section": "33.4",
+      "title": "椭圆的标准方程、性质与焦半径之和",
+      "page": "高三下 P38-P49",
+      "type": "formula",
+      "summary": "教材以 \\(a > b > 0\\) 为前提，记半焦距为 \\(ae\\)（不引入字母 \\(c\\)），令 \\(b^2 = a^2(1 - e^2)\\) 得横长轴 \\(\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\) 与纵长轴 \\(\\frac{y^2}{a^2} + \\frac{x^2}{b^2} = 1\\) 两种标准方程，并由双准线证明椭圆上任意点到两焦点距离之和恒为定值 \\(2a\\)。",
+      "tex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\; (a>b>0), \\qquad b^2 = a^2(1-e^2), \\qquad e = \\frac{\\sqrt{a^2-b^2}}{a}, \\qquad PF + PF' = 2a",
+      "points": [
+        "判断长轴方向看分母大小：较大分母恒为 \\(a^2\\)，其在 \\(x^2\\) 下焦点为 \\((\\pm ae, 0)\\)、准线为 \\(x = \\pm\\frac{a}{e}\\)；在 \\(y^2\\) 下焦点为 \\((0, \\pm ae)\\)、准线为 \\(y = \\pm\\frac{a}{e}\\)。",
+        "特征关系：\\(ae = \\sqrt{a^2 - b^2}\\)，长轴长 \\(2a\\)，短轴长 \\(2b\\)，中心 \\((0,0)\\)（一般式需先配方平移确定新中心）。",
+        "正文未列入椭圆切线/法线公式及光学反射性质。"
+      ],
+      "tags": ["椭圆", "离心率", "焦半径之和", "准线", "配方法"]
+    },
+    {
+      "id": "math-s3-ch33-05",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 33,
+      "lessonKey": "数学33",
+      "section": "33.5",
+      "title": "双曲线的标准方程、渐近线与直角双曲线",
+      "page": "高三下 P49-P63",
+      "type": "formula",
+      "summary": "双曲线满足 \\(e > 1\\)，令 \\(b^2 = a^2(e^2 - 1)\\)（注意 \\(b\\) 不一定小于 \\(a\\)），半焦距记为 \\(ae = \\sqrt{a^2 + b^2}\\)。实轴方向由平方项正负号决定。重点掌握令右端为 \\(0\\) 因式分解求渐近线、直角双曲线（\\(a = b,\\; e = \\sqrt{2}\\)）及旋转 \\(\\frac{\\pi}{4}\\) 证明 \\(xy = k\\) 为直角双曲线。",
+      "tex": "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 \\; \\left(y = \\pm\\frac{b}{a}x\\right), \\qquad \\frac{y^2}{a^2} - \\frac{x^2}{b^2} = 1 \\; \\left(y = \\pm\\frac{a}{b}x\\right), \\qquad b^2 = a^2(e^2 - 1)",
+      "points": [
+        "\\(\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1\\)：焦点 \\((\\pm ae, 0)\\)，顶点 \\((\\pm a, 0)\\)，准线 \\(x = \\pm\\frac{a}{e}\\)，渐近线 \\(y = \\pm\\frac{b}{a}x\\)。",
+        "\\(\\frac{y^2}{a^2} - \\frac{x^2}{b^2} = 1\\)：焦点 \\((0, \\pm ae)\\)，顶点 \\((0, \\pm a)\\)，准线 \\(y = \\pm\\frac{a}{e}\\)，渐近线 \\(y = \\pm\\frac{a}{b}x\\)（斜率切勿与横轴型混淆）。",
+        "直角双曲线两渐近线垂直，必有 \\(a = b\\) 且 \\(e = \\sqrt{2}\\)；逆时针转轴 \\(\\frac{\\pi}{4}\\) 可将 \\(xy = k\\) 化为 \\((x')^2 - (y')^2 = 2k\\)。正文不教双曲线切线公式。"
+      ],
+      "tags": ["双曲线", "渐近线", "直角双曲线", "离心率", "旋转证明"]
+    },
+    {
+      "id": "math-s3-ch34-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 34,
+      "lessonKey": "数学34",
+      "section": "34.1",
+      "title": "复数概念、实虚部、幂周期与分母实数化",
+      "page": "高三下 P68–76",
+      "type": "definition",
+      "summary": "定义虚数单位 \\(i^2 = -1\\) 与复数代数式 \\(z = a + bi\\)（\\(a, b \\in \\boldsymbol{R}\\)），明确虚部 \\(b\\) 不含 \\(i\\)、纯虚数双条件（\\(a=0, b\\ne 0\\)）、\\(i\\) 的 4 周期幂律以及共轭分母实数化除法。",
+      "tex": "i^2 = -1, \\quad z = a + bi, \\quad \\overline{z} = a - bi, \\quad z\\overline{z} = a^2 + b^2, \\quad \\frac{a+bi}{c+di} = \\frac{(a+bi)(c-di)}{c^2 + d^2}",
+      "points": [
+        "\\(\\operatorname{Re}(a+bi) = a\\)，\\(\\operatorname{Im}(a+bi) = b\\)（虚部是实数，不含 \\(i\\)）；纯虚数必须满足 \\(a=0\\) 且 \\(b\\ne 0\\)。",
+        "复数相等 \\(a+bi = c+di \\iff a=c\\) 且 \\(b=d\\)（前提 \\(a,b,c,d \\in \\boldsymbol{R}\\)）。",
+        "\\(i^{4n}=1,\\; i^{4n+1}=i,\\; i^{4n+2}=-1,\\; i^{4n+3}=-i\\)，任意连续四项幂和为 \\(0\\)。",
+        "除法用分母共轭 \\(c - di\\) 实数化，分母为 \\(c^2 + d^2\\)；含 \\(z, \\overline{z}\\) 方程设 \\(z = x + yi\\) 求解。"
+      ],
+      "tags": ["复数", "虚数单位", "共轭复数", "分母实数化", "幂周期"]
+    },
+    {
+      "id": "math-s3-ch34-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 34,
+      "lessonKey": "数学34",
+      "section": "34.2",
+      "title": "复平面（雅根图）、模、幅角主值与代数轨迹化简",
+      "page": "高三下 P76–84",
+      "type": "definition",
+      "summary": "在雅根图上以点 \\(P(x,y)\\) 与向量 \\(\\underline{z} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\) 表示复数，严格界定幅角主值 \\(-\\pi < \\operatorname{Arg} z \\le \\pi\\)，并通过设 \\(z = x + yi\\) 将复数轨迹方程化为直角坐标方程识别曲线。",
+      "tex": "|z| = \\sqrt{x^2 + y^2}, \\quad |z|^2 = z\\overline{z}, \\quad -\\pi < \\operatorname{Arg} z \\le \\pi, \\quad \\arg z = \\operatorname{Arg} z + 2k\\pi \\; (k \\in \\boldsymbol{Z})",
+      "points": [
+        "求主值不可直接套 \\(\\tan^{-1}\\frac{y}{x}\\)，须先画象限草图，用参考角 \\(\\alpha = \\tan^{-1}\\frac{|y|}{|x|}\\) 定 \\((-\\pi, \\pi]\\) 内的角度。",
+        "复平面射线与扇形区域作图时，原点 \\(z=0\\) 必须画空心圆，含等号边界画实线，不含等号画虚线。",
+        "求轨迹（圆、椭圆、双曲线或直线）统一设 \\(z = x + yi\\) 代数消去 \\(i\\) 化为直角坐标方程后再识别。"
+      ],
+      "tags": ["雅根图", "模", "幅角主值", "复平面区域", "轨迹方程"]
+    },
+    {
+      "id": "math-s3-ch34-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 34,
+      "lessonKey": "数学34",
+      "section": "34.3",
+      "title": "复数的完整三角函数式、标准化与乘除法则",
+      "page": "高三下 P85–92",
+      "type": "formula",
+      "summary": "统一采用完整三角函数式 \\(z = r(\\cos\\theta + i\\sin\\theta)\\)（不使用 \\(\\operatorname{cis}\\theta\\) 或指数式），掌握非标准三角式化归及“模相乘（除）、幅角相加（减）”的乘除法则。",
+      "tex": "z = r(\\cos\\theta + i\\sin\\theta), \\quad z_1 z_2 = r_1 r_2[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)], \\quad \\frac{z_1}{z_2} = \\frac{r_1}{r_2}[\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)]",
+      "points": [
+        "互化公式 \\(x = r\\cos\\theta,\\; y = r\\sin\\theta\\)；只写三角函数式时幅角不必强求主值，但求主值时须调回 \\((-\\pi, \\pi]\\)。",
+        "非标准式先标准化：\\(r(\\cos\\theta - i\\sin\\theta)\\) 变为 \\(-\\theta\\)；\\(-r(\\cos\\theta+i\\sin\\theta)\\) 幅角加减 \\(\\pi\\)；\\(r(\\sin\\theta+i\\cos\\theta)\\) 用 \\(\\frac{\\pi}{2}-\\theta\\)。",
+        "乘除运算前务必确保两因子皆为 \\(r \\ge 0\\) 与 \\(\\cos\\theta + i\\sin\\theta\\) 的同角标准格式。"
+      ],
+      "tags": ["三角函数式", "非标准式化简", "复数乘法", "复数除法"]
+    },
+    {
+      "id": "math-s3-ch34-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 34,
+      "lessonKey": "数学34",
+      "section": "34.4",
+      "title": "棣美弗定理、倍角恒等式与复数 n 次方根",
+      "page": "高三下 P92–98",
+      "type": "law",
+      "summary": "掌握适用全部整数 \\(n \\in \\boldsymbol{Z}\\) 的棣美弗定理、\\(z^n + z^{-n} = 2\\cos n\\theta\\)、二项展开推导 \\(\\cos n\\theta\\) 与 \\(\\sin n\\theta\\) 倍角公式，以及复数 \\(n\\) 次方根在圆周上的正 \\(n\\) 边形分布。",
+      "tex": "[r(\\cos\\theta+i\\sin\\theta)]^n = r^n(\\cos n\\theta+i\\sin n\\theta) \\; (n \\in \\boldsymbol{Z}), \\qquad w_k = \\sqrt[n]{r}\\left(\\cos\\frac{\\theta+2k\\pi}{n}+i\\sin\\frac{\\theta+2k\\pi}{n}\\right) \\; (k = 0, 1, \\dots, n-1)",
+      "points": [
+        "使 \\(z^n\\) 为实数等价于 \\(\\sin n\\theta = 0\\)；为纯虚数等价于 \\(\\cos n\\theta = 0\\)（\\(r \\ne 0\\)）。",
+        "用棣美弗定理与二项式定理比较实虚部推导 \\(\\cos n\\theta, \\sin n\\theta\\) 倍角公式（教材不教降幂公式）。",
+        "求 \\(n\\) 次方根必取 \\(k = 0, 1, \\dots, n-1\\)，全部 \\(n\\) 个根均匀分布在半径 \\(\\sqrt[n]{r}\\) 的圆上，相邻幅角差 \\(\\frac{2\\pi}{n}\\)。"
+      ],
+      "tags": ["棣美弗定理", "倍角公式", "复数开方", "正多边形分布"]
+    },
+    {
+      "id": "math-s3-ch34-05",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 34,
+      "lessonKey": "数学34",
+      "section": "34.5",
+      "title": "代数基本定理、重根导数判别与虚根共轭降次",
+      "page": "高三下 P98–102",
+      "type": "law",
+      "summary": "阐明一元 \\(n\\) 次方程在复数集 \\(\\boldsymbol{C}\\) 内恰有 \\(n\\) 个根（计重数），利用导数判定 \\(m\\) 重根并求参数，以及运用实系数方程虚根共轭成对定理配对二次因式配合长除法降次。",
+      "tex": "f(x_0) = f'(x_0) = \\dots = f^{(m-1)}(x_0) = 0 \\; (f^{(m)}(x_0) \\ne 0), \\qquad [x-(a+bi)][x-(a-bi)] = x^2 - 2ax + (a^2 + b^2)",
+      "points": [
+        "一元 \\(n\\) 次方程在 \\(\\boldsymbol{C}\\) 内有且只有 \\(n\\) 个根，可因式分解为 \\(a_n(x-x_1)\\cdots(x-x_n)\\)。",
+        "\\(x_0\\) 为 \\(m\\) 重根时，原式及前 \\(m-1\\) 阶导数在 \\(x_0\\) 处皆为零，第 \\(m\\) 阶导数不为零。",
+        "使用虚根共轭成对定理前必须先确认“全部系数为实数”；若含未定非实参数，先代根求参再用一次因式长除。"
+      ],
+      "tags": ["代数基本定理", "重根", "实系数", "共轭虚根", "多项式长除法"]
+    },
+    {
+      "id": "math-s3-ch35-01",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 35,
+      "lessonKey": "数学35",
+      "section": "35.1",
+      "title": "右手空间直角坐标系与空间距离公式",
+      "page": "高三下 P108–111",
+      "type": "definition",
+      "summary": "依据右手定则建立三维直角坐标系，掌握空间点在坐标轴与坐标平面上的坐标特征，并由长方体对角线与毕氏定理推得空间两点距离及点到轴/面距离公式。",
+      "tex": "AB = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}, \\qquad d_x = \\sqrt{y_0^2 + z_0^2}, \\quad d_y = \\sqrt{x_0^2 + z_0^2}, \\quad d_z = \\sqrt{x_0^2 + y_0^2}",
+      "points": [
+        "右手定则：四指从正 \\(x\\) 轴转向正 \\(y\\) 轴，大拇指指向正 \\(z\\) 轴。",
+        "\\(x\\) 轴上 \\(y=0, z=0\\)，\\(xy\\) 平面上 \\(z=0\\)；点 \\((x_0, y_0, z_0)\\) 到 \\(xy\\) 面距离为 \\(|z_0|\\)。",
+        "列等距方程 \\(PA = PB\\) 或判直角三角形时，直接比较距离平方去根号。"
+      ],
+      "tags": ["空间直角坐标系", "右手定则", "空间距离", "长方体坐标"]
+    },
+    {
+      "id": "math-s3-ch35-02",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 35,
+      "lessonKey": "数学35",
+      "section": "35.2",
+      "title": "空间向量表示、单位向量、分比公式与三点共线",
+      "page": "高三下 P112–118",
+      "type": "formula",
+      "summary": "规范空间向量的基向量 \\(\\underline{i}, \\underline{j}, \\underline{k}\\) 与列向量表示，掌握单位向量、两点向量 \\(\\overrightarrow{PQ} = \\overrightarrow{OQ} - \\overrightarrow{OP}\\)、线段内分与外分公式及三点共线判定。",
+      "tex": "\\underline{a} = x\\underline{i} + y\\underline{j} + z\\underline{k} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}, \\quad \\hat{\\underline{a}} = \\frac{\\underline{a}}{|\\underline{a}|}, \\quad \\overrightarrow{OP}_{\\mathrm{in}} = \\frac{m\\overrightarrow{OB} + n\\overrightarrow{OA}}{m + n}, \\quad \\overrightarrow{OP}_{\\mathrm{out}} = \\frac{m\\overrightarrow{OB} - n\\overrightarrow{OA}}{m - n}",
+      "points": [
+        "教材用小写下划线 \\(\\underline{a}\\) 或列向量表示向量，横排三元组 \\(P(x, y, z)\\) 专用于空间点。",
+        "同向单位向量为 \\(\\frac{\\underline{a}}{|\\underline{a}|}\\)；反向且长为 \\(L\\) 的向量为 \\(-L\\frac{\\underline{a}}{|\\underline{a}|}\\)。",
+        "三点 \\(A, B, C\\) 共线 \\(\\iff\\) 存在常数 \\(k \\ne 0\\) 使 \\(\\overrightarrow{AB} = k\\overrightarrow{AC}\\)。"
+      ],
+      "tags": ["空间向量", "列向量", "单位向量", "分比公式", "三点共线"]
+    },
+    {
+      "id": "math-s3-ch35-03",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 35,
+      "lessonKey": "数学35",
+      "section": "35.3",
+      "title": "向量的内积（夹角、垂直、投影与功）",
+      "page": "高三下 P118–127",
+      "type": "formula",
+      "summary": "定义空间向量内积 \\(\\underline{a}\\cdot\\underline{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = |\\underline{a}||\\underline{b}|\\cos\\theta\\)，解决角度制夹角（保留两位小数）、正交垂直判别、向量投影 \\(\\operatorname{proj}_{\\underline{u}}\\underline{a}\\) 及恒力做功 \\(W = \\overrightarrow{F}\\cdot\\underline{d}\\)。",
+      "tex": "\\underline{a}\\cdot\\underline{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = |\\underline{a}||\\underline{b}|\\cos\\theta \\; (0^\\circ \\le \\theta \\le 180^\\circ), \\quad \\operatorname{proj}_{\\underline{u}}\\underline{a} = \\frac{\\underline{a}\\cdot\\underline{u}}{|\\underline{u}|^2}\\underline{u}, \\quad W = \\overrightarrow{F}\\cdot\\underline{d}",
+      "points": [
+        "算夹角必须先平移令两向量“起点重合”（如 \\(\\overrightarrow{AB}\\) 与 \\(\\overrightarrow{BC}\\) 夹角为外角 \\(180^\\circ - B\\)）。",
+        "非零向量 \\(\\underline{a}\\perp\\underline{b} \\iff \\underline{a}\\cdot\\underline{b}=0\\)；展开模长平方用 \\(|\\underline{a}\\pm\\underline{b}|^2 = |\\underline{a}|^2 \\pm 2\\underline{a}\\cdot\\underline{b} + |\\underline{b}|^2\\)。",
+        "投影向量结果是向量，投影长度 \\(\\frac{|\\underline{a}\\cdot\\underline{u}|}{|\\underline{u}|}\\) 取非负纯量。"
+      ],
+      "tags": ["向量内积", "夹角", "正交", "向量投影", "做功"]
+    },
+    {
+      "id": "math-s3-ch35-04",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 35,
+      "lessonKey": "数学35",
+      "section": "35.4",
+      "title": "向量的外积（三阶行列式、右手定则与面积）",
+      "page": "高三下 P127–132",
+      "type": "formula",
+      "summary": "利用三阶行列式定义向量外积 \\(\\underline{a}\\times\\underline{b}\\)，掌握其同时垂直于两向量、反交换律、右手定则、外积为零判平行，以及平行四边形面积 \\(|\\overrightarrow{PQ}\\times\\overrightarrow{PS}|\\) 与三角形面积公式。",
+      "tex": "\\underline{a}\\times\\underline{b} = \\begin{vmatrix} \\underline{i} & \\underline{j} & \\underline{k} \\\\ a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\end{vmatrix}, \\quad |\\underline{a}\\times\\underline{b}| = |\\underline{a}||\\underline{b}|\\sin\\theta, \\quad S_{PQRS} = |\\overrightarrow{PQ}\\times\\overrightarrow{PS}|, \\quad S_{\\triangle ABC} = \\frac{1}{2}|\\overrightarrow{AB}\\times\\overrightarrow{AC}|",
+      "points": [
+        "展开三阶行列式时 \\(\\underline{j}\\) 分量前务必加负号；可用 \\(\\underline{a}\\cdot(\\underline{a}\\times\\underline{b}) = 0\\) 秒验对错。",
+        "反交换律 \\(\\underline{b}\\times\\underline{a} = -(\\underline{a}\\times\\underline{b})\\)；非零向量平行 \\(\\iff \\underline{a}\\times\\underline{b} = \\underline{0}\\)。",
+        "求面积必须取共起点的两条邻边作外积，且三角形别忘乘以 \\(\\frac{1}{2}\\)。"
+      ],
+      "tags": ["向量外积", "三阶行列式", "右手定则", "平行四边形面积"]
+    },
+    {
+      "id": "math-s3-ch35-05",
+      "bookId": "sm3-advmaths-2025",
+      "shortTitle": "高数三",
+      "subject": "数学",
+      "chapter": 35,
+      "lessonKey": "数学35",
+      "section": "35.5",
+      "title": "空间直线的参数与对称式及平面标量方程",
+      "page": "高三下 P132–145",
+      "type": "formula",
+      "summary": "由方向向量建立直线参数方程式与消参对称式（方向分量非零），由法向量建立平面方程 \\(ax+by+cz=d\\)，覆盖三点/线点定平面、平行垂直判定、线面交点、四点共面及消元设参法求两平面交线。",
+      "tex": "\\begin{cases} x = x_0 + t v_1 \\\\ y = y_0 + t v_2 \\\\ z = z_0 + t v_3 \\end{cases}, \\qquad \\frac{x - x_0}{v_1} = \\frac{y - y_0}{v_2} = \\frac{z - z_0}{v_3}, \\qquad ax + by + cz = d",
+      "points": [
+        "直线参数式不唯一；方向向量有零分量时不写对称式；读取对称式前先化分子系数为 \\(+1\\)。",
+        "三点定平面 \\(\\underline{n} = \\overrightarrow{AB}\\times\\overrightarrow{AC}\\)；线点定平面取线上一点 \\(Q\\) 算 \\(\\underline{n} = \\underline{v}\\times\\overrightarrow{QP}\\)。",
+        "两平面平行 \\(\\underline{n}_1 \\parallel \\underline{n}_2\\)、垂直 \\(\\underline{n}_1\\cdot\\underline{n}_2 = 0\\)；两平面交线先消元再设 \\(z = t\\)；四点共面先三点定面再验第四点。"
+      ],
+      "tags": ["空间直线", "参数方程式", "平面方程式", "法向量", "消元设参法", "四点共面"]
+    }
+  ]
+}

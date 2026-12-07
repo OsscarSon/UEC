@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#147d6b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#0f172a">第35章核心图解（一）：右手坐标系、向量内积投影与外积面积</text>
+  <line x1="20" y1="44" x2="860" y2="44" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel -->
+  <rect x="18" y="52" width="414" height="370" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="225" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">一、右手空间坐标系与向量内积投影</text>
+
+  <!-- Right-hand 3D axes at O(150, 210) -->
+  <line x1="150" y1="210" x2="150" y2="96" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="150" y1="210" x2="365" y2="210" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="150" y1="210" x2="72" y2="266" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="158" y="102" font-family="Cambria Math, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">+z (<tspan text-decoration="underline">k</tspan>)</text>
+  <text x="366" y="226" text-anchor="end" font-family="Cambria Math, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">+y (<tspan text-decoration="underline">j</tspan>)</text>
+  <text x="58" y="274" font-family="Cambria Math, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">+x (<tspan text-decoration="underline">i</tspan>)</text>
+  <text x="136" y="208" text-anchor="end" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#0f172a">O</text>
+
+  <!-- Vector u and vector a, plus projection -->
+  <line x1="150" y1="210" x2="335" y2="192" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="342" y="190" font-family="Cambria Math, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8" text-decoration="underline">u</text>
+
+  <line x1="150" y1="210" x2="255" y2="125" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="262" y="122" font-family="Cambria Math, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" text-decoration="underline">a</text>
+
+  <!-- Perpendicular drop to foot H(262, 199) -->
+  <line x1="255" y1="125" x2="262" y2="199" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 254 200 L 253 192 L 261 191" fill="none" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="150" y1="210" x2="259" y2="199" stroke="#147d6b" stroke-width="3.2" marker-end="url(#arr-teal)"/>
+  <circle cx="262" cy="199" r="3" fill="#0f172a"/>
+  <text x="230" y="232" text-anchor="middle" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#147d6b">proj<tspan baseline-shift="sub" font-size="8.5" text-decoration="underline">u</tspan> <tspan text-decoration="underline">a</tspan></text>
+
+  <!-- Angle arc -->
+  <path d="M 185 206 A 35 35 0 0 0 177 188" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="190" y="191" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#dc2626">θ</text>
+
+  <!-- Left Bottom Box -->
+  <rect x="30" y="286" width="390" height="124" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="42" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#1e3a8a">• 右手定则：右手四指从 +x 转向 +y，大拇指指向 +z</text>
+  <text x="42" y="332" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#dc2626">• 内积（纯量）：<tspan text-decoration="underline">a</tspan> · <tspan text-decoration="underline">b</tspan> = a₁b₁ + a₂b₂ + a₃b₃ = |<tspan text-decoration="underline">a</tspan>||<tspan text-decoration="underline">b</tspan>|cosθ</text>
+  <text x="42" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#1e3a8a">• 判别（0° ≤ θ ≤ 180°）：垂直 ⇔ <tspan text-decoration="underline">a</tspan>·<tspan text-decoration="underline">b</tspan> = 0 | 平行 ⇔ <tspan text-decoration="underline">a</tspan>·<tspan text-decoration="underline">b</tspan> = ±|<tspan text-decoration="underline">a</tspan>||<tspan text-decoration="underline">b</tspan>|</text>
+  <text x="42" y="380" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">• 投影：proj<tspan baseline-shift="sub" font-size="8.5" text-decoration="underline">u</tspan> <tspan text-decoration="underline">a</tspan> = [(<tspan text-decoration="underline">a</tspan>·<tspan text-decoration="underline">u</tspan>) / |<tspan text-decoration="underline">u</tspan>|²] <tspan text-decoration="underline">u</tspan>  （做功 W = F⃗ · <tspan text-decoration="underline">d</tspan>）</text>
+  <text x="42" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">注：求夹角必须先令两向量“起点重合”（三角形内/外角易错！）</text>
+
+  <!-- Right Panel -->
+  <rect x="448" y="52" width="414" height="370" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="655" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#147d6b">二、向量外积 <tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>、右手定则与平行四边形面积</text>
+
+  <!-- Parallelogram spanned by a and b from O(540, 232) -->
+  <polygon points="540,232 705,224 775,172 610,180" fill="#ecfdf5" stroke="#147d6b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="540" y1="232" x2="701" y2="224" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <line x1="540" y1="232" x2="607" y2="182" stroke="#147d6b" stroke-width="2.4" marker-end="url(#arr-teal)"/>
+
+  <text x="632" y="246" font-family="Cambria Math, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8" text-decoration="underline">a</text>
+  <text x="564" y="198" font-family="Cambria Math, sans-serif" font-size="12.5" font-weight="700" fill="#147d6b" text-decoration="underline">b</text>
+  <text x="664" y="207" text-anchor="middle" font-family="PingFang SC, Cambria Math, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">面积 = |<tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>|</text>
+
+  <!-- Angle arc theta -->
+  <path d="M 578 230 A 38 38 0 0 0 568 211" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="583" y="220" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#dc2626">θ</text>
+
+  <!-- Normal cross product vector a x b -->
+  <line x1="540" y1="232" x2="540" y2="104" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#arr-purple)"/>
+  <path d="M 540 220 L 552 219.4 L 552 231.4" fill="none" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="550" y="114" font-family="Cambria Math, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#7c3aed"><tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>（⊥ <tspan text-decoration="underline">a</tspan> 且 ⊥ <tspan text-decoration="underline">b</tspan>）</text>
+
+  <!-- Right-hand curl -->
+  <path d="M 556 144 C 572 152, 560 166, 532 162 C 514 159, 514 146, 528 142" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <text x="576" y="158" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">右手从 <tspan text-decoration="underline">a</tspan> 握向 <tspan text-decoration="underline">b</tspan></text>
+
+  <!-- Opposite b x a -->
+  <line x1="540" y1="232" x2="540" y2="270" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arr-dark)"/>
+  <text x="550" y="272" font-family="Cambria Math, sans-serif" font-size="10.5" font-weight="700" fill="#475569"><tspan text-decoration="underline">b</tspan> × <tspan text-decoration="underline">a</tspan> = -(<tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>)</text>
+
+  <!-- Right Bottom Box -->
+  <rect x="460" y="286" width="390" height="124" rx="6" fill="#ecfdf5" stroke="#147d6b" stroke-width="1"/>
+  <text x="472" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">• 三阶行列式定义：<tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan> = |<tspan text-decoration="underline">i</tspan>  <tspan text-decoration="underline">j</tspan>  <tspan text-decoration="underline">k</tspan> ; a₁ a₂ a₃ ; b₁ b₂ b₃|（向量！）</text>
+  <text x="472" y="332" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#7c3aed">• 反交换与平行：<tspan text-decoration="underline">b</tspan> × <tspan text-decoration="underline">a</tspan> = -(<tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>)  |  <tspan text-decoration="underline">a</tspan> // <tspan text-decoration="underline">b</tspan> ⇔ <tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan> = <tspan text-decoration="underline">0</tspan></text>
+  <text x="472" y="356" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#1d4ed8">• 大小与平行四边形面积：|<tspan text-decoration="underline">a</tspan> × <tspan text-decoration="underline">b</tspan>| = |<tspan text-decoration="underline">a</tspan>||<tspan text-decoration="underline">b</tspan>|sinθ（0° ≤ θ ≤ 180°）</text>
+  <text x="472" y="380" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">• 三角形面积：S(△ABC) = (1/2) |AB⃗ × AC⃗|</text>
+  <text x="472" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">基向量循环：<tspan text-decoration="underline">i</tspan> × <tspan text-decoration="underline">j</tspan> = <tspan text-decoration="underline">k</tspan>，<tspan text-decoration="underline">j</tspan> × <tspan text-decoration="underline">k</tspan> = <tspan text-decoration="underline">i</tspan>，<tspan text-decoration="underline">k</tspan> × <tspan text-decoration="underline">i</tspan> = <tspan text-decoration="underline">j</tspan>（逆序取负）</text>
+</svg>

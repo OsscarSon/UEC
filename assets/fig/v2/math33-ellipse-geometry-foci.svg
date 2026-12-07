@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="430" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="414" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">第33章核心图解（二）：椭圆标准方程、焦距 ae 与距离之和 2a（33.4）</text>
+  <line x1="20" y1="42" x2="860" y2="42" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Panel: Horizontal Major Axis Ellipse -->
+  <rect x="18" y="52" width="446" height="358" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="241" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">一、横长轴椭圆 x²/a² + y²/b² = 1 (a &gt; b &gt; 0)</text>
+
+  <!-- Center O(241, 180), a = 125, b = 75, ae = 100, a/e = 156.25 -->
+  <!-- Directrices x = 84.75 and x = 397.25 -->
+  <line x1="84.75" y1="88" x2="84.75" y2="274" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <line x1="397.25" y1="88" x2="397.25" y2="274" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="84.75" y="287" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#475569">x = -a/e</text>
+  <text x="397.25" y="287" text-anchor="middle" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#475569">x = a/e</text>
+
+  <!-- Axes -->
+  <line x1="48" y1="180" x2="432" y2="180" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <line x1="241" y1="278" x2="241" y2="84" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="438" y="184" font-family="Cambria Math, serif" font-size="12.5" font-weight="700" fill="#0f172a">x</text>
+  <text x="246" y="88" font-family="Cambria Math, serif" font-size="12.5" font-weight="700" fill="#0f172a">y</text>
+
+  <!-- Ellipse -->
+  <ellipse cx="241" cy="180" rx="125" ry="75" fill="#eff6ff" fill-opacity="0.45" stroke="#1d4ed8" stroke-width="2.5"/>
+
+  <!-- Characteristic right triangle O - F(341, 180) - B(241, 105) -->
+  <line x1="341" y1="180" x2="241" y2="105" stroke="#0f766e" stroke-width="2"/>
+  <text x="298" y="138" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#0f766e">a</text>
+  <text x="232" y="148" text-anchor="end" font-family="Cambria Math, serif" font-size="12" font-weight="700" fill="#0f172a">b</text>
+  <text x="291" y="195" text-anchor="middle" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#dc2626">ae</text>
+
+  <!-- Point P on upper-left quadrant: theta = 128 deg -> x = 241 - 77.0 = 164, y = 180 - 59.1 = 120.9 -->
+  <line x1="164" y1="120.9" x2="141" y2="180" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="164" y1="120.9" x2="341" y2="180" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="164" cy="120.9" r="4.2" fill="#dc2626"/>
+  <text x="155" y="114" text-anchor="end" font-family="Cambria Math, serif" font-size="11.5" font-weight="700" fill="#dc2626">P(x₀, y₀)</text>
+
+  <!-- Foci F'(-ae,0) at (141,180) and F(ae,0) at (341,180) -->
+  <circle cx="141" cy="180" r="4.2" fill="#dc2626"/>
+  <circle cx="341" cy="180" r="4.2" fill="#dc2626"/>
+  <text x="141" y="196" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#dc2626">F'(-ae, 0)</text>
+  <text x="341" y="196" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#dc2626">F(ae, 0)</text>
+
+  <!-- Vertices -->
+  <circle cx="116" cy="180" r="3" fill="#1d4ed8"/>
+  <circle cx="366" cy="180" r="3" fill="#1d4ed8"/>
+  <circle cx="241" cy="105" r="3" fill="#1d4ed8"/>
+  <circle cx="241" cy="255" r="3" fill="#1d4ed8"/>
+  <text x="120" y="172" text-anchor="start" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">(-a, 0)</text>
+  <text x="362" y="172" text-anchor="end" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">(a, 0)</text>
+  <text x="247" y="102" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#1d4ed8">B(0, b)</text>
+
+  <!-- Bottom note Left -->
+  <rect x="30" y="298" width="422" height="100" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="44" y="318" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">核心几何关系（教材记半焦距为 ae，不引入字母 c）</text>
+  <text x="44" y="339" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">• 特征直角三角形：b² + (ae)² = a² ⇒ b² = a²(1 - e²)</text>
+  <text x="44" y="359" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#dc2626">• 离心率与焦距：e = √(a² - b²) / a (0 &lt; e &lt; 1)，ae = √(a² - b²)</text>
+  <text x="44" y="379" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">• 第二定义焦半径之和：PF + PF' = e(a/e - x₀) + e(x₀ + a/e) = 2a</text>
+
+  <!-- Right Panel: Vertical Major Axis + Comparison Table -->
+  <rect x="480" y="52" width="382" height="358" fill="#f8fbfa" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="671" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#0f766e">二、纵长轴椭圆与两型速辨（谁分母大，长轴就在谁）</text>
+
+  <!-- Vertical Ellipse centered at (585, 178), ry=80, rx=48, ae=64, a/e=100 -->
+  <line x1="518" y1="178" x2="652" y2="178" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <line x1="585" y1="274" x2="585" y2="86" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <ellipse cx="585" cy="178" rx="48" ry="80" fill="#ecfdf5" fill-opacity="0.5" stroke="#0f766e" stroke-width="2.3"/>
+  <circle cx="585" cy="114" r="3.8" fill="#dc2626"/>
+  <circle cx="585" cy="242" r="3.8" fill="#dc2626"/>
+  <text x="593" y="118" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">(0, ae)</text>
+  <text x="593" y="246" font-family="Cambria Math, serif" font-size="10.5" font-weight="700" fill="#dc2626">(0, -ae)</text>
+  <line x1="524" y1="88" x2="646" y2="88" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="524" y1="268" x2="646" y2="268" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="650" y="92" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#475569">y = a/e</text>
+  <text x="650" y="272" font-family="Cambria Math, serif" font-size="10" font-weight="700" fill="#475569">y = -a/e</text>
+
+  <!-- Right Side Comparison Box -->
+  <rect x="688" y="96" width="162" height="176" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="769" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">y²/a² + x²/b² = 1</text>
+  <text x="769" y="133" text-anchor="middle" font-family="Cambria Math, serif" font-size="11" font-weight="700" fill="#475569">(a &gt; b &gt; 0)</text>
+  <line x1="698" y1="142" x2="840" y2="142" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="698" y="160" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" fill="#0f172a">• 焦点：(0, ±ae)</text>
+  <text x="698" y="180" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" fill="#0f172a">• 顶点：(0, ±a), (±b, 0)</text>
+  <text x="698" y="200" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" fill="#0f172a">• 准线：y = ±a/e</text>
+  <text x="698" y="220" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" fill="#0f172a">• 长轴 2a，短轴 2b</text>
+  <text x="698" y="242" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">• 判焦点：看大数 a²</text>
+  <text x="708" y="258" font-family="PingFang SC, Cambria Math, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">在 x² 下还是 y² 下！</text>
+
+  <!-- Bottom note Right -->
+  <rect x="492" y="298" width="358" height="100" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.1"/>
+  <text x="506" y="318" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#991b1b">统考避坑提示</text>
+  <text x="506" y="339" font-family="PingFang SC, Cambria Math, sans-serif" font-size="11" fill="#7f1d1d">1. 永远先保证 a &gt; b &gt; 0，较大分母才是 a²，不要死背 x² 下就是 a²！</text>
+  <text x="506" y="359" font-family="PingFang SC, Cambria Math, sans-serif" font-size="11" fill="#7f1d1d">2. 若非标准中心 (h, k)：配方为 (x-h)²/b² + (y-k)²/a² = 1 再平移。</text>
+  <text x="506" y="379" font-family="PingFang SC, Cambria Math, sans-serif" font-size="11" fill="#7f1d1d">3. 当 PF + PF' = 2a &gt; 2ae 时才是椭圆；若等于 2ae 则退化为线段。</text>
+</svg>

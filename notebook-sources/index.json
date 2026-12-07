@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:19:16.622Z",
+  "generatedAt": "2026-12-07T08:18:38.512Z",
   "chapters": [
     {
       "lessonKey": "化学1",
@@ -498,6 +498,70 @@
       "bytes": 14695
     },
     {
+      "lessonKey": "数学28",
+      "courseCode": "adv_math_ii",
+      "chapter": 28,
+      "title": "微分及其应用（二）",
+      "path": "math/math28.md",
+      "bytes": 32067
+    },
+    {
+      "lessonKey": "数学29",
+      "courseCode": "adv_math_ii",
+      "chapter": 29,
+      "title": "积分法",
+      "path": "math/math29.md",
+      "bytes": 28884
+    },
+    {
+      "lessonKey": "数学30",
+      "courseCode": "adv_math_ii",
+      "chapter": 30,
+      "title": "微分方程式",
+      "path": "math/math30.md",
+      "bytes": 27388
+    },
+    {
+      "lessonKey": "数学31",
+      "courseCode": "adv_math_ii",
+      "chapter": 31,
+      "title": "数学方法",
+      "path": "math/math31.md",
+      "bytes": 29212
+    },
+    {
+      "lessonKey": "数学32",
+      "courseCode": "adv_math_ii",
+      "chapter": 32,
+      "title": "坐标变换",
+      "path": "math/math32.md",
+      "bytes": 14145
+    },
+    {
+      "lessonKey": "数学33",
+      "courseCode": "adv_math_ii",
+      "chapter": 33,
+      "title": "圆锥曲线",
+      "path": "math/math33.md",
+      "bytes": 32069
+    },
+    {
+      "lessonKey": "数学34",
+      "courseCode": "adv_math_ii",
+      "chapter": 34,
+      "title": "复数",
+      "path": "math/math34.md",
+      "bytes": 33631
+    },
+    {
+      "lessonKey": "数学35",
+      "courseCode": "adv_math_ii",
+      "chapter": 35,
+      "title": "空间向量",
+      "path": "math/math35.md",
+      "bytes": 40886
+    },
+    {
       "lessonKey": "物理1",
       "courseCode": "physics",
       "chapter": 1,
@@ -770,6 +834,13 @@
       "path": "bundles/math-s2.md",
       "chapters": 14,
       "bytes": 379120
+    },
+    {
+      "id": "math-s3",
+      "title": "高中高级数学（高三上·下册）第28–35章完整知识包",
+      "path": "bundles/math-s3.md",
+      "chapters": 8,
+      "bytes": 238369
     }
   ],
   "scopes": [
@@ -777,25 +848,25 @@
       "scope": "sem1_final",
       "title": "兴华2027 第一学期期末考范围总包",
       "path": "scopes/sem1_final.md",
-      "bytes": 1496816
+      "bytes": 1648003
     },
     {
       "scope": "pre_exam",
       "title": "兴华2027 校内预试范围总包",
       "path": "scopes/pre_exam.md",
-      "bytes": 2356944
+      "bytes": 2595234
     },
     {
       "scope": "sem2_final",
       "title": "兴华2027 毕业考全范围总包",
       "path": "scopes/sem2_final.md",
-      "bytes": 2783445
+      "bytes": 3021735
     },
     {
       "scope": "uec",
       "title": "UEC 2027 正式统考范围总包",
       "path": "scopes/uec.md",
-      "bytes": 2827738
+      "bytes": 3066028
     }
   ]
 }

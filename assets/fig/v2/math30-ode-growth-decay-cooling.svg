@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="440" fill="#f8fbfa" rx="10"/>
+  <rect x="8" y="8" width="864" height="424" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <text x="440" y="32" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">第30章核心图解（二）：30.4 指数、Logistic、牛顿冷却与动力学模型</text>
+  <line x1="20" y1="42" x2="860" y2="42" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Panel 1: Top-Left Exponential Growth & Decay -->
+  <rect x="18" y="52" width="414" height="182" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="225" y="72" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">1. 指数增长与放射性衰变模型</text>
+
+  <!-- Mini Axes 1 -->
+  <line x1="38" y1="212" x2="206" y2="212" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <line x1="46" y1="220" x2="46" y2="86" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <text x="208" y="216" font-family="Cambria Math, serif" font-size="11" fill="#475569">t</text>
+  <text x="34" y="92" font-family="Cambria Math, serif" font-size="11" fill="#475569">P</text>
+
+  <!-- Growth curve (k>0) -->
+  <path d="M 46 190 Q 120 178 182 94" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="184" y="96" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">k &gt; 0</text>
+
+  <!-- Decay curve (k<0) -->
+  <path d="M 46 106 Q 86 178 188 202" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="86" cy="154" r="3.5" fill="#dc2626"/>
+  <line x1="46" y1="154" x2="86" y2="154" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="86" y1="154" x2="86" y2="212" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="86" y="224" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="9.5" fill="#dc2626">半衰期</text>
+  <text x="186" y="196" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">k &lt; 0</text>
+
+  <!-- Formula box 1 -->
+  <rect x="218" y="84" width="200" height="138" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="228" y="104" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">方程：dP/dt = kP</text>
+  <text x="228" y="124" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" fill="#334155">通解：P(t) = Ce^(kt)</text>
+  <text x="228" y="146" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">• 人口/细菌：k &gt; 0（无限制）</text>
+  <text x="228" y="164" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">• 放射性衰变：k &lt; 0</text>
+  <text x="228" y="182" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#dc2626">• 半衰期：0.5x₀ = x₀ e^(kt)</text>
+  <text x="228" y="204" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f766e">• 常用底数幂形式消去 e^k</text>
+
+  <!-- Panel 2: Top-Right Logistic Model -->
+  <rect x="448" y="52" width="414" height="182" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="655" y="72" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0f766e">2. Logistic 有限环境增长模型</text>
+
+  <!-- Mini Axes 2 -->
+  <line x1="468" y1="212" x2="636" y2="212" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <line x1="476" y1="220" x2="476" y2="86" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <text x="638" y="216" font-family="Cambria Math, serif" font-size="11" fill="#475569">t</text>
+  <text x="464" y="92" font-family="Cambria Math, serif" font-size="11" fill="#475569">P</text>
+
+  <!-- Asymptote M -->
+  <line x1="476" y1="104" x2="630" y2="104" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="480" y="99" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#dc2626">上限 M</text>
+
+  <!-- S-curve -->
+  <path d="M 476 200 C 520 198, 534 156, 554 134 C 572 114, 594 107, 628 106" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+  <circle cx="545" cy="146" r="3.5" fill="#0f766e"/>
+  <text x="553" y="156" font-family="PingFang SC, sans-serif" font-size="9.5" fill="#065f46">P=M/2 增速最快</text>
+
+  <!-- Formula box 2 -->
+  <rect x="648" y="84" width="200" height="138" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1"/>
+  <text x="658" y="104" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#115e59">方程：dP/dt = kP(M - P)</text>
+  <text x="658" y="124" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">解法：用部分分式分离变量</text>
+  <text x="656" y="144" font-family="Cambria Math, serif" font-size="9.6" fill="#334155">1/[P(M-P)] = (1/M)(1/P + 1/(M-P))</text>
+  <text x="658" y="166" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.5" fill="#0f766e">结论：P(t) = M / (1 + A e^(-Mkt))</text>
+  <text x="658" y="186" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">• 适用：流感人数、种群、</text>
+  <text x="658" y="203" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">  布料染色面积（t→∞ 时 P→M）</text>
+
+  <!-- Panel 3: Bottom-Left Newton's Law of Cooling -->
+  <rect x="18" y="244" width="414" height="178" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="225" y="264" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#b45309">3. 牛顿冷却定律（与环境温差）</text>
+
+  <!-- Mini Axes 3 -->
+  <line x1="38" y1="400" x2="206" y2="400" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <line x1="46" y1="408" x2="46" y2="278" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-axis)"/>
+  <text x="208" y="404" font-family="Cambria Math, serif" font-size="11" fill="#475569">t</text>
+  <text x="34" y="284" font-family="Cambria Math, serif" font-size="11" fill="#475569">θ</text>
+
+  <!-- Ambient temperature line -->
+  <line x1="46" y1="364" x2="196" y2="364" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="195" y="380" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#0f766e">环境恒温 θ₀</text>
+
+  <!-- Cooling curve -->
+  <path d="M 46 294 Q 88 346 194 360" fill="none" stroke="#d97706" stroke-width="2.4"/>
+  <circle cx="46" cy="294" r="3" fill="#d97706"/>
+  <text x="53" y="294" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#b45309">初始 θ(0)</text>
+
+  <!-- Formula box 3 -->
+  <rect x="218" y="276" width="200" height="134" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="228" y="296" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">方程：dθ/dt = k(θ - θ₀)</text>
+  <text x="228" y="316" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 冷却时 k &lt; 0，升温时同式</text>
+  <text x="228" y="336" font-family="Cambria Math, PingFang SC, sans-serif" font-size="11" fill="#b45309">通解：θ(t) = θ₀ + Ce^(kt)</text>
+  <text x="228" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">• 关键：先用 θ(0) 定 C，再用</text>
+  <text x="228" y="373" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">  第二时刻温度求 e^(kt₀)</text>
+  <text x="228" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f766e">• 化学转化：dy/dt = k(m - y) 同型</text>
+
+  <!-- Panel 4: Bottom-Right Newton's 2nd Law & Other Models -->
+  <rect x="448" y="244" width="414" height="178" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="655" y="264" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#6d28d9">4. 牛顿第二定律动力学与教材特有应用</text>
+
+  <rect x="464" y="274" width="382" height="44" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="474" y="292" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#5b21b6">① 线性阻力与变推力（一阶线性方程）</text>
+  <text x="474" y="309" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" fill="#334155">m(dv/dt) = mg - kv ⇒ 终端极限速度 lim v(t) = mg/k</text>
+
+  <rect x="464" y="324" width="382" height="46" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="474" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">② 链式降阶（万有引力上抛 / 弹簧振子）</text>
+  <text x="474" y="359" font-family="Cambria Math, PingFang SC, sans-serif" font-size="10.8" fill="#334155">a = dv/dt = v(dv/dr)；引力 v(dv/dr) = -gR²/r² ⇒ 第二宇宙速度 √(2gR)</text>
+
+  <rect x="464" y="376" width="382" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="474" y="398" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#065f46">③ 几何切线与 RL 电路：dy/dx = 斜率条件；E = Ri + L(di/dt)</text>
+</svg>
