@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-emerald2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">碳足迹定量核算、巴黎协定与可持续发展（生态农业辨析）（生中 11.3 P59–P72）</text>
+
+  <!-- Left Panel: Carbon Footprint & Paris Agreement -->
+  <rect x="20" y="48" width="376" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="20" y="48" width="376" height="30" rx="10" fill="#0284c7"/>
+  <text x="208" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、温室效应数据与表 11-3 碳排计算公式（P59–64）</text>
+
+  <!-- CO2 & Paris Agreement Box -->
+  <rect x="32" y="88" width="352" height="72" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="44" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">大气 CO₂ 浓度变化与 2015《巴黎协定》目标：</text>
+  <text x="44" y="125" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• CO₂：工业前 280 ppm → 2015 年 400 ppm（增幅 &gt;40%）</text>
+  <text x="44" y="144" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 控温远低于 2 ℃、争取 1.5 ℃；2050 年实现“碳收支平衡”</text>
+
+  <!-- Table 11-3 Formulas -->
+  <rect x="32" y="168" width="352" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="44" y="187" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">表 11-3 家庭碳排放换算公式（P63）：</text>
+
+  <rect x="44" y="196" width="158" height="38" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="123" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0369a1">用电（度 / kWh）</text>
+  <text x="123" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">用电量 × 0.96 = kg CO₂</text>
+
+  <rect x="214" y="196" width="158" height="38" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="293" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0369a1">用水（m³）</text>
+  <text x="293" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">用水量 × 0.93 = kg CO₂</text>
+
+  <rect x="44" y="242" width="158" height="38" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="123" y="258" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">天然气（m³）</text>
+  <text x="123" y="273" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">用气量 × 2.77 = kg CO₂</text>
+
+  <rect x="214" y="242" width="158" height="38" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="293" y="258" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">汽油（L）</text>
+  <text x="293" y="273" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f172a">用油量 × 2.7 = kg CO₂</text>
+
+  <!-- Food & Tree Sink Comparison -->
+  <rect x="32" y="304" width="352" height="106" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+  <text x="44" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">饮食碳足迹与碳汇抵消（P61–64）：</text>
+  <text x="44" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 1 kg 牛肉：20.51 kg CO₂  vs  1 kg 白萝卜：0.014 kg CO₂</text>
+  <text x="44" y="360" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 表 11-2：汽车 2万 km/年 = 2 t（1 L 排 2.5 kg）；冷气 0.6 kg/h</text>
+  <text x="44" y="378" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#065f46" font-weight="700">• 碳汇吸收：1 棵成年树每年约吸收 18 kg CO₂</text>
+  <text x="44" y="396" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">（省 1 度电 ≈ 减排 1 kg CO₂；少开一天车 ≈ 减排 8.17 kg CO₂）</text>
+
+  <!-- Right Panel: SDGs & Multi-level Utilization -->
+  <rect x="408" y="48" width="372" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="408" y="48" width="372" height="30" rx="10" fill="#059669"/>
+  <text x="594" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、可持续发展与能量多级利用辨析（P65–72）</text>
+
+  <!-- SDGs Box -->
+  <rect x="420" y="88" width="348" height="74" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.1"/>
+  <text x="432" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">1987《我们共同的未来》与 2015 联合国 17 项 SDGs：</text>
+  <text x="432" y="125" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 既满足当代人需求，又不损害后代人满足其需求的能力</text>
+  <text x="432" y="144" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 生态保育、社会公平与经济发展的协调共进（P65–67）</text>
+
+  <!-- Multi-level Utilization Diagram (Sangji Fish Pond / Straw Biogas) -->
+  <rect x="420" y="170" width="348" height="172" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="594" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#92400e">典型考题：生态农业能量多级利用（P67 自我检测第 2 题）</text>
+
+  <rect x="436" y="202" width="90" height="36" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="481" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#166534">桑叶 / 农作物</text>
+  <text x="481" y="232" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#15803d">（生产者）</text>
+
+  <line x1="526" y1="220" x2="554" y2="220" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-emerald2)"/>
+
+  <rect x="558" y="202" width="84" height="36" rx="6" fill="#fef3c7" stroke="#d97706"/>
+  <text x="600" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#92400e">蚕 / 家畜</text>
+  <text x="600" y="232" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#b45309">（初级消费）</text>
+
+  <line x1="642" y1="220" x2="668" y2="220" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-emerald2)"/>
+
+  <rect x="672" y="202" width="82" height="36" rx="6" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="713" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0369a1">鱼塘 / 沼气池</text>
+  <text x="713" y="232" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#0284c7">粪便/秸秆利用</text>
+
+  <path d="M 713 238 L 713 262 L 481 262 L 481 240" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-emerald2)"/>
+  <text x="597" y="256" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#047857">塘泥 / 沼渣还田提供无机盐（物质循环利用）</text>
+
+  <!-- Critical Misconception Callout -->
+  <rect x="434" y="274" width="320" height="58" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="594" y="293" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">核心辨析（统考高频陷阱）</text>
+  <text x="594" y="310" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f172a">多级利用提高的是“能量利用率”（减少浪费）</text>
+  <text x="594" y="325" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#b91c1c">但“不能提高”营养级间的能量传递效率（仍为 10%–20%）！</text>
+
+  <!-- Moss Bioassay Box (P72 Q11) -->
+  <rect x="420" y="350" width="348" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="432" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">实验探究：葫芦藓监测工厂废气污染（P72 习题 11）</text>
+  <text x="432" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">苔藓叶仅单层细胞、无角质层，对 SO₂ 极敏感；设四组对照</text>
+  <text x="432" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">测不同梯度废气浓度/距离下的叶片枯黄与死亡率。</text>
+</svg>

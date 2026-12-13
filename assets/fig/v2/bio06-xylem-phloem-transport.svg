@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-up-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-down-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">植物木质部蒸腾拉力（内聚力-张力学说）与韧皮部压力流假说（生上 Ch 6.5–6.6）</text>
+
+  <!-- Left Panel: Xylem Water & Mineral Transport -->
+  <rect x="20" y="48" width="374" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="374" height="28" rx="10" fill="#0284c7"/>
+  <text x="207" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、木质部向上运输：蒸腾拉力 + 根压 + 毛细现象</text>
+
+  <!-- Leaf / Stomata top -->
+  <rect x="40" y="88" width="334" height="72" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+  <text x="207" y="106" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">3. 叶片蒸腾拉力（主要动力）与气孔开闭</text>
+  <text x="52" y="125" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 水分由气孔散失 → 叶肉细胞水势↓ → 产生向上负压张力</text>
+  <text x="52" y="143" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 保卫细胞 K+ 主动进入 → 渗透吸水膨胀 → 气孔张开</text>
+
+  <!-- Xylem Vessel Column -->
+  <rect x="74" y="178" width="66" height="146" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Water column arrow up -->
+  <line x1="107" y1="312" x2="107" y2="190" stroke="#0284c7" stroke-width="3" marker-end="url(#arr-up-blue)"/>
+  <text x="107" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">木质部导管</text>
+
+  <!-- Cohesion / Adhesion explanations -->
+  <rect x="156" y="178" width="218" height="146" rx="8" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="166" y="199" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">2. 导管内水柱不断裂的原因：</text>
+  <text x="166" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 内聚力：水分子间氢键相互吸引</text>
+  <text x="166" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 附着力：水分子与木质化管壁吸附</text>
+  <text x="166" y="254" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 导管特性：死细胞·无端壁·木质素加固</text>
+  <text x="166" y="276" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0c4a6e">运输方向：单向自下而上</text>
+  <text x="166" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">运输物质：水 + 无机盐离子</text>
+  <text x="166" y="312" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">辅助动力：毛细作用（管径极细）</text>
+
+  <!-- Root Hair bottom -->
+  <rect x="40" y="338" width="334" height="68" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.4"/>
+  <text x="207" y="356" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#854d0e">1. 根毛吸水与根压（次要动力）</text>
+  <text x="52" y="375" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 矿质离子主动吸收 → 根细胞渗透压↑ → 水经渗透作用进入</text>
+  <text x="52" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 夜间湿度大蒸腾弱时，根压可使叶缘水孔出现“吐水”现象</text>
+
+  <!-- Right Panel: Phloem Mass Flow (Pressure-Flow Hypothesis) -->
+  <rect x="406" y="48" width="374" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="48" width="374" height="28" rx="10" fill="#d97706"/>
+  <text x="593" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、韧皮部有机物运输：压力流假说（源 → 库）</text>
+
+  <!-- Source Leaf Cell -->
+  <rect x="422" y="88" width="144" height="66" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="494" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#15803d">源（Source）</text>
+  <text x="494" y="125" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">成熟光合叶（产蔗糖）</text>
+  <text x="494" y="142" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#166534">主动装载进入筛管</text>
+
+  <!-- Companion Cell top -->
+  <rect x="592" y="88" width="172" height="66" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="678" y="107" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">1. 筛管端膨压升高</text>
+  <text x="678" y="125" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">蔗糖浓度↑ → 水势↓</text>
+  <text x="678" y="142" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">邻近木质部水渗透进入 → P高</text>
+
+  <line x1="566" y1="121" x2="590" y2="121" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arr-green)"/>
+
+  <!-- Phloem Sieve Tube & Companion Cell Middle -->
+  <rect x="422" y="172" width="144" height="146" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="494" y="192" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">筛管 + 伴胞结构</text>
+  <text x="432" y="213" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 筛管：活细胞，无核</text>
+  <text x="432" y="230" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">  端壁有筛孔成筛板</text>
+  <text x="432" y="250" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 伴胞：有核多线粒体</text>
+  <text x="432" y="267" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">  提供 ATP 辅助装载</text>
+  <text x="432" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#92400e">方向：双向运输（可上可下）</text>
+  <text x="432" y="305" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">环割实验：树皮肿大验证</text>
+
+  <!-- Mass flow arrow in Sieve Tube -->
+  <rect x="640" y="172" width="54" height="146" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <line x1="667" y1="186" x2="667" y2="304" stroke="#d97706" stroke-width="3" marker-end="url(#arr-down-amber)"/>
+  <text x="734" y="220" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">2. 集体流</text>
+  <text x="734" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#78350f">(Mass Flow)</text>
+  <text x="734" y="256" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">静水压梯度</text>
+  <text x="734" y="271" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">ΔP = P源 - P库</text>
+
+  <!-- Sink Organ bottom -->
+  <rect x="422" y="338" width="144" height="68" rx="8" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="494" y="357" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#7e22ce">库（Sink）</text>
+  <text x="494" y="375" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">根、块茎、果实、生长点</text>
+  <text x="494" y="392" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6b21a8">消耗或转为淀粉贮存</text>
+
+  <rect x="592" y="338" width="172" height="68" rx="8" fill="#faf5ff" stroke="#a855f7" stroke-width="1.4"/>
+  <text x="678" y="357" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#7e22ce">3. 卸载与膨压下降</text>
+  <text x="678" y="375" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">蔗糖卸载 → 水势↑</text>
+  <text x="678" y="392" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">水回流木质部 → P低</text>
+
+  <line x1="590" y1="372" x2="568" y2="372" stroke="#9333ea" stroke-width="1.8" marker-end="url(#arr-down-amber)"/>
+</svg>

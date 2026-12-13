@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="440" rx="12" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="400" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">被子植物大小孢子发育（8 核 7 细胞胚囊）与双受精机制（生中 P110–P115）</text>
+
+  <!-- Left Panel: Male & Female Gametophyte -->
+  <rect x="18" y="44" width="388" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="18" y="44" width="388" height="28" rx="8" fill="#059669"/>
+  <text x="212" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、配子体发育：小孢子与大孢子（12.7 节）</text>
+
+  <!-- Microspore pathway -->
+  <text x="32" y="92" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">A. 雄配子体发育（花药花粉囊内）</text>
+  <rect x="32" y="102" width="90" height="44" rx="6" fill="#fefce8" stroke="#eab308"/>
+  <text x="77" y="121" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#854d0e">小孢子母细胞</text>
+  <text x="77" y="137" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">(2n)</text>
+
+  <line x1="122" y1="124" x2="152" y2="124" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <text x="137" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#047857">减数</text>
+
+  <rect x="155" y="102" width="102" height="44" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="206" y="121" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">4 个小孢子 (n)</text>
+  <text x="206" y="137" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#047857">有丝→营养+生殖</text>
+
+  <line x1="257" y1="124" x2="285" y2="124" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <rect x="288" y="102" width="106" height="44" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="341" y="121" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">花粉管内含</text>
+  <text x="341" y="137" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">2 个精子 (n)</text>
+
+  <line x1="32" y1="160" x2="394" y2="160" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Megaspore pathway -->
+  <text x="32" y="180" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">B. 雌配子体发育（胚珠内 → 8 核 7 细胞胚囊）</text>
+
+  <rect x="32" y="192" width="94" height="46" rx="6" fill="#fefce8" stroke="#eab308"/>
+  <text x="79" y="211" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#854d0e">大孢子母细胞</text>
+  <text x="79" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">(2n)</text>
+
+  <line x1="126" y1="215" x2="156" y2="215" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <text x="141" y="207" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#047857">减数</text>
+
+  <rect x="159" y="192" width="110" height="46" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="214" y="211" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">4 个大孢子 (n)</text>
+  <text x="214" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">3 退化，1 保留</text>
+
+  <line x1="269" y1="215" x2="299" y2="215" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <text x="284" y="207" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#047857">3次有丝</text>
+
+  <rect x="302" y="192" width="92" height="46" rx="6" fill="#fdf2f8" stroke="#ec4899"/>
+  <text x="348" y="211" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#9d174d">成熟胚囊</text>
+  <text x="348" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#be185d">8 核 7 细胞</text>
+
+  <!-- Embryo Sac Diagram Box -->
+  <rect x="44" y="252" width="336" height="156" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="212" y="270" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">成熟胚囊内部结构（基因型均全同于该功能大孢子 n）</text>
+
+  <!-- Oval Embryo Sac -->
+  <ellipse cx="148" cy="336" rx="84" ry="52" fill="#fdf2f8" stroke="#db2777" stroke-width="1.8"/>
+  <!-- 3 Antipodal cells (top) -->
+  <circle cx="122" cy="300" r="9" fill="#fbcfe8" stroke="#be185d"/>
+  <circle cx="148" cy="296" r="9" fill="#fbcfe8" stroke="#be185d"/>
+  <circle cx="174" cy="300" r="9" fill="#fbcfe8" stroke="#be185d"/>
+  <!-- 2 Polar nuclei in 1 central cell -->
+  <circle cx="139" cy="336" r="9.5" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.4"/>
+  <circle cx="157" cy="336" r="9.5" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.4"/>
+  <!-- Egg + 2 Synergids (bottom, micropylar end) -->
+  <circle cx="122" cy="370" r="9" fill="#fde68a" stroke="#d97706"/>
+  <circle cx="148" cy="372" r="10.5" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <circle cx="174" cy="370" r="9" fill="#fde68a" stroke="#d97706"/>
+
+  <!-- Labels for Embryo Sac -->
+  <text x="248" y="302" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#9d174d">• 3 个反足细胞 (各 n)</text>
+  <text x="248" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#5b21b6">• 1 个中央细胞</text>
+  <text x="256" y="349" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#5b21b6">(含 2 个极核: n + n)</text>
+  <text x="248" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#15803d">• 1 个卵细胞 (n)</text>
+  <text x="248" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#b45309">• 2 个助细胞 (各 n)</text>
+
+  <!-- Right Panel: Double Fertilization & Outcomes -->
+  <rect x="418" y="44" width="364" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="418" y="44" width="364" height="28" rx="8" fill="#2563eb"/>
+  <text x="600" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、被子植物特有：双受精与果实种子发育</text>
+
+  <!-- Double Fertilization Box 1 -->
+  <rect x="434" y="86" width="332" height="74" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+  <text x="448" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#065f46">受精路径 1：形成胚（二倍体 2n）</text>
+  <rect x="448" y="116" width="76" height="32" rx="5" fill="#ffffff" stroke="#10b981"/>
+  <text x="486" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">精子 1 (n)</text>
+  <text x="534" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <rect x="544" y="116" width="76" height="32" rx="5" fill="#ffffff" stroke="#10b981"/>
+  <text x="582" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#15803d">卵细胞 (n)</text>
+  <line x1="624" y1="132" x2="648" y2="132" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-g)"/>
+  <rect x="652" y="116" width="100" height="32" rx="5" fill="#d1fae5" stroke="#059669"/>
+  <text x="702" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">受精卵→胚 (2n)</text>
+
+  <!-- Double Fertilization Box 2 -->
+  <rect x="434" y="172" width="332" height="74" rx="7" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="448" y="192" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#5b21b6">受精路径 2：形成胚乳（三倍体 3n）</text>
+  <rect x="448" y="202" width="76" height="32" rx="5" fill="#ffffff" stroke="#8b5cf6"/>
+  <text x="486" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">精子 2 (n)</text>
+  <text x="534" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <rect x="544" y="202" width="76" height="32" rx="5" fill="#ffffff" stroke="#8b5cf6"/>
+  <text x="582" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#6d28d9">2 极核 (2n)</text>
+  <line x1="624" y1="218" x2="648" y2="218" stroke="#475569" stroke-width="1.6" marker-end="url(#arr-d)"/>
+  <rect x="652" y="202" width="100" height="32" rx="5" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="702" y="222" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#5b21b6">初生胚乳核 (3n)</text>
+
+  <!-- Post-fertilization Destiny Table -->
+  <rect x="434" y="258" width="332" height="150" rx="7" fill="#fff7ed" stroke="#f97316"/>
+  <text x="448" y="278" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">三、受精后花各部发育去向与常考陷阱（P114–P117）</text>
+  <text x="448" y="298" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 子房 (2n) → 果实　　　　• 子房壁 (2n) → 果皮 (母本基因型)</text>
+  <text x="448" y="317" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 胚珠 (2n) → 种子　　　　• 珠被 (2n) → 种皮 (母本基因型)</text>
+  <text x="448" y="336" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 雌雄异株 (XX × XY) 习题第 7 题规律：</text>
+  <text x="456" y="354" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">卵 X + 精 X → 胚 XX，胚乳 XXX (2X + 1X)</text>
+  <text x="456" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">卵 X + 精 Y → 胚 XY，胚乳 XXY (2X + 1Y)</text>
+  <text x="448" y="394" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">注：同一个花粉管内 2 个精子基因型完全相同（均来自同一个小孢子）</text>
+</svg>

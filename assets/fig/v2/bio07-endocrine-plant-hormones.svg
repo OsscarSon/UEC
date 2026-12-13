@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+    </marker>
+    <marker id="arr-blue3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">动物内分泌双机制、HPT 负反馈轴与五大植物激素协同/拮抗（生上 Ch 7.5–7.7 · 重点）</text>
+
+  <!-- Left Panel: Endocrine Mechanisms & HPT Negative Feedback -->
+  <rect x="20" y="48" width="424" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="424" height="28" rx="10" fill="#e11d48"/>
+  <text x="232" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、激素作用双机制与下丘脑-垂体-甲状腺轴（负反馈）</text>
+
+  <!-- Top Subbox: Two Mechanisms -->
+  <rect x="32" y="86" width="194" height="114" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <text x="129" y="104" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">1. 肽类/胺类（水溶性）</text>
+  <text x="42" y="122" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">例：胰岛素、肾上腺素、GH</text>
+  <text x="42" y="140" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 结合细胞膜表面受体</text>
+  <text x="42" y="158" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 激活第二信使（cAMP）</text>
+  <text x="42" y="176" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 激活酶级联反应（快速）</text>
+
+  <rect x="236" y="86" width="196" height="114" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="334" y="104" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">2. 固醇类/甲状腺素（脂溶性）</text>
+  <text x="246" y="122" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">例：性激素、皮质醇、甲状腺素</text>
+  <text x="246" y="140" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 穿过磷脂膜进入胞内</text>
+  <text x="246" y="158" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 与胞质/核内受体结合</text>
+  <text x="246" y="176" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 调控基因转录（较慢持久）</text>
+
+  <!-- Bottom Subbox: HPT Axis Negative Feedback -->
+  <rect x="32" y="210" width="400" height="198" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.4"/>
+  <text x="232" y="230" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#be123c">二、分级调节与负反馈调控（以寒冷刺激甲状腺素为例）</text>
+
+  <!-- Hypothalamus -->
+  <rect x="64" y="242" width="160" height="36" rx="7" fill="#ffffff" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="144" y="264" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#9f1239">下丘脑（分泌 TRH）</text>
+
+  <line x1="144" y1="278" x2="144" y2="296" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <text x="154" y="291" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0f766e">+ 促进</text>
+
+  <!-- Pituitary -->
+  <rect x="64" y="298" width="160" height="36" rx="7" fill="#ffffff" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="144" y="320" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#9f1239">垂体前叶（分泌 TSH）</text>
+
+  <line x1="144" y1="334" x2="144" y2="352" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <text x="154" y="347" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0f766e">+ 促进</text>
+
+  <!-- Thyroid -->
+  <rect x="64" y="354" width="160" height="38" rx="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="144" y="372" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#881337">甲状腺（分泌甲状腺素）</text>
+  <text x="144" y="387" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#4c0519">促细胞代谢产热·生长发育</text>
+
+  <!-- Negative Feedback Arrows on Right side of HPT -->
+  <path d="M 224 373 L 310 373 L 310 260 L 228 260" fill="none" stroke="#e11d48" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arr-rose)"/>
+  <path d="M 310 316 L 228 316" fill="none" stroke="#e11d48" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arr-rose)"/>
+
+  <rect x="322" y="256" width="98" height="120" rx="7" fill="#ffffff" stroke="#fecdd3"/>
+  <text x="371" y="276" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#be123c">负反馈抑制 (-)</text>
+  <text x="330" y="295" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">血中甲状腺素</text>
+  <text x="330" y="311" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">过高时反过来</text>
+  <text x="330" y="327" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">抑制 TRH/TSH</text>
+  <text x="330" y="347" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#9f1239">缺碘→甲状腺素↓</text>
+  <text x="330" y="363" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#9f1239">→TSH↑→大脖子病</text>
+
+  <!-- Right Panel: Five Major Plant Hormones -->
+  <rect x="456" y="48" width="324" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="456" y="48" width="324" height="28" rx="10" fill="#16a34a"/>
+  <text x="618" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">三、五大植物激素核心功能与农业应用</text>
+
+  <!-- 1. Auxin -->
+  <rect x="468" y="86" width="300" height="58" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="478" y="104" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#047857">1. 生长素 (Auxin / IAA)</text>
+  <text x="478" y="121" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 极性运输(形态学上→下)；向光性；顶端优势</text>
+  <text x="478" y="136" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 两重性(低促高抑)；应用：2,4-D 除草、无籽果实</text>
+
+  <!-- 2. Gibberellin -->
+  <rect x="468" y="152" width="300" height="54" rx="7" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="478" y="170" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">2. 赤霉素 (Gibberellin / GA)</text>
+  <text x="478" y="187" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 促进细胞伸长（打破矮化）、解除种子休眠萌发</text>
+  <text x="478" y="201" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 诱导大麦产生 α-淀粉酶（麦芽糖化/无籽葡萄）</text>
+
+  <!-- 3. Cytokinin -->
+  <rect x="468" y="214" width="300" height="52" rx="7" fill="#ecfeff" stroke="#06b6d4"/>
+  <text x="478" y="232" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0e7490">3. 细胞分裂素 (Cytokinin / CTK)</text>
+  <text x="478" y="249" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 促进细胞分裂、延缓叶片衰老（绿叶保鲜）</text>
+  <text x="478" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 组培：CTK/IAA 高→生芽；低→生根</text>
+
+  <!-- 4. Abscisic Acid -->
+  <rect x="468" y="274" width="300" height="54" rx="7" fill="#fefce8" stroke="#eab308"/>
+  <text x="478" y="292" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#a16207">4. 脱落酸 (Abscisic Acid / ABA)</text>
+  <text x="478" y="309" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 抑制生长、促进芽与种子休眠（与 GA 拮抗）</text>
+  <text x="478" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 干旱胁迫下促使气孔关闭以减少水分散失</text>
+
+  <!-- 5. Ethylene -->
+  <rect x="468" y="336" width="300" height="52" rx="7" fill="#fff7ed" stroke="#f97316"/>
+  <text x="478" y="354" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">5. 乙烯 (Ethylene / C2H4)</text>
+  <text x="478" y="371" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 唯一气态植物激素；主要促进果实成熟与器官脱落</text>
+  <text x="478" y="385" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#1e293b">• 应用：乙烯利催熟香蕉/番茄（高浓度生长素亦诱发乙烯）</text>
+
+  <!-- Footer tip -->
+  <text x="618" y="407" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f766e">拮抗必背：GA 促萌发 vs ABA 促休眠；IAA 促生长 vs ABA 抑生长</text>
+</svg>

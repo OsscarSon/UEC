@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">人类单基因遗传系谱图判别（15.3）与常/伴性遗传排查流程</text>
+
+  <!-- Left Panel: Two Classic Pedigrees -->
+  <rect x="20" y="48" width="406" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="406" height="26" rx="10" fill="#7c3aed"/>
+  <text x="223" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">一、典型系谱图对比（□ 正常男 · ○ 正常女 · ■/● 患病）</text>
+
+  <!-- Pedigree A: Autosomal Recessive -->
+  <rect x="32" y="84" width="382" height="156" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="44" y="102" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#5b21b6">图 A：常染色体隐性遗传（“无中生有，女病父正非伴 X”）</text>
+
+  <!-- Generation I -->
+  <rect x="148" y="114" width="24" height="24" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="160" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#1e293b">Aa</text>
+  <line x1="172" y1="126" x2="218" y2="126" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="230" cy="126" r="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="230" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#1e293b">Aa</text>
+
+  <!-- Descent line -->
+  <line x1="195" y1="126" x2="195" y2="152" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="115" y1="152" x2="275" y2="152" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="115" y1="152" x2="115" y2="170" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="195" y1="152" x2="195" y2="170" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="275" y1="152" x2="275" y2="170" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Generation II -->
+  <rect x="103" y="170" width="24" height="24" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="115" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#334155">A_</text>
+
+  <circle cx="195" cy="182" r="12" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6"/>
+  <text x="195" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff">aa</text>
+
+  <circle cx="275" cy="182" r="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="275" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#334155">A_</text>
+
+  <text x="44" y="216" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4c1d95">• 父母均正常生出患病女儿 → 必为隐性遗传</text>
+  <text x="44" y="232" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4c1d95">• 若为伴 X 隐性，患病女儿 (XᵃXᵃ) 必从父亲获得 Xᵃ，父亲必病 → 矛盾，故为常隐！</text>
+
+  <!-- Pedigree B: X-linked Recessive (Colorblindness) -->
+  <rect x="32" y="248" width="382" height="162" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="44" y="266" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">图 B：伴 X 隐性遗传（红绿色盲/血友病：交叉遗传特点）</text>
+
+  <!-- Gen I -->
+  <rect x="96" y="278" width="24" height="24" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="108" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">XᵇY</text>
+  <line x1="120" y1="290" x2="162" y2="290" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="174" cy="290" r="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="174" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#1e293b">XᴮXᴮ</text>
+
+  <line x1="141" y1="290" x2="141" y2="312" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="141" y1="312" x2="180" y2="312" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="180" y1="312" x2="180" y2="322" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Gen II: Carrier Daughter + Normal Husband -->
+  <circle cx="180" cy="334" r="12" fill="#dbeafe" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="180" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#1e40af">XᴮXᵇ</text>
+  <line x1="192" y1="334" x2="242" y2="334" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="242" y="322" width="24" height="24" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="254" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1e293b">XᴮY</text>
+
+  <line x1="217" y1="334" x2="217" y2="356" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="175" y1="356" x2="260" y2="356" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="175" y1="356" x2="175" y2="366" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="260" y1="356" x2="260" y2="366" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Gen III -->
+  <rect x="163" y="366" width="24" height="24" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="175" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">XᵇY</text>
+
+  <circle cx="260" cy="378" r="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="260" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#334155">XᴮX_</text>
+
+  <text x="44" y="403" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e40af">• 交叉遗传：外祖父 (XᵇY) → 携带者女儿 (XᴮXᵇ) → 外孙患病 (XᵇY)，男患者多于女</text>
+
+  <!-- Right Panel: Four-step Decision Workflow & Probability Trap -->
+  <rect x="438" y="48" width="342" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="438" y="48" width="342" height="26" rx="10" fill="#0f766e"/>
+  <text x="609" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">二、统考系谱图四步判断法 &amp; 概率陷阱</text>
+
+  <!-- Step 1 -->
+  <rect x="452" y="84" width="314" height="54" rx="7" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="462" y="101" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f766e">第1步：排除伴 Y 遗传</text>
+  <text x="462" y="118" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">若系谱中有女性患者或父病子不病，则必非伴 Y 遗传。</text>
+  <text x="462" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">（伴 Y 特征：全男、父传子、子传孙）</text>
+
+  <!-- Step 2 -->
+  <rect x="452" y="146" width="314" height="58" rx="7" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="462" y="163" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b45309">第2步：判显隐性（无中生有 vs 有中生无）</text>
+  <text x="462" y="180" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• “无中生有”为隐性（双亲正常生患病子女）</text>
+  <text x="462" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• “有中生无”为显性（双亲患病生正常子女）</text>
+
+  <!-- Step 3 -->
+  <rect x="452" y="212" width="314" height="72" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="462" y="229" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">第3步：判常染色体或伴 X 染色体</text>
+  <text x="462" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e293b">• 隐性看女病：女病父正或子正 → 必为常染色体隐性</text>
+  <text x="462" y="263" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e293b">• 显性看男病：男病母正或女正 → 必为常染色体显性</text>
+  <text x="462" y="278" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">（若题干明示父亲“不携带致病基因”，则可锁定伴 X 隐性）</text>
+
+  <!-- Step 4: Probability Trap -->
+  <rect x="452" y="294" width="314" height="114" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="462" y="313" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">第4步：算概率——区分两个高频措辞！</text>
+  <text x="462" y="331" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">例：双亲基因型为 XᴮXᵇ × XᴮY</text>
+  <text x="462" y="349" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">① “再生一个患病男孩”的概率 = 1/4</text>
+  <text x="472" y="364" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">（性别未定：所有子女 XᴮXᴮ, XᴮXᵇ, XᴮY, XᵇY 中占 1/4）</text>
+  <text x="462" y="382" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">② “已确定是男孩，其患病”的概率 = 1/2</text>
+  <text x="472" y="397" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">（条件概率：仅在男孩 XᴮY 与 XᵇY 中占 1/2）</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-con" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="400" y="33" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">生物多样性三层次、四大危机成因与保育双策略（生下 Ch 17.1, 17.3–17.4 · P3–P45）</text>
+
+  <!-- Top Band: 3 Levels of Biodiversity -->
+  <rect x="20" y="46" width="760" height="104" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="46" width="760" height="26" rx="10" fill="#0f766e"/>
+  <text x="400" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、生物多样性的三个层次（17.1 · P3–P8）</text>
+
+  <rect x="32" y="80" width="234" height="60" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="149" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">1. 遗传多样性（内在形式）</text>
+  <text x="42" y="116" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 种内基因与基因型变异（独特基因库）</text>
+  <text x="42" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 决定物种适应环境变化与演化潜力</text>
+
+  <rect x="283" y="80" width="234" height="60" rx="7" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="400" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">2. 物种多样性（最直观体现）</text>
+  <text x="293" y="116" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 全球已描述约 200 万种（昆虫 &gt;100 万）</text>
+  <text x="293" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 马来西亚排全球第 12（1.5万维管束植物）</text>
+
+  <rect x="534" y="80" width="234" height="60" rx="7" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="651" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b45309">3. 生态系统多样性（外在形式）</text>
+  <text x="544" y="116" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 生境、群落与生态过程多样性</text>
+  <text x="544" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• <tspan font-weight="700" fill="#92400e">保护生态系统多样性是护生最有效方式</tspan></text>
+
+  <!-- Bottom Left: 4 Major Threats -->
+  <rect x="20" y="162" width="372" height="258" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.4"/>
+  <rect x="20" y="162" width="372" height="28" rx="10" fill="#b91c1c"/>
+  <text x="206" y="181" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、人类活动加速灭绝（100–1000 倍 · ~75 种/天）</text>
+
+  <rect x="32" y="200" width="348" height="46" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="42" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">1. 过度捕猎与采集</text>
+  <text x="42" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">如毛里求斯渡渡鸟灭绝（连带致大颅榄树种子难萌发，P30–31）</text>
+
+  <rect x="32" y="254" width="348" height="46" rx="7" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="42" y="272" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">2. 栖息地破坏与岛屿化（Fragmentation）</text>
+  <text x="42" y="290" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">热带雨林砍伐、公路/农田分割导致小种群近亲繁殖与灭绝</text>
+
+  <rect x="32" y="308" width="348" height="46" rx="7" fill="#fefce8" stroke="#fef08a"/>
+  <text x="42" y="326" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#a16207">3. 农业单一化（绿色革命隐患，P28）</text>
+  <text x="42" y="344" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">大面积推广单一高产品种，削弱作物遗传多样性与抗病虫力</text>
+
+  <rect x="32" y="362" width="348" height="48" rx="7" fill="#faf5ff" stroke="#e9d5ff"/>
+  <text x="42" y="380" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#7e22ce">4. 外来入侵物种（竞争、捕食、压制本土种）</text>
+  <text x="42" y="398" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">教材四例：银合欢、美国牛蛙、福寿螺、红耳彩龟（P29）</text>
+
+  <!-- Bottom Right: Conservation Strategies -->
+  <rect x="408" y="162" width="372" height="258" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4"/>
+  <rect x="408" y="162" width="372" height="28" rx="10" fill="#15803d"/>
+  <text x="594" y="181" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">三、生物多样性保育双策略与国际公约（17.4）</text>
+
+  <!-- In-situ -->
+  <rect x="420" y="200" width="348" height="82" rx="7" fill="#ecfdf5" stroke="#34d399"/>
+  <text x="430" y="219" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">1. 就地保护（In-situ）—— 最有效措施</text>
+  <text x="430" y="238" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 建立自然保护区与国家公园（砂拉越姆鲁山、沙巴京那巴鲁）</text>
+  <text x="430" y="256" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 建设<tspan font-weight="700" fill="#065f46">栖息地走廊</tspan>缓解岛屿化：京那巴打岸河红毛猩猩绳桥</text>
+  <text x="430" y="274" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#065f46">优点：同步保留物种自然行为、共演化关系与原生生态系统</text>
+
+  <!-- Ex-situ -->
+  <rect x="420" y="290" width="348" height="74" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="430" y="309" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">2. 迁地保护（Ex-situ）—— 濒危最后防线</text>
+  <text x="430" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 婆罗洲马来熊保育中心、动物园、植物园与人工繁育中心</text>
+  <text x="430" y="346" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 基因库/种子库：斯瓦尔巴全球种子库（长期保存在 <tspan font-weight="700" fill="#1e40af">-18 ℃</tspan>）</text>
+
+  <!-- Policy -->
+  <rect x="420" y="372" width="348" height="38" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="430" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">3. 法规与国际协作（P40–P41）</text>
+  <text x="430" y="403" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">《生物多样性公约》(CBD) · 马来西亚国家生物多样性政策 (2016–2025)</text>
+</svg>

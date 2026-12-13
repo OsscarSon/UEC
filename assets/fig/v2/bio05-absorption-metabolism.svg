@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">小肠双路径吸收与三大营养物质代谢中枢转换图（生上 5.3–5.7）</text>
+
+  <!-- Left Panel: Absorption Dual Pathway (5.3) -->
+  <rect x="20" y="50" width="320" height="370" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="50" width="320" height="32" rx="10" fill="#0284c7"/>
+  <text x="180" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、小肠绒毛双通道吸收（5.3 节）</text>
+
+  <!-- Intestinal Lumen -->
+  <rect x="34" y="94" width="292" height="60" rx="7" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="180" y="113" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">小肠肠腔内已消化的营养小分子</text>
+  <text x="180" y="131" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">水溶性：葡萄糖 · 氨基酸 · 水 · 无机盐 · Vit B/C</text>
+  <text x="180" y="146" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#92400e">脂溶性：甘油一酯 · 脂肪酸 · Vit A/D/E/K</text>
+
+  <!-- Split Arrows -->
+  <path d="M 110 154 L 110 184" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-r)"/>
+  <path d="M 250 154 L 250 184" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-o)"/>
+  <text x="72" y="173" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">主动/协同转运</text>
+  <text x="256" y="173" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#b45309">扩散→乳糜微粒</text>
+
+  <!-- Blood Pathway -->
+  <rect x="34" y="188" width="138" height="142" rx="7" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="103" y="207" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">途径 A：血液循环</text>
+  <text x="103" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">葡萄糖 · 氨基酸</text>
+  <text x="103" y="241" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">水 · 矿物质 · Vit B/C</text>
+  <text x="103" y="261" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">↓ 毛细血管网</text>
+  <text x="103" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">↓ 肝门静脉 → 肝脏</text>
+  <text x="103" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#475569">（代谢调节与解毒后）</text>
+  <text x="103" y="316" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">↓ 肝静脉 → 体循环</text>
+
+  <!-- Lymph Pathway -->
+  <rect x="188" y="188" width="138" height="142" rx="7" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="257" y="207" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b45309">途径 B：淋巴循环</text>
+  <text x="257" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">甘油 · 脂肪酸重组</text>
+  <text x="257" y="241" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">→ 乳糜微粒 + Vit ADEK</text>
+  <text x="257" y="261" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">↓ 中央乳糜管</text>
+  <text x="257" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">↓ 胸导管（绕过肝脏）</text>
+  <text x="257" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#475569">（入左锁骨下静脉）</text>
+  <text x="257" y="316" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">↓ 上腔静脉 → 体循环</text>
+
+  <!-- Bottom note left -->
+  <rect x="34" y="340" width="292" height="68" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="44" y="358" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a">吸收特化与各段分工：</text>
+  <text x="44" y="375" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 胃：少量水/盐/酒精；大肠：水/盐/菌合 Vit K、B</text>
+  <text x="44" y="392" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 小肠绒毛单层上皮薄、微绒毛广、血淋双管密布</text>
+
+  <!-- Right Panel: Interconversion of Macronutrients (5.4 - 5.7) -->
+  <rect x="354" y="50" width="426" height="370" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="354" y="50" width="426" height="32" rx="10" fill="#059669"/>
+  <text x="567" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、三大营养物质代谢关系与供能顺序（5.4–5.7 节）</text>
+
+  <!-- Carbohydrate Box (Top Left of Right Panel) -->
+  <rect x="370" y="96" width="166" height="80" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="453" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">糖类（葡萄糖）</text>
+  <text x="453" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">第 1 顺位主力即时供能</text>
+  <text x="453" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#334155">肝/肌糖原贮存 (17.15 kJ/g)</text>
+  <text x="453" y="166" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#2563eb">胰岛素(↓) vs 胰高血糖素(↑)</text>
+
+  <!-- Lipid Box (Top Right of Right Panel) -->
+  <rect x="598" y="96" width="166" height="80" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="681" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b45309">脂质（脂肪）</text>
+  <text x="681" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">第 2 顺位长期高效储能</text>
+  <text x="681" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#334155">氧化放能 38.87 kJ/g (耗氧高)</text>
+  <text x="681" y="166" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#b45309">甘油 + 脂肪酸 → 脂肪组织</text>
+
+  <!-- Arrows Carb <-> Lipid -->
+  <line x1="538" y1="124" x2="594" y2="124" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-b)"/>
+  <text x="566" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#1d4ed8">大量转化</text>
+  <line x1="594" y1="146" x2="538" y2="146" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-o)"/>
+  <text x="566" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.2" fill="#b45309">仅少量(甘油)</text>
+
+  <!-- Central Hub: Acetyl-CoA & Krebs -->
+  <rect x="446" y="198" width="242" height="46" rx="22" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+  <text x="567" y="217" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" font-weight="700" fill="#065f46">细胞呼吸中枢：丙酮酸 / 乙酰辅酶 A</text>
+  <text x="567" y="234" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#047857">→ 克雷伯氏循环 → CO₂ + H₂O + ATP</text>
+
+  <!-- Hub Connectors -->
+  <line x1="453" y1="176" x2="490" y2="198" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="681" y1="176" x2="644" y2="198" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Protein Box (Middle/Lower Right Panel) -->
+  <rect x="370" y="264" width="394" height="84" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="567" y="284" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#6b21a8">蛋白质（氨基酸库）— 第 3 顺位最后防线，体内不大量贮存</text>
+  <text x="382" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">• 合成自身蛋白 / 酶（主途）；转氨基作用 → 仅生成</text>
+  <text x="642" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#7e22ce">非必需氨基酸</text>
+  <text x="382" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">• 脱氨基作用 → 含氮氨基(NH₃)在肝转为</text>
+  <text x="598" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#b91c1c">尿素</text>
+  <text x="625" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">随尿排出；</text>
+  <text x="382" y="339" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">  不含氮部分(α-酮酸) → 进入呼吸中枢供能或转为糖、脂肪。</text>
+
+  <!-- Arrows between Hub / Carb / Protein -->
+  <line x1="567" y1="244" x2="567" y2="262" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="540" y1="264" x2="540" y2="246" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Bottom Rule Box Right -->
+  <rect x="370" y="358" width="394" height="50" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="380" y="376" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">互变不对等三大铁律（必考）：</text>
+  <text x="380" y="395" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">① 糖可大量变脂肪，脂肪酸不能大量净变糖；② 糖/脂缺氮，无法变必需氨基酸。</text>
+</svg>

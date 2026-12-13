@@ -1,4 +1,4 @@
-/* Compile Note V2 chapters, Knowledge Base entries, and Exam Scopes into lossless Markdown packs + 9-pack ZIP archive. */
+/* Compile Note V2 chapters, Knowledge Base entries, and Exam Scopes into lossless Markdown packs + 12-pack ZIP archive. */
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -636,6 +636,7 @@ const chapters = files.map(f => ({ file: f, data: JSON.parse(fs.readFileSync(pat
 
 fs.mkdirSync(path.join(outDir, 'chem'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'phys'), { recursive: true });
+fs.mkdirSync(path.join(outDir, 'bio'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'math'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'bundles'), { recursive: true });
 fs.mkdirSync(path.join(outDir, 'scopes'), { recursive: true });
@@ -658,7 +659,11 @@ const chapterMarkdownCache = new Map();
 
 for (const { file, data } of chapters) {
   const base = file.replace(/\.json$/, '.md');
-  const subDir = data.courseCode === 'physics' ? 'phys' : (String(data.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem');
+  const subDir = data.courseCode === 'physics'
+    ? 'phys'
+    : (data.courseCode === 'biology'
+      ? 'bio'
+      : (String(data.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem'));
   const rel = `${subDir}/${base}`;
   const md = chapterToMarkdown(data, stats);
   chapterMarkdownCache.set(file, md);
@@ -666,7 +671,7 @@ for (const { file, data } of chapters) {
   index.chapters.push({ lessonKey: data.lessonKey, courseCode: data.courseCode, chapter: data.chapter, title: data.title, path: rel, bytes: Buffer.byteLength(md) });
 }
 
-// Bundles: Chem S1-3, Phys S1-3, Adv Maths S1-3 (9 complete packs)
+// Bundles: Chem S1-3, Phys S1-3, Bio S1-3, Adv Maths S1-3 (12 complete packs)
 const bundles = [
   { id: 'chem-s1', title: '高中化学（上册）第1–16章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 1 && ch.chapter <= 16 },
   { id: 'chem-s2', title: '高中化学（中册）第17–25章完整知识包', filter: ch => ch.courseCode === 'chemistry' && ch.chapter >= 17 && ch.chapter <= 25 },
@@ -674,6 +679,9 @@ const bundles = [
   { id: 'phys-s1', title: '高中物理（上册）第1–11章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 1 && ch.chapter <= 11 },
   { id: 'phys-s2', title: '高中物理（中册）第12–20章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 12 && ch.chapter <= 20 },
   { id: 'phys-s3', title: '高中物理（下册）第21–27章完整知识包', filter: ch => ch.courseCode === 'physics' && ch.chapter >= 21 && ch.chapter <= 27 },
+  { id: 'bio-s1', title: '高中生物（上册）第1–9章完整知识包', filter: ch => ch.courseCode === 'biology' && ch.chapter >= 1 && ch.chapter <= 9 },
+  { id: 'bio-s2', title: '高中生物（中册）第10–16章完整知识包', filter: ch => ch.courseCode === 'biology' && ch.chapter >= 10 && ch.chapter <= 16 },
+  { id: 'bio-s3', title: '高中生物（下册）第17–19章完整知识包', filter: ch => ch.courseCode === 'biology' && ch.chapter >= 17 && ch.chapter <= 19 },
   { id: 'math-s1', title: '高中高级数学（高一上·下册）第1–13章完整知识包', filter: ch => String(ch.courseCode || '').startsWith('adv_math_') && ch.chapter >= 1 && ch.chapter <= 13 },
   { id: 'math-s2', title: '高中高级数学（高二上·下册）第14–27章完整知识包', filter: ch => String(ch.courseCode || '').startsWith('adv_math_') && ch.chapter >= 14 && ch.chapter <= 27 },
   { id: 'math-s3', title: '高中高级数学（高三上·下册）第28–35章完整知识包', filter: ch => String(ch.courseCode || '').startsWith('adv_math_') && ch.chapter >= 28 && ch.chapter <= 35 }
@@ -704,7 +712,7 @@ for (const b of bundles) {
   zipEntries.push({ name: `${b.id}.md`, data: Buffer.from(md, 'utf8') });
 }
 
-const zipRel = 'bundles/uec-notebook-bundles-9packs.zip';
+const zipRel = 'bundles/uec-notebook-bundles-12packs.zip';
 const zipBuf = createZipBuffer(zipEntries, new Date());
 fs.writeFileSync(path.join(outDir, zipRel), zipBuf);
 index.bundleZip = {
@@ -728,7 +736,7 @@ for (const [scope, label] of Object.entries(SCOPE_NAMES)) {
   const lines = [
     `# ${label}`,
     '',
-    `共收录 ${scopedCurr.length} 个考纲章节（含已精校物理、化学、高级数学 Note V2 完整 ${v2Scoped.length} 章正文 + 生物其余科考纲目录）。`,
+    `共收录 ${scopedCurr.length} 个考纲章节（含已精校物理、化学、生物、高级数学 Note V2 完整 ${v2Scoped.length} 章正文）。`,
     ''
   ];
   for (const subj of ['物理', '化学', '生物', '数学']) {

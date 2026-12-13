@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 540" width="100%" height="auto">
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="840" height="540" rx="14" fill="#ffffff"/>
+  <rect x="10" y="10" width="820" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <rect x="20" y="18" width="800" height="34" rx="8" fill="#15803d"/>
+  <text x="420" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">第3章下篇 · 光合作用（光/暗反应、C3/C4/CAM）与环境限制曲线（生上 p.125–144）</text>
+
+  <!-- Panel A: Chloroplast Coupling & Calvin Cycle (Top Left) -->
+  <rect x="20" y="62" width="468" height="222" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="20" y="62" width="468" height="26" rx="10" fill="#dcfce7"/>
+  <text x="32" y="80" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#166534">A. 叶绿体光反应与卡尔文循环偶联（3.6 p.125–131）</text>
+
+  <!-- Light Reaction Box -->
+  <rect x="32" y="98" width="176" height="148" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="120" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#854d0e">光反应（类囊体膜）</text>
+  <text x="120" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#713f12">叶绿素 3/4 + 类胡萝卜素 1/4</text>
+  <text x="120" y="148" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#713f12">(红光 640-660 · 蓝紫光 430-450 nm)</text>
+  <rect x="42" y="158" width="156" height="38" rx="5" fill="#fef08a" stroke="#eab308" stroke-width="1"/>
+  <text x="120" y="174" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#713f12">水的光解：2H₂O → 4H⁺+4e⁻+O₂↑</text>
+  <text x="120" y="189" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#854d0e">(¹⁸O 标记证明 O₂ 全部来自水)</text>
+  <text x="120" y="213" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#15803d">H⁺ 梯度经 ATP 合成酶</text>
+  <text x="120" y="229" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#15803d">→ 生成 ATP + NADPH</text>
+
+  <!-- Coupling Arrows -->
+  <line x1="210" y1="146" x2="262" y2="146" stroke="#d97706" stroke-width="2.2" marker-end="url(#arr-o)"/>
+  <text x="236" y="139" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">ATP</text>
+  <text x="236" y="160" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">NADPH</text>
+
+  <line x1="262" y1="198" x2="210" y2="198" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-b)"/>
+  <text x="236" y="191" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#1e40af">ADP+Pi</text>
+  <text x="236" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="600" fill="#1e40af">NADP⁺</text>
+
+  <!-- Calvin Cycle Box -->
+  <rect x="264" y="98" width="212" height="148" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="370" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#166534">暗反应 · 卡尔文循环（基质）</text>
+
+  <text x="370" y="137" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">① 固定：CO₂ + RuBP(5C) → 2 PGA(3C)</text>
+  <line x1="370" y1="142" x2="370" y2="155" stroke="#15803d" stroke-width="1.6" marker-end="url(#arr-g)"/>
+
+  <text x="370" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">② 还原：PGA + ATP + NADPH → PGAL(3C)</text>
+  <line x1="370" y1="173" x2="370" y2="186" stroke="#15803d" stroke-width="1.6" marker-end="url(#arr-g)"/>
+
+  <text x="370" y="199" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#15803d">③ 分流与再生：</text>
+  <text x="370" y="215" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• 净出 1/6 PGAL → 合成葡萄糖/淀粉</text>
+  <text x="370" y="231" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• 5/6 PGAL 耗 ATP → 再生 RuBP 循环</text>
+
+  <text x="254" y="269" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">总反应：6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O（每制 1 葡萄糖耗 18 ATP + 12 NADPH）</text>
+
+  <!-- Panel B: C3 / C4 / CAM Comparison (Top Right) -->
+  <rect x="498" y="62" width="322" height="222" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="498" y="62" width="322" height="26" rx="10" fill="#eff6ff"/>
+  <text x="510" y="80" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1e40af">B. C₃ · C₄ · CAM 三途径对照（p.131–132）</text>
+
+  <!-- C3 card -->
+  <rect x="510" y="96" width="298" height="54" rx="7" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <text x="520" y="114" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">C₃ 途径（大豆 · 稻米 · 花生）</text>
+  <text x="520" y="131" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">CO₂ 直接与 RuBP 结合成 3碳 PGA；温和气候高效，</text>
+  <text x="520" y="144" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626">高温强光下气孔关闭易引发光呼吸损耗。</text>
+
+  <!-- C4 card -->
+  <rect x="510" y="156" width="298" height="56" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="520" y="174" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">C₄ 途径（甘蔗 · 玉米）— 空间分离</text>
+  <text x="520" y="191" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#451a03">叶肉细胞用 PEP 固定 CO₂ 成 4碳化合物 → 运至维管束</text>
+  <text x="520" y="204" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#451a03">鞘细胞释放 CO₂ 入卡尔文循环；适应高温强光。</text>
+
+  <!-- CAM card -->
+  <rect x="510" y="218" width="298" height="56" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+  <text x="520" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">CAM 途径（仙人掌 · 胡姬 · 黄梨）— 时间分离</text>
+  <text x="520" y="253" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#064e3b">夜间气孔开：固定 CO₂ 贮存为有机酸；白天闭气孔保水：</text>
+  <text x="520" y="266" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#064e3b">分解释放 CO₂ 供卡尔文循环利用。</text>
+
+  <!-- Panel C: Light Intensity Curve & Limiting Factors (Bottom) -->
+  <rect x="20" y="294" width="800" height="226" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="20" y="294" width="800" height="26" rx="10" fill="#fef3c7"/>
+  <text x="32" y="312" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#92400e">C. 光照强度—净光合曲线（光补偿点、光饱和点、限制因素）与实验 3-2 变量控制（3.7 p.134–144）</text>
+
+  <!-- Graph Axes -->
+  <line x1="88" y1="444" x2="495" y2="444" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-s)"/>
+  <line x1="88" y1="504" x2="88" y2="334" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-s)"/>
+  <text x="80" y="344" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">净光合速率</text>
+  <text x="80" y="357" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">(CO₂ 吸收)</text>
+  <text x="80" y="498" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">(CO₂ 释放)</text>
+  <text x="492" y="459" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">光照强度</text>
+
+  <!-- Sun plant curve -->
+  <path d="M 88 492 C 132 456, 195 362, 330 358 L 478 358" fill="none" stroke="#15803d" stroke-width="2.6"/>
+  <text x="415" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#15803d">阳生植物</text>
+
+  <!-- Shade plant curve -->
+  <path d="M 88 476 C 118 452, 160 402, 232 400 L 478 400" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <text x="415" y="416" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#2563eb">阴生植物</text>
+
+  <!-- Key points -->
+  <circle cx="88" cy="492" r="4" fill="#dc2626"/>
+  <text x="95" y="502" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">黑暗呼吸速率 (-R)</text>
+
+  <circle cx="145" cy="444" r="4.5" fill="#d97706"/>
+  <line x1="145" y1="444" x2="145" y2="472" stroke="#d97706" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <text x="150" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">光补偿点 (总光合 = 呼吸)</text>
+
+  <circle cx="330" cy="358" r="4.5" fill="#15803d"/>
+  <line x1="330" y1="358" x2="330" y2="444" stroke="#15803d" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="330" y="342" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#15803d">光饱和点</text>
+
+  <!-- Limiting factor labels -->
+  <text x="215" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="600" fill="#0f766e">上升段：限光强</text>
+  <text x="385" y="375" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="600" fill="#b45309">平台段：限 CO₂ / 温度</text>
+
+  <!-- Right Side inside Panel C: Quantitative Formula & Exp 3-2 -->
+  <rect x="514" y="330" width="292" height="178" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="660" y="350" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0f172a">定量核心式与实验 3-2 变量控制</text>
+
+  <rect x="524" y="358" width="272" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="660" y="379" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">总光合速率 = 净光合速率 + 呼吸速率</text>
+
+  <text x="526" y="410" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">实验 3-2（黑藻/金鱼藻气泡计数，p.135–137）：</text>
+  <text x="526" y="427" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">1. 单因子控制：每次只改变 1 个操纵变量</text>
+  <text x="526" y="443" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">   • 光强：改变 100 W 灯泡距离</text>
+  <text x="526" y="458" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">   • CO₂：调节 NaHCO₃ 溶液浓度</text>
+  <text x="526" y="473" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">   • 温度/光质：冰块水浴控温 / 彩色玻璃纸</text>
+  <text x="526" y="492" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="600" fill="#065f46">植物干物质 90%–95% 来自光合作用固定碳。</text>
+</svg>

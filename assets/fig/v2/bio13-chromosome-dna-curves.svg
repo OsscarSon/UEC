@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <rect x="0" y="0" width="800" height="440" rx="12" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="400" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">有丝分裂与减数分裂过程中染色体数与核 DNA 含量变化曲线（生中 P125–P139）</text>
+
+  <!-- Left Chart: Mitosis -->
+  <rect x="18" y="44" width="376" height="278" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="18" y="44" width="376" height="28" rx="8" fill="#0284c7"/>
+  <text x="206" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、有丝分裂定量变化（细胞周期）</text>
+
+  <!-- Grid & Axes Left -->
+  <line x1="60" y1="90" x2="60" y2="270" stroke="#475569" stroke-width="1.4"/>
+  <line x1="60" y1="270" x2="376" y2="270" stroke="#475569" stroke-width="1.4"/>
+  <line x1="60" y1="120" x2="376" y2="120" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <line x1="60" y1="195" x2="376" y2="195" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+  <text x="52" y="124" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">4N/4C</text>
+  <text x="52" y="199" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">2N/2C</text>
+  <text x="52" y="274" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">0</text>
+
+  <!-- Vertical stage dividers -->
+  <line x1="108" y1="90" x2="108" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="158" y1="90" x2="158" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="198" y1="90" x2="198" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="276" y1="90" x2="276" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="322" y1="90" x2="322" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+
+  <!-- X-axis stage labels -->
+  <text x="84" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">G1</text>
+  <text x="133" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2563eb">S期</text>
+  <text x="178" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">G2</text>
+  <text x="237" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">前·中期</text>
+  <text x="299" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#dc2626">后期</text>
+  <text x="349" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">末期</text>
+
+  <!-- DNA Curve Left (Blue solid) -->
+  <path d="M 60 195 L 108 195 L 158 120 L 322 120 L 322 195 L 374 195" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- Chromosome Curve Left (Red dashed) -->
+  <path d="M 60 198 L 276 198 L 276 123 L 325 123 L 325 198 L 374 198" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+
+  <!-- Annotations Left -->
+  <text x="135" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">DNA复制</text>
+  <text x="299" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">着丝粒分裂</text>
+  <text x="348" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">胞质分裂</text>
+
+  <!-- Legend Left -->
+  <line x1="80" y1="306" x2="108" y2="306" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="114" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">核 DNA 含量</text>
+  <line x1="212" y1="306" x2="240" y2="306" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <text x="246" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">染色体数目</text>
+
+  <!-- Right Chart: Meiosis -->
+  <rect x="406" y="44" width="376" height="278" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="406" y="44" width="376" height="28" rx="8" fill="#7c3aed"/>
+  <text x="594" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、减数分裂定量变化（MI + MII）</text>
+
+  <!-- Grid & Axes Right -->
+  <line x1="448" y1="90" x2="448" y2="270" stroke="#475569" stroke-width="1.4"/>
+  <line x1="448" y1="270" x2="764" y2="270" stroke="#475569" stroke-width="1.4"/>
+  <line x1="448" y1="120" x2="764" y2="120" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <line x1="448" y1="195" x2="764" y2="195" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+  <line x1="448" y1="232.5" x2="764" y2="232.5" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+  <text x="440" y="124" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">4N/4C</text>
+  <text x="440" y="199" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">2N/2C</text>
+  <text x="440" y="236" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#6d28d9">1N/1C</text>
+  <text x="440" y="274" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">0</text>
+
+  <!-- Vertical stage dividers Right -->
+  <line x1="484" y1="90" x2="484" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="528" y1="90" x2="528" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="616" y1="90" x2="616" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="680" y1="90" x2="680" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  <line x1="724" y1="90" x2="724" y2="270" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+
+  <text x="466" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">G1</text>
+  <text x="506" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">S</text>
+  <text x="572" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">MI (前~末)</text>
+  <text x="648" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">MII前·中</text>
+  <text x="702" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">MII后</text>
+  <text x="744" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">配子</text>
+
+  <!-- DNA Curve Right (Blue solid) -->
+  <path d="M 448 195 L 484 195 L 528 120 L 616 120 L 616 195 L 724 195 L 724 232.5 L 762 232.5" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- Chromosome Curve Right (Red dashed) -->
+  <path d="M 448 198 L 619 198 L 619 235 L 680 235 L 680 198 L 727 198 L 727 235 L 762 235" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+
+  <!-- Annotations Right -->
+  <text x="598" y="158" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#5b21b6">同源分离(n)</text>
+  <text x="702" y="182" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">着丝粒裂</text>
+
+  <!-- Legend Right -->
+  <line x1="468" y1="306" x2="496" y2="306" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="502" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">核 DNA 含量</text>
+  <line x1="600" y1="306" x2="628" y2="306" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <text x="634" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">染色体数目</text>
+
+  <!-- Bottom Summary Strip -->
+  <rect x="18" y="332" width="764" height="90" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="32" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0f172a">三、统考必背定量规律与化疗药理关联（生中 P125–P150）</text>
+  <text x="32" y="373" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">1. 间期 S 期斜线上升的只能是 <tspan font-weight="700" fill="#2563eb">核 DNA 含量</tspan>（2C→4C），此时染色体着丝粒未裂，染色体数目仍保持 2N 不变。</text>
+  <text x="32" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">2. 染色体数目瞬间加倍（2N→4N 或 1N→2N）的唯一原因是<tspan font-weight="700" fill="#dc2626">着丝粒分裂、姐妹染色单体分开</tspan>（有丝后期 / MII 后期）。</text>
+  <text x="32" y="413" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">3. 抗癌化疗药物多阻断细胞周期的<tspan font-weight="700" fill="#7c3aed">间期（G1/S 期）</tspan>抑制 DNA 复制（P150），从而遏制癌细胞无限有丝分裂。</text>
+</svg>

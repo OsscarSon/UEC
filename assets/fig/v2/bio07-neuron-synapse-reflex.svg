@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-red2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">反射弧五环节、动作电位膜电位变化与突触单向化学传递（生上 Ch 7.1–7.2）</text>
+
+  <!-- Top Strip: Reflex Arc 5 Parts -->
+  <rect x="20" y="48" width="760" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="760" height="24" rx="10" fill="#0f766e"/>
+  <text x="400" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">一、反射弧结构与兴奋传导路径（局部受损后果必考）</text>
+
+  <rect x="34" y="80" width="122" height="44" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="95" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#047857">1. 感受器</text>
+  <text x="95" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">刺激→神经冲动</text>
+
+  <line x1="156" y1="102" x2="176" y2="102" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+
+  <rect x="178" y="80" width="132" height="44" rx="7" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="244" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">2. 传入神经</text>
+  <text x="244" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">背根进入(有神经节)</text>
+
+  <line x1="310" y1="102" x2="330" y2="102" stroke="#4f46e5" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+
+  <rect x="332" y="80" width="136" height="44" rx="7" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="400" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#4338ca">3. 神经中枢</text>
+  <text x="400" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">脊髓灰质/脑(中间神经元)</text>
+
+  <line x1="468" y1="102" x2="488" y2="102" stroke="#4f46e5" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+
+  <rect x="490" y="80" width="132" height="44" rx="7" fill="#fff7ed" stroke="#f97316"/>
+  <text x="556" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">4. 传出神经</text>
+  <text x="556" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">腹根穿出(运动神经元)</text>
+
+  <line x1="622" y1="102" x2="642" y2="102" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red2)"/>
+
+  <rect x="644" y="80" width="122" height="44" rx="7" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="705" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">5. 效应器</text>
+  <text x="705" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">神经末梢+肌肉/腺体</text>
+
+  <!-- Bottom Left: Action Potential Graph -->
+  <rect x="20" y="146" width="374" height="274" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="146" width="374" height="26" rx="10" fill="#2563eb"/>
+  <text x="207" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">二、神经纤维膜电位曲线（静息与动作电位）</text>
+
+  <!-- Axes -->
+  <line x1="64" y1="190" x2="64" y2="338" stroke="#475569" stroke-width="1.5"/>
+  <line x1="64" y1="242" x2="370" y2="242" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="64" y1="304" x2="370" y2="304" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="64" y1="338" x2="370" y2="338" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Y-axis ticks -->
+  <text x="58" y="206" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">+30</text>
+  <text x="58" y="246" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">0 mV</text>
+  <text x="58" y="280" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">-55</text>
+  <text x="58" y="308" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">-70</text>
+  <text x="58" y="330" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">-85</text>
+
+  <!-- Threshold dashed line -->
+  <line x1="64" y1="276" x2="370" y2="276" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="368" y="272" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#b45309">阈电位 (-55 mV)</text>
+
+  <!-- Potential Curve -->
+  <path d="M 68 304 L 122 304 Q 144 304 156 276 L 182 200 Q 190 192 198 202 L 236 322 Q 252 332 276 304 L 360 304"
+        fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Curve Labels -->
+  <text x="95" y="297" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">静息(外正内负)</text>
+  <text x="148" y="232" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">Na+内流</text>
+  <text x="148" y="244" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#b91c1c">(去极化)</text>
+  <text x="200" y="191" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#991b1b">峰值 +30 mV (外负内正)</text>
+  <text x="242" y="242" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#047857">K+外流(复极化)</text>
+  <text x="256" y="335" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#6d28d9">超极化后恢复</text>
+
+  <!-- Bottom summary note in Left panel -->
+  <rect x="32" y="348" width="350" height="60" rx="7" fill="#f1f5f9"/>
+  <text x="42" y="366" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e293b">核心机制对照：</text>
+  <text x="42" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 静息电位 (-70 mV)：K+ 外流 + Na+/K+ 泵（3 Na+出, 2 K+入）</text>
+  <text x="42" y="399" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 纤维上传导：双向电信号传导；有髓鞘纤维呈跳跃传导（更快）</text>
+
+  <!-- Bottom Right: Chemical Synapse -->
+  <rect x="406" y="146" width="374" height="274" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="146" width="374" height="26" rx="10" fill="#7c3aed"/>
+  <text x="593" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">三、突触结构与单向化学传递（电 → 化 → 电）</text>
+
+  <!-- Presynaptic Knob -->
+  <path d="M 454 184 L 544 184 L 544 218 Q 570 250 538 274 L 460 274 Q 428 250 454 218 Z"
+        fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+  <text x="499" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#3730a3">突触前膜(轴突末梢)</text>
+
+  <!-- Vesicles & Ca2+ -->
+  <circle cx="476" cy="236" r="10" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+  <circle cx="516" cy="232" r="10" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+  <circle cx="498" cy="256" r="10" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="499" y="220" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#4338ca">Ca2+ 内流 → 胞吐</text>
+
+  <!-- Synaptic Cleft -->
+  <rect x="444" y="276" width="110" height="22" rx="4" fill="#fefce8"/>
+  <circle cx="482" cy="287" r="3" fill="#dc2626"/>
+  <circle cx="498" cy="285" r="3" fill="#dc2626"/>
+  <circle cx="514" cy="288" r="3" fill="#dc2626"/>
+  <text x="499" y="294" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#92400e">突触间隙（神经递质）</text>
+
+  <!-- Postsynaptic Membrane -->
+  <rect x="434" y="302" width="130" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="499" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">突触后膜（受体）</text>
+  <text x="499" y="335" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#065f46">通道开启→兴奋/抑制</text>
+
+  <!-- Right Side Steps inside Synapse Card -->
+  <rect x="576" y="184" width="192" height="158" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="586" y="203" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#5b21b6">传递四步与单向性原因：</text>
+  <text x="586" y="222" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">1. 冲动到达 → Ca2+ 内流</text>
+  <text x="586" y="240" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">2. 突触小泡释放递质(ACh)</text>
+  <text x="586" y="258" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">3. 扩散至后膜并结合受体</text>
+  <text x="586" y="276" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">4. 递质被酶分解或重摄取</text>
+  <text x="586" y="298" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#7c3aed">单向传递原因：</text>
+  <text x="586" y="315" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">递质仅存于前膜小泡，</text>
+  <text x="586" y="331" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">受体仅位于突触后膜！</text>
+
+  <!-- Bottom note in Right panel -->
+  <rect x="420" y="352" width="348" height="56" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="430" y="370" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">药品与成瘾机制衔接（Ch 7.3）：</text>
+  <text x="430" y="387" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 兴奋剂/毒品常模拟递质、阻断酶分解或阻断重摄取，</text>
+  <text x="430" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">  导致突触后膜过度兴奋及受体下调（耐受性与成瘾）。</text>
+</svg>

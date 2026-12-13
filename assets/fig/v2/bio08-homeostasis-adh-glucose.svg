@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+    </marker>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">内环境恒定负反馈调节：水平衡（ADH）与血糖（胰岛素 / 胰高血糖素）</text>
+
+  <!-- LEFT PANEL: Water Balance / ADH -->
+  <rect x="20" y="48" width="372" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="372" height="30" rx="10" fill="#0284c7"/>
+  <text x="206" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、水平衡调节（8.3 抗利尿激素 ADH 负反馈）</text>
+
+  <!-- Step 1: Stimulus -->
+  <rect x="44" y="90" width="324" height="42" rx="7" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text x="206" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">1. 刺激：失水过多 / 饮食过咸</text>
+  <text x="206" y="124" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">血浆渗透压升高（高于 280–300 mOsm/L 调定点）</text>
+
+  <line x1="206" y1="132" x2="206" y2="152" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 2: Receptor & Control Center -->
+  <rect x="44" y="155" width="324" height="46" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text x="206" y="174" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">2. 感受与中枢：下丘脑渗透压感受器兴奋</text>
+  <text x="206" y="192" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">（同时传至大脑皮层产生渴觉，促主动饮水）</text>
+
+  <line x1="206" y1="201" x2="206" y2="221" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 3: Hormone Release -->
+  <rect x="44" y="224" width="324" height="44" rx="7" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+  <text x="206" y="243" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#6d28d9">3. 激素释放：垂体后叶释放 ADH ↑</text>
+  <text x="206" y="260" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">下丘脑合成、垂体后叶（神经垂体）释放入血</text>
+
+  <line x1="206" y1="268" x2="206" y2="288" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Step 4: Effector & Response -->
+  <rect x="44" y="291" width="324" height="46" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+  <text x="206" y="310" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">4. 效应器：远曲小管与集合管水重吸收 ↑</text>
+  <text x="206" y="328" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">尿量减少、尿液浓缩 → 血浆渗透压回降（−）</text>
+
+  <!-- Negative feedback return arrow -->
+  <path d="M 44 314 L 30 314 L 30 111 L 41 111" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+  <text x="33" y="216" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f766e" transform="rotate(-90 33 216)">负反馈抑制</text>
+
+  <!-- Bottom Note Left -->
+  <rect x="34" y="350" width="344" height="60" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="44" y="369" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">逆向与干扰提示：</text>
+  <text x="44" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 大量饮水 → 渗透压↓ → ADH 释放↓ → 排稀尿</text>
+  <text x="44" y="402" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 酒精/咖啡因抑制 ADH 分泌 → 排水利尿（易脱水）</text>
+
+  <!-- RIGHT PANEL: Blood Glucose Antagonism -->
+  <rect x="408" y="48" width="372" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="408" y="48" width="372" height="30" rx="10" fill="#0f766e"/>
+  <text x="594" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、血糖平衡拮抗调节（8.5 胰岛 α / β 细胞）</text>
+
+  <!-- High Glucose Loop (Top) -->
+  <rect x="424" y="88" width="340" height="36" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.3"/>
+  <text x="594" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#c2410c">餐后血糖升高（&gt; 6.1 mmol/L）</text>
+
+  <line x1="594" y1="124" x2="594" y2="140" stroke="#d97706" stroke-width="1.7" marker-end="url(#arr-amber)"/>
+
+  <rect x="424" y="143" width="340" height="60" rx="7" fill="#fefce8" stroke="#fde047" stroke-width="1.3"/>
+  <text x="594" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#854d0e">胰岛 β 细胞分泌 胰岛素（Insulin）↑</text>
+  <text x="594" y="179" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 促组织细胞摄取并氧化分解葡萄糖（降血糖唯一激素）</text>
+  <text x="594" y="195" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 促合成肝糖原与肌糖原；促糖转化为脂肪等非糖物质</text>
+
+  <line x1="594" y1="203" x2="594" y2="219" stroke="#0d9488" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+
+  <!-- Setpoint Bar (Middle) -->
+  <rect x="444" y="222" width="300" height="38" rx="19" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+  <text x="594" y="245" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">正常空腹血糖：3.9–6.1 mmol/L（70–110 mg/dL）</text>
+
+  <!-- Low Glucose Arrow Up & Down -->
+  <line x1="594" y1="278" x2="594" y2="262" stroke="#0d9488" stroke-width="1.7" marker-end="url(#arr-teal)"/>
+
+  <!-- Low Glucose Loop (Bottom) -->
+  <rect x="424" y="281" width="340" height="62" rx="7" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text x="594" y="300" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">胰岛 α 细胞分泌 胰高血糖素（Glucagon）↑</text>
+  <text x="594" y="317" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 促肝糖原分解为葡萄糖入血（肌糖原不直接入血）</text>
+  <text x="594" y="333" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 促非糖物质糖异生；肾上腺素在应激时协同升血糖</text>
+
+  <line x1="594" y1="358" x2="594" y2="345" stroke="#e11d48" stroke-width="1.7" marker-end="url(#arr-rose)"/>
+
+  <rect x="424" y="361" width="340" height="48" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="594" y="381" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#be123c">饥饿 / 剧烈运动使血糖降低（&lt; 3.9 mmol/L）</text>
+  <text x="594" y="399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">注：胰岛素与胰高血糖素呈拮抗关系；肾糖阈约 160–180 mg/dL</text>
+</svg>

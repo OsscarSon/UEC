@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-pcr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">聚合酶链式反应（PCR）反应体系、三步热循环与扩增数量规律（生中 Ch 16.3 · 目录 P258 起）</text>
+
+  <!-- Left Top: 4 Reaction Components -->
+  <rect x="20" y="48" width="246" height="178" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="246" height="28" rx="10" fill="#0f766e"/>
+  <text x="143" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、PCR 反应体系核心组分</text>
+
+  <rect x="30" y="84" width="226" height="30" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="38" y="103" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#166534"><tspan font-weight="700">1. 模板 DNA：</tspan>含待扩增目的基因片段</text>
+
+  <rect x="30" y="119" width="226" height="30" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="38" y="138" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e40af"><tspan font-weight="700">2. 一对引物：</tspan>正向与反向单链寡核苷酸</text>
+
+  <rect x="30" y="154" width="226" height="30" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="38" y="173" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#92400e"><tspan font-weight="700">3. 原料 dNTPs：</tspan>四种脱氧核苷三磷酸</text>
+
+  <rect x="30" y="189" width="226" height="30" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="38" y="208" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b91c1c"><tspan font-weight="700">4. Taq DNA 聚合酶：</tspan>耐 95 ℃ 高温不失活</text>
+
+  <!-- Right Top: 3-Step Thermal Cycle -->
+  <rect x="278" y="48" width="502" height="178" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="278" y="48" width="502" height="28" rx="10" fill="#b91c1c"/>
+  <text x="529" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、单次循环三大温度阶梯（Kary Mullis 发明）</text>
+
+  <!-- Step 1: Denaturation -->
+  <rect x="290" y="88" width="146" height="124" rx="8" fill="#fef2f2" stroke="#f87171" stroke-width="1.4"/>
+  <text x="363" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#b91c1c">1. 变性 (Denaturation)</text>
+  <text x="363" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#991b1b">~94–95 ℃</text>
+  <!-- Separated strands -->
+  <line x1="308" y1="146" x2="418" y2="146" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="308" y1="164" x2="418" y2="164" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="363" y="186" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">破坏氢键，双链解旋为</text>
+  <text x="363" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">单链（无需解旋酶）</text>
+
+  <line x1="438" y1="150" x2="454" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-pcr)"/>
+
+  <!-- Step 2: Annealing -->
+  <rect x="456" y="88" width="146" height="124" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.4"/>
+  <text x="529" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">2. 复性/退火 (Annealing)</text>
+  <text x="529" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#1e40af">~50–60 ℃</text>
+  <!-- Strands + Primers -->
+  <line x1="474" y1="144" x2="584" y2="144" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="474" y1="151" x2="504" y2="151" stroke="#f59e0b" stroke-width="3.2"/>
+  <line x1="554" y1="161" x2="584" y2="161" stroke="#f59e0b" stroke-width="3.2"/>
+  <line x1="474" y1="168" x2="584" y2="168" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="529" y="186" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">正、反向引物通过互补配对</text>
+  <text x="529" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">结合至模板 3' 端起始位</text>
+
+  <line x1="604" y1="150" x2="620" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-pcr)"/>
+
+  <!-- Step 3: Extension -->
+  <rect x="622" y="88" width="146" height="124" rx="8" fill="#ecfdf5" stroke="#34d399" stroke-width="1.4"/>
+  <text x="695" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#047857">3. 延伸 (Extension)</text>
+  <text x="695" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#065f46">~72 ℃</text>
+  <!-- Extended strands -->
+  <line x1="640" y1="144" x2="750" y2="144" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="640" y1="151" x2="750" y2="151" stroke="#10b981" stroke-width="2.5"/>
+  <line x1="640" y1="162" x2="750" y2="162" stroke="#10b981" stroke-width="2.5"/>
+  <line x1="640" y1="169" x2="750" y2="169" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="695" y="186" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">Taq 酶沿 5'→3' 方向</text>
+  <text x="695" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">将 dNTPs 聚合成新子链</text>
+
+  <!-- Bottom Section: Exponential Amplification & Target Fragment Table -->
+  <rect x="20" y="238" width="760" height="182" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="238" width="760" height="28" rx="10" fill="#1e293b"/>
+  <text x="400" y="257" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">三、循环扩增数量规律：双链总拷贝数 (N₀·2ⁿ) vs 等长目的片段数 (2ⁿ - 2n)</text>
+
+  <!-- Formula Summary Left -->
+  <rect x="34" y="278" width="292" height="128" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="180" y="299" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0f172a">起始 1 个双链 DNA（N₀ = 1）规律</text>
+  <text x="46" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1d4ed8" font-weight="700">• 总双链 DNA 数 = 2ⁿ</text>
+  <text x="46" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#047857" font-weight="700">• 精确等长目的片段 = 2ⁿ - 2n（n ≥ 2）</text>
+  <text x="46" y="362" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b45309" font-weight="700">• 含长末端非等长链 = 2n（其中 2 条含原亲链）</text>
+  <text x="46" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">• 引物总消耗量 = 2 × (2ⁿ - 1) 条</text>
+  <text x="46" y="400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">• 第 3 轮循环才首次产生 2 条精确等长双链！</text>
+
+  <!-- Data Table Right -->
+  <rect x="340" y="278" width="426" height="128" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <!-- Table Header -->
+  <rect x="340" y="278" width="426" height="26" rx="6" fill="#e2e8f0"/>
+  <text x="382" y="295" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">循环次数 n</text>
+  <text x="468" y="295" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">总双链 (2ⁿ)</text>
+  <text x="564" y="295" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b45309">不等长链 (2n)</text>
+  <text x="692" y="295" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">等长目的片段 (2ⁿ-2n)</text>
+
+  <!-- Rows -->
+  <line x1="340" y1="324" x2="766" y2="324" stroke="#e2e8f0"/>
+  <text x="382" y="319" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#334155">n = 1</text>
+  <text x="468" y="319" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1d4ed8">2</text>
+  <text x="564" y="319" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#b45309">2</text>
+  <text x="692" y="319" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#64748b">0（尚未出现）</text>
+
+  <line x1="340" y1="344" x2="766" y2="344" stroke="#e2e8f0"/>
+  <text x="382" y="339" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#334155">n = 2</text>
+  <text x="468" y="339" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1d4ed8">4</text>
+  <text x="564" y="339" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#b45309">4</text>
+  <text x="692" y="339" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#64748b">0（仅有单链模板）</text>
+
+  <line x1="340" y1="364" x2="766" y2="364" stroke="#e2e8f0"/>
+  <text x="382" y="359" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">n = 3</text>
+  <text x="468" y="359" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#1d4ed8">8</text>
+  <text x="564" y="359" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#b45309">6</text>
+  <text x="692" y="359" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#047857">2（首次出现等长双链）</text>
+
+  <line x1="340" y1="384" x2="766" y2="384" stroke="#e2e8f0"/>
+  <text x="382" y="379" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#334155">n = 4</text>
+  <text x="468" y="379" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1d4ed8">16</text>
+  <text x="564" y="379" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#b45309">8</text>
+  <text x="692" y="379" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#047857">8（占 50%）</text>
+
+  <text x="382" y="399" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">n = 30</text>
+  <text x="468" y="399" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#1d4ed8">1.07 × 10⁹</text>
+  <text x="564" y="399" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#b45309">60</text>
+  <text x="692" y="399" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#047857">≈ 1.07 × 10⁹（&gt;99.999%）</text>
+</svg>

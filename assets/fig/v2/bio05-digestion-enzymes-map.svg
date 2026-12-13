@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">人类消化系统分段器官、消化液与酶系催化图谱（生上 5.2 p.184–195）</text>
+
+  <!-- Stage 1: Mouth -->
+  <rect x="20" y="50" width="174" height="304" rx="9" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="50" width="174" height="32" rx="9" fill="#2563eb"/>
+  <text x="107" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">1. 口腔（pH ~6.8）</text>
+
+  <text x="30" y="100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">物理性消化</text>
+  <text x="30" y="117" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 牙齿咀嚼切磨食物</text>
+  <text x="30" y="133" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 舌搅拌混匀成食团</text>
+
+  <line x1="30" y1="146" x2="184" y2="146" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="30" y="164" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">化学性消化（3对唾液腺）</text>
+  <text x="30" y="181" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">腮腺 · 颌下腺 · 舌下腺</text>
+
+  <rect x="28" y="194" width="158" height="62" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="107" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">唾液淀粉酶 (Cl⁻ 激活)</text>
+  <text x="107" y="230" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">淀粉 ──► 麦芽糖</text>
+  <text x="107" y="247" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">（初步分解少量淀粉）</text>
+
+  <rect x="28" y="268" width="158" height="74" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="107" y="287" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#475569">咽与食道（仅通道）</text>
+  <text x="107" y="305" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">无消化酶分泌，靠平滑肌</text>
+  <text x="107" y="321" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">蠕动将食团推入胃内</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="194" y1="202" x2="210" y2="202" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+
+  <!-- Stage 2: Stomach -->
+  <rect x="214" y="50" width="174" height="304" rx="9" fill="#ffffff" stroke="#f97316" stroke-width="1.5"/>
+  <rect x="214" y="50" width="174" height="32" rx="9" fill="#ea580c"/>
+  <text x="301" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2. 胃（强酸 pH ~2.0）</text>
+
+  <text x="224" y="100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#c2410c">物理性消化</text>
+  <text x="224" y="117" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 胃壁三层肌强力蠕动</text>
+  <text x="224" y="133" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 研磨食物并与胃液混成食糜</text>
+
+  <line x1="224" y1="146" x2="378" y2="146" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="224" y="164" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#c2410c">胃腺分泌与酶原激活</text>
+  <text x="224" y="181" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">HCl 杀菌 + 使蛋白变性</text>
+
+  <rect x="222" y="194" width="158" height="74" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="301" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#9a3412">胃蛋白酶原 ──► 胃蛋白酶</text>
+  <text x="301" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#c2410c">(HCl 激活，最适 pH ≈ 2.0)</text>
+  <text x="301" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">蛋白质 ──► 多肽片段</text>
+  <text x="301" y="261" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">（不能直接水解为氨基酸）</text>
+
+  <rect x="222" y="278" width="158" height="64" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="301" y="296" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">胃壁自我保护 &amp; 失活</text>
+  <text x="301" y="313" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 胃黏液层防胃酸自消化</text>
+  <text x="301" y="329" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 唾液淀粉酶入胃强酸失活</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="388" y1="202" x2="404" y2="202" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+
+  <!-- Stage 3: Liver/Gallbladder & Pancreas -->
+  <rect x="408" y="50" width="176" height="304" rx="9" fill="#ffffff" stroke="#eab308" stroke-width="1.5"/>
+  <rect x="408" y="50" width="176" height="32" rx="9" fill="#ca8a04"/>
+  <text x="496" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">3. 肝胆与胰（入十二指肠）</text>
+
+  <rect x="416" y="92" width="160" height="96" rx="6" fill="#fefce8" stroke="#fde047"/>
+  <text x="496" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#854d0e">肝脏 (~1.5 kg) &amp; 胆囊</text>
+  <text x="496" y="127" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">胆囊贮浓缩胆汁 (40–70 mL)</text>
+  <text x="496" y="145" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">重点：胆汁不含消化酶！</text>
+  <text x="496" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">胆盐乳化大脂滴 → 微滴</text>
+  <text x="496" y="177" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#64748b">（属物理消化，增酶接触面）</text>
+
+  <rect x="416" y="198" width="160" height="144" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="496" y="216" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">胰腺外分泌（pH ~8.1）</text>
+  <text x="496" y="233" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">NaHCO₃ 中和胃酸呈弱碱</text>
+  <text x="424" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">• 胰淀粉酶：淀粉 → 麦芽糖</text>
+  <text x="424" y="269" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">• 胰蛋白酶：蛋白/多肽 → 肽</text>
+  <text x="424" y="286" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#1e293b">• 胰脂肪酶：脂肪 → 甘油+脂肪酸</text>
+  <line x1="424" y1="298" x2="568" y2="298" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="496" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#15803d">内分泌部（胰岛）</text>
+  <text x="496" y="331" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#475569">分泌胰岛素/胰高血糖素调血糖</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="584" y1="202" x2="600" y2="202" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Stage 4: Small Intestine -->
+  <rect x="604" y="50" width="176" height="304" rx="9" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <rect x="604" y="50" width="176" height="32" rx="9" fill="#0f766e"/>
+  <text x="692" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">4. 小肠（5–6 m，pH 7.5–8.5）</text>
+
+  <text x="614" y="100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f766e">结构与运动特化</text>
+  <text x="614" y="117" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 皱襞 + 绒毛 + 微绒毛扩面</text>
+  <text x="614" y="133" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 分节运动混匀 · 蠕动推进</text>
+
+  <line x1="614" y1="145" x2="770" y2="145" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="614" y="163" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f766e">肠致活酶 &amp; 终末酶系</text>
+  <text x="614" y="179" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">肠致活酶激活胰蛋白酶原</text>
+
+  <rect x="612" y="190" width="160" height="106" rx="6" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="692" y="207" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#0f766e">彻底消化为可吸收单体</text>
+  <text x="620" y="226" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• 二糖酶(麦芽/蔗/乳糖酶)：</text>
+  <text x="630" y="241" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f766e">→ 葡萄糖 / 果糖 / 半乳糖</text>
+  <text x="620" y="259" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• 肠肽酶：多肽 → 氨基酸</text>
+  <text x="620" y="277" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">• 脂肪酶：→ 甘油一酯+脂肪酸</text>
+  <text x="620" y="291" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">（大肠仅吸水/盐/菌合维生素）</text>
+
+  <rect x="612" y="304" width="160" height="38" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="692" y="321" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#047857">水、无机盐、维生素</text>
+  <text x="692" y="335" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#065f46">小分子无需消化，直接吸收</text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="20" y="366" width="760" height="56" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="36" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">统考高频辨析口诀：</text>
+  <text x="166" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" fill="#334155">① 物理性消化（咀嚼、胃磨、分节运动、胆汁乳化）不改化学键；化学性消化靠酶水解共价键。</text>
+  <text x="36" y="409" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.2" fill="#334155">② 胃只初消化蛋白质；胆汁零消化酶；小肠集合胆汁、胰液、肠液，是全部三大营养素彻底消化与吸收的主战场。</text>
+</svg>

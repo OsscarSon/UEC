@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="100%" height="auto">
+  <defs>
+    <marker id="arrPD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="420" rx="14" fill="#ffffff"/>
+  <rect x="12" y="12" width="756" height="396" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="390" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f172a">蛋白质脱水缩合·四级结构 与 核酸 DNA / RNA 对比（生上 p.32–47）</text>
+
+  <!-- Top Section: Protein Dehydration Synthesis & 4 Levels -->
+  <rect x="28" y="56" width="724" height="172" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.6"/>
+  <text x="44" y="79" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#be123c">一、氨基酸脱水缩合与蛋白质四级结构</text>
+
+  <!-- Amino Acid 1 -->
+  <rect x="44" y="92" width="142" height="58" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="115" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e293b">氨基酸 1</text>
+  <text x="115" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#475569">H₂N—CH(R₁)—COOH</text>
+
+  <!-- + -->
+  <text x="198" y="126" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#be123c">+</text>
+
+  <!-- Amino Acid 2 -->
+  <rect x="210" y="92" width="142" height="58" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="281" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e293b">氨基酸 2</text>
+  <text x="281" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#475569">H₂N—CH(R₂)—COOH</text>
+
+  <line x1="358" y1="121" x2="404" y2="121" stroke="#475569" stroke-width="2" marker-end="url(#arrPD)"/>
+  <text x="381" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#be123c" font-weight="700">-H₂O</text>
+
+  <!-- Dipeptide -->
+  <rect x="412" y="92" width="322" height="58" rx="8" fill="#ffffff" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="573" y="113" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#9f1239">二肽（含 1 个肽键 —CO—NH—）</text>
+  <text x="573" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">n 个氨基酸成 m 条链：肽键数 = 脱去 H₂O 数 = n - m</text>
+
+  <!-- 4 Structural Levels -->
+  <rect x="44" y="162" width="164" height="52" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="126" y="182" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#9f1239">一级结构</text>
+  <text x="126" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">氨基酸排列顺序（肽键）</text>
+
+  <rect x="220" y="162" width="164" height="52" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="302" y="182" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#9f1239">二级结构</text>
+  <text x="302" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">α-螺旋 / β-折叠（氢键）</text>
+
+  <rect x="396" y="162" width="164" height="52" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="478" y="182" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#9f1239">三级结构</text>
+  <text x="478" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">三维构象（R基氢键/二硫键）</text>
+
+  <rect x="572" y="162" width="162" height="52" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="653" y="182" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#9f1239">四级结构</text>
+  <text x="653" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">多条肽链亚基（如血红蛋白4链）</text>
+
+  <!-- Bottom Section: DNA vs RNA -->
+  <rect x="28" y="242" width="724" height="152" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+  <text x="44" y="265" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#5b21b6">二、核酸基本单位（核苷酸）及 DNA vs RNA 核心对比</text>
+
+  <!-- Nucleotide Schematic -->
+  <rect x="44" y="278" width="214" height="102" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4"/>
+  <text x="151" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#5b21b6">核苷酸三元结构</text>
+  <circle cx="80" cy="332" r="17" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="80" y="336" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#92400e">磷酸</text>
+  <line x1="97" y1="332" x2="120" y2="332" stroke="#475569" stroke-width="1.6"/>
+  <polygon points="150,312 174,328 165,353 135,353 126,328" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="150" y="338" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">五碳糖</text>
+  <line x1="171" y1="330" x2="195" y2="330" stroke="#475569" stroke-width="1.6"/>
+  <rect x="195" y="314" width="52" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="221" y="334" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">碱基</text>
+  <text x="151" y="370" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">含元素 C, H, O, N, P（一定含 P）</text>
+
+  <!-- DNA Box -->
+  <rect x="274" y="278" width="230" height="102" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="389" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#3730a3">DNA（脱氧核糖核酸）</text>
+  <text x="286" y="319" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 五碳糖：脱氧核糖（C₅H₁₀O₄）</text>
+  <text x="286" y="337" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 碱基：A、G、C、T（胸腺嘧啶）</text>
+  <text x="286" y="355" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 结构：双链双螺旋（A=T, G≡C）</text>
+  <text x="286" y="373" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#4338ca">分布：主要在细胞核 / 原核拟核</text>
+
+  <!-- RNA Box -->
+  <rect x="518" y="278" width="216" height="102" rx="8" fill="#ffffff" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="626" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#9d174d">RNA（核糖核酸）</text>
+  <text x="530" y="319" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 五碳糖：核糖（C₅H₁₀O₅）</text>
+  <text x="530" y="337" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 碱基：A、G、C、U（尿嘧啶）</text>
+  <text x="530" y="355" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 结构：通常为单链</text>
+  <text x="530" y="373" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#be185d">分布：主要在细胞质</text>
+</svg>

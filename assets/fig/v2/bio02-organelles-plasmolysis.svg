@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="100%" height="auto">
+  <defs>
+    <marker id="arrOrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="430" rx="14" fill="#ffffff"/>
+  <rect x="12" y="12" width="756" height="406" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="390" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f172a">细胞器分泌蛋白协同路径 与 植物细胞质壁分离原理（生上 p.71–87）</text>
+
+  <!-- Top Band: Secretory Protein Pathway -->
+  <rect x="28" y="56" width="724" height="156" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+  <text x="44" y="79" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1e40af">一、分泌蛋白合成、加工与分泌协同路径（细胞器分工协作）</text>
+
+  <rect x="44" y="94" width="118" height="68" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="103" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">核糖体（无膜）</text>
+  <text x="103" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">蛋白质40%+RNA60%</text>
+  <text x="103" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">合成多肽链</text>
+
+  <line x1="164" y1="128" x2="190" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOrg)"/>
+
+  <rect x="194" y="94" width="132" height="68" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="260" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">粗面内质网（单层）</text>
+  <text x="260" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">初步折叠与糖基化</text>
+  <text x="260" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">出芽形成囊泡</text>
+
+  <line x1="328" y1="128" x2="354" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOrg)"/>
+
+  <rect x="358" y="94" width="132" height="68" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="424" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">高尔基体（单层）</text>
+  <text x="424" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">进一步修饰、分类</text>
+  <text x="424" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">包装成分泌囊泡</text>
+
+  <line x1="492" y1="128" x2="518" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOrg)"/>
+
+  <rect x="522" y="94" width="110" height="68" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="577" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">细胞膜（胞吐）</text>
+  <text x="577" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">囊泡融合排出</text>
+  <text x="577" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">如抗体、消化酶</text>
+
+  <rect x="646" y="94" width="92" height="68" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="692" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#92400e">线粒体</text>
+  <text x="692" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#78350f">双层膜·嵴</text>
+  <text x="692" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#b45309">供能约 95% ATP</text>
+
+  <text x="390" y="194" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">膜结构口诀：双层膜（线粒体、叶绿体、核膜）｜ 单层膜（内质网、高尔基体、溶酶体、液泡）｜ 无膜（核糖体、中心体）</text>
+
+  <!-- Bottom Band: Plasmolysis Experiment 2-3 -->
+  <rect x="28" y="226" width="724" height="176" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="44" y="249" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#166534">二、实验 2-3：紫色洋葱植物细胞质壁分离与复原（0.1–0.5 g/mL 蔗糖）</text>
+
+  <!-- Normal Turgid Cell -->
+  <rect x="46" y="264" width="160" height="106" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <rect x="52" y="270" width="148" height="94" rx="9" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="64" y="280" width="124" height="74" rx="12" fill="#d8b4fe" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="126" y="314" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#581c87">紫色大液泡（膨压）</text>
+  <text x="126" y="334" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#6b21a8">0.1 g/mL 或清水中</text>
+  <text x="126" y="390" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#166534">正常膨胀（未分离）</text>
+
+  <line x1="214" y1="316" x2="278" y2="316" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOrg)"/>
+  <text x="246" y="304" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">0.3 g/mL 蔗糖</text>
+  <text x="246" y="334" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">渗透失水</text>
+
+  <!-- Plasmolysed Cell -->
+  <rect x="286" y="264" width="160" height="106" rx="12" fill="#e2e8f0" stroke="#15803d" stroke-width="3"/>
+  <path d="M 310 278 Q 366 292 422 278 Q 410 317 422 356 Q 366 342 310 356 Q 322 317 310 278 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.6"/>
+  <ellipse cx="366" cy="317" rx="34" ry="22" fill="#c084fc" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="366" y="321" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#4c1d95">液泡缩小</text>
+  <text x="366" y="390" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">质壁分离（壁与膜分离）</text>
+
+  <!-- Explanation Box -->
+  <rect x="466" y="262" width="270" height="126" rx="9" fill="#ffffff" stroke="#86efac" stroke-width="1.4"/>
+  <text x="478" y="284" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#15803d">核心机制与浓度梯度（表 2-3）</text>
+  <text x="478" y="305" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">• 原生质层 ＝ 细胞膜 + 液泡膜 + 两膜间细胞质</text>
+  <text x="478" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">• 细胞壁：纤维素+果胶，全透性、伸缩性小</text>
+  <text x="478" y="343" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">• 原生质层：选择透过性、伸缩性大</text>
+  <text x="478" y="362" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">• 间隙充满外界蔗糖溶液；加清水可复原</text>
+  <text x="478" y="380" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#b91c1c">• 0.5 g/mL 失水过快/久置易致死，无法复原</text>
+</svg>

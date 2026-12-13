@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-tax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="400" y="33" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">生物分类七级阶层、林奈双命名法与六界分类系统（生下 Ch 17.2 · P9–P23）</text>
+
+  <!-- Left Panel: 7 Ranks & Binomial Nomenclature -->
+  <rect x="20" y="46" width="234" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="46" width="234" height="28" rx="10" fill="#1e3a8a"/>
+  <text x="137" y="65" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、七级分类阶层与双命名法</text>
+
+  <!-- Funnel bars for 7 ranks -->
+  <rect x="34" y="84" width="206" height="22" rx="5" fill="#1d4ed8"/><text x="137" y="99" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">界 (Kingdom) — 最大 · 特征最少</text>
+  <rect x="44" y="110" width="186" height="22" rx="5" fill="#2563eb"/><text x="137" y="125" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">门 (Phylum / Division)</text>
+  <rect x="54" y="136" width="166" height="22" rx="5" fill="#3b82f6"/><text x="137" y="151" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">纲 (Class)</text>
+  <rect x="64" y="162" width="146" height="22" rx="5" fill="#0284c7"/><text x="137" y="177" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">目 (Order)</text>
+  <rect x="74" y="188" width="126" height="22" rx="5" fill="#0d9488"/><text x="137" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">科 (Family)</text>
+  <rect x="84" y="214" width="106" height="22" rx="5" fill="#059669"/><text x="137" y="229" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">属 (Genus)</text>
+  <rect x="92" y="240" width="90" height="22" rx="5" fill="#15803d"/><text x="137" y="255" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">种 (Species)</text>
+
+  <text x="137" y="278" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#047857" font-weight="700">↓ 阶层越小：共同特征越多、亲缘越近</text>
+
+  <!-- Binomial box -->
+  <rect x="30" y="290" width="214" height="120" rx="8" fill="#fefce8" stroke="#facc15" stroke-width="1.3"/>
+  <text x="137" y="309" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#854d0e">林奈双命名法（P11–P12）</text>
+  <text x="137" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">Homo sapiens   /   Zea mays <tspan font-style="normal">L.</tspan></text>
+  <text x="38" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 属名（名词，首字母大写，斜体）</text>
+  <text x="38" y="366" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 种加词（形容词，全小写，斜体）</text>
+  <text x="38" y="382" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 末尾可附定名者缩写（正体，如 L.）</text>
+  <text x="38" y="398" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#b91c1c" font-weight="700">• 印刷斜体；手写须分别加下划线</text>
+
+  <!-- Right Panel: Six-Kingdom System -->
+  <rect x="266" y="46" width="514" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="266" y="46" width="514" height="28" rx="10" fill="#0f766e"/>
+  <text x="523" y="65" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、UEC 教材六界分类系统（P15–P21 · 注：教材不教“三域系统”）</text>
+
+  <!-- Kingdom 1: Bacteria -->
+  <rect x="278" y="84" width="238" height="92" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text x="397" y="102" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">1. 真细菌界 (Bacteria)</text>
+  <text x="288" y="120" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 单细胞原核（无核膜），含质粒</text>
+  <text x="288" y="136" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 细胞壁含<tspan font-weight="700" fill="#991b1b">肽聚糖</tspan>，1 种 RNA 聚合酶</text>
+  <text x="288" y="152" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 囊括自养（蓝细菌）与异养</text>
+  <text x="288" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：大肠杆菌、幽门螺旋菌、紫细菌</text>
+
+  <!-- Kingdom 2: Archaea -->
+  <rect x="528" y="84" width="240" height="92" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.3"/>
+  <text x="648" y="102" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#c2410c">2. 古细菌界 (Archaea)</text>
+  <text x="538" y="120" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 单细胞原核，多栖极端环境</text>
+  <text x="538" y="136" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 细胞壁<tspan font-weight="700" fill="#9a3412">无肽聚糖</tspan>，膜脂质特殊</text>
+  <text x="538" y="152" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 转录翻译与组蛋白更接近真核</text>
+  <text x="538" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：甲烷菌、嗜盐菌、嗜热古菌、纳古菌</text>
+
+  <!-- Kingdom 3: Protista -->
+  <rect x="278" y="186" width="238" height="92" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text x="397" y="204" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">3. 原生生物界 (Protista)</text>
+  <text x="288" y="222" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 真核生物（具核膜与细胞器）</text>
+  <text x="288" y="238" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 单细胞为主，或无复杂组织的多细胞</text>
+  <text x="288" y="254" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 营养方式多样：自养/异养/兼性</text>
+  <text x="288" y="270" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：马尾藻、硅藻、黏菌、变形虫、钟形虫</text>
+
+  <!-- Kingdom 4: Fungi -->
+  <rect x="528" y="186" width="240" height="92" rx="8" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.3"/>
+  <text x="648" y="204" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#7e22ce">4. 真菌界 (Fungi)</text>
+  <text x="538" y="222" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 单细胞(酵母)或多细胞菌丝体真核</text>
+  <text x="538" y="238" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 细胞壁含<tspan font-weight="700" fill="#6b21a8">几丁质</tspan>，无叶绿素</text>
+  <text x="538" y="254" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 异养吸收（腐生/寄生，多作分解者）</text>
+  <text x="538" y="270" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：酵母菌、青霉菌、蘑菇、木耳</text>
+
+  <!-- Kingdom 5: Plantae -->
+  <rect x="278" y="288" width="238" height="92" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+  <text x="397" y="306" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">5. 植物界 (Plantae)</text>
+  <text x="288" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 多细胞自养真核，含叶绿体行光合</text>
+  <text x="288" y="340" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 细胞壁主要成分为<tspan font-weight="700" fill="#065f46">纤维素</tspan></text>
+  <text x="288" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 约 25 万种，具组织与器官分化</text>
+  <text x="288" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：土马鬃(苔藓)、鱼骨蕨、马尾松、鸡蛋花</text>
+
+  <!-- Kingdom 6: Animalia -->
+  <rect x="528" y="288" width="240" height="92" rx="8" fill="#fefce8" stroke="#fde047" stroke-width="1.3"/>
+  <text x="648" y="306" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#a16207">6. 动物界 (Animalia)</text>
+  <text x="538" y="324" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 多细胞异养摄食真核，具囊胚期</text>
+  <text x="538" y="340" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• <tspan font-weight="700" fill="#854d0e">无细胞壁、无叶绿体</tspan>，可主动运动</text>
+  <text x="538" y="356" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 35 门（占已知生物 &gt;2/3），脊椎 7 纲</text>
+  <text x="538" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#64748b">例：海绵、海兔、兰花螳螂、儒艮</text>
+
+  <!-- Bottom note -->
+  <rect x="278" y="388" width="490" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="523" y="404" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">演进脉络：二界 → 三界 → 四界 → 五界（原核合并为细菌界）→ <tspan font-weight="700" fill="#0f766e">六界（拆分为真细菌界与古细菌界）</tspan></text>
+</svg>

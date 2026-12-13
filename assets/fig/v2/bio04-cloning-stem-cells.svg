@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 490" width="100%" height="auto">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="820" height="490" rx="14" fill="#ffffff"/>
+  <rect x="10" y="10" width="800" height="470" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="410" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#0f172a">动植物细胞克隆（全能性）与干细胞分化潜能图谱（生上 p.159–175）</text>
+
+  <!-- Left Panel: Plant Tissue Culture & Dolly Cloning -->
+  <rect x="24" y="54" width="382" height="414" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="24" y="54" width="382" height="32" rx="10" fill="#059669"/>
+  <text x="215" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">一、细胞克隆与全能性验证（4.4 节 p.159–163）</text>
+
+  <!-- Plant Tissue Culture -->
+  <text x="38" y="108" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#047857">A. 植物组织培养（1958 斯图尔德胡萝卜实验）</text>
+  <rect x="38" y="120" width="76" height="46" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="76" y="140" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">离体组织</text>
+  <text x="76" y="156" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#047857">(外植体)</text>
+
+  <line x1="114" y1="143" x2="144" y2="143" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+  <text x="129" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#047857">脱分化</text>
+
+  <rect x="148" y="120" width="96" height="46" rx="7" fill="#fefce8" stroke="#eab308"/>
+  <text x="196" y="140" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#854d0e">愈伤组织</text>
+  <text x="196" y="156" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#a16207">(未分化薄壁)</text>
+
+  <line x1="244" y1="143" x2="274" y2="143" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+  <text x="259" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#047857">再分化</text>
+
+  <rect x="278" y="120" width="114" height="46" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="335" y="140" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">胚状体/丛芽</text>
+  <text x="335" y="156" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#047857">→ 完整克隆植株</text>
+
+  <text x="215" y="185" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">结论：高度分化的植物体细胞仍具有完整的细胞全能性</text>
+
+  <!-- Divider -->
+  <line x1="38" y1="198" x2="392" y2="198" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Dolly Nuclear Transfer -->
+  <text x="38" y="220" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1e40af">B. 克隆羊“多莉”体细胞核移植流程（p.161–162）</text>
+
+  <rect x="38" y="234" width="164" height="54" rx="7" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="120" y="253" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">芬兰多塞特白面母羊 A</text>
+  <text x="120" y="272" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">提供乳腺细胞核 (2n 核基因)</text>
+
+  <rect x="228" y="234" width="164" height="54" rx="7" fill="#fff7ed" stroke="#f97316"/>
+  <text x="310" y="253" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">苏格兰黑面母羊 B</text>
+  <text x="310" y="272" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b">去核卵细胞 (提供细胞质环境)</text>
+
+  <path d="M 120 288 L 120 310 L 185 310" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <path d="M 310 288 L 310 310 L 245 310" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="115" y="314" width="200" height="42" rx="7" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text x="215" y="333" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#5b21b6">电脉冲融合 → 重组细胞激活</text>
+  <text x="215" y="349" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#6d28d9">体外培养分裂形成早期胚胎</text>
+
+  <line x1="215" y1="356" x2="215" y2="378" stroke="#475569" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+
+  <rect x="52" y="382" width="326" height="46" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="215" y="402" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">移植入母羊 C（代孕母羊）子宫内发育</text>
+  <text x="215" y="420" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#047857">产出白面克隆羊“多莉”（核遗传性状几乎全同于母羊 A）</text>
+
+  <text x="215" y="452" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#475569">核心结论：已分化动物体细胞核仍保留发育成完整个体的全能性</text>
+
+  <!-- Right Panel: Stem Cells & Asymmetric Division -->
+  <rect x="418" y="54" width="378" height="414" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="418" y="54" width="378" height="32" rx="10" fill="#7c3aed"/>
+  <text x="607" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">二、干细胞分类、不对称分裂与更新（4.7 节 p.170–175）</text>
+
+  <!-- Asymmetric Division -->
+  <text x="432" y="108" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#5b21b6">A. 干细胞的核心机制：不对称分裂</text>
+  <circle cx="500" cy="155" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="500" y="153" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#5b21b6">干细胞</text>
+  <text x="500" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6d28d9">(SC)</text>
+
+  <path d="M 526 146 L 580 128" fill="none" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+  <path d="M 526 164 L 580 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+
+  <rect x="586" y="112" width="194" height="34" rx="6" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text x="683" y="133" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#5b21b6">1个 子代干细胞（自我更新维持库）</text>
+
+  <rect x="586" y="162" width="194" height="34" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="683" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#92400e">1个 祖细胞 → 分化为特化功能细胞</text>
+
+  <!-- Potency Hierarchy -->
+  <line x1="432" y1="210" x2="782" y2="210" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="432" y="230" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">B. 按分化潜能三级分类（由高到低）</text>
+
+  <rect x="432" y="242" width="350" height="40" rx="7" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="444" y="260" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">1. 全能干细胞 (Totipotent)</text>
+  <text x="444" y="276" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">如受精卵：可发育成完整个体 + 胎盘等胚外组织</text>
+
+  <rect x="432" y="288" width="350" height="40" rx="7" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="444" y="306" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">2. 多能干细胞 (Pluripotent)</text>
+  <text x="444" y="322" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">如胚胎干细胞：可分化为三胚层各类体细胞，不单独成个体</text>
+
+  <rect x="432" y="334" width="350" height="40" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="444" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#047857">3. 专能 / 多潜能成体干细胞</text>
+  <text x="444" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">如骨髓造血干细胞 (HLA 配型移植)：分化局限于特定谱系</text>
+
+  <!-- Human Cell Turnover Table -->
+  <rect x="432" y="384" width="350" height="72" rx="7" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="607" y="402" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">人体典型细胞更新周期（p.170–175）</text>
+  <text x="444" y="422" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 小肠绒毛上皮：3–5 天　　• 白细胞：5–7 天</text>
+  <text x="444" y="442" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 血小板：14 天　• 皮肤上皮：2–4 周　• 红细胞：120 天</text>
+</svg>

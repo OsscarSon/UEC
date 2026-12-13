@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 490" width="100%" height="auto">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="820" height="490" rx="14" fill="#ffffff"/>
+  <rect x="10" y="10" width="800" height="470" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="410" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#0f172a">细胞分化、三胚层去向与动植物四大组织对照（生上 p.148–154）</text>
+
+  <!-- Top Section: Three Germ Layers -->
+  <rect x="24" y="54" width="772" height="190" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="24" y="54" width="772" height="32" rx="10" fill="#0f766e"/>
+  <text x="410" y="75" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">一、胚胎发育与三胚层分化去向（4.1 细胞的分工 p.148–149）</text>
+
+  <!-- Zygote -->
+  <rect x="38" y="128" width="96" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="86" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">受精卵</text>
+  <text x="86" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#78350f">全能起点 (2n)</text>
+
+  <line x1="134" y1="157" x2="168" y2="157" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+
+  <!-- Blastula/Gastrula -->
+  <rect x="172" y="128" width="108" height="58" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="226" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#155e75">有丝分裂 + 分化</text>
+  <text x="226" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0e7490">形成三个胚层</text>
+
+  <!-- Branching arrows to 3 germ layers -->
+  <path d="M 280 142 L 315 112 L 338 112" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+  <line x1="280" y1="157" x2="338" y2="157" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+  <path d="M 280 172 L 315 204 L 338 204" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+
+  <!-- Ectoderm -->
+  <rect x="342" y="94" width="440" height="40" rx="7" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <text x="356" y="119" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">外胚层 (Ectoderm)</text>
+  <text x="502" y="119" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#1e293b">→ 皮肤表皮、毛发指甲、眼/耳等感觉器官、脑与脊髓等神经系统</text>
+
+  <!-- Mesoderm -->
+  <rect x="342" y="140" width="440" height="40" rx="7" fill="#fef2f2" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="356" y="165" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#b91c1c">中胚层 (Mesoderm)</text>
+  <text x="502" y="165" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#1e293b">→ 骨骼与软骨、骨骼肌/平滑肌/心肌、心脏、血管与血液、肾脏</text>
+
+  <!-- Endoderm -->
+  <rect x="342" y="186" width="440" height="40" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+  <text x="356" y="211" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#047857">内胚层 (Endoderm)</text>
+  <text x="502" y="211" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#1e293b">→ 呼吸道与肺上皮、消化道（胃、肠）黏膜上皮、肝脏、胰腺</text>
+
+  <!-- Bottom Left: Human Four Major Tissues (Table 4-1) -->
+  <rect x="24" y="256" width="378" height="212" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="24" y="256" width="378" height="30" rx="10" fill="#2563eb"/>
+  <text x="213" y="276" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、人体四大基本组织（表 4-1, p.153）</text>
+
+  <rect x="36" y="296" width="172" height="74" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="122" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1e40af">1. 上皮组织</text>
+  <text x="44" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 细胞排列紧密、间质少</text>
+  <text x="44" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 保护/吸收/分泌(表皮·腺体)</text>
+
+  <rect x="218" y="296" width="172" height="74" rx="7" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="304" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#c2410c">2. 结缔组织</text>
+  <text x="226" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 细胞间质发达(固/液态)</text>
+  <text x="226" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 血液·骨·软骨·脂肪·肌腱</text>
+
+  <rect x="36" y="380" width="172" height="76" rx="7" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="122" y="399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">3. 肌肉组织</text>
+  <text x="44" y="418" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 具收缩与舒张功能</text>
+  <text x="44" y="436" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 骨骼肌·平滑肌·心肌</text>
+
+  <rect x="218" y="380" width="172" height="76" rx="7" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="304" y="399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#6d28d9">4. 神经组织</text>
+  <text x="226" y="418" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 神经元与神经胶质细胞</text>
+  <text x="226" y="436" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 感受刺激·传导兴奋整合</text>
+
+  <!-- Bottom Right: Plant Four Major Tissues (Table 4-2) -->
+  <rect x="418" y="256" width="378" height="212" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="418" y="256" width="378" height="30" rx="10" fill="#16a34a"/>
+  <text x="607" y="276" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">三、植物四大基本组织（表 4-2, p.154）</text>
+
+  <rect x="430" y="296" width="172" height="74" rx="7" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="516" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#047857">1. 保护组织</text>
+  <text x="438" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 根茎叶表面表皮与木栓</text>
+  <text x="438" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 防止水分蒸发与病原入侵</text>
+
+  <rect x="612" y="296" width="172" height="74" rx="7" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="698" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#15803d">2. 营养组织</text>
+  <text x="620" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 细胞壁薄、大液泡(薄壁)</text>
+  <text x="620" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 光合(叶肉)与贮存养分</text>
+
+  <rect x="430" y="380" width="172" height="76" rx="7" fill="#fefce8" stroke="#fde047"/>
+  <text x="516" y="399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#a16207">3. 分生组织</text>
+  <text x="438" y="418" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 核大壁薄、持续分裂能力</text>
+  <text x="438" y="436" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 根尖·茎尖·形成层(增粗)</text>
+
+  <rect x="612" y="380" width="172" height="76" rx="7" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="698" y="399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#0e7490">4. 输导组织</text>
+  <text x="620" y="418" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 导管(木质部)：水与无机盐</text>
+  <text x="620" y="436" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#334155">• 筛管(韧皮部)：有机养分</text>
+</svg>

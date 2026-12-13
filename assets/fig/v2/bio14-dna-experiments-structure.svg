@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">DNA 遗传物质证据（14.1）与 Watson-Crick 双螺旋精细结构（14.2）</text>
+
+  <!-- Left Panel: Evidence Experiments -->
+  <rect x="20" y="48" width="382" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="382" height="28" rx="10" fill="#1d4ed8"/>
+  <text x="211" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、赫尔希-蔡斯噬菌体侵染 &amp; 库兰特 TMV 重组</text>
+
+  <!-- Group A: 35S -->
+  <rect x="32" y="86" width="358" height="94" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="42" y="104" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">组1：³⁵S 标记蛋白质外壳 → 侵染大肠杆菌</text>
+  <!-- Phage icon 1 -->
+  <polygon points="62,116 74,124 70,138 54,138 50,124" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+  <line x1="62" y1="138" x2="62" y2="152" stroke="#b45309" stroke-width="2"/>
+  <line x1="56" y1="152" x2="50" y2="160" stroke="#b45309" stroke-width="1.5"/>
+  <line x1="68" y1="152" x2="74" y2="160" stroke="#b45309" stroke-width="1.5"/>
+  <text x="62" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#92400e">³⁵S 外壳</text>
+
+  <line x1="88" y1="136" x2="128" y2="136" stroke="#d97706" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+  <text x="108" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#78350f">搅拌离心</text>
+
+  <!-- Centrifuge tube 1 -->
+  <rect x="138" y="114" width="30" height="54" rx="8" fill="#fef3c7" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="140" y="116" width="26" height="32" rx="4" fill="#fde68a"/>
+  <rect x="142" y="152" width="22" height="12" rx="4" fill="#e2e8f0"/>
+  <text x="176" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">上清液：强放射性 (³⁵S)</text>
+  <text x="176" y="150" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">沉淀物：极低放射性</text>
+  <text x="176" y="166" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">→ 蛋白质外壳留在细胞外</text>
+
+  <!-- Group B: 32P -->
+  <rect x="32" y="188" width="358" height="94" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="42" y="206" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">组2：³²P 标记 DNA 内部 → 侵染大肠杆菌</text>
+  <!-- Phage icon 2 -->
+  <polygon points="62,218 74,226 70,240 54,240 50,226" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="62" cy="229" r="5" fill="#2563eb"/>
+  <line x1="62" y1="240" x2="62" y2="254" stroke="#475569" stroke-width="2"/>
+  <line x1="56" y1="254" x2="50" y2="262" stroke="#475569" stroke-width="1.5"/>
+  <line x1="68" y1="254" x2="74" y2="262" stroke="#475569" stroke-width="1.5"/>
+  <text x="62" y="274" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e40af">³²P DNA</text>
+
+  <line x1="88" y1="238" x2="128" y2="238" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="108" y="230" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e40af">搅拌离心</text>
+
+  <!-- Centrifuge tube 2 -->
+  <rect x="138" y="216" width="30" height="54" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="140" y="218" width="26" height="32" rx="4" fill="#e2e8f0"/>
+  <rect x="142" y="254" width="22" height="12" rx="4" fill="#3b82f6"/>
+  <text x="176" y="234" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">上清液：极低放射性</text>
+  <text x="176" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">沉淀物：强放射性 (³²P)</text>
+  <text x="176" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e40af">→ DNA 注入菌体并传给子代</text>
+
+  <!-- TMV + Diphenylamine Box -->
+  <rect x="32" y="290" width="358" height="120" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+  <text x="42" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#047857">补充证据与 DNA 提取鉴定（实验 14-1）</text>
+  <text x="42" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 库兰特 (1956) TMV 杂交重组：HR 蛋白外壳 + TMV RNA</text>
+  <text x="52" y="344" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">→ 感染烟草产生 TMV 子代（证明 RNA 病毒以 RNA 为遗传物质）</text>
+  <line x1="42" y1="354" x2="378" y2="354" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="42" y="372" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• DNA 溶解度：0.14 mol/L NaCl 最低（析出），2 mol/L 较高</text>
+  <text x="42" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 95% 冰酒精：DNA 不溶呈白色丝状物析出</text>
+  <text x="42" y="404" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">• 鉴定：二苯胺试剂 + 沸水浴 5 min → 显蓝色</text>
+
+  <!-- Right Panel: DNA Double Helix Structure -->
+  <rect x="414" y="48" width="366" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="414" y="48" width="366" height="28" rx="10" fill="#0f766e"/>
+  <text x="597" y="67" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、DNA 反向平行双螺旋结构（1953 Watson &amp; Crick）</text>
+
+  <!-- Antiparallel Ladder Diagram -->
+  <!-- Left backbone 5' -> 3' -->
+  <text x="462" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f766e">5'</text>
+  <line x1="462" y1="104" x2="462" y2="322" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+  <text x="462" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f766e">3'</text>
+
+  <!-- Right backbone 3' -> 5' -->
+  <text x="614" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">3'</text>
+  <line x1="614" y1="104" x2="614" y2="322" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+  <text x="614" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">5'</text>
+
+  <!-- Phosphate & Deoxyribose dots along left strand -->
+  <circle cx="462" cy="124" r="6" fill="#14b8a6" stroke="#0f766e" stroke-width="1.2"/>
+  <circle cx="462" cy="164" r="6" fill="#14b8a6" stroke="#0f766e" stroke-width="1.2"/>
+  <circle cx="462" cy="204" r="6" fill="#14b8a6" stroke="#0f766e" stroke-width="1.2"/>
+  <circle cx="462" cy="244" r="6" fill="#14b8a6" stroke="#0f766e" stroke-width="1.2"/>
+  <circle cx="462" cy="284" r="6" fill="#14b8a6" stroke="#0f766e" stroke-width="1.2"/>
+
+  <!-- Phosphate & Deoxyribose dots along right strand -->
+  <circle cx="614" cy="124" r="6" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <circle cx="614" cy="164" r="6" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <circle cx="614" cy="204" r="6" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <circle cx="614" cy="244" r="6" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <circle cx="614" cy="284" r="6" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+
+  <!-- Base Pairs -->
+  <!-- Pair 1: A = T (2 H-bonds) -->
+  <rect x="472" y="114" width="54" height="20" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="499" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#92400e">A</text>
+  <line x1="528" y1="121" x2="548" y2="121" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="528" y1="127" x2="548" y2="127" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="550" y="114" width="54" height="20" rx="4" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="577" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#991b1b">T</text>
+
+  <!-- Pair 2: G ≡ C (3 H-bonds) -->
+  <rect x="472" y="154" width="54" height="20" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="499" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1e40af">G</text>
+  <line x1="528" y1="159" x2="548" y2="159" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="528" y1="164" x2="548" y2="164" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="528" y1="169" x2="548" y2="169" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <rect x="550" y="154" width="54" height="20" rx="4" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="577" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#065f46">C</text>
+
+  <!-- Pair 3: T = A -->
+  <rect x="472" y="194" width="54" height="20" rx="4" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="499" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#991b1b">T</text>
+  <line x1="528" y1="201" x2="548" y2="201" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="528" y1="207" x2="548" y2="207" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="550" y="194" width="54" height="20" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="577" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#92400e">A</text>
+
+  <!-- Pair 4: C ≡ G -->
+  <rect x="472" y="234" width="54" height="20" rx="4" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="499" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#065f46">C</text>
+  <line x1="528" y1="239" x2="548" y2="239" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="528" y1="244" x2="548" y2="244" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="528" y1="249" x2="548" y2="249" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <rect x="550" y="234" width="54" height="20" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="577" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1e40af">G</text>
+
+  <!-- Pair 5: A = T -->
+  <rect x="472" y="274" width="54" height="20" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="499" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#92400e">A</text>
+  <line x1="528" y1="281" x2="548" y2="281" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="528" y1="287" x2="548" y2="287" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="550" y="274" width="54" height="20" rx="4" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="577" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#991b1b">T</text>
+
+  <!-- Dimension annotations -->
+  <!-- Diameter 2 nm -->
+  <line x1="462" y1="310" x2="614" y2="310" stroke="#475569" stroke-width="1.4" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="538" y="324" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">螺旋直径 2 nm</text>
+
+  <!-- Base-pair spacing 0.34 nm -->
+  <line x1="436" y1="124" x2="436" y2="164" stroke="#475569" stroke-width="1.3" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <text x="424" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" transform="rotate(-90 424 148)">0.34 nm</text>
+
+  <!-- Right-hand specification cards -->
+  <rect x="632" y="90" width="138" height="248" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="701" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">B-DNA 核心参数</text>
+  <line x1="642" y1="118" x2="760" y2="118" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="642" y="136" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 外侧：糖-磷酸骨架</text>
+  <text x="642" y="156" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 内侧：碱基氢键配对</text>
+  <text x="642" y="176" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">  A=T (2 氢键)</text>
+  <text x="642" y="194" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb">  G≡C (3 氢键)</text>
+  <text x="642" y="214" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 螺距：3.4 nm</text>
+  <text x="642" y="232" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• B-DNA：10.5 bp/圈</text>
+  <text x="642" y="250" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">  (模型近似 10 bp/圈)</text>
+  <text x="642" y="272" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 富兰克林 X 衍射</text>
+  <text x="642" y="290" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 构型：B / A / Z-DNA</text>
+  <text x="642" y="314" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f766e">碱基定比：(A+G)/(T+C)=1</text>
+
+  <!-- Bottom note -->
+  <rect x="426" y="348" width="344" height="62" rx="7" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="436" y="366" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">人基因组尺度与热稳定性规律：</text>
+  <text x="436" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 人体约 60 亿碱基对，展开约 2 m，经组蛋白折叠装入 10 μm 细胞核</text>
+  <text x="436" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• G≡C 含 3 个氢键，故 G-C 比例越高的 DNA 分子双链越稳定</text>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">人体抵御病原体的三道免疫防线与特异性免疫双通路（生上 P383–P390 目录对齐）</text>
+
+  <!-- Left Grouping Banner: Non-specific -->
+  <rect x="20" y="48" width="490" height="24" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="265" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">非特异性免疫 / 先天免疫（生来就有 · 不针对特定病原体 · 无记忆性）</text>
+
+  <!-- Right Grouping Banner: Specific -->
+  <rect x="522" y="48" width="258" height="24" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="651" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#5b21b6">特异性免疫 / 适应性免疫（后天获得 · 具记忆）</text>
+
+  <!-- Column 1: First Line of Defense -->
+  <rect x="20" y="80" width="234" height="292" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <rect x="20" y="80" width="234" height="34" rx="10" fill="#0d9488"/>
+  <text x="137" y="101" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">第一道防线：体表与黏膜屏障</text>
+
+  <rect x="32" y="124" width="210" height="72" rx="7" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="42" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">1. 物理阻挡（机械屏障）</text>
+  <text x="42" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 完整皮肤角质层阻挡细菌入侵</text>
+  <text x="42" y="177" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 呼吸道黏膜纤毛摆动清扫异物</text>
+
+  <rect x="32" y="204" width="210" height="86" rx="7" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="42" y="222" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">2. 化学与生物杀菌屏障</text>
+  <text x="42" y="240" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 泪液·唾液溶菌酶分解肽聚糖</text>
+  <text x="42" y="257" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 胃酸（HCl, pH≈1.5–2）杀菌</text>
+  <text x="42" y="274" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 皮脂腺脂肪酸与共生菌群拮抗</text>
+
+  <rect x="32" y="300" width="210" height="60" rx="7" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="137" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">防线特点：最外层即时阻断</text>
+  <text x="137" y="337" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#065f46">若皮肤破损或病原体经口鼻突破</text>
+  <text x="137" y="352" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#065f46">→ 立即触发第二道防线</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="254" y1="226" x2="274" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <!-- Column 2: Second Line of Defense -->
+  <rect x="276" y="80" width="234" height="292" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="276" y="80" width="234" height="34" rx="10" fill="#2563eb"/>
+  <text x="393" y="101" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">第二道防线：吞噬与体液防御</text>
+
+  <rect x="288" y="124" width="210" height="76" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="298" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">1. 吞噬细胞吞噬作用</text>
+  <text x="298" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 中性粒细胞与巨噬细胞胞吞病原体</text>
+  <text x="298" y="177" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 溶酶体水解酶消化分解入侵者</text>
+  <text x="298" y="193" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e40af">• 巨噬细胞兼作 APC 提呈抗原</text>
+
+  <rect x="288" y="208" width="210" height="82" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="298" y="226" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">2. 炎症反应·发热·抗菌蛋白</text>
+  <text x="298" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 组胺致血管扩张通透性↑（红肿热痛）</text>
+  <text x="298" y="261" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 适度发热抑制病原体复制、促修复</text>
+  <text x="298" y="278" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" fill="#334155">• 干扰素抗病毒 · 补体与 NK 细胞</text>
+
+  <rect x="288" y="300" width="210" height="60" rx="7" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="393" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">桥梁纽带：抗原提呈（APC）</text>
+  <text x="393" y="337" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e3a8a">巨噬细胞/树突状细胞处理抗原后</text>
+  <text x="393" y="352" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e3a8a">激活辅助性 T 细胞启动第三道防线</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="510" y1="226" x2="520" y2="226" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Column 3: Third Line of Defense -->
+  <rect x="522" y="80" width="258" height="292" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="522" y="80" width="258" height="34" rx="10" fill="#7c3aed"/>
+  <text x="651" y="101" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">第三道防线：特异性免疫（9.9）</text>
+
+  <!-- Helper T box -->
+  <rect x="534" y="122" width="234" height="44" rx="7" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="651" y="140" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">核心指挥：辅助性 T 细胞（CD4+）</text>
+  <text x="651" y="157" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#78350f">识别 APC 抗原并分泌细胞因子激活 B/T 细胞</text>
+
+  <!-- Split arrows -->
+  <path d="M 605 166 L 605 182" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <path d="M 697 166 L 697 182" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+
+  <!-- Humoral Immunity -->
+  <rect x="534" y="185" width="113" height="122" rx="7" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="590" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#6d28d9">体液免疫</text>
+  <text x="590" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#5b21b6">(B 淋巴细胞主导)</text>
+  <text x="541" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">↓ 分化为</text>
+  <text x="541" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#4c1d95">• 浆细胞：分泌抗体</text>
+  <text x="541" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">  中和毒素/凝集病原</text>
+  <text x="541" y="286" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#4c1d95">• 记忆 B 细胞</text>
+  <text x="541" y="300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#334155">  (针对胞外病原体)</text>
+
+  <!-- Cell-mediated Immunity -->
+  <rect x="655" y="185" width="113" height="122" rx="7" fill="#fdf2f8" stroke="#f9a8d4"/>
+  <text x="711" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#be185d">细胞免疫</text>
+  <text x="711" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#9d174d">(T 淋巴细胞主导)</text>
+  <text x="662" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">↓ 分化为</text>
+  <text x="662" y="252" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#831843">• 细胞毒性 T 细胞</text>
+  <text x="662" y="268" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">  裂解被感染靶细胞</text>
+  <text x="662" y="286" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" font-weight="700" fill="#831843">• 记忆 T 细胞</text>
+  <text x="662" y="300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#334155">  (病毒/胞内菌/癌细胞)</text>
+
+  <!-- Memory summary box -->
+  <rect x="534" y="315" width="234" height="45" rx="7" fill="#ede9fe" stroke="#a78bfa"/>
+  <text x="651" y="333" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.8" font-weight="700" fill="#5b21b6">免疫记忆与专一识别（抗原—抗体锁匙匹配）</text>
+  <text x="651" y="350" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#4c1d95">再次遭遇同种抗原时，记忆细胞迅速产生更强应答</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="20" y="382" width="760" height="40" rx="8" fill="#0f172a"/>
+  <text x="400" y="400" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">UEC 考场辨析金律：免疫器官（骨髓生成全部血细胞、B 细胞成熟于骨髓、T 细胞成熟于胸腺；淋巴结与脾脏为外周免疫战场）</text>
+  <text x="400" y="415" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#cbd5e1">HIV 专一破坏辅助性 T 细胞（CD4+）→ 同时瘫痪体液免疫与细胞免疫，引发获得性免疫缺陷综合征（AIDS）</text>
+</svg>

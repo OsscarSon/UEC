@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="12" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="400" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">女性 28 天月经周期激素调控与受精着床流程（生中 P86–P96）</text>
+
+  <!-- Left Panel: Menstrual Cycle & Hormones -->
+  <rect x="18" y="44" width="414" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="18" y="44" width="414" height="28" rx="8" fill="#db2777"/>
+  <text x="225" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、28 天月经周期激素曲线与反馈调控（12.3 节）</text>
+
+  <!-- Chart Background Bands -->
+  <rect x="48" y="84" width="52" height="140" fill="#ffe4e6" opacity="0.7"/>
+  <rect x="100" y="84" width="130" height="140" fill="#fef3c7" opacity="0.55"/>
+  <rect x="230" y="84" width="182" height="140" fill="#ede9fe" opacity="0.55"/>
+
+  <!-- Phase Labels -->
+  <text x="74" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#be123c">行经期</text>
+  <text x="74" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#be123c">D1–4</text>
+  <text x="165" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">卵泡期</text>
+  <text x="165" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#b45309">D5–14</text>
+  <text x="321" y="98" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6d28d9">黄体期</text>
+  <text x="321" y="110" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#6d28d9">D15–28</text>
+
+  <!-- Axes & Ovulation Line -->
+  <line x1="48" y1="84" x2="48" y2="224" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="48" y1="224" x2="412" y2="224" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="230" y1="84" x2="230" y2="224" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="234" y="122" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">排卵 (D14)</text>
+
+  <!-- Y-axis label -->
+  <text x="34" y="158" text-anchor="middle" transform="rotate(-90 34 158)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">血浆激素相对浓度</text>
+  <!-- X-axis ticks -->
+  <text x="48" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">1</text>
+  <text x="100" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">5</text>
+  <text x="230" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">14</text>
+  <text x="321" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">21</text>
+  <text x="412" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">28 天</text>
+
+  <!-- LH Curve (Red) -->
+  <path d="M 48 206 C 120 205, 195 204, 215 170 L 228 96 L 242 182 C 260 205, 340 208, 412 206" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="206" y="108" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">LH 高峰</text>
+
+  <!-- FSH Curve (Orange) -->
+  <path d="M 48 196 C 85 186, 130 198, 208 190 L 228 158 L 246 196 C 290 206, 360 206, 412 198" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 2"/>
+
+  <!-- Estrogen Curve (Blue) -->
+  <path d="M 48 210 C 110 208, 175 190, 214 134 C 224 148, 238 182, 255 180 C 285 174, 310 156, 336 160 C 370 166, 395 202, 412 210" fill="none" stroke="#2563eb" stroke-width="2.1"/>
+
+  <!-- Progesterone Curve (Green) -->
+  <path d="M 48 217 L 228 217 C 255 215, 290 130, 325 128 C 362 128, 392 196, 412 216" fill="none" stroke="#059669" stroke-width="2.2"/>
+
+  <!-- Legend -->
+  <line x1="56" y1="252" x2="76" y2="252" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="80" y="255" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">LH</text>
+  <line x1="112" y1="252" x2="132" y2="252" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 2"/>
+  <text x="136" y="255" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">FSH</text>
+  <line x1="176" y1="252" x2="196" y2="252" stroke="#2563eb" stroke-width="2.1"/>
+  <text x="200" y="255" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">雌激素</text>
+  <line x1="252" y1="252" x2="272" y2="252" stroke="#059669" stroke-width="2.2"/>
+  <text x="276" y="255" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#1e293b">黄体酮</text>
+
+  <!-- Feedback Rules Box -->
+  <rect x="28" y="266" width="394" height="146" rx="7" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="1.1"/>
+  <text x="40" y="285" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#9d174d">下丘脑–垂体–卵巢轴反馈核心：</text>
+  <text x="40" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">1. 下丘脑分泌 GnRH → 垂体前叶分泌 FSH（促卵泡）与 LH。</text>
+  <text x="40" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">2. 排卵前约 24 h，高雌激素转呈<tspan font-weight="700" fill="#dc2626">正反馈</tspan> → 触发 LH 高峰导致排卵。</text>
+  <text x="40" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">3. 排卵后残余卵泡形成黄体，高黄体酮+雌激素<tspan font-weight="700" fill="#059669">负反馈</tspan>抑制新卵泡。</text>
+  <text x="40" y="361" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">4. 未受精则黄体退化，雌激素与黄体酮骤降 → 子宫内膜脱落行经。</text>
+  <rect x="40" y="372" width="370" height="30" rx="5" fill="#ffffff" stroke="#f472b6"/>
+  <text x="225" y="391" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#be185d">若受精成功：胚胎信号维持黄体分泌黄体酮 → 内膜保持增厚不脱落</text>
+
+  <!-- Right Panel: Fertilization & Implantation -->
+  <rect x="444" y="44" width="338" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="444" y="44" width="338" height="28" rx="8" fill="#0284c7"/>
+  <text x="613" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、受精四步与着床发育（12.4 节）</text>
+
+  <!-- Step 1 -->
+  <rect x="460" y="82" width="306" height="44" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="472" y="100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">1. 精子获能并穿过放射冠</text>
+  <text x="472" y="117" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">输卵管壶腹部相遇；顶体酶分散卵细胞外周放射冠</text>
+  <line x1="613" y1="126" x2="613" y2="138" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 2 -->
+  <rect x="460" y="140" width="306" height="44" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="472" y="158" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">2. 顶体反应穿过透明带</text>
+  <text x="472" y="175" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">释放顶体蛋白酶局部溶解透明带，形成入卵通道</text>
+  <line x1="613" y1="184" x2="613" y2="196" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 3 -->
+  <rect x="460" y="198" width="306" height="52" rx="6" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="472" y="216" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">3. 精卵质膜融合 + 防多精入卵屏障</text>
+  <text x="472" y="232" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">卵膜去极化 + <tspan font-weight="700" fill="#b91c1c">皮质反应 &amp; 透明带反应</tspan>改变带结构，</text>
+  <text x="472" y="245" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">严格阻止其他精子再进入</text>
+  <line x1="613" y1="250" x2="613" y2="262" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 4 -->
+  <rect x="460" y="264" width="306" height="44" rx="6" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="472" y="282" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">4. 雌雄原核融合形成受精卵 (2n=46)</text>
+  <text x="472" y="299" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">时效数据：卵子存活 1–2 天，精子在女性生殖道存活 2–3 天</text>
+  <line x1="613" y1="308" x2="613" y2="320" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 5 -->
+  <rect x="460" y="322" width="306" height="90" rx="6" fill="#f8fafc" stroke="#64748b"/>
+  <text x="472" y="340" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">5. 早期发育、着床与妊娠分娩要点</text>
+  <text x="472" y="357" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 约 30 h 首次卵裂 → 桑椹胚 → 囊胚植入子宫内膜（着床）</text>
+  <text x="472" y="373" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 妊娠约 280 天；脐带长 40–60 cm（直径 1.5–2.0 cm）</text>
+  <text x="472" y="389" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 分娩三期：宫口扩张(10 cm) → 胎儿娩出 → 胎盘娩出</text>
+  <text x="472" y="405" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 产后雌激素/黄体酮骤降，解除对催乳素抑制而泌乳</text>
+</svg>

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">孟德尔两对相对性状自由组合棋盘格（F₁ YyRr 自交）与分枝推算法</text>
+
+  <!-- Left Panel: 4x4 Punnett Square -->
+  <rect x="20" y="48" width="430" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="430" height="26" rx="10" fill="#0f766e"/>
+  <text x="235" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">一、F₁ 黄色圆粒 (YyRr) 自交 4×4 配子棋盘格（F₂ 表型比 9:3:3:1）</text>
+
+  <!-- Grid header labels -->
+  <rect x="36" y="84" width="78" height="42" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="75" y="102" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">雄配子 ╲</text>
+  <text x="75" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">╲ 雌配子</text>
+
+  <!-- Column headers -->
+  <rect x="114" y="84" width="80" height="42" fill="#e0f2fe" stroke="#cbd5e1"/>
+  <text x="154" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1">YR (1/4)</text>
+  <rect x="194" y="84" width="80" height="42" fill="#e0f2fe" stroke="#cbd5e1"/>
+  <text x="234" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1">Yr (1/4)</text>
+  <rect x="274" y="84" width="80" height="42" fill="#e0f2fe" stroke="#cbd5e1"/>
+  <text x="314" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1">yR (1/4)</text>
+  <rect x="354" y="84" width="80" height="42" fill="#e0f2fe" stroke="#cbd5e1"/>
+  <text x="394" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1">yr (1/4)</text>
+
+  <!-- Row 1: YR -->
+  <rect x="36" y="126" width="78" height="58" fill="#fef3c7" stroke="#cbd5e1"/>
+  <text x="75" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">YR (1/4)</text>
+  <rect x="114" y="126" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="154" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YYRR</text>
+  <text x="154" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="194" y="126" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="234" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YYRr</text>
+  <text x="234" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="274" y="126" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="314" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRR</text>
+  <text x="314" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="354" y="126" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="394" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRr</text>
+  <text x="394" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+
+  <!-- Row 2: Yr -->
+  <rect x="36" y="184" width="78" height="58" fill="#fef3c7" stroke="#cbd5e1"/>
+  <text x="75" y="217" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">Yr (1/4)</text>
+  <rect x="114" y="184" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="154" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YYRr</text>
+  <text x="154" y="228" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="194" y="184" width="80" height="58" fill="#ffedd5" stroke="#cbd5e1"/>
+  <text x="234" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3412">YYrr</text>
+  <text x="234" y="228" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#c2410c">黄皱</text>
+  <rect x="274" y="184" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="314" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRr</text>
+  <text x="314" y="228" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="354" y="184" width="80" height="58" fill="#ffedd5" stroke="#cbd5e1"/>
+  <text x="394" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3412">Yyrr</text>
+  <text x="394" y="228" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#c2410c">黄皱</text>
+
+  <!-- Row 3: yR -->
+  <rect x="36" y="242" width="78" height="58" fill="#fef3c7" stroke="#cbd5e1"/>
+  <text x="75" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">yR (1/4)</text>
+  <rect x="114" y="242" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="154" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRR</text>
+  <text x="154" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="194" y="242" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="234" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRr</text>
+  <text x="234" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="274" y="242" width="80" height="58" fill="#dcfce7" stroke="#cbd5e1"/>
+  <text x="314" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#166534">yyRR</text>
+  <text x="314" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#15803d">绿圆</text>
+  <rect x="354" y="242" width="80" height="58" fill="#dcfce7" stroke="#cbd5e1"/>
+  <text x="394" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#166534">yyRr</text>
+  <text x="394" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#15803d">绿圆</text>
+
+  <!-- Row 4: yr -->
+  <rect x="36" y="300" width="78" height="58" fill="#fef3c7" stroke="#cbd5e1"/>
+  <text x="75" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">yr (1/4)</text>
+  <rect x="114" y="300" width="80" height="58" fill="#fef9c3" stroke="#cbd5e1"/>
+  <text x="154" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e">YyRr</text>
+  <text x="154" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#a16207">黄圆</text>
+  <rect x="194" y="300" width="80" height="58" fill="#ffedd5" stroke="#cbd5e1"/>
+  <text x="234" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3412">Yyrr</text>
+  <text x="234" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#c2410c">黄皱</text>
+  <rect x="274" y="300" width="80" height="58" fill="#dcfce7" stroke="#cbd5e1"/>
+  <text x="314" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#166534">yyRr</text>
+  <text x="314" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#15803d">绿圆</text>
+  <rect x="354" y="300" width="80" height="58" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="394" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">yyrr</text>
+  <text x="394" y="344" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">绿皱</text>
+
+  <!-- Summary Legend under grid -->
+  <rect x="36" y="366" width="398" height="44" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="48" y="384" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">F₂ 16 格统计：黄圆 9/16 (Y_R_) · 黄皱 3/16 (Y_rr) · 绿圆 3/16 (yyR_) · 绿皱 1/16 (yyrr)</text>
+  <text x="48" y="401" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 共 9 种基因型（纯合体占 4/16 = 1/4）；新重组类型（黄皱+绿圆）共占 6/16 = 3/8</text>
+
+  <!-- Right Panel: Branching Method & Boundary -->
+  <rect x="462" y="48" width="318" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="462" y="48" width="318" height="26" rx="10" fill="#2563eb"/>
+  <text x="621" y="66" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">二、分枝拆解法（多对独立基因通解）</text>
+
+  <text x="476" y="96" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">思路：先拆为单对分离定律，再相乘</text>
+  <text x="476" y="114" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">1. Yy × Yy → 3/4 黄 (Y_) , 1/4 绿 (yy)</text>
+  <text x="476" y="132" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">2. Rr × Rr → 3/4 圆 (R_) , 1/4 皱 (rr)</text>
+
+  <!-- Branching Diagram -->
+  <rect x="476" y="148" width="64" height="32" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+  <text x="508" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#854d0e">3/4 黄</text>
+
+  <line x1="540" y1="158" x2="584" y2="144" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-p)"/>
+  <line x1="540" y1="170" x2="584" y2="184" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-p)"/>
+
+  <rect x="588" y="132" width="176" height="24" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="596" y="148" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">3/4 圆 → 9/16 黄圆</text>
+
+  <rect x="588" y="172" width="176" height="24" rx="5" fill="#ffedd5" stroke="#fb923c"/>
+  <text x="596" y="188" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#9a3412">1/4 皱 → 3/16 黄皱</text>
+
+  <rect x="476" y="218" width="64" height="32" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="508" y="238" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">1/4 绿</text>
+
+  <line x1="540" y1="228" x2="584" y2="214" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-p)"/>
+  <line x1="540" y1="240" x2="584" y2="254" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-p)"/>
+
+  <rect x="588" y="202" width="176" height="24" rx="5" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="596" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#166534">3/4 圆 → 3/16 绿圆</text>
+
+  <rect x="588" y="242" width="176" height="24" rx="5" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="596" y="258" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">1/4 皱 → 1/16 绿皱</text>
+
+  <!-- Key Formulas & Exceptions -->
+  <rect x="474" y="278" width="294" height="132" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="484" y="297" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">统考必考公式与适用边界：</text>
+  <text x="484" y="316" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• k 对独立杂合基因配子种类 = 2ᵏ 种</text>
+  <text x="484" y="334" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• F₁ 测交 (YyRr × yyrr) → 子代 1 : 1 : 1 : 1</text>
+  <text x="484" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">• 例外（连锁遗传）：若两对基因位于同一</text>
+  <text x="484" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">  对同源染色体上，则不遵循自由组合定律！</text>
+  <text x="484" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">  （仅交叉互换产生少量重组型，亲本型远多于重组型）</text>
+</svg>

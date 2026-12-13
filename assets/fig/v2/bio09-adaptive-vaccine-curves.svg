@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="axis-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="stim-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">初次/再次免疫应答曲线与主动/被动人工免疫对照（9.9–9.10 生上 P387–P391）</text>
+
+  <!-- Left Panel: Primary vs Secondary Immune Response -->
+  <rect x="20" y="48" width="446" height="324" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="446" height="30" rx="10" fill="#1e40af"/>
+  <text x="243" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">一、初次免疫应答 vs 再次免疫应答（免疫记忆专一性）</text>
+
+  <!-- Gridlines inside left plot -->
+  <line x1="74" y1="115" x2="444" y2="115" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="74" y1="170" x2="444" y2="170" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="74" y1="225" x2="444" y2="225" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+  <line x1="74" y1="280" x2="444" y2="280" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+
+  <!-- Protective threshold line -->
+  <line x1="74" y1="255" x2="444" y2="255" stroke="#059669" stroke-width="1.2" stroke-dasharray="6,3"/>
+  <text x="442" y="250" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" font-weight="700" fill="#047857">有效保护抗体阈值</text>
+
+  <!-- Axes -->
+  <line x1="74" y1="315" x2="448" y2="315" stroke="#334155" stroke-width="1.8" marker-end="url(#axis-arr)"/>
+  <line x1="74" y1="315" x2="74" y2="92" stroke="#334155" stroke-width="1.8" marker-end="url(#axis-arr)"/>
+
+  <!-- Axis Labels -->
+  <text x="44" y="205" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#334155" transform="rotate(-90 44 205)">血液抗体相对浓度（对数刻度）</text>
+  <text x="260" y="356" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#334155">时间（天）</text>
+
+  <!-- X-axis ticks -->
+  <text x="90" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">0</text>
+  <text x="160" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">14</text>
+  <text x="240" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">28</text>
+  <text x="320" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">42</text>
+  <text x="405" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">56+</text>
+
+  <!-- Stimulus arrows -->
+  <line x1="90" y1="342" x2="90" y2="318" stroke="#dc2626" stroke-width="1.8" marker-end="url(#stim-arr)"/>
+  <text x="122" y="344" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">初次注射抗原 X</text>
+
+  <line x1="240" y1="342" x2="240" y2="318" stroke="#dc2626" stroke-width="1.8" marker-end="url(#stim-arr)"/>
+  <text x="245" y="344" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">再次注入 X + 初次注入 Y</text>
+
+  <!-- Curve: Anti-X (Primary then Secondary) -->
+  <path d="M 90 313 L 116 312 C 130 310, 144 235, 162 230 C 180 225, 200 280, 240 284 C 254 282, 266 130, 290 112 C 314 96, 354 142, 434 175" fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- Curve: Anti-Y (Primary starting at Day 28) -->
+  <path d="M 240 313 L 266 312 C 280 310, 294 235, 312 230 C 330 225, 355 278, 434 294" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-dasharray="6,3"/>
+
+  <!-- Annotations on Left Plot -->
+  <rect x="115" y="190" width="98" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="164" y="204" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">初次应答（X）</text>
+  <text x="164" y="217" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.2" fill="#1e3a8a">潜伏期长·峰值低</text>
+
+  <rect x="292" y="88" width="142" height="44" rx="6" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="363" y="104" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">再次应答（X）</text>
+  <text x="363" y="117" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">记忆 B 细胞迅速分化</text>
+  <text x="363" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">更快·更强·更持久</text>
+
+  <text x="368" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" font-weight="700" fill="#b45309">抗 Y 抗体：仍为初次应答</text>
+
+  <!-- Right Panel: Active vs Passive Immunity -->
+  <rect x="478" y="48" width="302" height="324" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="478" y="48" width="302" height="30" rx="10" fill="#0f766e"/>
+  <text x="629" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、人工主动免疫 vs 人工被动免疫</text>
+
+  <!-- Mini comparison plot inside top of Right Panel -->
+  <line x1="510" y1="186" x2="762" y2="186" stroke="#334155" stroke-width="1.5" marker-end="url(#axis-arr)"/>
+  <line x1="510" y1="186" x2="510" y2="90" stroke="#334155" stroke-width="1.5" marker-end="url(#axis-arr)"/>
+  <text x="496" y="138" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155" transform="rotate(-90 496 138)">抗体浓度</text>
+  <line x1="510" y1="150" x2="756" y2="150" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="756" y="146" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">保护线</text>
+
+  <!-- Passive immunity curve (immediate peak, rapid decay) -->
+  <path d="M 512 102 C 534 108, 558 148, 608 182 L 660 185" fill="none" stroke="#e11d48" stroke-width="2.6"/>
+  <text x="562" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" font-weight="700" fill="#be123c">被动免疫（抗血清）</text>
+
+  <!-- Active immunity curve (vaccination lag, sustained above threshold) -->
+  <path d="M 512 185 L 535 184 C 555 180, 578 132, 605 126 C 640 120, 695 130, 754 142" fill="none" stroke="#0d9488" stroke-width="2.6"/>
+  <text x="688" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" font-weight="700" fill="#0f766e">主动免疫（疫苗）</text>
+
+  <!-- Comparison Cards in Right Panel -->
+  <rect x="490" y="198" width="278" height="80" rx="7" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="500" y="215" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f766e">主动免疫（接种疫苗 = 减毒/灭活/类毒素/mRNA）</text>
+  <text x="500" y="232" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 注射物质：抗原（刺激机体自身产生抗体）</text>
+  <text x="500" y="248" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 特点：起效较慢（1–2周），产生记忆细胞，保护持久</text>
+  <text x="500" y="264" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#047857">• 用途：预防传染病（如卡介苗、乙肝、HPV 疫苗）</text>
+
+  <rect x="490" y="286" width="278" height="76" rx="7" fill="#fff1f2" stroke="#fda4af"/>
+  <text x="500" y="303" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#be123c">被动免疫（注射抗毒素/血清；自然：胎盘IgG/初乳）</text>
+  <text x="500" y="320" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 注射物质：现成特异性抗体（机体未主动应答）</text>
+  <text x="500" y="336" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#334155">• 特点：立即起效，无记忆细胞，数周内随代谢消失</text>
+  <text x="500" y="352" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.2" fill="#9f1239">• 用途：紧急治疗与暴露后阻断（如破伤风抗毒素）</text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="20" y="382" width="760" height="40" rx="8" fill="#0f172a"/>
+  <text x="400" y="400" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">群体免疫与接种原则：加强针（Booster）利用“再次免疫应答”大幅推高抗体滴度并延长记忆寿命</text>
+  <text x="400" y="415" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#cbd5e1">当人群免疫覆盖率超过群体免疫阈值 p_c = 1 - 1/R0 时，有效再生数 R_eff &lt; 1，传染链被阻断</text>
+</svg>

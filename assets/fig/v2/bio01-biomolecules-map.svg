@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="100%" height="auto">
+  <defs>
+    <marker id="arrBio1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="430" rx="14" fill="#ffffff"/>
+  <rect x="12" y="12" width="756" height="406" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="390" y="42" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f172a">第1章 生物体的化学组成全景图（生上 p.15–47）</text>
+
+  <!-- Left Column: Inorganic Compounds -->
+  <rect x="28" y="64" width="215" height="328" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="135" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1e40af">无机化合物</text>
+
+  <rect x="42" y="108" width="187" height="122" rx="9" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="135" y="130" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">水 H₂O（活细胞 ≥75%）</text>
+  <text x="52" y="152" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 游离水 95% vs 结合水 4%–5%</text>
+  <text x="52" y="172" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• V形极性分子 · 氢键 · 大比热容</text>
+  <text x="52" y="192" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 4 ℃ 密度最大，冰浮水面越冬</text>
+  <text x="52" y="212" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#475569">• 溶剂 / 运输 / 原料 / 调温 / 膨压</text>
+
+  <rect x="42" y="244" width="187" height="134" rx="9" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="135" y="266" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">无机盐（1%–1.5%，多离子）</text>
+  <text x="52" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• Mg²⁺ → 叶绿素 | Fe²⁺ → 血红蛋白</text>
+  <text x="52" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• Ca²⁺ / PO₄³⁻ → 骨骼牙齿与凝血</text>
+  <text x="52" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• HCO₃⁻ 缓冲 pH；Cl⁻ 激活淀粉酶</text>
+  <text x="52" y="348" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#0f766e" font-weight="600">• 0.9% NaCl 为哺乳动物等渗盐水</text>
+  <text x="52" y="366" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">表1-1: Na 1500 mg / Ca 1300 mg</text>
+
+  <!-- Right Area: Organic Macromolecules -->
+  <rect x="260" y="64" width="492" height="328" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="506" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#166534">四大有机生物分子（含碳骨架）</text>
+
+  <!-- Carbohydrates -->
+  <rect x="276" y="108" width="224" height="128" rx="9" fill="#ffffff" stroke="#86efac" stroke-width="1.4"/>
+  <text x="388" y="130" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#15803d">糖类 [C, H, O] —— 主要能源</text>
+  <text x="286" y="151" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 单糖：葡萄糖、果糖、核糖/脱氧核糖</text>
+  <text x="286" y="170" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 二糖：蔗糖(非还原)、麦芽糖、乳糖</text>
+  <text x="286" y="189" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 多糖：淀粉(植物)、糖原(动物)、纤维素</text>
+  <text x="286" y="208" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b45309">• 能量：1 g 葡萄糖氧化 → 17.15 kJ</text>
+  <text x="286" y="226" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">鉴定：还原糖+斐林(水浴)→红黄色沉淀</text>
+
+  <!-- Lipids -->
+  <rect x="514" y="108" width="224" height="128" rx="9" fill="#ffffff" stroke="#fde047" stroke-width="1.5"/>
+  <text x="626" y="130" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#a16207">脂质 [C, H, O (N, P)] —— 储能</text>
+  <text x="524" y="151" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 脂肪：1甘油 + 3脂肪酸（脱 3 H₂O）</text>
+  <text x="524" y="170" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 磷脂：亲水头+疏水尾 → 膜双分子层</text>
+  <text x="524" y="189" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 固醇：胆固醇、性激素、维生素 D</text>
+  <text x="524" y="208" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b91c1c" font-weight="600">• 能量：1 g 脂肪氧化 → 38.87 kJ</text>
+  <text x="524" y="226" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">表1-3: TC &lt;5.20, LDL &lt;3.35, HDL &gt;1.03</text>
+
+  <!-- Proteins -->
+  <rect x="276" y="250" width="224" height="128" rx="9" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="388" y="272" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#b91c1c">蛋白质 [C, H, O, N (S, P)]</text>
+  <text x="286" y="293" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 单体：20 种氨基酸（R 基决定种类）</text>
+  <text x="286" y="312" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 肽键与水：n 个氨基酸 m 条链 → n-m</text>
+  <text x="286" y="331" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• N 平均约 16%；变性破坏空间结构</text>
+  <text x="286" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 催化 / 结构 / 运输 / 免疫 / 调节</text>
+  <text x="286" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#7c3aed">鉴定：双缩脲试剂 → 特有紫色络合物</text>
+
+  <!-- Nucleic Acids -->
+  <rect x="514" y="250" width="224" height="128" rx="9" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="626" y="272" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#6d28d9">核酸 [C, H, O, N, P] —— 遗传</text>
+  <text x="524" y="293" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 单体：核苷酸(碱基+五碳糖+磷酸)</text>
+  <text x="524" y="312" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• DNA：脱氧核糖，A/G/C/T，双链(核)</text>
+  <text x="524" y="331" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• RNA：核糖，A/G/C/U，单链(细胞质)</text>
+  <text x="524" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 细胞生物共有 8 种核苷酸、5 种碱基</text>
+  <text x="524" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#0f766e">实验1-1：对照原则与三大变量控制</text>
+
+  <text x="390" y="408" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="600" fill="#475569">口诀：糖类主要供能，脂肪高度储能（H多O少），蛋白质承担生命活动，核酸携带遗传信息。</text>
+</svg>

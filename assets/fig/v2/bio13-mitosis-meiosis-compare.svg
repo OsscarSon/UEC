@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-b13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-p13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="440" rx="12" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="400" y="31" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">有丝分裂与减数分裂核心过程及精卵生成对比（生中 P123–P139）</text>
+
+  <!-- Left Panel: Mitosis vs Meiosis Alignment -->
+  <rect x="18" y="44" width="462" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="18" y="44" width="462" height="28" rx="8" fill="#2563eb"/>
+  <text x="249" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、染色体行为核心对照（以 2n = 4 为例）</text>
+
+  <!-- Row 1: Mitosis -->
+  <text x="32" y="92" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">A. 有丝分裂（体细胞增殖：复制 1 次，分裂 1 次）</text>
+
+  <!-- Mitosis Cell 1: Pro/Meta -->
+  <circle cx="80" cy="140" r="32" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="80" y1="112" x2="80" y2="168" stroke="#94a3b8" stroke-dasharray="3 2"/>
+  <path d="M 75 119 L 85 129 M 85 119 L 75 129" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 75 133 L 85 143 M 85 133 L 75 143" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 76 147 L 84 153 M 84 147 L 76 153" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 76 157 L 84 163 M 84 157 L 76 163" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="80" y="186" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e293b">中期：单排赤道板</text>
+  <text x="80" y="199" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">无联会、无四分体</text>
+
+  <line x1="118" y1="140" x2="152" y2="140" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-b13)"/>
+
+  <!-- Mitosis Cell 2: Anaphase -->
+  <circle cx="192" cy="140" r="32" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="173" y1="122" x2="167" y2="128" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="173" y1="136" x2="167" y2="142" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="173" y1="149" x2="168" y2="154" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="173" y1="158" x2="168" y2="163" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="211" y1="122" x2="217" y2="128" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="211" y1="136" x2="217" y2="142" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="211" y1="149" x2="216" y2="154" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="211" y1="158" x2="216" y2="163" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="192" y="186" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1e293b">后期：着丝粒分裂</text>
+  <text x="192" y="199" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">姐妹单体分离 (4n)</text>
+
+  <line x1="230" y1="140" x2="264" y2="140" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arr-b13)"/>
+
+  <!-- Mitosis Result -->
+  <rect x="270" y="106" width="194" height="68" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="367" y="127" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#065f46">2 个二倍体子细胞 (2n = 4)</text>
+  <text x="367" y="145" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 遗传物质与亲代完全一致</text>
+  <text x="367" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 植物：细胞板；动物：膜内陷</text>
+
+  <!-- Divider -->
+  <line x1="32" y1="214" x2="466" y2="214" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Row 2: Meiosis -->
+  <text x="32" y="234" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#6d28d9">B. 减数分裂（生殖细胞形成：复制 1 次，连续分裂 2 次）</text>
+
+  <!-- Meiosis MI Pro/Meta -->
+  <circle cx="80" cy="284" r="32" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <line x1="80" y1="256" x2="80" y2="312" stroke="#94a3b8" stroke-dasharray="3 2"/>
+  <path d="M 67 266 L 75 276 M 75 266 L 67 276" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 85 266 L 93 276 M 93 266 L 85 276" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 68 292 L 74 300 M 74 292 L 68 300" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 86 292 L 92 300 M 92 292 L 86 300" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="80" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#5b21b6">MI：四分体成对排列</text>
+  <text x="80" y="343" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#dc2626">联会 + 交叉互换</text>
+
+  <line x1="118" y1="284" x2="152" y2="284" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-p13)"/>
+
+  <!-- Meiosis MI Anaphase -->
+  <circle cx="192" cy="284" r="32" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M 167 268 L 175 278 M 175 268 L 167 278" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 168 292 L 174 300 M 174 292 L 168 300" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 209 268 L 217 278 M 217 268 L 209 278" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 210 292 L 216 300 M 216 292 L 210 300" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="192" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#5b21b6">MI 后期：同源分离</text>
+  <text x="192" y="343" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">着丝粒不裂→子细胞 n</text>
+
+  <line x1="230" y1="284" x2="264" y2="284" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-p13)"/>
+
+  <!-- Meiosis MII Result -->
+  <rect x="270" y="250" width="194" height="68" rx="7" fill="#fdf2f8" stroke="#ec4899"/>
+  <text x="367" y="271" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#9d174d">MII 后期裂着丝粒 → 4 个配子 (n=2)</text>
+  <text x="367" y="289" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 次级精/卵母细胞无同源染色体</text>
+  <text x="367" y="306" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 染色体数减半，产生遗传多样性</text>
+
+  <!-- Key Exam Note Box -->
+  <rect x="32" y="356" width="432" height="54" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="44" y="376" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">高频陷阱提醒（生中 P139, P149）：</text>
+  <text x="44" y="396" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">① 姐妹染色单体是复制产物，不是同源染色体；② 减半发生在减数第一次分裂结束。</text>
+
+  <!-- Right Panel: Spermatogenesis vs Oogenesis + Cytokinesis -->
+  <rect x="492" y="44" width="290" height="378" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="492" y="44" width="290" height="28" rx="8" fill="#7c3aed"/>
+  <text x="637" y="63" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、精卵生成差异与胞质分裂</text>
+
+  <!-- Spermatogenesis -->
+  <rect x="506" y="84" width="262" height="104" rx="7" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="518" y="103" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">精子发生（睾丸生精小管）</text>
+  <text x="518" y="122" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">1 个初级精母细胞 (2n)</text>
+  <text x="518" y="139" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">→ MI 均等分裂 → 2 个次级精母细胞 (n)</text>
+  <text x="518" y="156" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">→ MII 均等分裂 → 4 个精细胞</text>
+  <text x="518" y="174" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">→ 变形为 4 个有尾可游动精子 (n)</text>
+
+  <!-- Oogenesis -->
+  <rect x="506" y="198" width="262" height="114" rx="7" fill="#fdf2f8" stroke="#ec4899"/>
+  <text x="518" y="217" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#9d174d">卵子发生（卵巢卵泡）</text>
+  <text x="518" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">1 个初级卵母细胞 (2n)</text>
+  <text x="518" y="253" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">→ MI 不均等 → 1 次级卵母 + 1 第一极体</text>
+  <text x="518" y="270" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">→ MII（受精触发完成）→</text>
+  <text x="518" y="288" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#be185d">1 个大卵细胞 (n) + 3 个退化极体</text>
+  <text x="518" y="304" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">（胞质集中给卵细胞，供早期胚胎营养）</text>
+
+  <!-- Cytokinesis Box -->
+  <rect x="506" y="322" width="262" height="88" rx="7" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="518" y="341" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">末期胞质分裂方式对照（P128）</text>
+  <text x="518" y="360" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 动物细胞：由外向内<tspan font-weight="700">细胞膜内陷</tspan>缢裂</text>
+  <text x="518" y="379" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">• 植物细胞：由内向外高尔基体囊泡</text>
+  <text x="528" y="397" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#047857">融合形成细胞板 → 新细胞壁</text>
+</svg>

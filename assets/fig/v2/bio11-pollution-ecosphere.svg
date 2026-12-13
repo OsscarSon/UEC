@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">环境污染与生物富集、5R 保育及实验 11-1 生态瓶图解（生中 11.1–11.2 P43–P58）</text>
+
+  <!-- Left Panel: Pollution, Biomagnification & 5R -->
+  <rect x="20" y="48" width="376" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="20" y="48" width="376" height="30" rx="10" fill="#dc2626"/>
+  <text x="208" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、污染机制与生物富集 + 5R 保育原则</text>
+
+  <!-- Biomagnification Box -->
+  <rect x="32" y="88" width="352" height="122" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.1"/>
+  <text x="44" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">A. 生物富集 / 生物放大（DDT、甲基汞等难降解毒物）</text>
+
+  <rect x="44" y="118" width="70" height="42" rx="5" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="79" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#7f1d1d">水体/藻类</text>
+  <text x="79" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#991b1b">浓度极低</text>
+
+  <line x1="114" y1="139" x2="128" y2="139" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="132" y="118" width="66" height="42" rx="5" fill="#fecaca" stroke="#ef4444"/>
+  <text x="165" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#7f1d1d">小鱼虾</text>
+  <text x="165" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#991b1b">逐级浓缩</text>
+
+  <line x1="198" y1="139" x2="212" y2="139" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="216" y="118" width="66" height="42" rx="5" fill="#fca5a5" stroke="#dc2626"/>
+  <text x="249" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#7f1d1d">大型肉食鱼</text>
+  <text x="249" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#7f1d1d">高倍累积</text>
+
+  <line x1="282" y1="139" x2="296" y2="139" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="300" y="118" width="72" height="42" rx="5" fill="#ef4444" stroke="#b91c1c"/>
+  <text x="336" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#ffffff">顶级秃鹰/人</text>
+  <text x="336" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#fef2f2">毒性最高</text>
+
+  <text x="44" y="180" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• DDT：脂溶性难分解，致秃鹰卵壳薄脆孵化失败（P47）</text>
+  <text x="44" y="198" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 1956 日本水俣病：甲基汞抑制酶活性；酸雨 pH &lt; 5.6</text>
+
+  <!-- Eutrophication & BOD Box -->
+  <rect x="32" y="218" width="352" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="44" y="236" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">B. 水体富营养化与生化需氧量 (BOD) 连锁因果（P48–51）</text>
+  <text x="44" y="254" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">含 N/P 污水排放 → 藻类暴发（遮光）→ 藻类死亡</text>
+  <text x="44" y="272" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">→ 好氧微生物分解耗氧 → BOD 飙升·溶氧骤降 → 鱼虾死亡</text>
+  <text x="44" y="290" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">（注：热污染亦会直接降低水体溶解氧含量）</text>
+
+  <!-- 5R Principles -->
+  <rect x="32" y="312" width="352" height="98" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+  <text x="44" y="330" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">C. 生态保育 5R 意识（11.2 P54–55）</text>
+  <text x="44" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">1. Reduce 减少使用　　2. Reuse 回收再用　　3. Recycle 循环再造</text>
+  <text x="44" y="370" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">4. Repair 维修保养　　5. Refuse 拒用非环保一次性制品</text>
+  <text x="44" y="394" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">本土警示：金马仑高原（~1500 m）过度开垦致水土流失；黄石引狼恢复植被</text>
+
+  <!-- Right Panel: Exp 11-1 Ecosphere Bottle -->
+  <rect x="410" y="48" width="370" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="410" y="48" width="370" height="30" rx="10" fill="#059669"/>
+  <text x="595" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、实验 11-1 生态瓶结构与稳定性观察（P56–57）</text>
+
+  <!-- Ecosphere Bottle Illustration -->
+  <!-- Bottle Neck & Vaseline Seal -->
+  <rect x="488" y="92" width="64" height="14" rx="3" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+  <text x="520" y="103" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#92400e">凡士林密封</text>
+
+  <!-- Bottle Body -->
+  <path d="M 488 106 L 452 136 L 452 308 Q 452 322 466 322 L 574 322 Q 588 322 588 308 L 588 136 L 552 106 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+
+  <!-- Water (4/5 height) -->
+  <path d="M 454 166 L 586 166 L 586 304 L 454 304 Z" fill="#e0f2fe" opacity="0.85"/>
+  <text x="520" y="156" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#64748b">空气层 (~1/5)</text>
+
+  <!-- Duckweed (浮萍) -->
+  <ellipse cx="478" cy="166" rx="10" ry="3.5" fill="#22c55e"/>
+  <ellipse cx="502" cy="166" rx="11" ry="3.5" fill="#16a34a"/>
+  <ellipse cx="526" cy="166" rx="9" ry="3.5" fill="#22c55e"/>
+
+  <!-- Waterweed (水草) -->
+  <path d="M 480 300 Q 470 260, 484 220 Q 492 200, 480 185" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 495 300 Q 505 265, 494 230 Q 488 210, 498 192" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Small fish & snail -->
+  <ellipse cx="548" cy="232" rx="14" ry="7" fill="#f97316"/>
+  <polygon points="562,232 572,226 572,238" fill="#ea580c"/>
+  <circle cx="540" cy="230" r="1.5" fill="#ffffff"/>
+
+  <circle cx="556" cy="296" r="7" fill="#a16207"/>
+  <circle cx="558" cy="295" r="3" fill="#ca8a04"/>
+
+  <!-- 1 cm Sand Layer -->
+  <path d="M 454 300 L 586 300 L 586 310 Q 586 320 574 320 L 466 320 Q 454 320 454 310 Z" fill="#eab308" opacity="0.65"/>
+  <text x="520" y="314" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#713f12">1 cm 砂子 + 微生物</text>
+
+  <!-- Callouts to Bottle Components -->
+  <line x1="588" y1="100" x2="612" y2="100" stroke="#475569" stroke-width="1.2"/>
+  <text x="616" y="104" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0f172a">无外界物质交换</text>
+
+  <line x1="588" y1="166" x2="612" y2="166" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="616" y="164" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#15803d">生产者：水草·浮萍</text>
+  <text x="616" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">光合产 O₂ 与有机物</text>
+
+  <line x1="576" y1="232" x2="612" y2="232" stroke="#ea580c" stroke-width="1.2"/>
+  <text x="616" y="229" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#c2410c">消费者：小鱼·螺</text>
+  <text x="616" y="243" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">呼吸放 CO₂·排泄废物</text>
+
+  <line x1="588" y1="308" x2="612" y2="308" stroke="#a16207" stroke-width="1.2"/>
+  <text x="616" y="302" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#854d0e">分解者：细菌·真菌</text>
+  <text x="616" y="316" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">分解有机物成无机盐</text>
+
+  <!-- Sun / Light Precaution Box -->
+  <rect x="424" y="334" width="342" height="76" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="436" y="353" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b45309">关键操作规范与表 11-1 记录要点（P56–57）：</text>
+  <text x="436" y="371" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">① 装 4/5 水，烫洗消毒；放阳面窗台但<tspan font-weight="700" fill="#dc2626">避免阳光直射</tspan>（防升温爆藻）</text>
+  <text x="436" y="388" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">② 连续 6 天记录表 11-1：水温、水质清澈度、生物存活与活动状态</text>
+  <text x="436" y="403" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">③ 生态系统成分齐全且比例适当，才能长期维持物质循环与动态平衡</text>
+</svg>

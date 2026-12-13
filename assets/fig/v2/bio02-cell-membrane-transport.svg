@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="100%" height="auto">
+  <defs>
+    <marker id="arrMem" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrAct" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="430" rx="14" fill="#ffffff"/>
+  <rect x="12" y="12" width="756" height="406" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="390" y="40" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f172a">细胞膜流动镶嵌模型（1972）与物质跨膜运输方式（生上 p.60–70）</text>
+
+  <!-- Membrane Header Labels -->
+  <text x="64" y="68" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#0369a1">细胞外侧（高浓度区，含糖蛋白识别层）</text>
+  <text x="64" y="242" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">细胞内侧（细胞质基质）</text>
+
+  <!-- Glycoprotein Chain -->
+  <circle cx="155" cy="90" r="5" fill="#16a34a"/>
+  <circle cx="163" cy="80" r="5" fill="#16a34a"/>
+  <circle cx="155" cy="70" r="5" fill="#16a34a"/>
+  <text x="176" y="84" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">糖蛋白（糖链在膜外侧，2%–10%）</text>
+
+  <!-- Phospholipid Bilayer Background Band -->
+  <rect x="44" y="112" width="692" height="104" rx="10" fill="#fef9c3" stroke="#eab308" stroke-width="1.2"/>
+
+  <!-- Top & Bottom Phospholipid Heads (left segment) -->
+  <g fill="#f59e0b" stroke="#b45309" stroke-width="1">
+    <circle cx="66" cy="122" r="8"/><circle cx="86" cy="122" r="8"/><circle cx="106" cy="122" r="8"/><circle cx="126" cy="122" r="8"/>
+    <circle cx="186" cy="122" r="8"/><circle cx="206" cy="122" r="8"/><circle cx="226" cy="122" r="8"/><circle cx="246" cy="122" r="8"/>
+    <circle cx="326" cy="122" r="8"/><circle cx="346" cy="122" r="8"/><circle cx="366" cy="122" r="8"/><circle cx="386" cy="122" r="8"/>
+    <circle cx="486" cy="122" r="8"/><circle cx="506" cy="122" r="8"/><circle cx="526" cy="122" r="8"/><circle cx="546" cy="122" r="8"/>
+    <circle cx="646" cy="122" r="8"/><circle cx="666" cy="122" r="8"/><circle cx="686" cy="122" r="8"/><circle cx="706" cy="122" r="8"/>
+    <circle cx="66" cy="206" r="8"/><circle cx="86" cy="206" r="8"/><circle cx="106" cy="206" r="8"/><circle cx="126" cy="206" r="8"/>
+    <circle cx="186" cy="206" r="8"/><circle cx="206" cy="206" r="8"/><circle cx="226" cy="206" r="8"/><circle cx="246" cy="206" r="8"/>
+    <circle cx="326" cy="206" r="8"/><circle cx="346" cy="206" r="8"/><circle cx="366" cy="206" r="8"/><circle cx="386" cy="206" r="8"/>
+    <circle cx="486" cy="206" r="8"/><circle cx="506" cy="206" r="8"/><circle cx="526" cy="206" r="8"/><circle cx="546" cy="206" r="8"/>
+    <circle cx="646" cy="206" r="8"/><circle cx="666" cy="206" r="8"/><circle cx="686" cy="206" r="8"/><circle cx="706" cy="206" r="8"/>
+  </g>
+  <text x="688" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#854d0e">磷脂双分子层</text>
+  <text x="688" y="184" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#713f12">(约50% 脂质)</text>
+
+  <!-- Integral Protein 1: Glycoprotein Base -->
+  <rect x="140" y="96" width="32" height="132" rx="14" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.6"/>
+
+  <!-- 1. Free Diffusion Arrow -->
+  <line x1="216" y1="88" x2="216" y2="232" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arrMem)"/>
+  <circle cx="216" cy="78" r="6" fill="#0d9488"/>
+  <text x="228" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">自由扩散</text>
+
+  <!-- 2. Facilitated Diffusion Channel Protein -->
+  <rect x="266" y="102" width="18" height="124" rx="7" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="294" y="102" width="18" height="124" rx="7" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="289" y1="88" x2="289" y2="232" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arrMem)"/>
+  <circle cx="289" cy="78" r="6" fill="#0284c7"/>
+  <text x="348" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">协助扩散</text>
+
+  <!-- 3. Active Transport Carrier Protein + ATP -->
+  <rect x="412" y="100" width="52" height="128" rx="14" fill="#fda4af" stroke="#e11d48" stroke-width="1.6"/>
+  <line x1="438" y1="232" x2="438" y2="88" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrAct)"/>
+  <rect x="476" y="146" width="84" height="36" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1.3"/>
+  <text x="518" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">主动运输</text>
+  <text x="518" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#991b1b">逆浓度 + 耗 ATP</text>
+
+  <!-- 4. Endocytosis / Exocytosis Note Box -->
+  <rect x="572" y="104" width="60" height="120" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="602" y="150" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#6b21a8">胞吞</text>
+  <text x="602" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#6b21a8">胞吐</text>
+  <text x="602" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7e22ce">膜融合</text>
+  <text x="602" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7e22ce">耗 ATP</text>
+
+  <!-- Bottom Comparison Cards -->
+  <rect x="34" y="264" width="224" height="134" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="146" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#065f46">自由扩散（简单扩散）</text>
+  <text x="46" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 方向：顺浓度梯度（高 → 低）</text>
+  <text x="46" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 载体蛋白：不需要；能量：不消耗</text>
+  <text x="46" y="348" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 代表：O₂、CO₂、H₂O、甘油、乙醇</text>
+  <text x="46" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#047857">• 实验2-2：溶质入血越快，溶血越快</text>
+
+  <rect x="278" y="264" width="224" height="134" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="390" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">协助扩散（易化扩散）</text>
+  <text x="290" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 方向：顺浓度梯度（高 → 低）</text>
+  <text x="290" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 通道/载体蛋白：需要；能量：不消耗</text>
+  <text x="290" y="348" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 代表：红细胞吸收葡萄糖、离子通道</text>
+  <text x="290" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#1d4ed8">• 存在载体数量限制的饱和曲线</text>
+
+  <rect x="522" y="264" width="224" height="134" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="634" y="286" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700" fill="#991b1b">主动运输（与胞吞胞吐）</text>
+  <text x="534" y="308" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 方向：逆浓度梯度（低 → 高）</text>
+  <text x="534" y="328" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 载体蛋白：需要；能量：消耗 ATP</text>
+  <text x="534" y="348" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#1e293b">• 代表：Na⁺/K⁺泵、根系吸收无机盐</text>
+  <text x="534" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#b91c1c">• 细胞膜特点：流动性 + 选择透过性</text>
+</svg>

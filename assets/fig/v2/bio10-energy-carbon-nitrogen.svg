@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+
+  <!-- Main Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">能量流动“十分之一定律”与碳循环、氮循环机制图解（生中 10.3 P21–P27）</text>
+
+  <!-- Left Panel: Lindeman 10% Law -->
+  <rect x="20" y="48" width="350" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="20" y="48" width="350" height="30" rx="10" fill="#d97706"/>
+  <text x="195" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">一、能量流动：单向流动·逐级递减（P21–22）</text>
+
+  <!-- Solar input box -->
+  <rect x="48" y="88" width="294" height="34" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="195" y="109" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">太阳能每日输入 ~10^19 kJ（植物光合转化约 1%）</text>
+
+  <line x1="195" y1="122" x2="195" y2="142" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+  <!-- Energy Pyramid Levels (4 levels) -->
+  <rect x="42" y="146" width="306" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="195" y="163" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#166534">第一营养级：生产者（1000 kJ）</text>
+  <text x="195" y="178" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#15803d">绿色植物·蓝细菌·硝化细菌（图 10-29）</text>
+
+  <line x1="150" y1="184" x2="150" y2="202" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <text x="235" y="196" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">传递效率 10%–20%（呼吸/热散失 ~80–90%）</text>
+
+  <rect x="74" y="206" width="242" height="34" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="195" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0369a1">第二营养级：初级消费者（100 kJ）</text>
+
+  <line x1="195" y1="240" x2="195" y2="256" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+  <rect x="108" y="260" width="174" height="32" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="195" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#5b21b6">第三营养级：次级（10 kJ）</text>
+
+  <line x1="195" y1="292" x2="195" y2="308" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+  <rect x="132" y="312" width="126" height="30" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="195" y="331" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">第四营养级（1 kJ）</text>
+
+  <!-- Lindeman Note Box -->
+  <rect x="34" y="352" width="322" height="58" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="44" y="370" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">1942 林德曼赛达伯格湖（50万 m²）：</text>
+  <text x="44" y="387" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 实测传递如 62.8 / 464.6 ≈ 13.5%（P38–39）</text>
+  <text x="44" y="403" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">• 能量不可循环，故食物链通常限于 4–5 营养级</text>
+
+  <!-- Right Panel: Carbon & Nitrogen Cycles -->
+  <rect x="384" y="48" width="396" height="374" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="384" y="48" width="396" height="30" rx="10" fill="#0d9488"/>
+  <text x="582" y="68" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">二、物质循环：碳循环（P22–23）与氮循环（P24–25）</text>
+
+  <!-- Carbon Cycle Section -->
+  <rect x="396" y="88" width="372" height="154" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="408" y="106" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">A. 碳循环五条核心途径（以 CO₂ / 有机物形式循环）</text>
+
+  <rect x="518" y="116" width="128" height="32" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="582" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#115e59">大气 CO₂ 库</text>
+
+  <rect x="410" y="182" width="112" height="44" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="466" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#166534">生产者（植物）</text>
+  <text x="466" y="217" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#15803d">年固碳 2–3×10¹³ kg</text>
+
+  <rect x="546" y="182" width="96" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+  <text x="594" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">消费者</text>
+  <text x="594" y="217" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#b45309">捕食同化含碳物</text>
+
+  <rect x="664" y="182" width="94" height="44" rx="6" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="711" y="201" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#334155">分解者 / 燃料</text>
+  <text x="711" y="217" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">年排 2×10¹³ kg CO₂</text>
+
+  <!-- Carbon Arrows -->
+  <path d="M 526 148 L 474 180" fill="none" stroke="#0d9488" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+  <text x="468" y="162" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#0f766e">①光合</text>
+
+  <line x1="522" y1="204" x2="544" y2="204" stroke="#0d9488" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+  <line x1="642" y1="204" x2="662" y2="204" stroke="#0d9488" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+
+  <path d="M 594 182 L 588 150" fill="none" stroke="#0d9488" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+  <text x="615" y="168" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#0f766e">③呼吸</text>
+
+  <path d="M 702 182 L 642 146" fill="none" stroke="#0d9488" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+  <text x="698" y="158" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#0f766e">④分解/⑤燃烧</text>
+
+  <!-- Nitrogen Cycle Section -->
+  <rect x="396" y="252" width="372" height="158" rx="8" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.2"/>
+  <text x="408" y="270" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#3730a3">B. 氮循环四阶段（大气 N₂ 占 78.12%，植物不能直接吸收）</text>
+
+  <rect x="410" y="284" width="102" height="44" rx="6" fill="#e0e7ff" stroke="#4f46e5"/>
+  <text x="461" y="303" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#312e81">大气 N₂</text>
+  <text x="461" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#4338ca">(78.12%)</text>
+
+  <rect x="546" y="284" width="96" height="44" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="594" y="303" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#312e81">NH₃ / NH₄⁺</text>
+  <text x="594" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#4338ca">氨 / 铵盐</text>
+
+  <rect x="668" y="284" width="90" height="44" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="713" y="303" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#312e81">NO₂⁻ → NO₃⁻</text>
+  <text x="713" y="319" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#4338ca">植物吸收同化</text>
+
+  <!-- N arrows -->
+  <line x1="512" y1="306" x2="544" y2="306" stroke="#4f46e5" stroke-width="1.6" marker-end="url(#arr-indigo)"/>
+  <text x="528" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#3730a3">①固氮</text>
+
+  <line x1="642" y1="306" x2="666" y2="306" stroke="#4f46e5" stroke-width="1.6" marker-end="url(#arr-indigo)"/>
+  <text x="654" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#3730a3">③硝化</text>
+
+  <rect x="540" y="352" width="176" height="44" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="628" y="371" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#166534">生物群落含氮有机物 &amp; 遗体</text>
+  <text x="628" y="387" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#15803d">②氨化作用（分解者 → NH₃）</text>
+
+  <path d="M 713 328 L 690 350" fill="none" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arr-indigo)"/>
+  <path d="M 594 352 L 594 330" fill="none" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arr-indigo)"/>
+
+  <!-- Denitrification return arrow -->
+  <path d="M 713 284 L 713 274 L 461 274 L 461 282" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,2" marker-end="url(#arr-indigo)"/>
+  <text x="587" y="282" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#b91c1c">④脱氮作用（反硝化细菌在缺氧下还原为 N₂）</text>
+
+  <text x="410" y="376" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#312e81">固氮途径：</text>
+  <text x="410" y="391" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#4338ca">根瘤菌/蓝细菌/闪电/哈伯法</text>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arrow-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">DNA 半保留复制（14.3）与中心法则·基因表达（14.4）</text>
+
+  <!-- Top Card: Meselson-Stahl & Replication -->
+  <rect x="20" y="46" width="760" height="186" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="46" width="760" height="26" rx="10" fill="#1e40af"/>
+  <text x="400" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">一、梅瑟生-史达 ¹⁵N/¹⁴N 密度梯度离心实验与半保留复制定量规律（生中 P171–175）</text>
+
+  <!-- P generation -->
+  <text x="78" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">亲代 P (¹⁵N/¹⁵N)</text>
+  <rect x="52" y="102" width="52" height="72" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <rect x="55" y="152" width="46" height="8" rx="3" fill="#dc2626"/>
+  <text x="78" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b91c1c">全重带 (100%)</text>
+
+  <line x1="110" y1="138" x2="150" y2="138" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-s)"/>
+  <text x="130" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">¹⁴N 培养</text>
+  <text x="130" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">1 代</text>
+
+  <!-- F1 generation -->
+  <text x="188" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">F₁ 代 (¹⁵N/¹⁴N)</text>
+  <rect x="162" y="102" width="52" height="72" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <rect x="165" y="134" width="46" height="8" rx="3" fill="#7c3aed"/>
+  <text x="188" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6d28d9">全中带 (100%)</text>
+  <text x="188" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">排除全保留复制</text>
+
+  <line x1="220" y1="138" x2="260" y2="138" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-s)"/>
+  <text x="240" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">¹⁴N 培养</text>
+  <text x="240" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">2 代</text>
+
+  <!-- F2 generation -->
+  <text x="298" y="92" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">F₂ 代</text>
+  <rect x="272" y="102" width="52" height="72" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <rect x="275" y="116" width="46" height="8" rx="3" fill="#2563eb"/>
+  <rect x="275" y="134" width="46" height="8" rx="3" fill="#7c3aed"/>
+  <text x="298" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">1/2 轻带 + 1/2 中带</text>
+  <text x="298" y="202" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">排除弥散复制</text>
+
+  <!-- Vertical separator -->
+  <line x1="364" y1="84" x2="364" y2="218" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Replication Mechanism & Quantitative Box -->
+  <rect x="378" y="84" width="388" height="136" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="390" y="104" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">边解旋边复制机制与第 n 代定量关系</text>
+  <text x="390" y="124" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">1. 关键酶系：DNA 解旋酶打开氢键 → DNA 聚合酶催化子链合成</text>
+  <text x="390" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">2. 复制 n 代共得 2ⁿ 个 DNA 分子（其中含亲代母链的 DNA 始终为 2 个）</text>
+  <text x="390" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">3. 游离某脱氧核苷酸消耗总数 = x · (2ⁿ - 1)   [第 n 代单独需 x · 2ⁿ⁻¹]</text>
+  <text x="390" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">4. 子代单链总数 = 2ⁿ⁺¹ 条，其中亲代旧链 = 2 条，新合成子链 = 2ⁿ⁺¹ - 2</text>
+  <text x="390" y="198" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f766e">• 若无标记噬菌体在 ³²P/¹⁵N 菌中繁殖 3 代：子代全部以标记原料合成 → 100% 带标记</text>
+
+  <!-- Bottom Card: Central Dogma & Expression Ratio -->
+  <rect x="20" y="242" width="760" height="178" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="242" width="760" height="26" rx="10" fill="#0f766e"/>
+  <text x="400" y="260" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">二、克里克中心法则（1957）及遗传信息表达定量规律（生中 P176–184）</text>
+
+  <!-- Central Dogma Flowchart -->
+  <!-- Replication loop on DNA -->
+  <path d="M 92 292 C 70 272, 130 272, 112 292" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-b)"/>
+  <text x="102" y="278" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">复制</text>
+
+  <rect x="52" y="294" width="100" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="102" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">DNA</text>
+  <text x="102" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e40af">细胞核 (双链)</text>
+
+  <!-- Transcription arrow -->
+  <line x1="154" y1="312" x2="238" y2="312" stroke="#475569" stroke-width="2" marker-end="url(#arrow-s)"/>
+  <text x="196" y="302" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">转录</text>
+  <text x="196" y="328" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#475569">RNA 聚合酶</text>
+
+  <!-- Reverse transcription dashed arrow -->
+  <line x1="238" y1="334" x2="154" y2="334" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow-r)"/>
+  <text x="196" y="348" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">逆转录 (病毒)</text>
+
+  <!-- Replication loop on RNA -->
+  <path d="M 280 292 C 258 272, 318 272, 300 292" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arrow-r)"/>
+  <text x="290" y="278" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">RNA 复制</text>
+
+  <rect x="240" y="294" width="100" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+  <text x="290" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">mRNA</text>
+  <text x="290" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#78350f">携带 64 种密码子</text>
+
+  <!-- Translation arrow -->
+  <line x1="342" y1="316" x2="418" y2="316" stroke="#475569" stroke-width="2" marker-end="url(#arrow-s)"/>
+  <text x="380" y="304" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">翻译</text>
+  <text x="380" y="332" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" fill="#475569">核糖体 + tRNA</text>
+
+  <rect x="420" y="294" width="106" height="44" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+  <text x="473" y="314" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#065f46">多肽/蛋白质</text>
+  <text x="473" y="330" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#047857">体现生物性状</text>
+
+  <!-- Quantitative Ratio & Codon Rules -->
+  <rect x="542" y="278" width="224" height="130" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="654" y="297" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">表达关键数据与考点</text>
+  <line x1="552" y1="305" x2="756" y2="305" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="552" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">• DNA 碱基 : mRNA : 氨基酸 = 6 : 3 : 1</text>
+  <text x="552" y="341" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 起始密码子：AUG (甲硫氨酸 Met)</text>
+  <text x="552" y="359" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#1e293b">• 终止密码子：UAA, UAG, UGA (不编码)</text>
+  <text x="552" y="377" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#b45309">• P184 例：1200 碱基基因 → 最多 199 aa</text>
+  <text x="552" y="395" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#475569">• 多聚核糖体：同时合成多条相同肽链</text>
+
+  <!-- Bottom Left note strip -->
+  <rect x="44" y="362" width="484" height="46" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.1"/>
+  <text x="56" y="381" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#0f766e" font-weight="700">三种 RNA 分工：mRNA 传递密码子 · tRNA 转运特定氨基酸（带反密码子）· rRNA 构成核糖体</text>
+  <text x="56" y="398" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">注：实线为克里克经典中心法则，红色虚线为 RNA 病毒中发现的补充路径。</text>
+</svg>

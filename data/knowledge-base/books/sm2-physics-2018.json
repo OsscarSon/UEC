@@ -21,16 +21,16 @@
       "title": "物质的性质",
       "bookId": "sm2-physics-2018",
       "syllabus": "无独立条目",
-      "pageRange": "物中 第12章（12.1–12.5）",
+      "pageRange": "P1–P33",
       "indexed": true,
       "noteKey": "物理12",
       "examScopes": [],
       "sections": [
-        { "id": "12.1", "title": "物质的基本单元——分子", "page": "物中 第12.1节" },
-        { "id": "12.2", "title": "分子的大小、距离与质量", "page": "物中 第12.2节" },
-        { "id": "12.3", "title": "物质的状态", "page": "物中 第12.3节" },
-        { "id": "12.4", "title": "固体的形变", "page": "物中 第12.4节" },
-        { "id": "12.5", "title": "液体的性质", "page": "物中 第12.5节" }
+        { "id": "12.1", "title": "物质的基本单元——分子", "page": "P2–P6" },
+        { "id": "12.2", "title": "分子的大小、距离与质量", "page": "P7–P10" },
+        { "id": "12.3", "title": "物质的状态", "page": "P11–P15" },
+        { "id": "12.4", "title": "固体的形变", "page": "P16–P20" },
+        { "id": "12.5", "title": "液体的性质", "page": "P21–P30" }
       ]
     },
     {
@@ -38,17 +38,17 @@
       "title": "温度与热量",
       "bookId": "sm2-physics-2018",
       "syllabus": "2.1 温度与热量；2.3 热膨胀",
-      "pageRange": "物中 第13章（13.1–13.6）",
+      "pageRange": "P36–P73",
       "indexed": true,
       "noteKey": "物理13",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "13.1", "title": "温度", "page": "物中 第13.1节" },
-        { "id": "13.2", "title": "温度计", "page": "物中 第13.2节" },
-        { "id": "13.3", "title": "热量的测量", "page": "物中 第13.3节" },
-        { "id": "13.4", "title": "热效应与物态变化", "page": "物中 第13.4节" },
-        { "id": "13.5", "title": "固体的热膨胀", "page": "物中 第13.5节" },
-        { "id": "13.6", "title": "液体的热膨胀", "page": "物中 第13.6节" }
+        { "id": "13.1", "title": "温度", "page": "P36–P40" },
+        { "id": "13.2", "title": "温度计", "page": "P41–P46" },
+        { "id": "13.3", "title": "热量的测量", "page": "P47–P50" },
+        { "id": "13.4", "title": "热效应与物态变化", "page": "P51–P56" },
+        { "id": "13.5", "title": "固体的热膨胀", "page": "P57–P64" },
+        { "id": "13.6", "title": "液体的热膨胀", "page": "P65–P69" }
       ]
     },
     {
@@ -56,15 +56,15 @@
       "title": "热的传递",
       "bookId": "sm2-physics-2018",
       "syllabus": "2.2 热传递",
-      "pageRange": "物中 第14章（14.1–14.4）",
+      "pageRange": "P74–P96",
       "indexed": true,
       "noteKey": "物理14",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "14.1", "title": "热传导", "page": "物中 第14.1节" },
-        { "id": "14.2", "title": "热传导的计算", "page": "物中 第14.2节" },
-        { "id": "14.3", "title": "热对流", "page": "物中 第14.3节" },
-        { "id": "14.4", "title": "热辐射", "page": "物中 第14.4节" }
+        { "id": "14.1", "title": "热传导", "page": "P76–P83" },
+        { "id": "14.2", "title": "热传导的计算", "page": "P84–P86" },
+        { "id": "14.3", "title": "热对流", "page": "P87–P89" },
+        { "id": "14.4", "title": "热辐射", "page": "P90–P93" }
       ]
     },
     {
@@ -72,17 +72,17 @@
       "title": "气体定律",
       "bookId": "sm2-physics-2018",
       "syllabus": "2.4 气体定律",
-      "pageRange": "物中 第15章（15.1–15.6）",
+      "pageRange": "P97–P129",
       "indexed": true,
       "noteKey": "物理15",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "15.1", "title": "气体的状态参量", "page": "物中 第15.1节" },
-        { "id": "15.2", "title": "理想气体状态方程式", "page": "物中 第15.2节" },
-        { "id": "15.3", "title": "理想气体状态方程式的应用", "page": "物中 第15.3节" },
-        { "id": "15.4", "title": "气体的等温变化 波意耳定律", "page": "物中 第15.4节" },
-        { "id": "15.5", "title": "气体的等容变化 压强定律", "page": "物中 第15.5节" },
-        { "id": "15.6", "title": "气体的等压变化 查理定律", "page": "物中 第15.6节" }
+        { "id": "15.1", "title": "气体的状态参量", "page": "P98–P101" },
+        { "id": "15.2", "title": "理想气体状态方程式", "page": "P102–P105" },
+        { "id": "15.3", "title": "理想气体状态方程式的应用", "page": "P106–P107" },
+        { "id": "15.4", "title": "气体的等温变化 波意耳定律", "page": "P108–P113" },
+        { "id": "15.5", "title": "气体的等容变化 压强定律", "page": "P114–P119" },
+        { "id": "15.6", "title": "气体的等压变化 查理定律", "page": "P120–P124" }
       ]
     },
     {
@@ -90,16 +90,16 @@
       "title": "气体分子运动论与热力学",
       "bookId": "sm2-physics-2018",
       "syllabus": "2.5 气体分子运动与热力学",
-      "pageRange": "物中 第16章（16.1–16.5）",
+      "pageRange": "P131–P189",
       "indexed": true,
       "noteKey": "物理16",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "16.1", "title": "气体分子运动论与理想气体压强", "page": "物中 第16.1节" },
-        { "id": "16.2", "title": "温度的微观本质与理想气体内能", "page": "物中 第16.2节" },
-        { "id": "16.3", "title": "热力学第一定律", "page": "物中 第16.3节" },
-        { "id": "16.4", "title": "理想气体的四种热力学过程", "page": "物中 第16.4节" },
-        { "id": "16.5", "title": "热力学第二定律与热机效率", "page": "物中 第16.5节" }
+        { "id": "16.1", "title": "气体分子运动论与理想气体压强", "page": "P132–P148（对应原书16.1–16.3）" },
+        { "id": "16.2", "title": "温度的微观本质与理想气体内能", "page": "P149–P163（对应原书16.4–16.6）" },
+        { "id": "16.3", "title": "热力学第一定律", "page": "P164–P176（对应原书16.7–16.8）" },
+        { "id": "16.4", "title": "理想气体的四种热力学过程", "page": "P177–P181（对应原书16.9）" },
+        { "id": "16.5", "title": "热力学第二定律与热机效率", "page": "P182–P184（对应原书16.10）" }
       ]
     },
     {
@@ -107,18 +107,18 @@
       "title": "机械波",
       "bookId": "sm2-physics-2018",
       "syllabus": "4.2 机械波",
-      "pageRange": "物中 第17章（17.1–17.7）",
+      "pageRange": "P192–P235+",
       "indexed": true,
       "noteKey": "物理17",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "17.1", "title": "机械波", "page": "物中 第17.1节" },
-        { "id": "17.2", "title": "声波和超声波", "page": "物中 第17.2节" },
-        { "id": "17.3", "title": "波的图象", "page": "物中 第17.3节" },
-        { "id": "17.4", "title": "简谐波的方程式", "page": "物中 第17.4节" },
-        { "id": "17.5", "title": "波的反射和折射", "page": "物中 第17.5节" },
-        { "id": "17.6", "title": "波的叠加", "page": "物中 第17.6节" },
-        { "id": "17.7", "title": "多普勒效应", "page": "物中 第17.7节" }
+        { "id": "17.1", "title": "机械波", "page": "P192–P194+" },
+        { "id": "17.2", "title": "声波和超声波", "page": "P197起" },
+        { "id": "17.3", "title": "波的图象", "page": "P201起" },
+        { "id": "17.4", "title": "简谐波的方程式", "page": "P204起" },
+        { "id": "17.5", "title": "波的反射和折射", "page": "P209起" },
+        { "id": "17.6", "title": "波的叠加", "page": "P217起" },
+        { "id": "17.7", "title": "多普勒效应", "page": "P230起" }
       ]
     },
     {
@@ -126,17 +126,17 @@
       "title": "光的反射与折射",
       "bookId": "sm2-physics-2018",
       "syllabus": "3.1 反射；3.2 折射",
-      "pageRange": "物中 第18章（18.1–18.6）",
+      "pageRange": "P240–P275+",
       "indexed": true,
       "noteKey": "物理18",
       "examScopes": ["sem2_final", "uec"],
       "sections": [
-        { "id": "18.1", "title": "光的反射 平面镜成像", "page": "物中 第18.1节" },
-        { "id": "18.2", "title": "球面镜成像", "page": "物中 第18.2节" },
-        { "id": "18.3", "title": "光的折射 折射率", "page": "物中 第18.3节" },
-        { "id": "18.4", "title": "对几个折射现象的分析", "page": "物中 第18.4节" },
-        { "id": "18.5", "title": "全反射", "page": "物中 第18.5节" },
-        { "id": "18.6", "title": "测定折射率的方法", "page": "物中 第18.6节" }
+        { "id": "18.1", "title": "光的反射 平面镜成像", "page": "P240起" },
+        { "id": "18.2", "title": "球面镜成像", "page": "P246起" },
+        { "id": "18.3", "title": "光的折射 折射率", "page": "P253起" },
+        { "id": "18.4", "title": "对几个折射现象的分析", "page": "P260起" },
+        { "id": "18.5", "title": "全反射", "page": "P264起" },
+        { "id": "18.6", "title": "测定折射率的方法", "page": "P272起" }
       ]
     },
     {
@@ -144,15 +144,15 @@
       "title": "棱镜和透镜",
       "bookId": "sm2-physics-2018",
       "syllabus": "3.2.4-3.2.7 棱镜/色散/透镜",
-      "pageRange": "物中 第19章（19.1–19.4）",
+      "pageRange": "P282–P307+",
       "indexed": true,
       "noteKey": "物理19",
       "examScopes": ["sem2_final", "uec"],
       "sections": [
-        { "id": "19.1", "title": "棱镜与色散", "page": "物中 第19.1节" },
-        { "id": "19.2", "title": "光谱", "page": "物中 第19.2节" },
-        { "id": "19.3", "title": "透镜和透镜成像", "page": "物中 第19.3节" },
-        { "id": "19.4", "title": "透镜焦距的测定", "page": "物中 第19.4节" }
+        { "id": "19.1", "title": "棱镜与色散", "page": "P282起" },
+        { "id": "19.2", "title": "光谱", "page": "P287起" },
+        { "id": "19.3", "title": "透镜和透镜成像", "page": "P292起" },
+        { "id": "19.4", "title": "透镜焦距的测定", "page": "P300起" }
       ]
     },
     {
@@ -160,17 +160,17 @@
       "title": "光的波动性",
       "bookId": "sm2-physics-2018",
       "syllabus": "4.3 光波",
-      "pageRange": "物中 第20章（20.1–20.6）",
+      "pageRange": "P312–P359+",
       "indexed": true,
       "noteKey": "物理20",
       "examScopes": ["pre_exam", "sem2_final", "uec"],
       "sections": [
-        { "id": "20.1", "title": "光的微粒说和波动说", "page": "物中 第20.1节" },
-        { "id": "20.2", "title": "光的干涉现象", "page": "物中 第20.2节" },
-        { "id": "20.3", "title": "光的衍射现象", "page": "物中 第20.3节" },
-        { "id": "20.4", "title": "光的偏振", "page": "物中 第20.4节" },
-        { "id": "20.5", "title": "光的电磁本性 电磁波谱", "page": "物中 第20.5节" },
-        { "id": "20.6", "title": "光的速度", "page": "物中 第20.6节" }
+        { "id": "20.1", "title": "光的微粒说和波动说", "page": "P312起" },
+        { "id": "20.2", "title": "光的干涉现象", "page": "P315起" },
+        { "id": "20.3", "title": "光的衍射现象", "page": "P329起" },
+        { "id": "20.4", "title": "光的偏振", "page": "P341起" },
+        { "id": "20.5", "title": "光的电磁本性 电磁波谱", "page": "P349起" },
+        { "id": "20.6", "title": "光的速度", "page": "P357起" }
       ]
     }
   ],
@@ -183,9 +183,9 @@
       "section": "12.1",
       "type": "definition",
       "title": "分子热运动、扩散现象与布朗运动的本质辨析",
-      "page": "物中 第12.1节",
+      "page": "P2–P6",
       "summary": "物质由分子、原子或离子构成，微粒间存在空隙并永不停息地做无规则热运动；布朗运动观测的是悬浮固体微粒而非单个分子。",
-      "tex": "m_{\\text{总}} = m_1 + m_2,\\qquad V_{\\text{混}} < V_1 + V_2",
+      "tex": "m_{\\mathrm{tot}} = m_1 + m_2,\\qquad V_{\\mathrm{mix}} < V_1 + V_2",
       "points": [
         "扩散能在气、液、固中发生，实验时须排除搅拌、吹风及强烈热对流造成的宏观混合。",
         "布朗运动是微米级悬浮微粒受周围流体分子不平衡碰撞产生的无规则运动，间接证明分子热运动。",
@@ -201,13 +201,13 @@
       "section": "12.2",
       "type": "formula",
       "title": "阿伏伽德罗常数单位换算、微观尺度与油膜法",
-      "page": "物中 第12.2节",
+      "page": "P7–P10",
       "summary": "利用阿伏伽德罗常数连接宏观质量/体积与微观单分子尺度时，必须先把摩尔质量化为 kg/mol，且分清凝固态尺度与气体分子间距。",
       "tex": "m_0 = \\frac{M}{N_{\\mathrm{A}}},\\qquad v_0 = \\frac{M}{\\rho N_{\\mathrm{A}}},\\qquad d \\approx \\sqrt[3]{v_0}",
       "points": [
         "计算单分子质量 \\(m_0\\) 或联立密度 \\(\\rho\\)（\\(\\mathrm{kg\\cdot m^{-3}}\\)）时，须将 \\(M\\)（\\(\\mathrm{g\\cdot mol^{-1}}\\)）除以 \\(1000\\) 转为 \\(\\mathrm{kg\\cdot mol^{-1}}\\)。",
         "固体、液体由 \\(\\sqrt[3]{v_0}\\) 估算分子直径（约 \\(10^{-10}\\ \\mathrm{m}\\)）；气体 \\(\\sqrt[3]{v_0}\\) 估算的是分子间平均距离而非分子自身尺寸。",
-        "油膜法测分子直径：先按溶液浓度乘出一滴中纯油酸体积 \\(V_{\\text{纯}}\\)，再除以单分子展开面积 \\(d = V_{\\text{纯}}/A\\)。"
+        "油膜法测分子直径：先按溶液浓度乘出一滴中纯油酸体积 \\(V_{\\mathrm{pure}}\\)，再除以单分子展开面积 \\(d = V_{\\mathrm{pure}}/A\\)。"
       ],
       "tags": ["阿伏伽德罗常数", "摩尔质量换算", "油膜法", "数量级"]
     },
@@ -219,9 +219,9 @@
       "section": "12.3",
       "type": "table",
       "title": "固液气三态微观模型与晶体/非晶体对比",
-      "page": "物中 第12.3节",
+      "page": "P11–P15",
       "summary": "固体微粒在平衡位置附近热振动而非静止；晶体具有长程有序与固定熔点（单晶体各向异性），非晶体无固定熔点。",
-      "tex": "\\frac{d_{\\text{气}}}{d_{\\text{液}}} = \\sqrt[3]{\\frac{\\rho_{\\text{液}}}{\\rho_{\\text{气}}}}",
+      "tex": "\\frac{d_{\\mathrm{gas}}}{d_{\\mathrm{liq}}} = \\sqrt[3]{\\frac{\\rho_{\\mathrm{liq}}}{\\rho_{\\mathrm{gas}}}}",
       "points": [
         "单晶体各向异性且有固定熔点；多晶体由杂乱微晶构成故宏观各向同性，但仍属晶体、有固定熔点。",
         "非晶体（如玻璃、松香）无长程周期结构，加热逐渐软化、没有固定熔点平台，不能简称为普通自由流动液体。",
@@ -237,7 +237,7 @@
       "section": "12.4",
       "type": "law",
       "title": "正应力、应变、杨氏模量 E 与丝材劲度 k",
-      "page": "物中 第12.4节",
+      "page": "P16–P20",
       "summary": "在比例极限内材料杨氏模量 E 只取决于材料种类，而整根金属丝的等效劲度系数 k 依赖于截面积与原长。",
       "tex": "\\sigma = \\frac{F}{A},\\quad \\varepsilon = \\frac{\\Delta L}{L_0},\\quad E = \\frac{\\sigma}{\\varepsilon},\\quad k = \\frac{E A}{L_0}",
       "points": [
@@ -255,11 +255,11 @@
       "section": "12.5",
       "type": "law",
       "title": "液体表面张力（双面膜乘 2）、润湿与毛细上升",
-      "page": "物中 第12.5节",
+      "page": "P21–P30",
       "summary": "肥皂液膜具有前后两个表面故拉力须乘 2；毛细上升高度反比于管内半径 r，细管液柱虽高但总重量反而更小。",
-      "tex": "F = \\gamma L_{\\text{有效}},\\qquad h = \\frac{2\\gamma\\cos\\theta}{\\rho g r}",
+      "tex": "F = \\gamma L_{\\mathrm{eff}},\\qquad h = \\frac{2\\gamma\\cos\\theta}{\\rho g r}",
       "points": [
-        "U形框拉双面肥皂膜 \\(F = 2\\gamma L\\)；空心圆环脱离液面 \\(L_{\\text{有效}} = 4\\pi r\\)；实心圆盘仅外圈 \\(2\\pi r\\)。",
+        "U形框拉双面肥皂膜 \\(F = 2\\gamma L\\)；空心圆环脱离液面 \\(L_{\\mathrm{eff}} = 4\\pi r\\)；实心圆盘仅外圈 \\(2\\pi r\\)。",
         "润湿时接触角 \\(\\theta < 90^\\circ\\)（凹液面上升），不润湿时 \\(\\theta > 90^\\circ\\)（凸液面下降）；公式分母用半径 \\(r\\) 非直径 \\(d\\)。",
         "液柱总重量 \\(W = 2\\pi r\\gamma\\cos\\theta \\propto r\\) 正比于半径；截短的毛细管不会自动喷水溢出。"
       ],
@@ -273,7 +273,7 @@
       "section": "13.1",
       "type": "definition",
       "title": "温度、热平衡、内能与热量辨析及绝对温标",
-      "page": "物中 第13.1节",
+      "page": "P36–P40",
       "summary": "温度决定净热传递方向与分子平均平动动能，热量是因温差转移的过程量；温差 ΔT = Δt，但温度比值必须用开尔文 K。",
       "tex": "T = t + 273.15,\\qquad \\Delta T = \\Delta t",
       "points": [
@@ -291,12 +291,12 @@
       "section": "13.2",
       "type": "formula",
       "title": "温度计双固定点线性标定与灵敏度公式",
-      "page": "物中 第13.2节",
+      "page": "P41–P46",
       "summary": "双固定点标定必须先减去非零冰点偏置 X0 再除以满量程跨度 (X100 - X0)，适用于未刻度液柱、电阻及错刻度温度计。",
-      "tex": "t = 100\\cdot\\frac{X - X_0}{X_{100} - X_0},\\qquad S = \\frac{(\\beta_{\\text{液}} - \\beta_{\\text{玻}})V_0}{A_{\\text{管}}}",
+      "tex": "t = 100\\cdot\\frac{X - X_0}{X_{100} - X_0},\\qquad S = \\frac{(\\beta_{\\mathrm{liq}} - \\beta_{\\mathrm{glass}})V_0}{A_{\\mathrm{tube}}}",
       "points": [
         "1 atm 冰点为 \\(0^\\circ\\mathrm{C}\\)、1 atm 沸水蒸汽为 \\(100^\\circ\\mathrm{C}\\)；高山低气压下水沸点低于 \\(100^\\circ\\mathrm{C}\\)，错标会导致测温读数偏高。",
-        "减小毛细管截面积 \\(A_{\\text{管}}\\)、增大玻璃泡容积 \\(V_0\\) 可提高灵敏度 \\(S\\)；加长玻璃管只扩大量程。",
+        "减小毛细管截面积 \\(A_{\\mathrm{tube}}\\)、增大玻璃泡容积 \\(V_0\\) 可提高灵敏度 \\(S\\)；加长玻璃管只扩大量程。",
         "温度计骤入热水时液柱先微降后上升，因外层玻璃泡先受热胀大，随后热量传入内部液体使其大幅膨胀。"
       ],
       "tags": ["温度计", "线性标定", "固定点", "灵敏度", "UEC必答"]
@@ -309,9 +309,9 @@
       "section": "13.3",
       "type": "law",
       "title": "比热容 c、热容量 C 与量热器热平衡方程",
-      "page": "物中 第13.3节",
+      "page": "P47–P50",
       "summary": "区分物质属性比热容 c 与整体属性热容量 C = mc；混合量热平衡须计入量热器自身吸热项 C容 ΔT。",
-      "tex": "Q = m c \\Delta T = C \\Delta T,\\qquad m_{\\text{热}}c_{\\text{热}}(T_{\\text{热}} - T_{\\text{末}}) = (m_{\\text{冷}}c_{\\text{冷}} + C_{\\text{容}})(T_{\\text{末}} - T_{\\text{冷}})",
+      "tex": "Q = m c \\Delta T = C \\Delta T,\\qquad m_h c_h (T_h - T_f) = (m_c c_c + C_{\\mathrm{cal}})(T_f - T_c)",
       "points": [
         "看见 \\(\\mathrm{J\\cdot kg^{-1}\\cdot K^{-1}}\\) 是比热容 \\(c\\)（须乘 \\(m\\)）；看见 \\(\\mathrm{J\\cdot K^{-1}}\\) 是热容量 \\(C\\)（直接乘 \\(\\Delta T\\)）。",
         "只有同种无相变物质混合且无容器吸热时，末温才是质量加权平均值；不同物质混合不可直接平均。",
@@ -327,13 +327,13 @@
       "section": "13.4",
       "type": "law",
       "title": "比潜热 L、多阶段物态曲线与冰水混合阈值法",
-      "page": "物中 第13.4节",
+      "page": "P51–P56",
       "summary": "相变温度平台持续吸热用于增大分子势能而非升温；冰水或蒸汽混合题必须先检验完全相变热量阈值，再定末态温度。",
-      "tex": "Q = m L,\\qquad \\frac{\\Delta T}{\\Delta t} = \\frac{P_{\\text{净}}}{m c},\\qquad \\Delta t_{\\text{平台}} = \\frac{m L}{P_{\\text{净}}}",
+      "tex": "Q = m L,\\qquad \\frac{\\Delta T}{\\Delta t} = \\frac{P_{\\mathrm{net}}}{m c},\\qquad \\Delta t_{\\mathrm{plat}} = \\frac{m L}{P_{\\mathrm{net}}}",
       "points": [
         "加热曲线中倾斜段用 \\(mc\\Delta T\\)（斜率越小代表 \\(c\\) 越大）；水平平台用 \\(mL\\)（绝不乘温差）。",
         "跨多态升温需按温度轴分段相加（如 \\(-10^\\circ\\mathrm{C}\\) 冰 \\(\\to 0^\\circ\\mathrm{C}\\) 冰 \\(\\to 0^\\circ\\mathrm{C}\\) 水 \\(\\to 100^\\circ\\mathrm{C}\\) 水 \\(\\to 100^\\circ\\mathrm{C}\\) 汽）。",
-        "冰水混合先比 \\(Q_{\\text{放max}}\\) 与 \\(m_{\\text{冰}}L_{\\mathrm{f}}\\)：若前者更小则部分熔化，末温必停在 \\(0^\\circ\\mathrm{C}\\) 冰水共存态。"
+        "冰水混合先比 \\(Q_{\\mathrm{rel,max}}\\) 与 \\(m_{\\mathrm{ice}}L_{\\mathrm{f}}\\)：若前者更小则部分熔化，末温必停在 \\(0^\\circ\\mathrm{C}\\) 冰水共存态。"
       ],
       "tags": ["比潜热", "物态变化", "加热曲线", "冰水混合阈值", "UEC必答"]
     },
@@ -345,13 +345,13 @@
       "section": "13.5",
       "type": "formula",
       "title": "固体线胀、面胀、体胀与带孔金属板同比例膨胀",
-      "page": "物中 第13.5节",
+      "page": "P57–P64",
       "summary": "各向同性固体受热小变形满足线 α、面 2α、体 3α；均匀固体内部圆孔或环内径随受热同比例变大而非变小。",
-      "tex": "\\Delta L = \\alpha L_0 \\Delta T,\\quad \\Delta A \\approx 2\\alpha A_0 \\Delta T,\\quad \\Delta V \\approx 3\\alpha V_0 \\Delta T,\\quad \\sigma_{\\text{热}} = E\\alpha\\Delta T",
+      "tex": "\\Delta L = \\alpha L_0 \\Delta T,\\quad \\Delta A \\approx 2\\alpha A_0 \\Delta T,\\quad \\Delta V \\approx 3\\alpha V_0 \\Delta T,\\quad \\sigma_{\\mathrm{th}} = E\\alpha\\Delta T",
       "points": [
         "圆孔内径与实心实体遵循完全相同的线膨胀公式 \\(\\Delta r = \\alpha r_0 \\Delta T\\)，可应用在齿轮环热套配合。",
         "双金属片（\\(\\alpha_1 > \\alpha_2\\)）受热升温弯向 \\(\\alpha\\) 较小一侧，降温则弯向 \\(\\alpha\\) 较大一侧。",
-        "高温下钢卷尺刻度拉长导致读数偏小，真实长度 \\(L_{\\text{真}} = L_{\\text{读}}(1+\\alpha\\Delta T)\\)；两端固定杆产生热应力 \\(E\\alpha\\Delta T\\)。"
+        "高温下钢卷尺刻度拉长导致读数偏小，真实长度 \\(L_{\\mathrm{true}} = L_{\\mathrm{read}}(1+\\alpha\\Delta T)\\)；两端固定杆产生热应力 \\(E\\alpha\\Delta T\\)。"
       ],
       "tags": ["线膨胀", "面膨胀", "带孔金属板", "双金属片", "热应力"]
     },
@@ -363,12 +363,12 @@
       "section": "13.6",
       "type": "formula",
       "title": "液体体膨胀、容器溢出表观膨胀与水 4℃ 反常膨胀",
-      "page": "物中 第13.6节",
+      "page": "P65–P69",
       "summary": "装满液体的容器受热时自身容积也扩大 3α容，因此观测到的溢出量仅是表观膨胀；纯水在 4℃ 时密度最大。",
-      "tex": "\\Delta V_{\\text{液}} = \\beta_{\\text{液}} V_0 \\Delta T,\\qquad \\Delta V_{\\text{溢}} \\approx (\\beta_{\\text{液}} - \\beta_{\\text{容}}) V_0 \\Delta T,\\qquad \\beta_{\\text{容}} \\approx 3\\alpha_{\\text{容}}",
+      "tex": "\\Delta V_{\\mathrm{liq}} = \\beta_{\\mathrm{liq}} V_0 \\Delta T,\\qquad \\Delta V_{\\mathrm{ov}} \\approx (\\beta_{\\mathrm{liq}} - \\beta_{\\mathrm{con}}) V_0 \\Delta T,\\qquad \\beta_{\\mathrm{con}} \\approx 3\\alpha_{\\mathrm{con}}",
       "points": [
-        "表观膨胀系数 \\(\\beta_{\\text{视}} \\approx \\beta_{\\text{液}} - 3\\alpha_{\\text{容}}\\)；液体真实膨胀量等于溢出量加上容器增容量。",
-        "容器若给线膨胀系数 \\(\\alpha_{\\text{容}}\\)，计算前务必先乘 \\(3\\) 化为体膨胀系数再与 \\(\\beta_{\\text{液}}\\) 相减。",
+        "表观膨胀系数 \\(\\beta_{\\mathrm{app}} \\approx \\beta_{\\mathrm{liq}} - 3\\alpha_{\\mathrm{con}}\\)；液体真实膨胀量等于溢出量加上容器增容量。",
+        "容器若给线膨胀系数 \\(\\alpha_{\\mathrm{con}}\\)，计算前务必先乘 \\(3\\) 化为体膨胀系数再与 \\(\\beta_{\\mathrm{liq}}\\) 相减。",
         "水在 \\(0\\sim 4^\\circ\\mathrm{C}\\) 热缩冷胀，\\(4^\\circ\\mathrm{C}\\) 密度最大，使严冬湖泊总是从水面先结冰。"
       ],
       "tags": ["液体膨胀", "表观膨胀", "溢出模型", "水的反常膨胀", "UEC必答"]
@@ -381,7 +381,7 @@
       "section": "14.1",
       "type": "definition",
       "title": "热传导微观机制、自由电子导热与绝热近似",
-      "page": "物中 第14.1节",
+      "page": "P76–P83",
       "summary": "热传导通过微观粒子振动与金属自由电子碰撞传递热能，不发生原子宏观整体搬运；同温触感冷热取决于热导率 k 而非温度。",
       "tex": "P \\propto k\\cdot\\frac{\\Delta T}{L},\\qquad [k] = \\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}",
       "points": [
@@ -399,12 +399,12 @@
       "section": "14.2",
       "type": "law",
       "title": "稳态导热公式、串联复合板同功率与并联总功率",
-      "page": "物中 第14.2节",
+      "page": "P84–P86",
       "summary": "稳态时串联双层板通过各层的热流功率 P 严格相等，先解交界面温度再算热量 Q = Pt；并联板承受同温差，总功率直接相加。",
-      "tex": "P = \\frac{k A (T_1 - T_2)}{L},\\qquad \\frac{k_1 A (T_1 - T_{\\text{交}})}{L_1} = \\frac{k_2 A (T_{\\text{交}} - T_2)}{L_2},\\qquad Q = P t",
+      "tex": "P = \\frac{k A (T_1 - T_2)}{L},\\qquad \\frac{k_1 A (T_1 - T_{\\mathrm{int}})}{L_1} = \\frac{k_2 A (T_{\\mathrm{int}} - T_2)}{L_2},\\qquad Q = P t",
       "points": [
         "稳态表示各位置温度不随时间改变，而非各处温度相同；面积 \\(A\\) 垂直于热流，厚度 \\(L\\) 沿热流方向。",
-        "串联板交界面温度 \\(T_{\\text{交}}\\) 偏近热阻 \\(L/(kA)\\) 较小（\\(k\\) 大且薄）的一侧，不可直接取算术平均。",
+        "串联板交界面温度 \\(T_{\\mathrm{int}}\\) 偏近热阻 \\(L/(kA)\\) 较小（\\(k\\) 大且薄）的一侧，不可直接取算术平均。",
         "分辨设问要功率 \\(P\\)（\\(\\mathrm{W}\\)）还是热量 \\(Q = Pt\\)（\\(\\mathrm{J}\\)），并与 \\(Q = mL_{\\mathrm{f}}\\) 衔接求融冰质量。"
       ],
       "tags": ["稳态导热", "串联复合板", "交界面温度", "并联导热", "UEC必答"]
@@ -417,9 +417,9 @@
       "section": "14.3",
       "type": "table",
       "title": "自然热对流浮力机制与三种传热方式总对比",
-      "page": "物中 第14.3节",
+      "page": "P87–P89",
       "summary": "对流是流体宏观环流搬运能量；热流体受热膨胀密度减小受浮力上升，绝非“热本身上升”；真空与失重环境无自然对流。",
-      "tex": "\\rho_{\\text{热}} < \\rho_{\\text{冷}} \\implies F_{\\text{浮}} > \\rho_{\\text{热}} V g",
+      "tex": "\\rho_{\\mathrm{hot}} < \\rho_{\\mathrm{cold}} \\implies F_{\\mathrm{b}} > \\rho_{\\mathrm{hot}} V g",
       "points": [
         "自然对流需要流体、重力场及下热上冷的密度分层：故取暖器与电水壶热源放底部，空调与冷冻室放顶部。",
         "白天陆地比热容小于海水而升温快，热空气在陆面上升，海面冷空气流向陆地形成海风；夜晚反转成陆风。",
@@ -435,9 +435,9 @@
       "section": "14.4",
       "type": "law",
       "title": "热辐射电磁波本质与 Stefan-Boltzmann T⁴ 定律",
-      "page": "物中 第14.4节",
+      "page": "P90–P93",
       "summary": "热辐射唯一能穿过真空传热；一切高于 0 K 物体均同时发射和吸收，功率按绝对温度 K 的四次方计算。",
-      "tex": "P_{\\text{发}} = \\varepsilon \\sigma A T^4,\\qquad P_{\\text{净}} = \\varepsilon \\sigma A (T^4 - T_0^4)",
+      "tex": "P_{\\mathrm{emit}} = \\varepsilon \\sigma A T^4,\\qquad P_{\\mathrm{net}} = \\varepsilon \\sigma A (T^4 - T_0^4)",
       "points": [
         "\\(\\sigma = 5.67\\times 10^{-8}\\ \\mathrm{W\\cdot m^{-2}\\cdot K^{-4}}\\)；温度 \\(T, T_0\\) 必须转为开尔文 \\(\\mathrm{K}\\)，净辐射是 \\(T^4 - T_0^4\\) 而非 \\((T - T_0)^4\\)。",
         "绝对温度翻倍（例如 \\(27^\\circ\\mathrm{C} \\to 327^\\circ\\mathrm{C}\\) 即 \\(300\\ \\mathrm{K} \\to 600\\ \\mathrm{K}\\)）使辐射功率变为 \\(16\\) 倍。",
@@ -453,9 +453,9 @@
       "section": "15.1",
       "type": "definition",
       "title": "气体状态参量、绝对压强与水银柱/U形管压强平衡法则",
-      "page": "物中 第15.1节",
+      "page": "P98–P101",
       "summary": "描述平衡态气体的宏观状态参量为压强 P、体积 V（容器容积）、绝对温度 T(K) = t(°C) + 273.15 与物质的量 n；气体定律必须代入绝对压强与开尔文温度，水银柱与 U 形管按隔离体平衡及同种连通液面等高处等压求解。",
-      "tex": "T = t + 273.15,\\qquad P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}},\\qquad P_{\\text{气}} = P_0 \\pm \\rho g L \\sin\\theta",
+      "tex": "T = t + 273.15,\\qquad P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}},\\qquad P_{\\mathrm{gas}} = P_0 \\pm \\rho g L \\sin\\theta",
       "points": [
         "压力表与胎压计读数通常为表压（相对大气压的差值），必须加上外界大气压 P_0 化为绝对压强再代入气体定律；表压为 0 表示等于大气压而非真空。",
         "开口向上竖直管 P_气 = P_0 + h (cmHg)；开口向下倒置管 P_气 = P_0 - h；水平放置 P_气 = P_0；倾斜管（与水平成 θ 角，水银柱长 L）只看竖直高度差 h = L sinθ。",
@@ -471,7 +471,7 @@
       "section": "15.2",
       "type": "formula",
       "title": "理想气体状态方程（PV = nRT、PV = NkBT 与密度形式 PM = ρRT）",
-      "page": "物中 第15.2节",
+      "page": "P102–P105",
       "summary": "理想气体忽略分子自身体积与除碰撞外的分子间作用力（高温低压实际气体最接近）。宏观方程 PV = nRT 与微观方程 PV = N k_B T 通过 R = N_A k_B 相通，SI 制下密度方程中的摩尔质量 M 必须换算为 kg/mol。",
       "tex": "PV = nRT = N k_{\\mathrm{B}} T,\\qquad R = N_{\\mathrm{A}} k_{\\mathrm{B}},\\qquad PM = \\rho R T",
       "points": [
@@ -489,9 +489,9 @@
       "section": "15.3",
       "type": "law",
       "title": "恒质量综合方程与变质量（充放气、双室连通）物质的量守恒法则",
-      "page": "物中 第15.3节",
+      "page": "P106–P107",
       "summary": "仅当密闭气体质量（物质的量 n）严格恒定时才可列 P1V1/T1 = P2V2/T2；遇到打气筒充气、阀门放气、容器漏气或两室连通混合等变质量过程，严禁直接套单室综合方程，必须以总物质的量守恒 n_总 = n_1 + n_2 联立求解。",
-      "tex": "\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}\\ (n\\text{ 恒定}),\\qquad \\frac{P_f V_f}{T_f} = \\frac{P_1 V_1}{T_1} + \\frac{P_2 V_2}{T_2}\\ (\\text{变质量/混合})",
+      "tex": "\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}\\ (n = \\mathrm{const}),\\qquad \\frac{P_f V_f}{T_f} = \\frac{P_1 V_1}{T_1} + \\frac{P_2 V_2}{T_2}\\ (\\mathrm{variable\\ mass/mix})",
       "points": [
         "双室开阀等温连通混合压强为体积加权平均 P_f = (P1V1 + P2V2)/(V1 + V2)，不是算术平均 (P1 + P2)/2；若两室初温不同，绝不能套用简化等温式。",
         "打气筒向容器充气 k 次：将“容器内原有气体 + k 次压入的外界大气”整体视为恒质量系统列守恒方程。",
@@ -507,9 +507,9 @@
       "section": "15.4",
       "type": "experiment",
       "title": "波意耳定律（等温变化）、P-(1/V) 线性化图像与实验误差分析",
-      "page": "物中 第15.4节",
+      "page": "P108–P113",
       "summary": "一定质量的理想气体在温度保持不变时满足 PV = 常数（波意耳定律）；微观上因体积减小使分子数密度增大、撞击器壁更频繁而升压。实验验证常作 P 对 1/V 过原点直线，斜率 k = nRT，斜率越大温度越高。",
-      "tex": "P_1 V_1 = P_2 V_2,\\qquad P = (nRT)\\cdot\\frac{1}{V},\\qquad P(V_{\\text{筒}} + V_0) = C",
+      "tex": "P_1 V_1 = P_2 V_2,\\qquad P = (nRT)\\cdot\\frac{1}{V},\\qquad P(V_{\\mathrm{syr}} + V_0) = C",
       "points": [
         "P-V 图上双曲线离原点越远温度越高；P-(1/V) 过原点直线斜率 k = nRT，斜率越大温度越高。",
         "实验控制操作：推拉活塞须缓慢（保证充分热交换恒温）、涂润滑油防漏气（固定 n）、手不可握注射器壁；若高压区图像下弯，往往是漏气或漏算软管死区体积 V_0。",
@@ -524,10 +524,10 @@
       "lessonKey": "物理15",
       "section": "15.5",
       "type": "table",
-      "title": "压强定律（等容变化）、P-T vs P-t 图像及“斜率反比体积”规则",
-      "page": "物中 第15.5节",
-      "summary": "一定质量的理想气体在体积不变时压强与热力学温度成正比（P1/T1 = P2/T2）。P-T(K) 图线过原点 (0 K, 0)，P-t(°C) 图线不过 0 °C 而在 -273.15 °C 交横轴；P-T 直线斜率 k = nR/V，故斜率越大代表的体积反而越小。",
-      "tex": "\\frac{P_1}{T_1} = \\frac{P_2}{T_2},\\qquad \\frac{\\Delta P}{\\Delta T} = \\frac{P_1}{T_1},\\qquad P = \\left(\\frac{nR}{V}\\right)T",
+      "title": "压强定律（等容变化，P114 脚注命名）、P-T vs P-t 图像及“斜率反比体积”规则",
+      "page": "P114–P119",
+      "summary": "董教总教材命名铁律（P114 脚注）：本册统一称等容变化为“压强定律”，等压变化为“查理定律”，以免与部分英文教材混淆。一定质量的理想气体在体积不变时压强与热力学温度成正比（p1/T1 = p2/T2），摄氏线性式 p_θ = p_0(1 + θ/273)。P-T(K) 图线过原点 (0 K, 0)，P-t(°C) 图线在 -273.15 °C 交横轴；P-T 直线斜率 k = nR/V 与体积成反比。",
+      "tex": "\\frac{P_1}{T_1} = \\frac{P_2}{T_2},\\qquad p_\\theta = p_0\\left(1 + \\frac{\\theta}{273}\\right),\\qquad P = \\left(\\frac{nR}{V}\\right)T",
       "points": [
         "等容升温升压微观原因：分子数密度不变，温度升高使分子平均动能增大，单次碰撞冲量与碰撞频次均增加。",
         "常见陷阱：在 P-T 图上，直线斜率 k = nR/V 与体积 V 成反比！较陡的直线代表较小的体积（可作一条竖直等温垂线，同 T 下 P 大者 V 小）。",
@@ -542,10 +542,10 @@
       "lessonKey": "物理15",
       "section": "15.6",
       "type": "law",
-      "title": "查理定律（等压变化）、V-T 斜率判别与活塞挡板分段模型",
-      "page": "物中 第15.6节",
-      "summary": "一定质量的理想气体在压强不变时体积与热力学温度成正比（V1/T1 = V2/T2），V-T 图线斜率 k = nR/P（斜率越陡压强越小）。带挡板/卡环的气缸加热时，必须先求活塞碰挡板的临界温度 T_c，超过 T_c 后立刻切换为等容升压。",
-      "tex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2},\\qquad V = \\left(\\frac{nR}{P}\\right)T,\\qquad T_c = T_1 \\frac{V_{\\max}}{V_1}",
+      "title": "查理定律（等压变化，P114 脚注命名）、V-T 斜率判别与活塞挡板分段模型",
+      "page": "P120–P124",
+      "summary": "本册教材统一称等压变化为“查理定律”（P114 脚注）：一定质量的理想气体在压强不变时体积与热力学温度成正比（V1/T1 = V2/T2），摄氏线性式 V_θ = V_0(1 + θ/273)，V-T 图线斜率 k = nR/P（斜率越陡压强越小）。带挡板气缸加热时须先求碰挡板临界温度 T_c，超过 T_c 后转入等容升压。",
+      "tex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2},\\qquad V_\\theta = V_0\\left(1 + \\frac{\\theta}{273}\\right),\\qquad V = \\left(\\frac{nR}{P}\\right)T,\\qquad T_c = T_1 \\frac{V_{\\max}}{V_1}",
       "points": [
         "V-T(K) 图过原点，V-t(°C) 图交横轴于 -273.15 °C（可作为实验线性外推测定绝对零度的原理）；直线越陡代表气体压强越小。",
         "自由光滑活塞（未碰卡槽、外压恒定）自动实现等压过程；等压膨胀不是绝热过程，气体既对外做功又吸收热量升温。",
@@ -561,7 +561,7 @@
       "section": "16.1",
       "type": "formula",
       "title": "气体分子运动论压强公式与方均根速率 v_rms 单位防错",
-      "page": "物中 第16.1节",
+      "page": "P132–P148（对应原书16.1–16.3）",
       "summary": "理想气体对器壁的宏观压强来自大量分子热运动的连续弹性碰撞：P = (1/3) n_0 m <v^2> = (1/3) ρ v_rms^2。分子方均根速率 v_rms = √(3P/ρ) = √(3k_BT/m) = √(3RT/M)，使用最后一项时摩尔质量 M 必须换算为 kg/mol。",
       "tex": "P = \\frac{1}{3} n_0 m \\overline{v^2} = \\frac{1}{3} \\rho v_{\\mathrm{rms}}^2,\\qquad v_{\\mathrm{rms}} = \\sqrt{\\frac{3P}{\\rho}} = \\sqrt{\\frac{3 k_{\\mathrm{B}} T}{m}} = \\sqrt{\\frac{3RT}{M}}",
       "points": [
@@ -579,9 +579,9 @@
       "section": "16.2",
       "type": "definition",
       "title": "温度的微观本质（分子平均平动动能）与理想气体内能唯一性",
-      "page": "物中 第16.2节",
-      "summary": "温度是大量分子平均平动动能的唯一宏观量度：<Ek> = (3/2) k_B T，同温下一切理想气体的分子平均平动动能相等。理想气体无分子势能，内能 U 只取决于温度 T 与物质的量 n（单原子 U = 3/2 nRT = 3/2 PV），与压强、体积无关。",
-      "tex": "\\overline{E_k} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2} k_{\\mathrm{B}} T,\\qquad U_{\\text{单原子}} = \\frac{3}{2} n R T = \\frac{3}{2} P V",
+      "page": "P149–P163（对应原书16.4–16.6）",
+      "summary": "温度是大量分子平均平动动能的唯一宏观量度：<Ek> = (3/2) k_B T，同温下一切理想气体分子平均平动动能相等；阿伏伽德罗定律指同 T、p、V 含相同分子数 N。能量均分给出单分子平均动能 (f/2)kT（单原子 f=3，双原子 f=5，多原子 f=6），理想气体内能 U = n(f/2)RT = n C_V T 仅取决于 T 与 n。",
+      "tex": "\\overline{E_k} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2} k_{\\mathrm{B}} T,\\qquad U = n\\frac{f}{2}RT = n C_V T,\\qquad U_{\\mathrm{mono}} = \\frac{3}{2}PV",
       "points": [
         "同温下氢气与氧气分子平均平动动能相等（1:1），但氢气分子速率更快（反比 √M），且总内能还要看摩尔数 n 及分子自由度。",
         "理想气体只要温度不变（ΔT = 0，如等温膨胀或向真空自由膨胀），内能改变量必然 ΔU = 0。",
@@ -596,14 +596,14 @@
       "lessonKey": "物理16",
       "section": "16.3",
       "type": "law",
-      "title": "热力学第一定律符号双约定统一与 P-V 图面积计算功",
-      "page": "物中 第16.3节",
-      "summary": "热力学第一定律是含热量的能量守恒定律：ΔU = Q + W（推荐约定 W 为外界对气体做功，压缩 W > 0、膨胀 W < 0），等价于 ΔU = Q - W_对外。P-V 图像中过程线与体积轴所围面积即功的大小，1 kPa·L = 1 J。",
-      "tex": "\\Delta U = Q + W\\quad (W_{\\text{等压}} = -P\\Delta V),\\qquad \\Delta U = Q - W_{\\text{对外}}",
+      "title": "热力学第一定律官方符号铁律（ΔU = Q + W，W > 0 外界做功）与摩尔热容量",
+      "page": "P164–P176（对应原书16.7–16.8）",
+      "summary": "教材 P164–166、178 官方符号铁律：ΔU = Q + W，其中 W 严格定义为外界对系统做的功（压缩 W > 0，气体膨胀对外做功 W < 0 如等压膨胀 W = -pΔV = -nRΔT；吸热 Q > 0，放热 Q < 0）。P-V 图线下面积等于功的大小，摩尔热容量满足 C_V = (f/2)R 与迈耶公式 C_p - C_V = R。",
+      "tex": "\\Delta U = Q + W,\\qquad W_{\\mathrm{isob}} = -p\\Delta V = -nR\\Delta T,\\qquad C_p - C_V = R",
       "points": [
-        "解题开头必须固定一种功的正负约定并贯彻到底：推荐把吸热 Q > 0、被压缩 W > 0 记为能量进账，放热 Q < 0、膨胀对外做功 W < 0 记为能量支出。",
-        "在 P-V 图上：水平等压矩形面积 W = -PΔV；倾斜直线段用梯形面积 ±½(P1+P2)|ΔV|。",
-        "内能变化 ΔU 与变化路径无关（只看起末状态），但功 W 和热量 Q 取决于 P-V 图上的具体过程路径。"
+        "严格遵循本册教材唯一约定 ΔU = Q + W（P164–166）：W > 0 表外界对系统做功（压缩升温，如 P165 数字实验升温 2–4 °C），W < 0 表系统对外做功，绝不混用 ΔU = Q - W。",
+        "在 P-V 图上：等压膨胀 W = -pΔV；倾斜直线段用梯形面积 ±½(p1+p2)|ΔV|（1 kPa·L = 1 J）。",
+        "摩尔热容量（16.8 P173–176）：C_V = (f/2)R，迈耶公式 C_p - C_V = R，绝热指数 γ = C_p / C_V。"
       ],
       "tags": ["热力学第一定律", "功的正负约定", "PV图面积", "第一类永动机"]
     },
@@ -615,9 +615,9 @@
       "section": "16.4",
       "type": "table",
       "title": "理想气体四大过程（等容/等压/等温/绝热）ΔU-Q-W 判别与 P-V 循环定理",
-      "page": "物中 第16.4节",
-      "summary": "四大过程各锁定一个零项：等容 W = 0，等温 ΔU = 0，绝热 Q = 0，只有等压三者均非零。绝热膨胀不吸热只消耗内能使温度下降，故 P-V 图上绝热线比等温线更陡；P-V 闭合循环总 ΔU_环 = 0，顺时针围成面积即热机净输出功。",
-      "tex": "\\Delta U_{\\text{环}} = 0 \\implies W_{\\text{净输出}} = Q_{\\text{吸}} - Q_{\\text{放}} = \\text{P-V 闭合面积}",
+      "page": "P177–P181（对应原书16.9）",
+      "summary": "四大过程各锁定一个零项（按教材 ΔU = Q + W）：等容 W = 0 (ΔU = Q = nC_VΔT)，等温 ΔU = 0 (Q = -W)，绝热 Q = 0 (ΔU = W, pV^γ = const)，等压三者皆非零 (W = -pΔV)。绝热自由膨胀满足 Q = 0, W = 0 => ΔU = 0；P-V 闭合循环总 ΔU_cyc = 0。",
+      "tex": "\\Delta U_{\\mathrm{cyc}} = 0 \\implies W_{\\mathrm{out}} = Q_{\\mathrm{in}} - Q_{\\mathrm{out}} = A_{\\mathrm{loop}}",
       "points": [
         "绝热压缩（Q=0, W>0）必升温，绝热膨胀（Q=0, W<0）必降温；切勿把绝热（Q=0）混同为等温（ΔT=0）。",
         "从同一状态膨胀至同一末体积：对外做功大小 |W_等压| > |W_等温| > |W_绝热|，末态温度 T_等压 > T_等温 > T_绝热。",
@@ -633,9 +633,9 @@
       "section": "16.5",
       "type": "law",
       "title": "热力学第二定律、热机实际效率公式与卡诺极限温度陷阱",
-      "page": "物中 第16.5节",
-      "summary": "热力学第二定律指出宏观热过程的不可逆性（克劳修斯表述：热不自发由冷传热；开尔文表述：热机不可能只从单一热源吸热全部变功而不排废热）。热机效率 η = W_净 / Q_吸 = 1 - Q_放 / Q_吸，不得超过卡诺上限 η_卡诺 = 1 - T_C / T_H（必须用开尔文温度 K）。",
-      "tex": "\\eta = \\frac{W_{\\text{净}}}{Q_{\\text{吸}}} = 1 - \\frac{Q_{\\text{放}}}{Q_{\\text{吸}}} \\le \\eta_{\\text{卡诺}} = 1 - \\frac{T_C}{T_H}",
+      "page": "P182–P184（对应原书16.10）",
+      "summary": "热力学第二定律凯尔文（开尔文）表述（P183）：不可能只从单一热源吸热全部变为有用功而不引起其他变化；【考场拓展】克劳修斯表述、热机效率 η = W_out / Q_in = 1 - Q_out / Q_in ≤ η_C = 1 - T_C / T_H（必须用开尔文温度 K）。",
+      "tex": "\\eta = \\frac{W_{\\mathrm{out}}}{Q_{\\mathrm{in}}} = 1 - \\frac{Q_{\\mathrm{out}}}{Q_{\\mathrm{in}}} \\le \\eta_{\\mathrm{C}} = 1 - \\frac{T_C}{T_H}",
       "points": [
         "第二类永动机不违背能量守恒定律（第一定律），但因试图实现单一热源 100% 变功而违背热力学第二定律，绝对不可能制成。",
         "循环计算实际效率时，分母 Q_吸 只能累加吸热段（Q > 0）的热量，绝不可减去放热段 Q_放 当成净热量做分母。",
@@ -651,9 +651,9 @@
       "section": "17.1",
       "type": "definition",
       "title": "机械波的产生、横纵波分类与波速公式 v = fλ",
-      "page": "物中 第17.1节",
+      "page": "P192–P194+",
       "summary": "机械波是机械振动在弹性介质中的传播，传播的是振动形式（相位）与能量，介质质点只在各自平衡位置附近往复振动而不随波迁移；波速由介质决定，频率由波源决定。",
-      "tex": "v_{\\text{波}} = \\frac{\\lambda}{T} = f\\lambda,\\qquad v_{\\max} = \\omega A = 2\\pi f A",
+      "tex": "v_{\\mathrm{wave}} = \\frac{\\lambda}{T} = f\\lambda,\\qquad v_{\\max} = \\omega A = 2\\pi f A",
       "points": [
         "横波振动方向与波传播方向垂直（有波峰、波谷）；纵波振动方向与波传播方向平行（有密部、疏部）。",
         "波速 v_波 仅由介质性质决定，频率 f 仅由波源决定，波长 λ = v_波 / f 由两者共同决定。",
@@ -669,9 +669,9 @@
       "section": "17.2",
       "type": "definition",
       "title": "声波的纵波本质、声音三要素与超声波特性",
-      "page": "物中 第17.2节",
+      "page": "P197起",
       "summary": "空气中的声波是机械纵波，需要介质才能传播（真空不能传声）；人耳可听声频段约 20 Hz 至 20 kHz，高于 20 kHz 称为超声波；超声波因频率高、波长短而具备良好定向性与分辨力。",
-      "tex": "f_{\\text{可听}} \\in [20\\ \\mathrm{Hz},\\ 20\\ \\mathrm{kHz}],\\qquad f_{\\text{超声}} > 20\\ \\mathrm{kHz},\\qquad v_{\\text{固}} > v_{\\text{液}} > v_{\\text{气}}",
+      "tex": "f_{\\mathrm{aud}} \\in [20\\ \\mathrm{Hz},\\ 20\\ \\mathrm{kHz}],\\qquad f_{\\mathrm{us}} > 20\\ \\mathrm{kHz},\\qquad v_{\\mathrm{solid}} > v_{\\mathrm{liq}} > v_{\\mathrm{gas}}",
       "points": [
         "声音三要素对应物理量：音调由频率 f 决定，响度主要与振幅/声强有关，音色由波形（泛音结构）决定。",
         "超声波并非在空气中传播速度比普通声波快，在同温同介质中声速相同；由于 λ = v/f，高频超声波波长更短、衍射更弱、测距分辨本领更高。",
@@ -687,7 +687,7 @@
       "section": "17.3",
       "type": "table",
       "title": "y-x 波形图与 y-t 振动图双图耦合及波的多解性判据",
-      "page": "物中 第17.3节",
+      "page": "P201起",
       "summary": "y-x 图描绘某一时刻全体质点的空间位移（两峰距为波长 λ），y-t 图描绘某一质点随时间的振动历程（两峰距为周期 T）；结合微平移法可由波向判质点上下运动方向，未知波向或周期数时须列多解通式。",
       "tex": "\\Delta x = n\\lambda + \\Delta x_0\\ (n = 0,1,2,\\dots),\\qquad \\Delta t = kT + \\Delta t_0\\ (k = 0,1,2,\\dots)",
       "points": [
@@ -705,9 +705,9 @@
       "section": "17.4",
       "type": "formula",
       "title": "简谐平面行波方程与空间/时间双参数识别",
-      "page": "物中 第17.4节",
+      "page": "P204起",
       "summary": "沿 +x 轴传播的简谐波标准波动方程为 y(x,t) = A sin(ωt - kx + φ₀) 或 A sin(kx - ωt + φ₀')，关键在于固定相位后 t 与 x 的正负号是否相反；反之沿 -x 传播时 t 与 x 同号。",
-      "tex": "y(x,t) = A\\sin(\\omega t \\mp kx + \\varphi_0),\\qquad \\omega = 2\\pi f = \\frac{2\\pi}{T},\\qquad k = \\frac{2\\pi}{\\lambda},\\qquad v_{\\text{波}} = \\frac{\\omega}{k}",
+      "tex": "y(x,t) = A\\sin(\\omega t \\mp kx + \\varphi_0),\\qquad \\omega = 2\\pi f = \\frac{2\\pi}{T},\\qquad k = \\frac{2\\pi}{\\lambda},\\qquad v_{\\mathrm{wave}} = \\frac{\\omega}{k}",
       "points": [
         "看方向判同异号：t 项与 x 项符号相反（如 ωt - kx 或 kx - ωt）表示沿 +x 方向传播；符号相同（如 ωt + kx）表示沿 -x 方向传播。",
         "角波数 k = 2π/λ 单位为 rad·m⁻¹，角频率 ω = 2π/T 单位为 rad·s⁻¹，切勿把 ω 当 f 或把 k 当 λ。",
@@ -723,9 +723,9 @@
       "section": "17.5",
       "type": "law",
       "title": "机械波的反射、折射规律及固定端反相（半波损失）",
-      "page": "物中 第17.5节",
+      "page": "P209起",
       "summary": "波在两种介质交界面发生反射与折射时，入射角、反射角与折射角均从法线量起；穿过静止界面进入新介质时频率 f 保持不变，波速 v 与波长 λ 按折射定律同步改变。",
-      "tex": "\\theta_{\\text{反}} = \\theta_{\\text{入}},\\qquad \\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2} = \\frac{\\lambda_1}{\\lambda_2},\\qquad f_1 = f_2",
+      "tex": "\\theta_r = \\theta_i,\\qquad \\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2} = \\frac{\\lambda_1}{\\lambda_2},\\qquad f_1 = f_2",
       "points": [
         "跨介质三变一不变：频率 f（及周期 T）由波源决定保持不变；波速 v、波长 λ 及传播方向（斜入射时）均发生变化。",
         "绳波端点反射判据：在固定端（波密硬边界），反射横波位移发生 π 相位反转（半波损失，波峰变波谷）；在自由端（波疏软边界），反射位移不反相。",
@@ -741,9 +741,9 @@
       "section": "17.6",
       "type": "law",
       "title": "波的独立传播与叠加、相干干涉与驻波音管共振",
-      "page": "物中 第17.6节",
+      "page": "P217起",
       "summary": "两列波相遇时位移满足线性叠加原理且互不影响原传播状态；相干波源路径差决定加强或减弱，两列等幅同频反向行波叠加形成驻波，相邻波节或相邻波腹间距均为 λ/2。",
-      "tex": "\\Delta r = |r_1 - r_2| = n\\lambda\\ (\\text{同相源加强}),\\qquad d_{\\text{N-N}} = d_{\\text{A-A}} = \\frac{\\lambda}{2},\\qquad d_{\\text{N-A}} = \\frac{\\lambda}{4}",
+      "tex": "\\Delta r = |r_1 - r_2| = n\\lambda\\ (\\mathrm{in\\text{-}phase\\ max}),\\qquad d_{\\text{N-N}} = d_{\\text{A-A}} = \\frac{\\lambda}{2},\\qquad d_{\\text{N-A}} = \\frac{\\lambda}{4}",
       "points": [
         "相干条件：频率相同、振动方向一致且相位差恒定；波峰与波峰（或波谷与波谷）相遇处振幅为 A₁ + A₂，波峰与波谷相遇处振幅为 |A₁ - A₂|。",
         "驻波特征：波节始终静止（振幅 0），波腹振幅达 2A；同一波腹区间内所有质点振动同相，跨过一个波节后相邻腹区相位完全相反（相差 π）。",
@@ -759,9 +759,9 @@
       "section": "17.7",
       "type": "formula",
       "title": "机械波的多普勒效应统一公式与非对称物理机制",
-      "page": "物中 第17.7节",
+      "page": "P230起",
       "summary": "当波源或观察者相对介质运动时，接收频率 f' 发生频移：波源运动改变介质中的波长 λ，观察者运动改变迎波相遇速率，两者机制并不对称。",
-      "tex": "f' = f_0 \\left(\\frac{v \\pm v_o}{v \\mp v_s}\\right),\\qquad \\lambda_{\\text{前}} = \\frac{v - v_s}{f_0},\\qquad \\lambda_{\\text{后}} = \\frac{v + v_s}{f_0}",
+      "tex": "f' = f_0 \\left(\\frac{v \\pm v_o}{v \\mp v_s}\\right),\\qquad \\lambda_{\\mathrm{front}} = \\frac{v - v_s}{f_0},\\qquad \\lambda_{\\mathrm{back}} = \\frac{v + v_s}{f_0}",
       "points": [
         "正负号核心口诀：“靠近选使 f' 变大的符号（分子 +、分母 −）；远离选使 f' 变小的符号（分子 −、分母 +）”。",
         "机械波多普勒公式中 v_o 与 v_s 均为相对介质（空气）的速度沿连线分量，不能直接把相对速度 |v_o - v_s| 随意塞入分母。",
@@ -777,9 +777,9 @@
       "section": "18.1",
       "type": "law",
       "title": "光的反射定律、平面镜对称成像与镜面旋转 2θ 规律",
-      "page": "物中 第18.1节",
+      "page": "P240起",
       "summary": "光反射时入射光线、反射光线与法线共面，反射角等于入射角（角均从法线量起）；平面镜成正立、等大、物像对称的虚像，平面镜转过 θ 角时反射光线转过 2θ 角。",
-      "tex": "\\theta_r = \\theta_i,\\qquad \\Delta\\phi_{\\text{反}} = 2\\theta_{\\text{镜}},\\qquad h_{\\text{镜 min}} = \\frac{H_{\\text{人}}}{2}",
+      "tex": "\\theta_r = \\theta_i,\\qquad \\Delta\\phi_{\\mathrm{ref}} = 2\\theta_{\\mathrm{m}},\\qquad h_{\\mathrm{m,min}} = \\frac{H}{2}",
       "points": [
         "入射光线与镜面成 α 角时，入射角为 90° − α，切勿直接把镜面夹角代入反射角计算。",
         "人站立照全身像所需竖直平面镜最小长度为身高的一半（H/2），且该最小镜长与人站立离镜的远近无关。",
@@ -795,9 +795,9 @@
       "section": "18.2",
       "type": "formula",
       "title": "球面镜近轴成像公式、符号规则与三条特殊光线",
-      "page": "物中 第18.2节",
+      "page": "P246起",
       "summary": "球面镜近轴焦距大小 f = R/2，统一取实物距 u > 0、实像距 v > 0、虚像距 v < 0、凹面镜 f > 0、凸面镜 f < 0，满足高斯面镜公式 1/f = 1/u + 1/v 与横向放大率 m = -v/u。",
-      "tex": "\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v},\\qquad m = \\frac{h_{\\text{像}}}{h_{\\text{物}}} = -\\frac{v}{u},\\qquad |f| = \\frac{R}{2}",
+      "tex": "\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v},\\qquad m = \\frac{h_i}{h_o} = -\\frac{v}{u},\\qquad |f| = \\frac{R}{2}",
       "points": [
         "凹面镜（f > 0）并非只能成实像：当 u < f 时成正立放大虚像（v < 0）；凸面镜（f < 0）对任何实物恒成正立缩小虚像（扩大视野后视镜）。",
         "m > 0 表示正立像（虚像），m < 0 表示倒立像（实像）；若题干只说“放大 2 倍的像”而未指明实虚，凹面镜存在倒立实像（v = +2u）与正立虚像（v = -2u）两解！",
@@ -813,9 +813,9 @@
       "section": "18.3",
       "type": "law",
       "title": "折射定律（Snell 定律）、绝对折射率与跨介质波长变换",
-      "page": "物中 第18.3节",
+      "page": "P253起",
       "summary": "光由一种透明介质斜射入另一种介质时遵守斯涅尔定律 n₁ sin i = n₂ sin r，角度均从界面法线测量；光在介质中频率 f 不变，光速 v = c/n 与波长 λ = λ₀/n 同比例减小。",
-      "tex": "n = \\frac{c}{v},\\qquad n_1\\sin i = n_2\\sin r,\\qquad \\lambda_{\\text{介}} = \\frac{\\lambda_0}{n},\\qquad f_{\\text{介}} = f_0",
+      "tex": "n = \\frac{c}{v},\\qquad n_1\\sin i = n_2\\sin r,\\qquad \\lambda_{\\mathrm{med}} = \\frac{\\lambda_0}{n},\\qquad f_{\\mathrm{med}} = f_0",
       "points": [
         "由光疏到光密（n₁ < n₂），折射角小于入射角（向法线偏折）；由光密到光疏（n₁ > n₂），折射角大于入射角（远离法线偏折）。",
         "正入射（i = 0°）时 r = 0° 方向不变，但进入新介质后光速 v 和波长 λ 依然按 1/n 倍缩放。",
@@ -831,9 +831,9 @@
       "section": "18.4",
       "type": "formula",
       "title": "视深公式与平行透明板侧向位移分析",
-      "page": "物中 第18.4节",
+      "page": "P260起",
       "summary": "近法线小角观察不同折射率介质中的物体时，表观深度满足 d' = d · (n_观 / n_物)；光线穿过两面平行的均匀透明玻璃板时出射光与入射光平行，但产生横向侧移 δ。",
-      "tex": "d' \\approx d\\cdot\\frac{n_{\\text{观}}}{n_{\\text{物}}},\\qquad \\delta = t\\cdot\\frac{\\sin(i - r)}{\\cos r},\\qquad \\text{视深缩短量 } \\Delta d = d\\left(1 - \\frac{1}{n}\\right)",
+      "tex": "d' \\approx d\\cdot\\frac{n_{\\mathrm{obs}}}{n_{\\mathrm{obj}}},\\qquad \\delta = t\\cdot\\frac{\\sin(i - r)}{\\cos r},\\qquad \\Delta d = d\\left(1 - \\frac{1}{n}\\right)",
       "points": [
         "记忆口诀“谁看谁在上面”：空气（n_观=1）看水（n_物=n）中鱼，d' = d/n 变浅；水中鱼（n_观=n）看空中鸟，d' = nd 变高。",
         "视深公式严格依赖近法线小角近似（tanθ ≈ sinθ），大斜角观察时像点位置偏移且发散。",
@@ -849,9 +849,9 @@
       "section": "18.5",
       "type": "law",
       "title": "全反射两必要条件、临界角公式与光纤接受角",
-      "page": "物中 第18.5节",
+      "page": "P264起",
       "summary": "当光线从光密介质射向光疏介质（n₁ > n₂）且入射角大于临界角（i > i_c）时，折射光线完全消失，全部能量反射回原介质，称为全反射；光纤利用纤芯与包层界面全反射导光。",
-      "tex": "\\sin i_c = \\frac{n_2}{n_1}\\ (n_1 > n_2),\\qquad \\sin\\theta_{\\max} = \\sqrt{n_{\\text{芯}}^2 - n_{\\text{包}}^2}",
+      "tex": "\\sin i_c = \\frac{n_2}{n_1}\\ (n_1 > n_2),\\qquad \\sin\\theta_{\\max} = \\sqrt{n_{\\mathrm{core}}^2 - n_{\\mathrm{clad}}^2}",
       "points": [
         "简答题写出全反射条件必须并列两条：① 光从高折射率（光密）介质射向低折射率（光疏）介质（n₁ > n₂）；② 入射角大于临界角 i_c。",
         "若外侧不是空气（如玻璃射入水中），临界角公式必须写成 sin i_c = n_水 / n_玻，绝不能省写成 1/n_玻。",
@@ -867,9 +867,9 @@
       "section": "18.6",
       "type": "experiment",
       "title": "测定折射率与临界角的实验探究（线性化 sin i - sin r 与半圆柱砖法）",
-      "page": "物中 第18.6节",
+      "page": "P272起",
       "summary": "测定透明固体折射率可通过插针法或激光描迹法作出 sin i 对 sin r 最佳直线，由斜率直接求得 n；或利用半圆形/直角厚玻璃砖与激光束在临界态直接测临界角 C 并推算 n = 1/sin C。",
-      "tex": "n = \\frac{\\sin i}{\\sin r} = \\text{斜率}(\\sin i\\text{ 对 }\\sin r),\\qquad n = \\frac{1}{\\sin C}",
+      "tex": "n = \\frac{\\sin i}{\\sin r} = \\mathrm{slope}(\\sin i\\ \\mathrm{vs}\\ \\sin r),\\qquad n = \\frac{1}{\\sin C}",
       "points": [
         "作图线性化得分关键：纵轴必须取 sin i、横轴取 sin r，才成过原点直线（直接画 i-r 不是直线！）；若交换坐标轴（纵轴 sin r、横轴 sin i），斜率等于 1/n。",
         "半圆形玻璃砖测临界角（2025 P2 Q1(b) 核心探究）：激光须从曲面沿半径正射向圆心 O（进入玻璃不偏折），在平面界面处光由玻璃射向空气，旋转至折射光恰好沿界面消失瞬间读出入射角 C（或测入射光与反射光夹角 θ，则 C = θ/2）。",
@@ -885,13 +885,13 @@
       "section": "19.1",
       "type": "law",
       "title": "三棱镜偏向角、最小偏向角及白光色散规律",
-      "page": "物中 第19.1节",
+      "page": "P282起",
       "summary": "三棱镜内部两折射角之和恒等于顶角 A，总偏向角为 δ = i + e - A；白光通过棱镜发生色散时红光折射率最小、偏折最小，紫光折射率最大、偏折最大，且光在介质中频率恒定不变。",
       "tex": "r_1 + r_2 = A,\\quad \\delta = i + e - A,\\quad n = \\frac{\\sin\\left(\\frac{A + \\delta_{\\min}}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}",
       "points": [
         "所有入射角 \\(i\\)、折射角 \\(r_1, r_2\\) 与出射角 \\(e\\) 必须相对两折射面的法线量度，计算第二面出射前必须核对 \\(r_2 < C = \\arcsin(1/n)\\) 以排除全反射。",
         "最小偏向角 \\(\\delta_{\\min}\\) 仅在光路完全对称（\\(i = e\\) 且 \\(r_1 = r_2 = A/2\\)）时成立。",
-        "白光色散顺序：玻璃中 \\(n_{\\text{紫}} > n_{\\text{红}}\\)，波速 \\(v_{\\text{红}} > v_{\\text{紫}}\\)，波长 \\(\\lambda' = \\lambda_0/n\\)，但频率 \\(f\\) 保持不变。"
+        "白光色散顺序：玻璃中 \\(n_{\\mathrm{violet}} > n_{\\mathrm{red}}\\)，波速 \\(v_{\\mathrm{red}} > v_{\\mathrm{violet}}\\)，波长 \\(\\lambda' = \\lambda_0/n\\)，但频率 \\(f\\) 保持不变。"
       ],
       "tags": ["三棱镜", "偏向角", "最小偏向角", "色散", "全反射"]
     },
@@ -903,9 +903,9 @@
       "section": "19.2",
       "type": "table",
       "title": "光谱分类（连续谱、发射谱、吸收谱）与光子能级跃迁",
-      "page": "物中 第19.2节",
+      "page": "P287起",
       "summary": "光谱按成因分为连续光谱、线状发射光谱与线状吸收光谱；原子能级跃迁发射或吸收光子的频率由能级差决定，可用于天体与元素成分的指纹分析。",
-      "tex": "\\Delta E = E_{\\text{高}} - E_{\\text{低}} = hf = \\frac{hc}{\\lambda}",
+      "tex": "\\Delta E = E_{\\mathrm{high}} - E_{\\mathrm{low}} = hf = \\frac{hc}{\\lambda}",
       "points": [
         "连续光谱由炽热固体、液体或高压致密气体产生；稀薄受激原子气体产生分立线状发射谱。",
         "吸收光谱是白光连续谱穿过较冷同种稀薄气体时特定波长被吸收形成的暗线（如太阳夫琅禾费线），其暗线位置与该元素发射明线一一对应。",
@@ -921,7 +921,7 @@
       "section": "19.3",
       "type": "formula",
       "title": "薄透镜高斯成像公式、符号法则与双透镜串联（虚物处理）",
-      "page": "物中 第19.3节",
+      "page": "P292起",
       "summary": "采用统一符号约定（凸正凹负、实物实像正、虚物虚像负），通过薄透镜公式与有向放大率可完整求解单透镜及双透镜组合系统的像位、虚实、正倒与大小。",
       "tex": "\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v},\\quad m = -\\frac{v}{u},\\quad u_2 = d - v_1",
       "points": [
@@ -939,7 +939,7 @@
       "section": "19.4",
       "type": "experiment",
       "title": "凸透镜焦距测定：1/v-1/u 图像法与贝塞尔共轭双位置法",
-      "page": "物中 第19.4节",
+      "page": "P300起",
       "summary": "测定凸透镜焦距可通过远物法、自准直法、多组物像距作 1/v-1/u 直线提取截距，或固定物屏距 D > 4f 移动透镜找两处清晰实像的贝塞尔共轭位移法。",
       "tex": "\\frac{1}{v} = -\\frac{1}{u} + \\frac{1}{f},\\qquad f = \\frac{D^2 - d^2}{4D}\\quad (D > 4f)",
       "points": [
@@ -957,7 +957,7 @@
       "section": "20.1",
       "type": "definition",
       "title": "光的微粒说、波动说演进与波粒二象性实验判据",
-      "page": "物中 第20.1节",
+      "page": "P312起",
       "summary": "经典微粒说错判光在水中速度更快且无法解释干涉衍射；惠更斯波动说正确预言光密介质波速更小，干涉与衍射展示波叠加能量重分配；现代物理确认光具有波粒二象性。",
       "tex": "n = \\frac{c}{v} = \\frac{\\sin i}{\\sin r},\\qquad \\theta \\sim \\frac{\\lambda}{a}",
       "points": [
@@ -975,9 +975,9 @@
       "section": "20.2",
       "type": "law",
       "title": "相干条件与杨氏双缝干涉（含水中波长缩减效应）",
-      "page": "物中 第20.2节",
+      "page": "P315起",
       "summary": "稳定干涉要求两光源频率相同、相位差恒定且振动不垂直；杨氏双缝产生等间距明暗条纹，整套装置浸入折射率为 n 的透明液体后条纹间距按 1/n 变密。",
-      "tex": "\\Delta r = d\\sin\\theta = m\\lambda\\ (\\text{亮纹}),\\qquad \\Delta y = \\frac{\\lambda D}{d},\\qquad \\Delta y' = \\frac{\\Delta y}{n}",
+      "tex": "\\Delta r = d\\sin\\theta = m\\lambda\\ (\\mathrm{bright}),\\qquad \\Delta y = \\frac{\\lambda D}{d},\\qquad \\Delta y' = \\frac{\\Delta y}{n}",
       "points": [
         "严格区分双缝间距 \\(d\\)（毫米级）与双缝到光屏距离 \\(D\\)（米级），并注意第 \\(m_1\\) 到第 \\(m_2\\) 级亮纹之间共有 \\(|m_2 - m_1|\\) 个间距 \\(\\Delta y\\)。",
         "暗纹满足 \\(d\\sin\\theta = (m + \\frac{1}{2})\\lambda\\)；若光路浸入折射率 \\(n\\) 介质，光频率 \\(f\\) 不变而波长缩短为 \\(\\lambda' = \\lambda/n\\)，条纹变密。",
@@ -993,9 +993,9 @@
       "section": "20.3",
       "type": "law",
       "title": "单缝夫琅禾费衍射与衍射光栅公式鉴别",
-      "page": "物中 第20.3节",
+      "page": "P329起",
       "summary": "单缝衍射中 a sinθ = mλ（m ≠ 0）给出暗纹位置，m = 0 是宽为其余条纹两倍的中央主极大亮纹；衍射光栅则由 d sinθ = mλ 给出尖锐主极大亮纹及最高可见级次。",
-      "tex": "a\\sin\\theta = m\\lambda\\ (\\text{单缝暗纹},\\ m=\\pm 1,\\pm 2,\\dots),\\quad W_0 = \\frac{2\\lambda L}{a},\\quad d\\sin\\theta = m\\lambda\\ (\\text{光栅亮纹})",
+      "tex": "a\\sin\\theta = m\\lambda\\ (\\mathrm{single\\text{-}slit\\ dark},\\ m=\\pm 1,\\pm 2,\\dots),\\quad W_0 = \\frac{2\\lambda L}{a},\\quad d\\sin\\theta = m\\lambda\\ (\\mathrm{grating\\ bright})",
       "points": [
         "切勿把单缝暗纹条件误套成亮纹条件，也不可忘记中央亮纹宽度 \\(W_0 = 2\\lambda L/a\\) 是旁瓣暗纹间距的 \\(2\\) 倍。",
         "单缝越窄（\\(a\\) 越小），中央亮纹扩展得越宽，而非像几何直线那样变得更细。",
@@ -1011,7 +1011,7 @@
       "section": "20.4",
       "type": "law",
       "title": "光的偏振现象与马吕斯定律（含三偏振片级联）",
-      "page": "物中 第20.4节",
+      "page": "P341起",
       "summary": "只有横波才能发生偏振现象，光的偏振直接证明光是横波；自然光通过首片理想偏振片光强减半，线偏振光通过下一片偏振片服从马吕斯定律 I = I₁cos²θ。",
       "tex": "I_1 = \\frac{1}{2}I_0,\\qquad I_2 = I_1\\cos^2\\theta",
       "points": [
@@ -1029,7 +1029,7 @@
       "section": "20.5",
       "type": "table",
       "title": "光的电磁本性与电磁波谱排列规律",
-      "page": "物中 第20.5节",
+      "page": "P349起",
       "summary": "光波是传播不需介质的横电磁波，电场 E、磁场 B 与波速方向两两垂直且同相变化；从无线电波到 γ 射线频率递增、波长递减，但在真空中所有电磁波传播速率均为 c。",
       "tex": "c = f\\lambda \\approx 3.00 \\times 10^8\\ \\mathrm{m\\cdot s^{-1}},\\qquad E_0 = cB_0",
       "points": [
@@ -1047,13 +1047,13 @@
       "section": "20.6",
       "type": "experiment",
       "title": "光速的地面测量：斐索齿轮法与迈克尔逊旋转八面镜法",
-      "page": "物中 第20.6节",
+      "page": "P357起",
       "summary": "地面精确测定光速必须使用远距离反射镜以延长飞行时间，往返总光程为 2D；结合齿轮遮挡（半齿/整齿周期）或八面镜同步反射转速，可算出光速并可通过斜率法消除仪器固定延迟。",
-      "tex": "c = \\frac{2D}{\\Delta t},\\quad c = 4NDf\\ (\\text{斐索首次消光}),\\quad c = 16Df\\ (\\text{迈克尔逊八面镜})",
+      "tex": "c = \\frac{2D}{\\Delta t},\\quad c = 4NDf\\ (\\mathrm{Fizeau\\ first\\ dark}),\\quad c = 16Df\\ (\\mathrm{Michelson\\ 8\\text{-}mirror})",
       "points": [
-        "往返路程务必代入 \\(2D\\) 而非单程 \\(D\\)，转速单位若给 \\(\\mathrm{rpm}\\) 须先除以 \\(60\\) 换算为 \\(\\mathrm{rps}\\ \\text{（}\\mathrm{Hz}\\text{）}\\)。",
+        "往返路程务必代入 \\(2D\\) 而非单程 \\(D\\)，转速单位若给 \\(\\mathrm{rpm}\\) 须先除以 \\(60\\) 换算为 \\(\\mathrm{rps}\\ (\\mathrm{Hz})\\)。",
         "斐索实验中，回光首次完全被遮住（消光）对应齿轮转过半个齿距 \\(\\Delta t = \\frac{1}{2Nf}\\)；首次再次见到亮光对应转过一整齿距 \\(\\Delta t = \\frac{1}{Nf}\\)。",
-        "现代电子脉冲测距若存在固定触发延迟 \\(t_0\\)，可用多组数据作 \\(t_{\\text{测}} = \\frac{2}{c}D + t_0\\) 直线，由斜率 \\(\\frac{2}{c}\\) 剔除系统误差。"
+        "现代电子脉冲测距若存在固定触发延迟 \\(t_0\\)，可用多组数据作 \\(t_{\\mathrm{meas}} = \\frac{2}{c}D + t_0\\) 直线，由斜率 \\(\\frac{2}{c}\\) 剔除系统误差。"
       ],
       "tags": ["光速测定", "斐索齿轮", "迈克尔逊八面镜", "往返光程"]
     }

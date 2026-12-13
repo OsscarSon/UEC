@@ -1,4 +1,4 @@
-/* Automated completeness and parity check for Note V2 -> notebook-sources Markdown + 9-pack ZIP export. */
+/* Automated completeness and parity check for Note V2 -> notebook-sources Markdown + 12-pack ZIP export. */
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
@@ -82,9 +82,9 @@ v2Ctx.window = v2Ctx;
 vm.createContext(v2Ctx);
 vm.runInContext(fs.readFileSync(path.join(root, 'vendor', 'notes-v2', 'notes-v2-bundle.js'), 'utf8'), v2Ctx);
 
-C('Website runtime NOTES_V2 bundle matches canonical data/notes-v2/*.json for all 97 chapters', () => {
-  assert.equal(sourceChapters.length, 97, `Expected 97 chapters, got ${sourceChapters.length}`);
-  assert.equal(Object.keys(v2Ctx.NOTES_V2).length, 97, 'Website bundle NOTES_V2 count mismatch');
+C('Website runtime NOTES_V2 bundle matches canonical data/notes-v2/*.json for all 116 chapters', () => {
+  assert.equal(sourceChapters.length, 116, `Expected 116 chapters, got ${sourceChapters.length}`);
+  assert.equal(Object.keys(v2Ctx.NOTES_V2).length, 116, 'Website bundle NOTES_V2 count mismatch');
   for (const { file, data } of sourceChapters) {
     assert.ok(v2Ctx.NOTES_V2[data.lessonKey], `Website bundle missing ${data.lessonKey} (${file})`);
     assert.deepEqual(
@@ -95,12 +95,12 @@ C('Website runtime NOTES_V2 bundle matches canonical data/notes-v2/*.json for al
   }
 });
 
-C('All 97 exported chapter MDs losslessly retain tables, prose, LaTeX, conditions, examples, experiments, diagrams, practice, quizzes, pitfalls, and KB provenance', () => {
+C('All 116 exported chapter MDs losslessly retain tables, prose, LaTeX, conditions, examples, experiments, diagrams, practice, quizzes, pitfalls, and KB provenance', () => {
   const kbById = new Map((kbBundle.entries || []).map(e => [e.id, e]));
   const kbByLessonSection = kbBundle.entriesBySection || {};
 
   const index = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8'));
-  assert.equal(index.chapters.length, 97);
+  assert.equal(index.chapters.length, 116);
 
   let totalTables = 0;
   let totalExamples = 0;
@@ -110,7 +110,11 @@ C('All 97 exported chapter MDs losslessly retain tables, prose, LaTeX, condition
   let chem03Tables = 0;
 
   for (const { file, data: ch } of sourceChapters) {
-    const subDir = ch.courseCode === 'physics' ? 'phys' : (String(ch.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem');
+    const subDir = ch.courseCode === 'physics'
+      ? 'phys'
+      : (ch.courseCode === 'biology'
+        ? 'bio'
+        : (String(ch.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem'));
     const rel = `${subDir}/${file.replace(/\.json$/, '.md')}`;
     const mdPath = path.join(outDir, rel);
     assert.ok(fs.existsSync(mdPath), `Missing exported markdown ${rel}`);
@@ -371,11 +375,11 @@ C('All 97 exported chapter MDs losslessly retain tables, prose, LaTeX, condition
 
   assert.equal(chem03Tables, 5, `Expected 5 tables in chem03.json/chem03.md, got ${chem03Tables}`);
   console.log(
-    `Export audit verified 97 chapters: ${totalTables} tables (incl. 5 in chem03), ${totalDiagrams} diagrams, ${totalExamples} worked examples, ${totalPractice} practice Qs, ${totalQuizzes} quizzes.`
+    `Export audit verified 116 chapters: ${totalTables} tables (incl. 5 in chem03), ${totalDiagrams} diagrams, ${totalExamples} worked examples, ${totalPractice} practice Qs, ${totalQuizzes} quizzes.`
   );
 });
 
-C('All 9 three-year subject MD bundles contain exact chapter sets and verbatim chapter Markdown', () => {
+C('All 12 three-year subject MD bundles contain exact chapter sets and verbatim chapter Markdown', () => {
   const expectedBundles = [
     ['chem-s1', 'chemistry', 1, 16, 16],
     ['chem-s2', 'chemistry', 17, 25, 9],
@@ -383,13 +387,16 @@ C('All 9 three-year subject MD bundles contain exact chapter sets and verbatim c
     ['phys-s1', 'physics', 1, 11, 11],
     ['phys-s2', 'physics', 12, 20, 9],
     ['phys-s3', 'physics', 21, 27, 7],
+    ['bio-s1', 'biology', 1, 9, 9],
+    ['bio-s2', 'biology', 10, 16, 7],
+    ['bio-s3', 'biology', 17, 19, 3],
     ['math-s1', 'adv_math', 1, 13, 13],
     ['math-s2', 'adv_math', 14, 27, 14],
     ['math-s3', 'adv_math', 28, 35, 8]
   ];
 
   const index = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8'));
-  assert.equal(index.bundles.length, 9);
+  assert.equal(index.bundles.length, 12);
 
   let bundledChapterSum = 0;
   for (const [id, subjPrefix, minCh, maxCh, count] of expectedBundles) {
@@ -411,7 +418,11 @@ C('All 9 three-year subject MD bundles contain exact chapter sets and verbatim c
 
     let prevPos = -1;
     for (const { file, data: ch } of subset) {
-      const subDir = ch.courseCode === 'physics' ? 'phys' : (String(ch.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem');
+      const subDir = ch.courseCode === 'physics'
+        ? 'phys'
+        : (ch.courseCode === 'biology'
+          ? 'bio'
+          : (String(ch.courseCode || '').startsWith('adv_math_') ? 'math' : 'chem'));
       const chMd = fs.readFileSync(path.join(outDir, subDir, file.replace(/\.json$/, '.md')), 'utf8');
       const idx = bundleMd.indexOf(chMd);
       assert.ok(idx > prevPos, `Bundle ${id}.md missing or out-of-order verbatim content for ${file}`);
@@ -419,10 +430,10 @@ C('All 9 three-year subject MD bundles contain exact chapter sets and verbatim c
       bundledChapterSum += 1;
     }
   }
-  assert.equal(bundledChapterSum, 97, '9 bundles must cover all 97 chapters');
+  assert.equal(bundledChapterSum, 116, '12 bundles must cover all 116 chapters');
 });
 
-C('ZIP archive packages all 9 regenerated bundle MD files with valid CRC-32 and byte-for-byte parity', () => {
+C('ZIP archive packages all 12 regenerated bundle MD files with valid CRC-32 and byte-for-byte parity', () => {
   const index = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8'));
   assert.ok(index.bundleZip && index.bundleZip.path, 'index.json missing bundleZip metadata');
 
@@ -434,6 +445,7 @@ C('ZIP archive packages all 9 regenerated bundle MD files with valid CRC-32 and 
   const expectedNames = [
     'chem-s1.md', 'chem-s2.md', 'chem-s3.md',
     'phys-s1.md', 'phys-s2.md', 'phys-s3.md',
+    'bio-s1.md', 'bio-s2.md', 'bio-s3.md',
     'math-s1.md', 'math-s2.md', 'math-s3.md'
   ];
 

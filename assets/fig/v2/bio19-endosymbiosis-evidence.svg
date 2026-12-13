@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="100%" height="auto">
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="800" height="440" rx="14" fill="#ffffff"/>
+  <rect x="8" y="8" width="784" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="400" y="34" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0f172a">原始生命演化序列、马古利斯内共生学说与演化关键证据（生下 P85–P100）</text>
+
+  <!-- Top Strip: Cell Evolution Sequence -->
+  <rect x="20" y="48" width="760" height="82" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="48" width="760" height="24" rx="10" fill="#0f766e"/>
+  <text x="400" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#ffffff">一、原始细胞演化六阶段主线（P85–P86，从无氧异养原核到多细胞真核）</text>
+
+  <rect x="30" y="80" width="108" height="40" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="84" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">1. 厌氧异养原核</text>
+  <text x="84" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#78350f">摄取原生汤有机物</text>
+  <line x1="138" y1="100" x2="152" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="154" y="80" width="106" height="40" rx="6" fill="#ffedd5" stroke="#fb923c"/>
+  <text x="207" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#9a3412">2. 厌氧自养原核</text>
+  <text x="207" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#7c2d12">利用无机物/不产氧</text>
+  <line x1="260" y1="100" x2="274" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="276" y="80" width="122" height="40" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="337" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">3. 产氧光合原核</text>
+  <text x="337" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#047857">约 27 亿年前（大气增氧）</text>
+  <line x1="398" y1="100" x2="412" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="414" y="80" width="108" height="40" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="468" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">4. 需氧原核生物</text>
+  <text x="468" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#1d4ed8">高效有氧呼吸供能</text>
+  <line x1="522" y1="100" x2="536" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="538" y="80" width="112" height="40" rx="6" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text x="594" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#5b21b6">5. 单细胞真核</text>
+  <text x="594" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#6d28d9">约 21 亿年前（内共生）</text>
+  <line x1="650" y1="100" x2="664" y2="100" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+  <rect x="666" y="80" width="104" height="40" rx="6" fill="#fdf2f8" stroke="#ec4899"/>
+  <text x="718" y="97" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#9d174d">6. 多细胞生物</text>
+  <text x="718" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#be185d">约 10 亿年前（分化）</text>
+
+  <!-- Bottom-Left: Margulis Endosymbiotic Theory -->
+  <rect x="20" y="142" width="374" height="280" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="20" y="142" width="374" height="28" rx="10" fill="#2563eb"/>
+  <text x="207" y="161" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">二、马古利斯内共生学说（P86–P87）</text>
+
+  <!-- Ancestral host -->
+  <rect x="34" y="182" width="144" height="58" rx="8" fill="#eff6ff" stroke="#60a5fa"/>
+  <text x="106" y="200" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#1e40af">原始厌氧原核宿主</text>
+  <text x="106" y="216" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">细胞膜内陷形成核膜与内质网</text>
+  <text x="106" y="230" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">演化出原始核区结构</text>
+
+  <line x1="178" y1="211" x2="212" y2="211" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Step A: Engulf alpha-proteobacteria -->
+  <rect x="216" y="182" width="164" height="58" rx="8" fill="#fef2f2" stroke="#f87171"/>
+  <text x="298" y="200" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">吞噬好氧 α-变形菌</text>
+  <text x="298" y="216" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">共生未被消化 → 演化为</text>
+  <text x="298" y="230" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">线粒体（异养真核祖先）</text>
+
+  <line x1="298" y1="240" x2="298" y2="262" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Step B: Engulf cyanobacteria -->
+  <rect x="216" y="264" width="164" height="58" rx="8" fill="#ecfdf5" stroke="#34d399"/>
+  <text x="298" y="282" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#047857">再吞噬类蓝细菌（光合）</text>
+  <text x="298" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#334155">建立光合内共生 → 演化为</text>
+  <text x="298" y="312" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#065f46">叶绿体（植物/藻类祖先）</text>
+
+  <!-- Eukaryotic Cell Diagram (left bottom) -->
+  <ellipse cx="106" cy="296" rx="64" ry="42" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <circle cx="82" cy="294" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="82" y="298" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#1e40af">细胞核</text>
+  <ellipse cx="132" cy="284" rx="14" ry="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="132" y="287" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="8" font-weight="700" fill="#991b1b">线粒体</text>
+  <ellipse cx="128" cy="312" rx="15" ry="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.3"/>
+  <text x="128" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="8" font-weight="700" fill="#166534">叶绿体</text>
+
+  <!-- Supporting evidence bar -->
+  <rect x="34" y="352" width="346" height="58" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="207" y="370" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#92400e">线粒体与叶绿体的四大内共生证据：</text>
+  <text x="207" y="386" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#78350f">① 双层膜结构（内膜似细菌膜、外膜似吞噬泡） ② 独立环状裸露 DNA</text>
+  <text x="207" y="401" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#78350f">③ 具类似原核细胞的核糖体（对部分抗生素敏感） ④ 以二分裂方式自主增殖</text>
+
+  <!-- Bottom-Right: Biogeography (Wallace Line) & Cytochrome c -->
+  <rect x="406" y="142" width="374" height="280" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="142" width="374" height="28" rx="10" fill="#7c3aed"/>
+  <text x="593" y="161" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">三、生物地理学（华莱士线）与分子生物学证据（P93–P100）</text>
+
+  <!-- Wallace's Line Box -->
+  <rect x="420" y="180" width="346" height="104" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="593" y="198" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#5b21b6">华莱士线（Wallace's Line, P94–P95）</text>
+
+  <rect x="432" y="208" width="136" height="64" rx="6" fill="#ffffff" stroke="#a78bfa"/>
+  <text x="500" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">线西：东洋/亚洲区系</text>
+  <text x="500" y="242" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">婆罗洲 · 巴厘岛</text>
+  <text x="500" y="258" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">虎、象、犀、灵长类</text>
+
+  <!-- Wallace Line dashed divider -->
+  <line x1="593" y1="206" x2="593" y2="274" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <text x="593" y="281" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#dc2626">深海峡阻隔</text>
+
+  <rect x="618" y="208" width="136" height="64" rx="6" fill="#ffffff" stroke="#a78bfa"/>
+  <text x="686" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">线东：澳洲区系过渡</text>
+  <text x="686" y="242" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">苏拉威西 · 龙目岛</text>
+  <text x="686" y="258" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">有袋类与澳洲鸟类增多</text>
+
+  <!-- Cytochrome c molecular evidence box -->
+  <rect x="420" y="294" width="346" height="116" rx="8" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="593" y="312" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0e7490">分子证据：细胞色素 c（104 aa / 315 nt）与血红蛋白 β 链（146 aa）</text>
+
+  <!-- Horizontal bar chart comparing amino acid differences from Human -->
+  <text x="432" y="332" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f172a">人 vs 黑猩猩</text>
+  <rect x="520" y="323" width="4" height="11" fill="#059669"/>
+  <text x="530" y="332" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#059669">0 差异（说明共祖，非由黑猩猩演化来）</text>
+
+  <text x="432" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f172a">人 vs 猕猴</text>
+  <rect x="520" y="341" width="12" height="11" fill="#0284c7"/>
+  <text x="538" y="350" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">1 个氨基酸差异</text>
+
+  <text x="432" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f172a">人 vs 马/袋鼠</text>
+  <rect x="520" y="359" width="54" height="11" fill="#f59e0b"/>
+  <text x="580" y="368" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">约 10–12 个差异</text>
+
+  <text x="432" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#0f172a">人 vs 酵母菌</text>
+  <rect x="520" y="377" width="176" height="11" fill="#dc2626"/>
+  <text x="702" y="386" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#334155">44 个差异</text>
+
+  <text x="593" y="403" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#475569">其余证据：地层化石/活化石（银杏·鹦鹉螺·鲎）· 同源器官 · 早期胚胎鳃裂/尾</text>
+</svg>
