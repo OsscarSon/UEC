@@ -1,48 +1,48 @@
 # 数学 第17章：平面向量
 
-- **教材出处**：《马来西亚华文独中教科书 · 高级数学（高二上册）》（2024年版）第17章（`sm2-advmaths-2024`）
-- **考纲编号**：UEC 高级数学（S04/S05纲要）· 几何代数化枢纽 & 高三 Ch 35 空间向量底座 — 有向线段与自由向量、加减数乘、平面直角坐标系分解 (x,y) / xi + yj、数量积（内积）、定比分点与共线/垂直判定、平面几何与物理简单应用
+- **教材出处**：《马来西亚华文独中教科书 · 高级数学（高二上册）》（2024年版）第17章（P90–P120）（`sm2-advmaths-2024`）
+- **考纲编号**：UEC 高级数学（S04/S05纲要）· 几何代数化枢纽 & 高三空间向量底座 — 有向线段与自由向量、加减与纯量积、直角坐标系列向量 (x,y)^T / xi+yj、模长与单位向量、平行判别、向量分点与共线/交点比例应用（高二上不含数量积与空间向量）
 - **适用大考**：上半年期末考 (sem1_final)、校内预试 (pre_exam)、毕业考 (sem2_final)、UEC 统考 (uec)
 
 ## 章节总览
-第17章“平面向量”是把几何图形彻底代数化与运算化的核心枢纽，也是高三第35章“空间向量”的直接底座。全章分为三大板块：17.1 建立自由向量的加减（三角形/平行四边形法则）、数乘共线定理与定比分点交叉相乘公式；17.2 引入正交单位基向量 \(\mathbf{i}, \mathbf{j}\)，将向量坐标化为 \((x, y)\)，并建立兼具几何夹角与代数点乘双含义的数量积（内积）\(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta = x_1 x_2 + y_1 y_2\)；17.3 将向量用于证明平行、共线、垂直及解决物理中力/速度合成与恒力做功问题。
+第17章“平面向量”是把几何图形代数化与运算化的核心枢纽，也是高三空间向量（高三下册）的直接底座。需特别注意课本边界：**高二上第17章仅教二维平面向量的加减、纯量积（数乘）、直角坐标表示及共线/分点应用，不包含向量数量积（点积/内积）与三维空间向量**（两者均留待高三学习）。全章分为三大板块：17.1 建立自由向量加减（三角形/平行四边形法则）、零向量 \(\underline{0}\) 与平行充要条件 \(\underline{b} = k\underline{a}\)；17.2 引入列向量 \(\binom{x}{y}\) 与基向量 \(x\underline{i} + y\underline{j}\)，掌握模长、同向单位向量与坐标平行条件；17.3 掌握向量分点公式、三点共线证明、交点线段比“双表示对比系数法”及速度/力向量合成。
 
 ### 核心知识脉络
-- **17.1 向量**：有向线段与自由向量：零向量、单位向量、相等与相反向量；加法（首尾相连）与减法（共起点，指向被减向量：OA - OB = BA）；数乘共线定理（b = λa）、基底分解唯一性与定比分点公式 (n·OA + m·OB)/(m+n)
-- **17.2 直角坐标系中的向量**：基向量展开 xi + yj 与坐标表示 (x, y)，两点向量 AB = (x₂-x₁, y₂-y₁)；平行判定 x₁y₂ - x₂y₁ = 0 vs 垂直判定 x₁x₂ + y₁y₂ = 0；数量积（内积）a·b = |a||b|cosθ = x₁x₂ + y₁y₂、夹角余弦与正投影 |a|cosθ
-- **17.3 平面向量的简单应用**：几何证明四步曲（基底法 vs 坐标建系法）；共线/平行/垂直/长度/夹角向量翻译与证明；物理应用：共点力与速度的正交分解合成、恒力做功 W = F · s
+- **17.1 向量**：有向线段与自由向量：课本正文用底线 \underline{a}（亦记 \vec{a}）与 \overrightarrow{AB}；零向量 \underline{0} ≠ 实数 0；加法（三角形/平行四边形法则）与减法 \overrightarrow{PQ} = \overrightarrow{OQ} - \overrightarrow{OP}；平行充要条件：\underline{a} ∥ \underline{b} ⇔ 存在非零常数 k 使 \underline{b} = k\underline{a}
+- **17.2 直角坐标系中的向量**：列向量 (x, y)^T 与单位正交基 x\underline{i} + y\underline{j}；两点向量 PQ = (x₂-x₁, y₂-y₁)^T；模长 |\underline{a}| = √(x²+y²)、纯量积模 |k\underline{a}| = |k||\underline{a}| 与同向单位向量 â = a/|a|；坐标平行充要条件 x₁/x₂ = y₁/y₂（或 x₁y₂ - x₂y₁ = 0）；注：本章不教数量积（内积）
+- **17.3 平面向量的简单应用**：向量分点公式（P111）：P 内分 AB 成 m:n ⇒ OP = (m·OB + n·OA)/(m+n)；三点共线证明（P113）与交点线段比“双表示对比系数法”（例题 14，P114）；平面几何平行/中点证明及物理速度/力的向量加法合成（不含做功点积）
 
 ### 校内考与 UEC 统考命题重点
-- UEC 统考高频几何运算与证明工具：Paper 1 选择题常考平行/垂直坐标参数、定比分点表达、数量积求夹角/投影及三角形内角钝锐判别；Paper 2 作答题常考基底法求线段交点比（三点共线待定系数）与建系法求解图形内积最值。
-- 高三第35章空间向量的前置底座：本章平面坐标的“点减点得向量”“点乘判垂直”“夹角余弦公式”将原封不动地扩充到三维 \((x, y, z)\) 空间中。
-- 全章五大失分重灾区：① 向量减法指向搞反（把 \(\overrightarrow{OA} - \overrightarrow{OB}\) 错写成 \(\overrightarrow{AB}\)）；② 平行 \(x_1 y_2 - x_2 y_1 = 0\) 与垂直 \(x_1 x_2 + y_1 y_2 = 0\) 公式背混；③ 定比分点交叉乘错或把 \(AP : AB\) 当成 \(AP : PB\)；④ 夹角为锐角只算 \(\vec{a}\cdot\vec{b} > 0\) 漏掉剔除同向共线（\(\theta = 0^\circ\)）；⑤ 在 \(\triangle ABC\) 中求 \(\overrightarrow{AB} \cdot \overrightarrow{BC}\) 忘记先平移共起点，直接拿内角 \(B\) 而不是外角 \(180^\circ - B\) 代入 \(\cos\theta\)！
+- UEC 统考高频向量运算与推理：Paper 1 选择题常考向量加减化简、坐标平行参数、同向单位向量及分点比例；Paper 2 作答题高频考查基底法求交点线段比（双表示对比系数法）与三点共线证明。
+- 教材边界提示：本册第 17 章严格仅限二维平面向量的线性运算、坐标平行、分点与合成；向量的数量积（点积、夹角、垂直判别、做功）与三维空间向量属于高三下册内容，勿混入高二阶段。
+- 全章五大失分重灾区：① 把零向量 \(0\overrightarrow{AB} = \underline{0}\) 错写成实数 \(0\)；② 向量减法指向搞反（把 \(\overrightarrow{OA} - \overrightarrow{OB}\) 错写成 \(\overrightarrow{AB}\)）；③ 求 \(|k\underline{a}|\) 时漏对负常数 \(k\) 取绝对值；④ 分点公式把 \(AP : AB\) 当成 \(AP : PB\) 或交叉乘错；⑤ 交点线段比不会设双路径对比不平行基向量 \(\underline{a}, \underline{b}\) 的系数。
 
 ### 标准解题流
-1. 第1步 · 判断选用“基底法”还是“坐标法”：无直角或无明确坐标系但给边长比例的三角形/平行四边形题，用基底法（17.1）；出现矩形、正方形、直角梯形或直接给出坐标的题，立刻建直角坐标系（17.2）降维打击！
-2. 第2步 · 严守方向与共起点规则：作向量减法默念“指向被减向量”；套用数量积夹角公式 \(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta\) 前，必须先把两向量平移到“同一起点”，再读夹角 \(\theta\)。
-3. 第3步 · 遇模长和差先平方：只要看到求 \(|\vec{a} + 2\vec{b}|\) 或 \(|\vec{a} - \vec{b}|\)，立刻先算平方，利用 \(|\vec{u}|^2 = \vec{u}\cdot\vec{u}\) 展开成已知的模长平方与数量积。
-4. 第4步 · 检验共线与范围边界：解出“夹角为锐角/钝角”的参数不等式后，必须检查是否混入了同向共线（\(\theta = 0^\circ\)）或反向共线（\(\theta = 180^\circ\)）的假解。
+1. 第1步 · 区分“基底线性法”与“坐标法”：无直角坐标但给边长比例的三角形/平行四边形题，用基底加减与分点公式；给出坐标 \((x, y)\) 或 \(\underline{i}, \underline{j}\) 时，直接用列向量分量加减与平行交叉条件。
+2. 第2步 · 严守减法方向与零向量记号：向量减法 \(\overrightarrow{PQ} = \overrightarrow{OQ} - \overrightarrow{OP}\)（终点减起点）；零乘以向量结果为零向量 \(\underline{0}\) 而非实数 \(0\)。
+3. 第3步 · 证明三点共线套三步模板：先算 \(\overrightarrow{PQ}\) 与 \(\overrightarrow{QR}\)（或 \(\overrightarrow{PR}\)），找到常数 \(k\) 使 \(\overrightarrow{PQ} = k\overrightarrow{QR}\)，再写明“有公共点 \(Q\)”即证共线。
+4. 第4步 · 交点线段比必用“双表示对比系数法”：沿两条不同路线分别用未知比值 \(m, n\) 表示同一交点向量 \(\overrightarrow{OK}\)，再利用不平行基底 \(\underline{a}, \underline{b}\) 系数相等列方程组求解。
 
 ### 高频题型
-- Paper 1 选择题：向量线性表示、定比分点比例陷阱、坐标平行/垂直参数、数量积投影与夹角、三角形内积正负判形状
-- Paper 2 基础计算（4–6分）：利用基底表示几何图形中的线段、由三点共线求比例参数、求两向量夹角与垂直参数
-- Paper 2 综合应用（6–10分）：双三点共线交点（塞瓦/梅涅劳斯等效）方程求解、建系求动点数量积最值、向量证明几何定理与力/速度合成
+- Paper 1 选择题：零向量与自由向量概念、向量加减化简、坐标向量模长与同向单位向量、平行参数求值、分点比例选择
+- Paper 2 基础计算（4–6分）：利用基底表示几何图形线段、三点共线证明与求参数、利用坐标平行求平行四边形顶点
+- Paper 2 综合压轴（6–10分）：双表示对比系数法求三角形内部两线段交点比（课本例题 14 经典题型）、中点四边形向量证明、渡河合速度矢量合成
 
 ### Paper 2 采分要点与扣分红线
-- 证明三点共线时，必须写明两向量具有公共点（如 \(\overrightarrow{AB} = \lambda\overrightarrow{AC}\) 且有公共起点 \(A\)），才能得出 \(A, B, C\) 三点共线。
-- 用基底唯一性列出系数方程时，需写明“因为 \(\vec{p}, \vec{q}\) 不共线（是非零基底）”，方可由 \(\alpha\vec{p} + \beta\vec{q} = \vec{0}\) 推出 \(\alpha = \beta = 0\)。
-- 数量积 \(\vec{a}\cdot\vec{b}\) 的结果是一个实数（标量）而不是向量，答案中绝不能写成带有 \(\mathbf{i}, \mathbf{j}\) 或括号坐标的形式。
+- 证明三点共线时，必须写明两向量平行且具有公共点（如 \(\overrightarrow{PQ} = k\overrightarrow{QR}\) 且有公共点 \(Q\)），才能得出 \(P, Q, R\) 三点共线。
+- 用基底唯一性列出系数方程时，需写明“因为 \(\underline{a}, \underline{b}\) 不平行（不共线）”，方可由 \(\alpha\underline{a} + \beta\underline{b} = \alpha'\underline{a} + \beta'\underline{b}\) 推出 \(\alpha = \alpha',\; \beta = \beta'\)。
+- 写零向量时务必加底线或箭头（\(\underline{0}\) 或 \(\vec{0}\)），不可写成实数 \(0\)（课本 P96、P118 专门考此细节）。
 
 ### 推荐复习检索关键词
-- **UEC 高数第17章：向量加减、定比分点与双三点共线交点秒杀**：`高中数学 平面向量 定比分点 三点共线`
-- **向量数量积（内积）、坐标平行垂直判别与几何物理综合应用**：`平面向量 数量积 夹角 投影 几何应用`
+- **UEC 高数第17章：自由向量加减、坐标平行与同向单位向量**：`高中数学 平面向量 列向量 单位向量 平行`
+- **向量分点公式、三点共线与双表示对比系数法求交点比**：`平面向量 分点公式 三点共线 双表示 对比系数`
 
 ---
-## 17.1 向量（高二上 第17.1节）
+## 17.1 向量（高二上 P92–P100）
 
 ### 01 考纲与教材锚点
-- **教材页码**：高二上 第17.1节
-- **考纲条目**：向量基本概念、加减法与数乘、共线定理、基底唯一性及定比分点公式
+- **教材页码**：高二上 P92–P100
+- **考纲条目**：有向线段与自由向量、零向量 \underline{0}、加减法与纯量积、平行充要条件 \underline{b}=k\underline{a}
 - **适用大考**：上半年期末考 (sem1_final)、校内预试 (pre_exam)、毕业考 (sem2_final)、UEC 统考 (uec)
 - **考频权重**：🔥 章节基础与几何推理核心（三点共线待定系数与定比分点为必考题型）
 - **核心术语**：平面向量 · 零向量 · 单位向量 · 三角形法则 · 共线定理 · 定比分点
@@ -55,21 +55,23 @@
   - 熟练使用定比分点交叉相乘公式 \(\overrightarrow{OP} = \frac{n\overrightarrow{OA} + m\overrightarrow{OB}}{m + n}\) 求中点、分点与交点向量
 
 ### 02 核心概念、实验与对照表
-#### [核心定义] 向量的概念、加减法则与“指向被减”铁律（高二上 第17.1节）
-既有大小（模长，记作 \(|\vec{a}|\)）又有方向的量称为向量（vector）。教材中的自由向量只由大小与方向决定，与起点位置无关；模长为 \(0\)、方向任意的称为零向量 \(\vec{0}\)；模长为 \(1\) 的称为单位向量。
+#### [核心定义] 向量的概念、课本底线记号与“指向被减”铁律（高二上 P92–P96）
+既有大小（模长，记作 \(|\underline{a}|\) 或 \(|\overrightarrow{AB}|\)）又有方向的量称为向量（vector）。有向线段记作 \(\overrightarrow{AB}\)（\(A\) 为起点、\(B\) 为终点）；单个小写字母向量可写为 \(\underline{a}\)、\(\underset{\sim}{a}\)、\(\vec{a}\) 或粗体 \(\mathbf{a}\)（**课本正文与习题统一采用底线 \(\underline{a}\) 与箭头 \(\overrightarrow{AB}\) 混用**）。
 
-加法遵循三角形法则（首尾相连：\(\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}\)）或平行四边形法则；减法可记口诀“共起点，连终点，指向被减向量”：\(\overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}\)（指向被减向量 \(A\)）。
+长度等于 \(0\) 的称为零向量，记作 \(\underline{0}\)（或 \(\vec{0}, \mathbf{0}\)），其方向是任意的（P96《补充资料》）。课本 P96《想一想 2》及总复习题 17 第 1(i) 题（P118）专门强调：零向量 \(\underline{0}\) 与实数 \(0\) 不同，故 \(0\overrightarrow{AB} = \underline{0}\) 而非实数 \(0\)！
 
-> **核心提炼**：向量加法“首尾相消”看中间字母（\(\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}\)）；减法“共起点”指向前一个终点（\(\overrightarrow{OA}-\overrightarrow{OB}=\overrightarrow{BA}\)）。
+加法遵循三角形法则（首尾相连：\(\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}\)）或平行四边形法则；减法定义为 \(\underline{a} - \underline{b} = \underline{a} + (-\underline{b})\)，即 \(\overrightarrow{PQ} = \overrightarrow{OQ} - \overrightarrow{OP}\)（共起点，指向被减向量）。
 
-#### [微观本质] 共线定理、基底唯一分解与“交叉相乘”定比分点（高二上 第17.1节）
-共线与基底定理：非零向量 \(\vec{a}\) 与 \(\vec{b}\) 共线（平行）\(\iff\) 存在唯一实数 \(\lambda\) 使 \(\vec{b} = \lambda\vec{a}\)。若 \(\vec{p}, \vec{q}\) 是同一平面内两个不共线的向量（基底），则平面内任意向量都可唯一分解为 \(\alpha\vec{p} + \beta\vec{q}\)；特别地，若 \(\alpha\vec{p} + \beta\vec{q} = \vec{0}\)，必有 \(\alpha = \beta = 0\)。
+> **核心提炼**：课本用 \(\underline{a}\) 与 \(\overrightarrow{AB}\) 表示向量；牢记 \(0\overrightarrow{AB} = \underline{0}\)（零向量），且 \(\overrightarrow{OQ} - \overrightarrow{OP} = \overrightarrow{PQ}\)！
 
-定比分点公式：若点 \(P\) 内分线段 \(AB\) 使 \(AP : PB = m : n\)，则对任意参考原点 \(O\) 均有 \(\overrightarrow{OP} = \frac{n\overrightarrow{OA} + m\overrightarrow{OB}}{m + n}\)（交叉相乘！）。推论：若 \(\overrightarrow{OP} = \alpha\overrightarrow{OA} + \beta\overrightarrow{OB}\) 且 \(\alpha + \beta = 1\)，则 \(P, A, B\) 三点共线。
+#### [微观本质] 平行充要条件、基底唯一分解与分点前置联系（高二上 P97–P100）
+平行充要条件（17.1，P97）：\(\underline{a} \parallel \underline{b} \iff\) 存在非零常数 \(k\) 使得 \(\underline{b} = k\underline{a}\)。若 \(\vec{p}, \vec{q}\) 是同一平面内两个不平行的非零向量（基底），则平面内任意向量都可唯一分解为 \(\alpha\vec{p} + \beta\vec{q}\)；特别地，若 \(\alpha\vec{p} + \beta\vec{q} = \vec{0}\)，必有 \(\alpha = \beta = 0\)。
 
-> **核心提炼**：三点共线两把利剑：一是 \(\overrightarrow{AB} = \lambda\overrightarrow{AC}\)；二是共起点系 \(\overrightarrow{OP} = \alpha\overrightarrow{OA} + \beta\overrightarrow{OB}\) 满足 \(\alpha + \beta = 1\)！
+定比分点衔接（课本正式推导见 17.3 P111）：若点 \(P\) 内分线段 \(AB\) 使 \(AP : PB = m : n\)，则对任意参考原点 \(O\) 均有 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\)（交叉相乘！）。推论：若 \(\overrightarrow{OP} = \alpha\overrightarrow{OA} + \beta\overrightarrow{OB}\) 且 \(\alpha + \beta = 1\)，则 \(P, A, B\) 三点共线。
 
-#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.1）（高二上 第17.1节）
+> **核心提炼**：平行即数乘倍数 \(\underline{b} = k\underline{a}\)（\(k \ne 0\)）；定比分点正式公式在 17.3（P111）给出。
+
+#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.1）（高二上 P92–P100）
 看到几何图形或向量线性表达式时，立刻执行以下对应动作：
 
 | 题目核心特征 | 第一步标准动作 | 常见陷阱 |
@@ -88,7 +90,7 @@
   - 图像路径：`assets/fig/v2/math17-vector-addition-ratio.svg`
 
 #### 必背公式与方程式
-##### 向量加减法则、三角不等式与共线基本定理（高二上 第17.1节）
+##### 向量加减法则、三角不等式与共线基本定理（高二上 P93–P97）
 
 $$
 \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}, \qquad \overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}, \qquad ||\vec{a}| - |\vec{b}|| \le |\vec{a} + \vec{b}| \le |\vec{a}| + |\vec{b}|
@@ -98,13 +100,13 @@ $$
 - **适用条件与单位**：若 b // a 且 a ≠ 0，则存在唯一实数 λ 使 b = λa；等号分别在反向共线与同向共线时取到。
 - **考场提醒**：任何封闭多边形一圈首尾相连的有向边向量之和恒为零向量 0。
 
-##### 定比分点向量公式、中点与三角形重心公式（高二上 第17.1节）
+##### 定比分点向量公式、中点与三角形重心公式（高二上 P111）
 
 $$
-\overrightarrow{OP} = \frac{n\overrightarrow{OA} + m\overrightarrow{OB}}{m + n}, \qquad \overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB}), \qquad \overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC})
+\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}, \qquad \overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB}), \qquad \overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC})
 $$
 
-- **文字表述**：当 AP : PB = m : n 时，OP 等于交叉加权平均 (n·OA + m·OB)/(m+n)；m=n=1 时为中点；三角形重心等于三顶点位置向量算术平均。
+- **文字表述**：当 AP : PB = m : n 时，OP 等于交叉加权平均 (m·OB + n·OA)/(m+n)（课本 17.3 P111）；m=n=1 时为中点；三角形重心等于三顶点位置向量算术平均。
 - **适用条件与单位**：内分点 m, n > 0；外分点可将分比之一取负（m + n ≠ 0）。
 - **考场提醒**：三角形重心 G 满足 GA + GB + GC = 0。
 
@@ -273,17 +275,17 @@ $$
   - 解得 \(-\frac{1}{2}\vec{a} + \frac{3}{2}\vec{b}\)（1分）
 
 #### 关联教材知识库条目
-- **[高数二 高二上 第17.1节] 向量的基本概念、加减法与共线基本定理**（定义 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
-  - 核心内容：向量既有大小（模）又有方向，自由向量与起点无关；加法遵循三角形（首尾相连）或平行四边形法则，减法口诀为“共起点，指向被减向量”。
+- **[高数二 高二上 P92–100] 向量的基本概念、加减法与共线基本定理**（定义 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
+  - 核心内容：向量既有大小（模）又有方向，课本采用底线记号 a 与零向量 0（满足 0·AB = 0_，P96）；加法遵循三角形或平行四边形法则，减法口诀为“共起点，指向被减向量”。
   $$
-  \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}, \qquad \overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}, \qquad \vec{b} \parallel \vec{a} \iff \vec{b} = \lambda \vec{a}\ (\vec{a} \ne \vec{0})
+  \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}, \qquad \overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}, \qquad \underline{b} \parallel \underline{a} \iff \underline{b} = \lambda \underline{a}\ (\underline{a} \ne \underline{0})
   $$
-  - 要点：零向量 0 模为 0、方向任意，与任意向量平行；单位向量模为 1（与非零向量 a 同向的单位向量为 a / |a|）
+  - 要点：零向量 0_ 模为 0、方向任意，记作 0·AB = 0_（不可写成数字 0，P96/P118）；数乘模长满足 |ka| = |k||a|
   - 要点：三角不等式：||a| - |b|| ≤ |a + b| ≤ |a| + |b|
   - 要点：共线定理与三点共线：若 AB = λ AC，则 A, B, C 共线；若 OP = α OA + β OB 且 α + β = 1，则 P, A, B 三点共线
-  - 要点：平面向量分解唯一性：若 p, q 不共线且 αp + βq = 0，则必有 α = β = 0
+  - 要点：平面向量分解唯一性：若 p, q 不共线且 αp + βq = 0_，则必有 α = β = 0
   - 标签：向量加减法、共线定理、单位向量、基底唯一性
-- **[高数二 高二上 第17.1节] 定比分点向量公式、中点与三角形重心公式**（公式 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
+- **[高数二 高二上 P92–100] 定比分点向量公式、中点与三角形重心公式**（公式 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
   - 核心内容：若点 P 分线段 AB 的比例为 AP : PB = m : n，则位置向量 OP 由交叉相乘加权平均给出；当 m = n = 1 时退化为中点公式。
   $$
   \overrightarrow{OP} = \frac{n\overrightarrow{OA} + m\overrightarrow{OB}}{m + n}, \qquad \overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB}), \qquad \overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC})
@@ -294,137 +296,137 @@ $$
   - 标签：定比分点、中点向量、三角形重心
 
 ---
-## 17.2 直角坐标系中的向量（高二上 第17.2节）
+## 17.2 直角坐标系中的向量（高二上 P101–P109）
 
 ### 01 考纲与教材锚点
-- **教材页码**：高二上 第17.2节
-- **考纲条目**：正交单位基向量 i, j、坐标运算、模长与单位向量、平行垂直判别、数量积（内积）与投影
+- **教材页码**：高二上 P101–P109
+- **考纲条目**：列向量与正交单位基 x i + y j、两点向量坐标、向量的模与同向单位向量、坐标平行充要条件（高二上不含数量积）
 - **适用大考**：上半年期末考 (sem1_final)、校内预试 (pre_exam)、毕业考 (sem2_final)、UEC 统考 (uec)
-- **考频权重**：🔥 全章绝对计算核心（坐标平行/垂直与数量积求夹角/模长几乎每年必考）
-- **核心术语**：坐标表示 · 单位正交基 · 数量积 · 内积 · 正投影 · 向量夹角
+- **考频权重**：🔥 全章核心坐标计算（列向量运算、模长、同向单位向量与平行判别必考）
+- **核心术语**：列向量 · 单位正交基 · 向量的模 · 同向单位向量 · 坐标平行判定
 - **前置基础**：
-  - 掌握 17.1 向量加减数乘基本概念
-  - 熟悉特殊角三角比（\(0^\circ, 30^\circ, 45^\circ, 60^\circ, 90^\circ, 120^\circ, 180^\circ\)）
+  - 掌握 17.1 向量加减、纯量积与平行概念
+  - 熟悉平面直角坐标系两点距离公式
 - **学习目标**：
-  - 熟练进行 \(x\mathbf{i} + y\mathbf{j}\) 与坐标 \((x, y)\) 互化、求 \(\overrightarrow{AB} = (x_2 - x_1, y_2 - y_1)\)、模长及同向单位向量
-  - 牢记并区分两向量平行（\(x_1 y_2 - x_2 y_1 = 0\)）与垂直（\(x_1 x_2 + y_1 y_2 = 0\)）的坐标充要条件
-  - 熟练运用数量积双定义 \(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta = x_1 x_2 + y_1 y_2\) 求向量夹角、正投影及和差向量的模长
+  - 熟练使用列向量 \(\begin{pmatrix} x \\ y \end{pmatrix}\) 与单位基底 \(x\underline{i} + y\underline{j}\) 互化，及求 \(\overrightarrow{PQ} = \begin{pmatrix} x_2 - x_1 \\ y_2 - y_1 \end{pmatrix}\)
+  - 掌握模长 \(|\underline{a}| = \sqrt{x^2 + y^2}\)、纯量积模 \(|k\underline{a}| = |k||\underline{a}|\) 与同向单位向量 \(\hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|}\)
+  - 熟练运用坐标平行充要条件 \(\frac{x_1}{x_2} = \frac{y_1}{y_2}\)（或 \(x_1 y_2 - x_2 y_1 = 0\)）求解平行参数与共线问题
 
 ### 02 核心概念、实验与对照表
-#### [核心定义] 单位正交基 \(\mathbf{i}, \mathbf{j}\) 与坐标运算规则（高二上 第17.2节）
-分别取与 \(x\) 轴、\(y\) 轴正方向同向的单位向量作为基向量 \(\mathbf{i} = (1, 0)\) 与 \(\mathbf{j} = (0, 1)\)，则平面内任意向量均可唯一表示为 \(\vec{a} = x\mathbf{i} + y\mathbf{j} = (x, y)\)。
+#### [核心定义] 列向量与正交单位基底 \(x\underline{i} + y\underline{j}\) 及两点向量（高二上 P101–P103）
+课本（P101–103）将直角坐标系中与 \(x\) 轴、\(y\) 轴正方向同向的单位向量分别记作 \(\underline{i} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}\) 与 \(\underline{j} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}\)，平面内任意向量均可唯一表示为列向量 \(\begin{pmatrix} x \\ y \end{pmatrix}\) 或基底组合 \(x\underline{i} + y\underline{j}\)。
 
-已知起点 \(A(x_1, y_1)\) 与终点 \(B(x_2, y_2)\)，有向向量坐标为“终点减起点”：\(\overrightarrow{AB} = (x_2 - x_1,\ y_2 - y_1)\)。向量模长 \(|\vec{a}| = \sqrt{x^2 + y^2}\)，与非零向量 \(\vec{a}\) 同方向的单位向量为 \(\hat{a} = \frac{\vec{a}}{|\vec{a}|}\left(= \left(\frac{x}{|\vec{a}|}, \frac{y}{|\vec{a}|}\right)\right)\)。
+已知起点 \(P(x_1, y_1)\) 与终点 \(Q(x_2, y_2)\)，有向向量坐标为“终点减起点”：\(\overrightarrow{PQ} = \overrightarrow{OQ} - \overrightarrow{OP} = \begin{pmatrix} x_2 - x_1 \\ y_2 - y_1 \end{pmatrix}\)。坐标加减与纯量积直接对各分量分别运算：\(k\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} kx \\ ky \end{pmatrix}\)。
 
-> **核心提炼**：求 \(\overrightarrow{AB}\) 坐标永远是“终点 \(B\) 减起点 \(A\)”；同向单位向量只需把向量除以它自己的模长！
+> **核心提炼**：求 \(\overrightarrow{PQ}\) 永远是“终点 \(Q\) 减起点 \(P\)”；列向量加减与数乘按上下分量逐一计算。
 
-#### [微观本质] 数量积（内积）双定义、正投影及平行与垂直判定（高二上 第17.2节）
-数量积（dot product / 内积）有两种等价计算法：① 几何式：\(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta\)（其中 \(0^\circ \le \theta \le 180^\circ\) 为两向量共起点后的夹角）；② 坐标式：\(\vec{a}\cdot\vec{b} = x_1 x_2 + y_1 y_2\)。特别强调：数量积的结果是实数（标量）而非向量！
+#### [微观本质] 向量的模、同向单位向量与坐标平行条件（不含数量积）（高二上 P104–P107）
+向量 \(\underline{a} = \begin{pmatrix} x \\ y \end{pmatrix}\) 的模（大小）定义为 \(|\underline{a}| = \sqrt{x^2 + y^2}\)（P102）。对任意实数 \(k\)，纯量积的模满足 \(|k\underline{a}| = |k||\underline{a}|\)（P104，切记对负系数 \(k\) 取绝对值！）。与非零向量 \(\underline{a}\) 同方向的单位向量为 \(\hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|}\)（P107）。
 
-由坐标式可得：\(\vec{a} \perp \vec{b} \iff x_1 x_2 + y_1 y_2 = 0\)；而 \(\vec{a} \parallel \vec{b} \iff x_1 y_2 - x_2 y_1 = 0\)（交叉相乘相等）。另外，\(\vec{a}\) 在 \(\vec{b}\) 方向上的数量投影为 \(|\vec{a}|\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}\)，而求 \(|\vec{a} \pm \vec{b}|\) 必先平方：\(|\vec{a} \pm \vec{b}|^2 = |\vec{a}|^2 \pm 2\vec{a}\cdot\vec{b} + |\vec{b}|^2\)。
+坐标平行充要条件（P105 例题 7《补充资料》）：两非零向量 \(\underline{a} = \begin{pmatrix} x_1 \\ y_1 \end{pmatrix}\) 与 \(\underline{b} = \begin{pmatrix} x_2 \\ y_2 \end{pmatrix}\) 平行（共线）\(\iff \underline{b} = k\underline{a}\)，坐标形式为 \(\frac{x_1}{x_2} = \frac{y_1}{y_2}\)（当分母非零时），统一交叉相乘即为 \(x_1 y_2 - x_2 y_1 = 0\)。**教材边界说明**：高二上第 17 章仅教线性运算与平行判定，向量的数量积（点积）、夹角余弦与垂直判别均留待高三学习。
 
-> **核心提炼**：记住坐标判别顺口溜：“垂直点乘和为零（\(x_1x_2+y_1y_2=0\)），平行交叉差为零（\(x_1y_2-x_2y_1=0\)）”！
+> **核心提炼**：记住坐标核心公式：模长 \(\sqrt{x^2+y^2}\)，同向单位向量 \(\frac{\underline{a}}{|\underline{a}|}\)，平行条件 \(x_1 y_2 - x_2 y_1 = 0\)。
 
-#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.2）（高二上 第17.2节）
-坐标向量与数量积高频设问，按信号立刻触发公式：
+#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.2）（高二上 P101–P109）
+面对坐标向量与平行判别高频设问时，按信号立刻触发公式：
 
 | 题目核心特征 | 第一步标准动作 | 常见陷阱 |
 | --- | --- | --- |
-| 已知坐标判平行或垂直 | 平行列 \(x_1 y_2 - x_2 y_1 = 0\)；垂直列 \(x_1 x_2 + y_1 y_2 = 0\) | 两个公式记混（垂直用了交叉减，或平行用了加） |
-| 求 \(\|\vec{a} + k\vec{b}\|\) 等组合模长 | 先算平方 \(\|\vec{a} + k\vec{b}\|^2 = \|\vec{a}\|^2 + 2k\vec{a}\cdot\vec{b} + k^2\|\vec{b}\|^2\) 再开方 | 直接拆成 \(\|\vec{a}\| + k\|\vec{b}\|\)（三角不等式一般不取等！） |
-| 求 \(\vec{a}\) 在 \(\vec{b}\) 方向上的投影 | 直接算 \(\frac{\vec{a}\cdot\vec{b}}{\|\vec{b}\|}\)（分母是“被投影方向”的模 \(\|\vec{b}\|\)） | 分母误写成 \(\|\vec{a}\|\) 或忘带正负号 |
-| 已知向量夹角为锐角（或钝角）求参数 | 锐角列 \(\vec{a}\cdot\vec{b} > 0\) 且排除同向共线；钝角列 \(< 0\) 且排除反向共线 | 漏掉剔除 \(\theta = 0^\circ\) 或 \(\theta = 180^\circ\) 的共线增根 |
+| 已知两点坐标 \(P(x_1, y_1),\; Q(x_2, y_2)\) | 立即写终点减起点 \(\overrightarrow{PQ} = \begin{pmatrix} x_2 - x_1 \\ y_2 - y_1 \end{pmatrix}\) | 把顺序写反成起点减终点（符号全反） |
+| 求与向量 \(\underline{a}\) 同向（或平行）的单位向量 | 先算模长 \(\|\underline{a}\| = \sqrt{x^2 + y^2}\)，再写 \(\frac{\underline{a}}{\|\underline{a}\|}\) | 题目问“平行的单位向量”时漏掉反方向解 \(-\hat{\underline{a}}\) |
+| 已知坐标判定两向量平行或求参数 | 直接列交叉相乘 \(x_1 y_2 - x_2 y_1 = 0\)（避免分母为 0） | 把比例写成 \(\frac{x_1}{y_2} = \frac{x_2}{y_1}\) 导致分子分母错位 |
+| 已知平行四边形三顶点求第四顶点 \(D\) | 利用对边相等向量（如 \(\overrightarrow{AD} = \overrightarrow{BC}\)）列坐标相等方程 | 顶点字母顺序读错（顺/逆时针序不同会有多解） |
 
-> **核心提炼**：看到“求 \(|\vec{a} + \vec{b}|\)”，第一行笔算永远是“先写平方再展开”！
+> **核心提炼**：判坐标平行优先写 \(x_1 y_2 - x_2 y_1 = 0\)，既防除零又一步到位！
 
 ### 03 图表说明与必背公式卡
 #### 图表说明
-- **直角坐标分解、数量积（内积）与正投影**
-  - 图注：左图汇总正交基向量 i, j、模长、平行与垂直坐标公式；右图展示数量积几何意义、夹角公式与正投影长度 |a|cosθ。
+- **直角坐标向量、单位向量与平行判定**
+  - 图注：左图汇总正交基向量 i, j、列向量与模长公式；右图展示同向单位向量 â = a/|a| 与坐标平行判定 x₁y₂ - x₂y₁ = 0。
   - 图像路径：`assets/fig/v2/math17-dot-product-projection.svg`
 
 #### 必背公式与方程式
-##### 向量坐标、模长、平行与垂直判定公式（高二上 第17.2节）
+##### 坐标向量、两点向量与模长公式（高二上 P102–P104）
 
 $$
-\overrightarrow{AB} = (x_2 - x_1,\, y_2 - y_1), \quad |\vec{a}| = \sqrt{x_1^2 + y_1^2}, \quad \vec{a} \parallel \vec{b} \iff x_1 y_2 - x_2 y_1 = 0, \quad \vec{a} \perp \vec{b} \iff x_1 x_2 + y_1 y_2 = 0
+\overrightarrow{PQ} = \begin{pmatrix} x_2 - x_1 \\ y_2 - y_1 \end{pmatrix}, \qquad |\underline{a}| = \sqrt{x^2 + y^2}, \qquad |k\underline{a}| = |k||\underline{a}|
 $$
 
-- **文字表述**：两点向量等于终点减起点坐标；平行时交叉相乘相等，垂直时对应分量乘积之和为零。
-- **适用条件与单位**：向量坐标形式 a = (x1, y1), b = (x2, y2)；注意零向量与任何向量平行且垂直。
-- **考场提醒**：同向单位向量公式：a_hat = a / |a|（反方向则前面加负号）。
+- **文字表述**：两点向量等于终点坐标减起点坐标；向量的模等于横纵分量平方和的算术平方根；纯量积的模等于标量绝对值乘以原向量的模。
+- **适用条件与单位**：向量坐标形式 a = (x, y)^T = x i + y j，k 为任意实常数。
+- **考场提醒**：若求向量长度，务必先算出向量坐标后再取平方和开方。
 
-##### 向量数量积（内积）、夹角与投影公式（高二上 第17.2节）
+##### 同向单位向量与坐标平行充要条件（高二上 P105, P107）
 
 $$
-\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta = x_1 x_2 + y_1 y_2, \qquad \cos\theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|}, \qquad \operatorname{proj}_{\vec{b}}\vec{a} = \frac{\vec{a} \cdot \vec{b}}{|\vec{b}|}
+\hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|}\ (\underline{a} \ne \underline{0}), \qquad \underline{a} \parallel \underline{b} \iff x_1 y_2 - x_2 y_1 = 0 \iff \frac{x_1}{x_2} = \frac{y_1}{y_2}\ (x_2, y_2 \ne 0)
 $$
 
-- **文字表述**：数量积等于两模乘积再乘夹角余弦，坐标下等于对应乘积之和；夹角余弦等于内积除以模乘积；a 在 b 上的数量投影等于内积除以 |b|。
-- **适用条件与单位**：a, b 均非零向量，夹角 0° ≤ θ ≤ 180°。
-- **考场提醒**：特别注意 |a|² = a·a，且不满足消去律（a·b = a·c 不能推出 b = c）与结合律。
+- **文字表述**：非零向量除以自身模长即得同向单位向量；两向量平行等价于分量成比例（交叉相乘之差为零）。
+- **适用条件与单位**：单位向量要求原向量非零；使用分式比例时要求对应分母分量不为零。
+- **考场提醒**：同向单位向量仅 1 个；若题目只说“平行于 a 的单位向量”，则有 ±a_hat 两个解。
 
 ### 04 高频陷阱与避坑辨析
-#### 误区一：认为“\(\vec{a} \cdot \vec{b} > 0\)”就等价于“夹角为锐角”
-- **典型错解**：已知 \(\vec{a} = (2, 1)\) 与 \(\vec{b} = (m, 3)\) 夹角为锐角，直接由 \(2m + 3 > 0\) 得出 \(m > -\frac{3}{2}\)。
-- **病因诊断**：\(\cos\theta > 0\) 包含 \(0^\circ \le \theta < 90^\circ\)，而 \(\theta = 0^\circ\) 是同向共线而不是锐角！当 \(m = 6\) 时，\(\vec{b} = (6, 3) = 3\vec{a}\)，夹角是 \(0^\circ\)！
-- **正解规范**：必须在 \(m > -\frac{3}{2}\) 的基础上再排除同向共线解 \(m = 6\)，答 \(m > -\frac{3}{2}\) 且 \(m \ne 6\)。
-- **自检口诀**：凡是题目问“锐角”或“钝角”，写完 \(>0\) 或 \(<0\) 后立刻补算一次交叉相乘 \(x_1 y_2 - x_2 y_1 = 0\) 看有没有需要挖掉的点！
+#### 误区一：计算 \(|k\underline{a}|\) 时漏对负数 \(k\) 取绝对值，或把向量和的模直接相加
+- **典型错解**：已知 \(|\underline{a}| = 5\)，求 \(|-3\underline{a}|\) 时写成 \(-3 \times 5 = -15\)；或认为 \(|\underline{a} + \underline{b}| = |\underline{a}| + |\underline{b}|\)。
+- **病因诊断**：向量的模（长度）永远是非负实数，故 \(|k\underline{a}| = |k||\underline{a}| \ge 0\)；而向量加法遵循三角形法则（两边之和大于第三边），一般并不等于模长直接相加。
+- **正解规范**：\(|-3\underline{a}| = |-3|\cdot 5 = 15\)；求 \(|\underline{a} + \underline{b}|\) 必须先算出合向量坐标再算 \(\sqrt{x^2 + y^2}\)。
+- **自检口诀**：向量的模长绝不可能是负数！每次算完模长先瞄一眼符号。
 
-#### 误区二：平行与垂直公式混用，或对向量的模直接拆括号
-- **典型错解**：看到垂直就列 \(x_1 y_2 - x_2 y_1 = 0\)；或者算出 \(|\vec{a}| = 2,\ |\vec{b}| = 3\) 后直接认为 \(|\vec{a} + 2\vec{b}| = 2 + 6 = 8\)。
-- **病因诊断**：垂直对应点积为零（\(x_1 x_2 + y_1 y_2 = 0\)）；而向量的和模长一般不等于模长之和，必须借助平方 \(|\vec{a} + 2\vec{b}|^2\) 计入夹角余弦交叉项 \(4\vec{a}\cdot\vec{b}\)。
-- **正解规范**：记住垂直是点乘 \(x_1x_2 + y_1y_2 = 0\)；求模长和差一律先平方再开方。
-- **自检口诀**：拿正交单位基 \(\mathbf{i}=(1,0)\) 与 \(\mathbf{j}=(0,1)\) 测试：\(1(0)+0(1)=0\)，立刻确认垂直是“乘加为零”！
+#### 误区二：平行坐标比例写反，或忽略“反方向”的平行单位向量
+- **典型错解**：看到 \(\underline{a} = (2, -3)\) 与 \(\underline{b} = (6, k)\) 平行，写成 \(2 \times 6 = -3k\)；或求“平行于 \(\underline{a}\) 的单位向量”只写正号那一个。
+- **病因诊断**：平行要求对应分量比相等，即 \(\frac{x_1}{x_2} = \frac{y_1}{y_2}\)，交叉相乘是 \(x_1 y_2 = x_2 y_1\)（第 1 个的横配第 2 个的纵）；此外“平行”包含同向与反向两种方向。
+- **正解规范**：列 \(2k = (-3)(6) \implies k = -9\)；求平行单位向量写 \(\pm\frac{\underline{a}}{|\underline{a}|}\)。
+- **自检口诀**：解出参数 \(k\) 后心算检验 \(\underline{b}\) 是不是 \(\underline{a}\) 的某倍（如本题 \((6, -9) = 3(2, -3)\)）！
 
 ### 05 阶梯典例精讲
-#### 例题 17.3 · 坐标加减、单位向量及平行与垂直参数求解（L1 坐标运算）
-已知 \(\vec{a} = 3\mathbf{i} - 4\mathbf{j}\)，\(\vec{b} = \mathbf{i} + 4\mathbf{j}\)，求：<br>(a) \(2\vec{a} - \vec{b}\) 的坐标表示及其模长；<br>(b) 与 \(\vec{a}\) 同方向的单位向量 \(\hat{a}\)；<br>(c) 若 \(\vec{c} = (k, 6)\)，分别求 \(\vec{c} \perp \vec{a}\) 与 \(\vec{c} \parallel \vec{b}\) 时的实数 \(k\) 值。
+#### 例题 17.3 · 列向量线性运算、模长与同向单位向量（L1 坐标运算）
+已知 \(\underline{a} = 3\underline{i} - 4\underline{j}\)，\(\underline{b} = \begin{pmatrix} 1 \\ 4 \end{pmatrix}\)，求：<br>(a) \(2\underline{a} - \underline{b}\) 的列向量表示及其模长；<br>(b) 与 \(\underline{a}\) 同方向的单位向量 \(\hat{\underline{a}}\)；<br>(c) 若 \(\underline{c} = \begin{pmatrix} k \\ 6 \end{pmatrix}\) 且 \(\underline{c} \parallel \underline{b}\)，求实数 \(k\) 的值。
 
-- **已知条件**：\(\vec{a} = (3, -4),\ \vec{b} = (1, 4),\ \vec{c} = (k, 6)\)。
+- **已知条件**：\(\underline{a} = \begin{pmatrix} 3 \\ -4 \end{pmatrix},\; \underline{b} = \begin{pmatrix} 1 \\ 4 \end{pmatrix},\; \underline{c} = \begin{pmatrix} k \\ 6 \end{pmatrix}\)。
 - **审题线索**：
-  - 先写出坐标 \(\vec{a} = (3, -4),\ \vec{b} = (1, 4)\)
-  - (c) 注意区分垂直用“乘积之和为零”，平行用“交叉相乘之差为零”
-- **解题策略**：分分量加减、模长除以自身得单位向量、分别套垂直与平行坐标判别式。
-- **原理依据**：向量坐标运算、单位向量、平行与垂直判别。
+  - 先把 \(\underline{a}\) 写成列向量 \(\begin{pmatrix} 3 \\ -4 \end{pmatrix}\)
+  - 同向单位向量为 \(\frac{\underline{a}}{|\underline{a}|}\)；平行条件为 \(x_1 y_2 - x_2 y_1 = 0\)
+- **解题策略**：按分量执行减法与纯量积，再分别套用模长、单位向量与平行坐标公式。
+- **原理依据**：坐标向量线性运算、模长与平行充要条件。
 - **规范解答步骤**：
-  1. 解 (a)：\(2\vec{a} - \vec{b} = 2(3, -4) - (1, 4) = (6 - 1,\ -8 - 4) = (5, -12)\)（即 \(5\mathbf{i} - 12\mathbf{j}\)）。模长为 \(\sqrt{5^2 + (-12)^2} = \sqrt{25 + 144} = 13\)。
-  2. 解 (b)：因 \(|\vec{a}| = \sqrt{3^2 + (-4)^2} = 5\)，故同向单位向量 \(\hat{a} = \frac{\vec{a}}{|\vec{a}|} = \left(\frac{3}{5},\ -\frac{4}{5}\right) = \frac{3}{5}\mathbf{i} - \frac{4}{5}\mathbf{j}\)。
-  3. 解 (c)：若 \(\vec{c} \perp \vec{a}\)，则 \(3k + (-4)(6) = 0 \implies 3k = 24 \implies k = 8\)。
-  4. 若 \(\vec{c} \parallel \vec{b}\)，则 \(k(4) - 1(6) = 0 \implies 4k = 6 \implies k = \frac{3}{2}\)。
-- **标准答案**：(a) \((5, -12)\)，模长 \(13\)；(b) \((\frac{3}{5}, -\frac{4}{5})\)；(c) 垂直时 \(k = 8\)，平行时 \(k = \frac{3}{2}\)。
+  1. 解 (a)：\(2\underline{a} - \underline{b} = 2\begin{pmatrix} 3 \\ -4 \end{pmatrix} - \begin{pmatrix} 1 \\ 4 \end{pmatrix} = \begin{pmatrix} 6 - 1 \\ -8 - 4 \end{pmatrix} = \begin{pmatrix} 5 \\ -12 \end{pmatrix}\)（即 \(5\underline{i} - 12\underline{j}\)）。
+  2. 模长 \(|2\underline{a} - \underline{b}| = \sqrt{5^2 + (-12)^2} = \sqrt{25 + 144} = 13\)。
+  3. 解 (b)：因 \(|\underline{a}| = \sqrt{3^2 + (-4)^2} = 5\)，故同向单位向量 \(\hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|} = \frac{1}{5}\begin{pmatrix} 3 \\ -4 \end{pmatrix} = \frac{3}{5}\underline{i} - \frac{4}{5}\underline{j}\)。
+  4. 解 (c)：由 \(\underline{c} \parallel \underline{b}\) 得 \(k(4) - 1(6) = 0 \implies 4k = 6 \implies k = \frac{3}{2}\)。
+- **标准答案**：(a) \(\begin{pmatrix} 5 \\ -12 \end{pmatrix}\)，模长 \(13\)；(b) \(\frac{3}{5}\underline{i} - \frac{4}{5}\underline{j}\)；(c) \(k = \frac{3}{2}\)。
 - **采分点**：
-  - (a) 算得坐标 \((5, -12)\) 与模长 \(13\)（2分）
-  - (b) 求得单位向量 \((\frac{3}{5}, -\frac{4}{5})\)（1分）
-  - (c) 分别算出 \(k = 8\) 与 \(k = \frac{3}{2}\)（2分）
-- **验算核对**：验证 \(|\hat{a}| = \sqrt{(3/5)^2 + (-4/5)^2} = 1\)；验证 \((8, 6)\cdot(3, -4) = 24 - 24 = 0\)；验证 \((\frac{3}{2}, 6) = \frac{3}{2}(1, 4)\)。
-- **易错提醒**：若题干写“平行于 \(\vec{a}\) 的单位向量”而非“同向单位向量”，则有 \(\pm \hat{a}\) 两个解！
+  - (a) 算得列向量 \((5, -12)^T\) 与模长 \(13\)（2分）
+  - (b) 求得同向单位向量（1分）
+  - (c) 解得 \(k = \frac{3}{2}\)（1分）
+- **验算核对**：验证 \(|\hat{\underline{a}}| = \sqrt{(3/5)^2 + (-4/5)^2} = 1\)；验证 \(\begin{pmatrix} 3/2 \\ 6 \end{pmatrix} = \frac{3}{2}\begin{pmatrix} 1 \\ 4 \end{pmatrix}\)，确实平行。
+- **易错提醒**：若题干问“与 \(\underline{a}\) 平行的单位向量”而非“同向”，答案须写 \(\pm(\frac{3}{5}\underline{i} - \frac{4}{5}\underline{j})\)。
 
-#### 例题 17.4 · 由模长与夹角求数量积、投影及线性组合的模长（L2 数量积与平方求模）
-已知 \(|\vec{a}| = 2\)，\(|\vec{b}| = 3\)，且 \(\vec{a}\) 与 \(\vec{b}\) 的夹角为 \(60^\circ\)。求：<br>(a) \(\vec{a} \cdot \vec{b}\) 及 \(\vec{a}\) 在 \(\vec{b}\) 方向上的数量投影；<br>(b) \(|\vec{a} + 2\vec{b}|\) 的值。
+#### 例题 17.4 · 两点向量、坐标平行及平行四边形第四顶点求解（L2 平行四边形与共线）
+已知平面上三点 \(A(1, -2)\)、\(B(4, 2)\)、\(C(2, 5)\)。<br>(a) 求向量 \(\overrightarrow{AB}\) 的坐标及其模长 \(|\overrightarrow{AB}|\)；<br>(b) 若四边形 \(ABCD\) 是平行四边形，求顶点 \(D\) 的坐标；<br>(c) 若点 \(E(m, 6)\) 满足 \(A, B, E\) 三点共线，求实数 \(m\) 的值。
 
-- **已知条件**：\(|\vec{a}| = 2,\ |\vec{b}| = 3,\ \theta = 60^\circ\)。
+- **已知条件**：\(A(1, -2),\; B(4, 2),\; C(2, 5),\; E(m, 6)\)。
 - **审题线索**：
-  - (a) 用几何定义 \(|\vec{a}||\vec{b}|\cos\theta\) 与投影 \(|\vec{a}|\cos\theta\)
-  - (b) 绝对不能直接加模长！必须先算 \(|\vec{a} + 2\vec{b}|^2\) 再开根号
-- **解题策略**：套用数量积定义求内积与投影，再通过平方法展开求组合向量的模。
-- **原理依据**：数量积定义与 \(|\vec{u}|^2 = \vec{u}\cdot\vec{u}\)。
+  - (b) 平行四边形 \(ABCD\)（按字母顺序）满足 \(\overrightarrow{AD} = \overrightarrow{BC}\)（或 \(\overrightarrow{AB} = \overrightarrow{DC}\)）
+  - (c) \(A, B, E\) 共线等价于 \(\overrightarrow{AE} \parallel \overrightarrow{AB}\)
+- **解题策略**：用终点减起点求各向量，分别利用向量相等与坐标平行条件建立方程。
+- **原理依据**：有向向量坐标公式、相等向量及共线平行条件。
 - **规范解答步骤**：
-  1. 解 (a)：\(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos 60^\circ = 2 \times 3 \times \frac{1}{2} = 3\)。
-  2. \(\vec{a}\) 在 \(\vec{b}\) 方向上的投影为 \(|\vec{a}|\cos 60^\circ = 2 \times \frac{1}{2} = 1\)（或由 \(\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|} = \frac{3}{3} = 1\)）。
-  3. 解 (b)：先求平方：\(|\vec{a} + 2\vec{b}|^2 = (\vec{a} + 2\vec{b})\cdot(\vec{a} + 2\vec{b}) = |\vec{a}|^2 + 4\vec{a}\cdot\vec{b} + 4|\vec{b}|^2\)。
-  4. 代入数值：\(= 2^2 + 4(3) + 4(3^2) = 4 + 12 + 36 = 52\)。
-  5. 开方得 \(|\vec{a} + 2\vec{b}| = \sqrt{52} = 2\sqrt{13}\)。
-- **标准答案**：(a) \(\vec{a}\cdot\vec{b} = 3\)，投影为 \(1\)；(b) \(|\vec{a} + 2\vec{b}| = 2\sqrt{13}\)。
+  1. 解 (a)：\(\overrightarrow{AB} = \begin{pmatrix} 4 - 1 \\ 2 - (-2) \end{pmatrix} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}\)，模长 \(|\overrightarrow{AB}| = \sqrt{3^2 + 4^2} = 5\)。
+  2. 解 (b)：设 \(D(x, y)\)。因 \(ABCD\) 为平行四边形，故 \(\overrightarrow{AB} = \overrightarrow{DC}\)，即 \(\begin{pmatrix} 3 \\ 4 \end{pmatrix} = \begin{pmatrix} 2 - x \\ 5 - y \end{pmatrix}\)。
+  3. 解得 \(2 - x = 3 \implies x = -1\)，\(5 - y = 4 \implies y = 1\)，故 \(D(-1, 1)\)。
+  4. 解 (c)：\(\overrightarrow{AE} = \begin{pmatrix} m - 1 \\ 6 - (-2) \end{pmatrix} = \begin{pmatrix} m - 1 \\ 8 \end{pmatrix}\)。由 \(\overrightarrow{AE} \parallel \overrightarrow{AB}\) 得 \(4(m - 1) - 3(8) = 0 \implies 4m - 4 = 24 \implies m = 7\)。
+- **标准答案**：(a) \(\overrightarrow{AB} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}\)，\(|\overrightarrow{AB}| = 5\)；(b) \(D(-1, 1)\)；(c) \(m = 7\)。
 - **采分点**：
-  - (a) 算得内积 \(3\) 与投影 \(1\)（2分）
-  - (b) 正确平方展开并开方得 \(2\sqrt{13}\)（2分）
-- **验算核对**：用余弦定理作图验证：边长为 \(2\) 与 \(6\) 夹外角 \(60^\circ\)（内角 \(120^\circ\)），第三边平方为 \(4 + 36 - 2(2)(6)\cos 120^\circ = 40 + 12 = 52\)，完全吻合！
-- **易错提醒**：第 (b) 问展开时中间交叉项是 \(4\vec{a}\cdot\vec{b}\)，不要漏掉系数 \(2 \times 2 = 4\) 也不要把 \((2\vec{b})^2\) 算成 \(2|\vec{b}|^2\)。
+  - (a) 算得 \(\overrightarrow{AB} = (3, 4)^T\) 与模长 \(5\)（1分）
+  - (b) 列出 \(\overrightarrow{AB} = \overrightarrow{DC}\) 求得 \(D(-1, 1)\)（2分）
+  - (c) 利用共线平行条件求得 \(m = 7\)（1分）
+- **验算核对**：验证 (b) 中对角线中点：\(AC\) 中点 \((\frac{1+2}{2}, \frac{-2+5}{2}) = (1.5, 1.5)\)，\(BD\) 中点 \((\frac{4-1}{2}, \frac{2+1}{2}) = (1.5, 1.5)\)，重合！验证 (c) 中 \(\overrightarrow{AE} = (6, 8)^T = 2\overrightarrow{AB}\)，确共线。
+- **易错提醒**：在 (b) 中必须按字母序写 \(\overrightarrow{AB} = \overrightarrow{DC}\)（注意终点顺序），若误写为 \(\overrightarrow{AB} = \overrightarrow{CD}\) 会得出错误坐标！
 
 ### 06 四阶实战练习题组
 #### 第 1 题（`17.2-p1` · L1 两点向量平行 · Paper 1 选择题）
-已知点 \(A(2, -1)\)、\(B(-1, 3)\) 与向量 \(\vec{c} = (6, k)\)，若 \(\overrightarrow{AB} \parallel \vec{c}\)，则实数 \(k\) 等于（　）
+已知点 \(A(2, -1)\)、\(B(-1, 3)\) 与向量 \(\underline{c} = \begin{pmatrix} 6 \\ k \end{pmatrix}\)，若 \(\overrightarrow{AB} \parallel \underline{c}\)，则实数 \(k\) 等于（　）
 
 - A. \(-8\)
 - B. \(8\)
@@ -432,285 +434,282 @@ $$
 - D. \(-\frac{9}{2}\)
 
 - **正确选项**：A
-- **已知条件**：\(A(2, -1),\ B(-1, 3),\ \vec{c} = (6, k),\ \overrightarrow{AB} \parallel \vec{c}\)。
+- **已知条件**：\(A(2, -1),\; B(-1, 3),\; \underline{c} = (6, k)^T,\; \overrightarrow{AB} \parallel \underline{c}\)。
 - **审题线索**：先用终点减起点求出 \(\overrightarrow{AB}\)，再用平行条件 \(x_1 y_2 - x_2 y_1 = 0\)。
 - **解题策略**：求两点向量坐标后代平行公式。
 - **原理依据**：两点向量公式与共线坐标条件。
 - **规范解答步骤**：
-  1. \(\overrightarrow{AB} = (-1 - 2,\ 3 - (-1)) = (-3, 4)\)。
-  2. 由 \(\overrightarrow{AB} \parallel \vec{c}\) 得 \((-3)k - 4(6) = 0 \implies -3k = 24 \implies k = -8\)，选 A。
+  1. \(\overrightarrow{AB} = \begin{pmatrix} -1 - 2 \\ 3 - (-1) \end{pmatrix} = \begin{pmatrix} -3 \\ 4 \end{pmatrix}\)。
+  2. 由 \(\overrightarrow{AB} \parallel \underline{c}\) 得 \((-3)k - 4(6) = 0 \implies -3k = 24 \implies k = -8\)，选 A。
 - **标准答案**：A
 - **采分点参考**：
-  - 算得 \(\overrightarrow{AB} = (-3, 4)\)（1分）
+  - 算得 \(\overrightarrow{AB} = (-3, 4)^T\)（1分）
   - 用平行公式解得 \(k = -8\)，选 A（1分）
-- **验算校核**：\(\vec{c} = (6, -8) = -2(-3, 4) = -2\overrightarrow{AB}\)，确平行。
-- **失分警示**：若错用了垂直公式 \((-3)(6) + 4k = 0\) 会错选 C 项 \(\frac{9}{2}\)。
+- **验算校核**：\(\underline{c} = (6, -8)^T = -2(-3, 4)^T = -2\overrightarrow{AB}\)，确平行。
+- **失分警示**：若把交叉比例写反容易误选 C 项 \(\frac{9}{2}\)。
 
-#### 第 2 题（`17.2-p2` · L2 坐标求夹角与投影 · Paper 1 选择题）
-已知 \(\vec{a} = (1, 2)\)，\(\vec{b} = (-3, 1)\)，则 \(\vec{a}\) 与 \(\vec{b}\) 夹角的余弦值 \(\cos\theta\) 及 \(\vec{a}\) 在 \(\vec{b}\) 方向上的数量投影分别为（　）
+#### 第 2 题（`17.2-p2` · L2 纯量积模与单位向量 · Paper 1 选择题）
+已知向量 \(\underline{a} = 6\underline{i} - 8\underline{j}\)，则 \(|-\frac{1}{2}\underline{a}|\) 的值及与 \(\underline{a}\) 同向的单位向量 \(\hat{\underline{a}}\) 分别为（　）
 
-- A. \(-\frac{\sqrt{2}}{10}\) 与 \(-\frac{\sqrt{10}}{10}\)
-- B. \(\frac{\sqrt{2}}{10}\) 与 \(\frac{\sqrt{10}}{10}\)
-- C. \(-\frac{\sqrt{2}}{10}\) 与 \(-\frac{\sqrt{5}}{5}\)
-- D. \(-\frac{1}{5}\) 与 \(-\frac{1}{10}\)
+- A. \(-5\) 与 \(\frac{3}{5}\underline{i} - \frac{4}{5}\underline{j}\)
+- B. \(5\) 与 \(\frac{3}{5}\underline{i} - \frac{4}{5}\underline{j}\)
+- C. \(5\) 与 \(\frac{3}{5}\underline{i} + \frac{4}{5}\underline{j}\)
+- D. \(10\) 与 \(\frac{4}{5}\underline{i} - \frac{3}{5}\underline{j}\)
 
-- **正确选项**：A
-- **已知条件**：\(\vec{a} = (1, 2),\ \vec{b} = (-3, 1)\)。
-- **审题线索**：先算 \(\vec{a}\cdot\vec{b}\)、\(|\vec{a}|\) 与 \(|\vec{b}|\)，夹角余弦分母是 \(|\vec{a}||\vec{b}|\)，投影分母是 \(|\vec{b}|\)。
-- **解题策略**：坐标内积公式求夹角与投影。
-- **原理依据**：\(\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|}\)，投影 \(= \frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}\)。
+- **正确选项**：B
+- **已知条件**：\(\underline{a} = (6, -8)^T\)。
+- **审题线索**：模长恒非负（\(|k\underline{a}| = |k||\underline{a}|\)）；同向单位向量为 \(\frac{\underline{a}}{|\underline{a}|}\)。
+- **解题策略**：先求模长 \(|\underline{a}|\)，再分别求 \(|-\frac{1}{2}\underline{a}|\) 与 \(\hat{\underline{a}}\)。
+- **原理依据**：向量的模非负性与同向单位向量公式。
 - **规范解答步骤**：
-  1. \(\vec{a}\cdot\vec{b} = 1(-3) + 2(1) = -1\)。
-  2. \(|\vec{a}| = \sqrt{1^2 + 2^2} = \sqrt{5}\)，\(|\vec{b}| = \sqrt{(-3)^2 + 1^2} = \sqrt{10}\)。
-  3. \(\cos\theta = \frac{-1}{\sqrt{5}\sqrt{10}} = \frac{-1}{5\sqrt{2}} = -\frac{\sqrt{2}}{10}\)。
-  4. 投影 \(= \frac{\vec{a}\cdot\vec{b}}{|\vec{b}|} = \frac{-1}{\sqrt{10}} = -\frac{\sqrt{10}}{10}\)，选 A。
-- **标准答案**：A
+  1. \(|\underline{a}| = \sqrt{6^2 + (-8)^2} = \sqrt{36 + 64} = 10\)。
+  2. \(|-\frac{1}{2}\underline{a}| = \left|-\frac{1}{2}\right| \cdot |\underline{a}| = \frac{1}{2} \times 10 = 5\)（模长不可能为负！）。
+  3. 同向单位向量 \(\hat{\underline{a}} = \frac{6\underline{i} - 8\underline{j}}{10} = \frac{3}{5}\underline{i} - \frac{4}{5}\underline{j}\)，选 B。
+- **标准答案**：B
 - **采分点参考**：
-  - 算出内积 \(-1\) 与两模长（1分）
-  - 正确有理化选 A（1分）
-- **验算校核**：内积为负说明夹角为钝角，余弦值与数量投影均为负数。
-- **失分警示**：C 选项把投影分母错当成 \(|\vec{a}| = \sqrt{5}\)。
+  - 正确取绝对值算得模长 5（1分）
+  - 除以模长 10 得单位向量，选 B（1分）
+- **验算校核**：\((\frac{3}{5})^2 + (-\frac{4}{5})^2 = \frac{9+16}{25} = 1\)，且符号与 \((6, -8)\) 一致。
+- **失分警示**：A 选项未对 \(-\frac{1}{2}\) 取绝对值而算出负数模长 \(-5\)，极易踩坑。
 
-#### 第 3 题（`17.2-p3` · L3 组合向量垂直 · Paper 2 基础解答）
-已知 \(\vec{a} = (1, 2)\)，\(\vec{b} = (2, -3)\)，若向量 \(\vec{a} + k\vec{b}\) 与 \(2\vec{a} - \vec{b}\) 互相垂直，求实数 \(k\) 的值。
+#### 第 3 题（`17.2-p3` · L3 线性组合平行求参 · Paper 2 基础解答）
+已知向量 \(\underline{a} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}\)，\(\underline{b} = \begin{pmatrix} -2 \\ 3 \end{pmatrix}\)。若向量 \(\underline{a} + k\underline{b}\) 与向量 \(2\underline{a} - \underline{b}\) 平行，求实数 \(k\) 的值。
 
-- **已知条件**：\(\vec{a} = (1, 2),\ \vec{b} = (2, -3)\)，\((\vec{a} + k\vec{b}) \perp (2\vec{a} - \vec{b})\)。
-- **审题线索**：先用坐标分别算出 \(\vec{a} + k\vec{b}\) 与 \(2\vec{a} - \vec{b}\) 的坐标，再令两者的数量积等于 \(0\)。
-- **解题策略**：坐标线性组合 + 点积为零。
-- **原理依据**：\(\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0\)。
+- **已知条件**：\(\underline{a} = (1, 2)^T,\; \underline{b} = (-2, 3)^T\)，\((\underline{a} + k\underline{b}) \parallel (2\underline{a} - \underline{b})\)。
+- **审题线索**：先用列向量分别算出 \(\underline{a} + k\underline{b}\) 与 \(2\underline{a} - \underline{b}\)，再套用坐标平行条件 \(x_1 y_2 - x_2 y_1 = 0\)。
+- **解题策略**：坐标线性组合 + 交叉相乘为零。
+- **原理依据**：坐标向量平行充要条件。
 - **规范解答步骤**：
-  1. 计算两向量坐标：\(\vec{a} + k\vec{b} = (1 + 2k,\ 2 - 3k)\)；\(2\vec{a} - \vec{b} = (2 - 2,\ 4 - (-3)) = (0, 7)\)。
-  2. 因为两向量垂直，所以 \((\vec{a} + k\vec{b}) \cdot (2\vec{a} - \vec{b}) = 0\)。
-  3. 代入点积：\((1 + 2k)(0) + (2 - 3k)(7) = 0 \implies 7(2 - 3k) = 0 \implies k = \frac{2}{3}\)。
-- **标准答案**：\(k = \frac{2}{3}\)。
+  1. 计算两向量坐标：\(\underline{a} + k\underline{b} = \begin{pmatrix} 1 - 2k \\ 2 + 3k \end{pmatrix}\)；\(2\underline{a} - \underline{b} = \begin{pmatrix} 2 - (-2) \\ 4 - 3 \end{pmatrix} = \begin{pmatrix} 4 \\ 1 \end{pmatrix}\)。
+  2. 因为两向量平行，所以 \((1 - 2k)(1) - (2 + 3k)(4) = 0\)。
+  3. 展开求解：\(1 - 2k - 8 - 12k = 0 \implies -14k - 7 = 0 \implies k = -\frac{1}{2}\)。
+- **标准答案**：\(k = -\frac{1}{2}\)。
 - **采分点参考**：
-  - 正确写出 \(\vec{a}+k\vec{b}\) 与 \(2\vec{a}-\vec{b}\) 坐标（2分）
-  - 令内积为零解得 \(k = \frac{2}{3}\)（1分）
-- **验算校核**：当 \(k = \frac{2}{3}\) 时，\(\vec{a} + k\vec{b} = (\frac{7}{3}, 0)\) 沿 \(x\) 轴，而 \(2\vec{a} - \vec{b} = (0, 7)\) 沿 \(y\) 轴，确垂直。
-- **失分警示**：算 \(2\vec{a} - \vec{b}\) 的纵坐标时注意 \(4 - (-3) = 7\)，勿漏负负得正。
+  - 正确写出 \(\underline{a}+k\underline{b}\) 与 \(2\underline{a}-\underline{b}\) 坐标（2分）
+  - 套平行条件解得 \(k = -\frac{1}{2}\)（1分）
+- **验算校核**：当 \(k = -\frac{1}{2}\) 时，\(\underline{a} + k\underline{b} = \begin{pmatrix} 2 \\ 1/2 \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 4 \\ 1 \end{pmatrix}\)，确实平行！
+- **失分警示**：算 \(2\underline{a} - \underline{b}\) 的横分量时注意 \(2 - (-2) = 4\)，勿漏负负得正。
 
-#### 第 4 题（`17.2-p4` · L4 锐角防同向陷阱 · Paper 2 综合防坑）
-已知向量 \(\vec{a} = (2, 1)\)，\(\vec{b} = (m, 3)\)，若 \(\vec{a}\) 与 \(\vec{b}\) 的夹角为锐角，求实数 \(m\) 的取值范围。
+#### 第 4 题（`17.2-p4` · L4 坐标基底系数求解 · Paper 2 综合求解）
+已知 \(\underline{p} = \begin{pmatrix} 2 \\ -1 \end{pmatrix}\)，\(\underline{q} = \begin{pmatrix} 1 \\ 3 \end{pmatrix}\)，\(\underline{r} = \begin{pmatrix} -4 \\ 9 \end{pmatrix}\)。(a) 验证 \(\underline{p}\) 与 \(\underline{q}\) 不平行；(b) 将 \(\underline{r}\) 表示为 \(m\underline{p} + n\underline{q}\) 的形式（求实数 \(m, n\)）；(c) 若向量 \(t\underline{p} + \underline{q}\) 的模长为 \(\sqrt{29}\)，求实数 \(t\) 的所有可能值。
 
-- **已知条件**：\(\vec{a} = (2, 1),\ \vec{b} = (m, 3)\)，夹角 \(\theta\) 为锐角（\(0^\circ < \theta < 90^\circ\)）。
-- **审题线索**：夹角为锐角包含两层要求：① \(\vec{a}\cdot\vec{b} > 0\)；② 必须排除 \(\vec{a}\) 与 \(\vec{b}\) 同向共线（\(\theta = 0^\circ\)）的情形！
-- **解题策略**：内积大于零 + 剔除共线增根。
-- **原理依据**：锐角条件 \(0 < \cos\theta < 1\)。
+- **已知条件**：三个二维列向量 \(\underline{p},\; \underline{q},\; \underline{r}\)。
+- **审题线索**：(a) 检查 \(2(3) - (-1)(1) \ne 0\)；(b) 列二元一次方程组；(c) 写出列向量后令平方和等于 \(29\)。
+- **解题策略**：平行交叉判据 + 基底分解方程组 + 模长平方方程。
+- **原理依据**：不平行基底唯一分解与坐标模长公式。
 - **规范解答步骤**：
-  1. 由夹角 \(\theta \in (0^\circ, 90^\circ)\) 知 \(\cos\theta > 0\)，故 \(\vec{a}\cdot\vec{b} > 0\)。
-  2. 代入坐标：\(2m + 1(3) > 0 \implies m > -\frac{3}{2}\)。
-  3. 检查是否可能同向共线（\(\theta = 0^\circ\)）：若 \(\vec{a} \parallel \vec{b}\)，则 \(2(3) - 1(m) = 0 \implies m = 6\)。此时 \(\vec{b} = (6, 3) = 3\vec{a}\)，夹角为 \(0^\circ\) 而非锐角，必须剔除！
-  4. 综上，\(m > -\frac{3}{2}\) 且 \(m \ne 6\)。
-- **标准答案**：\(m > -\frac{3}{2}\) 且 \(m \ne 6\)（即 \((-\frac{3}{2}, 6) \cup (6, +\infty)\)）。
+  1. 解 (a)：因 \(2(3) - (-1)(1) = 7 \ne 0\)，故 \(\underline{p}\) 与 \(\underline{q}\) 不平行。
+  2. 解 (b)：由 \(\underline{r} = m\underline{p} + n\underline{q}\) 得 \(\begin{pmatrix} -4 \\ 9 \end{pmatrix} = \begin{pmatrix} 2m + n \\ -m + 3n \end{pmatrix}\)。
+  3. 列方程组 \(\begin{cases} 2m + n = -4 \\ -m + 3n = 9 \end{cases}\)：第二式乘 2 加第一式得 \(7n = 14 \implies n = 2\)，回代得 \(m = -3\)。故 \(\underline{r} = -3\underline{p} + 2\underline{q}\)。
+  4. 解 (c)：\(t\underline{p} + \underline{q} = \begin{pmatrix} 2t + 1 \\ -t + 3 \end{pmatrix}\)，由模长为 \(\sqrt{29}\) 得 \((2t + 1)^2 + (3 - t)^2 = 29\)。
+  5. 展开化简：\(4t^2 + 4t + 1 + 9 - 6t + t^2 = 29 \implies 5t^2 - 2t - 19 = 0\)，由求根公式得 \(t = \frac{2 \pm \sqrt{4 + 380}}{10} = \frac{1 \pm 4\sqrt{6}}{5}\)。
+- **标准答案**：(a) \(2(3)-(-1)(1)=7 \ne 0\)，不平行；(b) \(m = -3,\; n = 2\)（\(\underline{r} = -3\underline{p} + 2\underline{q}\)）；(c) \(t = \frac{1 \pm 4\sqrt{6}}{5}\)。
 - **采分点参考**：
-  - 列 \(\vec{a}\cdot\vec{b} > 0\) 解得 \(m > -\frac{3}{2}\)（1分）
-  - 检查并剔除同向共线解 \(m = 6\)（2分）
-- **验算校核**：当 \(m = 6\) 时，\(\cos\theta = \frac{12 + 3}{\sqrt{5}\sqrt{45}} = \frac{15}{15} = 1 \implies \theta = 0^\circ\)，确非锐角。
-- **失分警示**：直接答 \(m > -\frac{3}{2}\) 是全国考卷高频掉坑点，同理若题问“钝角”须在 \(\vec{a}\cdot\vec{b} < 0\) 中剔除反向共线。
+  - (a) 算得交叉差非零证不平行（1分）
+  - (b) 解得 \(m = -3,\; n = 2\)（2分）
+  - (c) 列模长平方方程并解得两根（2分）
+- **验算校核**：检验 (b)：\(-3(2, -1)^T + 2(1, 3)^T = (-6+2, 3+6)^T = (-4, 9)^T = \underline{r}\)；检验 (c) 判别式 \(1 + 95 = 96 = 16 \times 6\)，根式正确。
+- **失分警示**：在 (c) 中解一元二次方程时记得有两个实根，不要漏掉负号根。
 
 ### 07 考前 60 秒速记
-- \(\overrightarrow{AB} = (x_2-x_1, y_2-y_1)\)；平行 \(x_1 y_2 - x_2 y_1 = 0\)；垂直 \(x_1 x_2 + y_1 y_2 = 0\)。
-- 数量积 \(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta = x_1 x_2 + y_1 y_2\)；\(\vec{a}\) 在 \(\vec{b}\) 上投影 \(= \frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}\)。
-- 夹角为锐角：\(\vec{a}\cdot\vec{b} > 0\) 且剔除同向共线；求模长和差一律先平方。
+- \(\overrightarrow{PQ} = \begin{pmatrix} x_2-x_1 \\ y_2-y_1 \end{pmatrix}\)；模长 \(|\underline{a}| = \sqrt{x^2+y^2}\)，且 \(|k\underline{a}| = |k||\underline{a}|\)。
+- 同向单位向量 \(\hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|}\)；坐标平行 \(\iff x_1 y_2 - x_2 y_1 = 0\)（或 \(\frac{x_1}{x_2} = \frac{y_1}{y_2}\)）。
+- 高二上第 17 章仅含坐标线性运算、模与平行判别；数量积与垂直判别留待高三下册。
 
 ### 08 本节通关自检与教材知识库溯源
 #### 本节通关快测
-已知 \(\vec{a} = (3, -1)\)，\(\vec{b} = (1, 2)\)，求 \((\vec{a} + \vec{b}) \cdot (\vec{a} - 2\vec{b})\) 的值。
+已知 \(\underline{a} = \begin{pmatrix} 3 \\ -1 \end{pmatrix}\)，\(\underline{b} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}\)，求向量 \(\underline{a} + 2\underline{b}\) 的坐标及其模长。
 
 - **规范解答步骤**：
-  1. \(\vec{a} + \vec{b} = (3 + 1,\ -1 + 2) = (4, 1)\)。
-  2. \(\vec{a} - 2\vec{b} = (3 - 2,\ -1 - 4) = (1, -5)\)。
-  3. 数量积 \(= 4(1) + 1(-5) = 4 - 5 = -1\)。
-- **标准答案**：\(-1\)。
+  1. \(\underline{a} + 2\underline{b} = \begin{pmatrix} 3 + 2(1) \\ -1 + 2(2) \end{pmatrix} = \begin{pmatrix} 5 \\ 3 \end{pmatrix}\)。
+  2. 模长 \(|\underline{a} + 2\underline{b}| = \sqrt{5^2 + 3^2} = \sqrt{34}\)。
+- **标准答案**：坐标为 \(\begin{pmatrix} 5 \\ 3 \end{pmatrix}\)，模长为 \(\sqrt{34}\)。
 - **采分点参考**：
-  - 算得两向量坐标 \((4, 1)\) 与 \((1, -5)\)（1分）
-  - 内积算得 \(-1\)（1分）
+  - 算得坐标 \((5, 3)^T\)（1分）
+  - 算得模长 \(\sqrt{34}\)（1分）
 
 #### 关联教材知识库条目
-- **[高数二 高二上 第17.2节] 平面向量的直角坐标表示与数量积（内积）**（公式 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
-  - 核心内容：利用正交单位基向量 i, j 将平面向量坐标化为 (x, y) = xi + yj；数量积（内积）兼具几何夹角与代数坐标双表达，是判定垂直与求夹角的核心工具。
+- **[高数二 高二上 P101–109] 平面向量的直角坐标表示、单位向量与平行判定（17.2）**（公式 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
+  - 核心内容：利用正交单位基向量 i, j 将平面向量表示为 xi + yj 或列向量 (x, y)^T；掌握模长、单位向量与坐标平行条件（注：课本第 17 章未引入数量积/内积、夹角与投影，属高三内容）。
   $$
-  \vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta = x_1 x_2 + y_1 y_2, \qquad \cos\theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|}
+  \underline{a} = x\underline{i} + y\underline{j} = \begin{pmatrix} x \\ y \end{pmatrix}, \qquad |\underline{a}| = \sqrt{x^2 + y^2}, \qquad \hat{\underline{a}} = \frac{\underline{a}}{|\underline{a}|}, \qquad \underline{a} \parallel \underline{b} \iff x_1 y_2 - x_2 y_1 = 0
   $$
-  - 要点：两点向量坐标：若 A(x₁, y₁), B(x₂, y₂)，则 AB = (x₂ - x₁, y₂ - y₁)（终点减起点），模长 |AB| = √[(x₂-x₁)² + (y₂-y₁)²]
-  - 要点：平行与垂直坐标判定（记牢勿混）：a ∥ b ⇔ x₁y₂ - x₂y₁ = 0；a ⊥ b ⇔ x₁x₂ + y₁y₂ = 0
-  - 要点：数量积运算律：a · a = |a|²；|a ± b|² = |a|² ± 2(a · b) + |b|²（求模长和差必先平方）
-  - 要点：投影公式：a 在 b 方向上的数量投影为 |a|cosθ = (a · b) / |b|
-  - 标签：向量坐标、数量积、夹角公式、平行与垂直判定
+  - 要点：两点向量坐标：若 A(x₁, y₁), B(x₂, y₂)，则 AB = OB - OA = (x₂ - x₁)i + (y₂ - y₁)j，模长 |AB| = √[(x₂-x₁)² + (y₂-y₁)²]。
+  - 要点：单位向量：与非零向量 a 同向的单位向量为 a / |a|；反向单位向量为 -a / |a|。
+  - 要点：平行坐标判定：a ∥ b <=> b = ka <=> x₁y₂ - x₂y₁ = 0（交叉相乘相等，若分量非零即 x₁/x₂ = y₁/y₂）。
+  - 要点：课本界限提示：高二上第 17 章仅涵盖坐标线性运算、模、单位向量与平行判定，数量积 a·b 与两向量夹角属于高三课程。
+  - 标签：向量坐标、基向量、单位向量、平行判定
 
 ---
-## 17.3 平面向量的简单应用（高二上 第17.3节）
+## 17.3 平面向量的简单应用（高二上 P109–P117（总复习题17 P118–P120））
 
 ### 01 考纲与教材锚点
-- **教材页码**：高二上 第17.3节
-- **考纲条目**：向量法证明平面几何性质（平行、垂直、中位线、圆周角）、力学/速度正交合成与恒力做功
+- **教材页码**：高二上 P109–P117（总复习题17 P118–P120）
+- **考纲条目**：向量分点公式（P111）、三点共线证明（P113）、交点线段比“双表示对比系数法”（例题 14）及物理力/速度合成
 - **适用大考**：上半年期末考 (sem1_final)、校内预试 (pre_exam)、毕业考 (sem2_final)、UEC 统考 (uec)
-- **考频权重**：几何证明与跨学科物理建模双线考法（基底证垂直/平行 + 建系最值 + 渡河/合力做功）
-- **核心术语**：向量几何证明 · 建系法 · 正交分解 · 合力 · 恒力做功
+- **考频权重**：🔥 Paper 2 必考大题重点（分点公式、三点共线与交点线段比年年高频）
+- **核心术语**：向量分点公式 · 三点共线证明 · 基底唯一分解 · 双表示对比系数法 · 矢量合成
 - **前置基础**：
-  - 熟练掌握 17.1 基底表达与 17.2 坐标数量积计算
-  - 了解物理中力、速度合成及功的定义
+  - 熟练掌握 17.1 向量加减、纯量积与平行充要条件
+  - 掌握 17.2 直角坐标系列向量运算
 - **学习目标**：
-  - 掌握向量法解决几何问题的“四步曲”，灵活选择基底法或坐标建系法证明线段平行、垂直与求夹角
-  - 警惕几何向量共起点读取夹角陷阱（如 \(\overrightarrow{AB} \cdot \overrightarrow{BC}\) 对应角 \(B\) 的外角）
-  - 运用向量正交分解求解多个共点力的合力大小与方向，并利用 \(W = \vec{F} \cdot \vec{s}\) 计算恒力所做的功
+  - 熟练使用课本 17.3 向量分点公式 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\) 处理内分点、中点与外分点问题
+  - 按课本《补充资料》（P113）规范证明三点共线（证两向量平行且有公共点）
+  - 熟练运用课本例题 14（P114）“双表示对比系数法”求图形交点线段比，并会进行力/速度矢量合成
 
 ### 02 核心概念、实验与对照表
-#### [核心定义] 向量法解决平面几何问题的“四步曲”与双路线选择（高二上 第17.3节）
-向量法处理几何问题遵循四步曲：① 几何问题向量化（选不共线基底或建直角坐标系）；② 用已知向量表达目标线段或角；③ 进行向量加法、数乘与数量积运算；④ 将代数结果回译为几何结论（长度、夹角、平行、垂直）。
+#### [核心定义] 向量分点公式（P111）与几何中点/平行证明（高二上 P109–P112）
+课本在 17.3 节正式给出**向量分点公式（P111）**：若点 \(P\) 在线段 \(AB\) 上且 \(AP : PB = m : n\)（内分），则对任意参考原点 \(O\) 均有 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\)（注意交叉相乘：远端比率 \(m\) 乘 \(\overrightarrow{OB}\)，近端比率 \(n\) 乘 \(\overrightarrow{OA}\)）。当 \(m = n = 1\) 时即中点公式 \(\overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})\)。
 
-双路线选择策略：对于一般三角形或任意四边形的纯粹性质证明（如中位线定理、直径圆周角为直角），选基底法最为简洁；对于含直角的矩形、正方形、直角三角形中涉及具体线段动点最值或夹角计算，直接建直角坐标系转化为坐标运算最稳妥。
+利用向量证明平面几何平行与等长关系（如三角形中位线、中点四边形）：选取两条不平行边为基底 \(\underline{a}, \underline{b}\)，用加减法与分点公式表示目标线段向量，证明 \(\overrightarrow{EF} = k\overrightarrow{GH}\)（且不重合）即可得 \(EF \parallel GH\) 且 \(EF = |k|GH\)。
 
-> **核心提炼**：见“任意图形证性质”用基底法；见“直角图形算数值/最值”果断建坐标系！
+> **核心提炼**：分点公式 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB}+n\overrightarrow{OA}}{m+n}\) 记住“交叉乘”，证平行只需证 \(\overrightarrow{EF} = k\overrightarrow{GH}\)！
 
-#### [微观本质] 几何夹角防错与物理力/速度合成、恒力做功建模（高二上 第17.3节）
-几何读角铁律：在 \(\triangle ABC\) 中计算 \(\overrightarrow{AB} \cdot \overrightarrow{BC}\) 时，两向量并不是共起点，必须平移使起点重合后才能读角，此时夹角是内角 \(B\) 的外角 \(180^\circ - B\)！因此 \(\overrightarrow{AB} \cdot \overrightarrow{BC} = -|\overrightarrow{AB}||\overrightarrow{BC}|\cos B\)。
+#### [微观本质] 三点共线证明（P113）、交点线段比（例题 14）与矢量合成（高二上 P113–P117）
+三点共线标准证法（P113《补充资料》）：欲证 \(P, Q, R\) 三点共线，只需先求出 \(\overrightarrow{PQ}, \overrightarrow{QR}, \overrightarrow{PR}\) 中的任意两个向量，证明它们互相平行（如 \(\overrightarrow{PQ} = k\overrightarrow{QR}\)）且**具有公共点**即可。
 
-物理建模：多个力（或速度）同时作用时，合力 \(\vec{F}_{\text{net}} = \sum \vec{F}_i\) 可利用正交分解分别计算水平分量 \(\sum F_i\cos\alpha_i\) 与竖直分量 \(\sum F_i\sin\alpha_i\)（其中 \(\alpha_i\) 为与 \(+x\) 轴正方向的夹角），再求模长与方向角；恒力 \(\vec{F}\) 在位移 \(\vec{s}\) 上做的功为标量 \(W = \vec{F}\cdot\vec{s} = |\vec{F}||\vec{s}|\cos\theta\)。
+交点线段比大招——“双表示对比系数法”（课本例题 14 P114，总复习题 17 第 8–9 题 P119）：求两条线段交点 \(K\) 的分比 \(m, n\) 时，用**两条不同途径**（分别沿两直线引入参数）表示同一交点向量 \(\overrightarrow{OK}\)，再借助不平行基向量 \(\underline{a}, \underline{b}\) 对应系数相等列出联立方程组解出 \(m, n\)。
 
-> **核心提炼**：三角形内积先查起点！首尾相接的两边（如 \(\overrightarrow{AB}\) 与 \(\overrightarrow{BC}\)）点乘会多出一个负号！
+物理简单应用：多个共点力（或水流与船速）同时作用时，合矢量等于各分向量的矢量和 \(\underline{v}_{\text{net}} = \underline{v}_1 + \underline{v}_2\)，可用平行四边形法则或直角坐标正交相加求出合矢量大小与方向角（高二上不含做功点积）。
 
-#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.3）（高二上 第17.3节）
-把几何证明或物理建模题干特征直接翻译为向量运算：
+> **核心提炼**：课本例题 14 核心套路：同一交点 \(\overrightarrow{OK}\) 用两路表出，对照不平行基底 \(\underline{a}, \underline{b}\) 系数秒解比值！
+
+#### [对比速览] 题目特征 → 第一步动作触发器速查表（17.3）（高二上 P109–P117）
+把几何证明或物理合成题干特征直接翻译为向量运算：
 
 | 题目核心特征 | 第一步标准动作 | 常见陷阱 |
 | --- | --- | --- |
-| 证明两线段平行且成比例（如中位线、梯形） | 选两不共线边为基底，算目标向量证 \(\overrightarrow{EF} = k\overrightarrow{GH}\) | 未说明两直线不重合就直接下结论平行 |
-| 证明两条线段互相垂直（如直径圆周角、菱形对角线） | 选基底展开内积 \(\overrightarrow{PA}\cdot\overrightarrow{PB}\)，化简证其等于 \(0\) | 忘记利用已知条件中相等模长（如 \(\|\vec{a}\| = \|\vec{b}\|\)）化简平方差 |
-| 正方形/矩形内含动点的数量积或夹角计算 | 以直角顶点为原点建直角坐标系，设动点坐标 \((t, c)\) | 坐标轴方向选反或动点参数范围未标明 |
-| 多力平衡/合力或河船渡河速度合成 | 将各矢量投影到 \(x\) 轴与 \(y\) 轴正交相加，再算合力模与方向角 | 把与 \(y\) 轴的夹角误代进 \(\cos\alpha\) 当成 \(x\) 分量 |
+| 已知 \(AP : PB = m : n\) 求 \(\overrightarrow{OP}\) | 套分点公式 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\) | 给 \(AP : AB\) 未先减出 \(PB\)，或交叉权重乘反 |
+| 证明 \(P, Q, R\) 三点共线 | 算出 \(\overrightarrow{PQ}\) 与 \(\overrightarrow{QR}\)，证 \(\overrightarrow{PQ} = k\overrightarrow{QR}\) 并写明有公共点 \(Q\) | 只写平行不提“公共点”，逻辑不严密 |
+| 三角形内两条线段相交于 \(K\)，求线段比 | 设两段分比参数，用两条路径写出 \(\overrightarrow{OK}\)，按基底 \(\underline{a}, \underline{b}\) 对比系数 | 未说明“\(\underline{a}, \underline{b}\) 不平行”就直接令系数相等 |
+| 河船渡河或两力合成求合速度/合力 | 画正交或平行四边形示意图，先相加向量再算模长与正切角 | 把正北与正东的夹角正切分子分母写反 |
 
-> **核心提炼**：正方形或矩形题不要硬凑几何辅助线，30 秒建系写坐标，内积和最值直接化为一次函数！
+> **核心提炼**：看见“三角形内部两条分线交于一点求比值”，条件反射写下“沿路径一表示 \(\overrightarrow{OK}\)，沿路径二表示 \(\overrightarrow{OK}\)”！
 
 ### 03 图表说明与必背公式卡
 #### 必背公式与方程式
-##### 平面几何性质的向量判定表达式（高二上 第17.3节）
+##### 向量分点公式与中点公式（课本 P111）（高二上 P111）
 
 $$
-\overrightarrow{AB} = \lambda\overrightarrow{CD}\ (\lambda \ne 0) \implies AB \parallel CD \text{ or collinear}, \qquad \overrightarrow{AB} \cdot \overrightarrow{CD} = 0 \iff AB \perp CD
+\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}, \qquad \overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})
 $$
 
-- **文字表述**：两非零向量满足数乘倍数则所在直线平行或共线；两非零向量内积为零等价于对应线段互相垂直。
-- **适用条件与单位**：证明两直线平行时需额外确认两向量所在直线无公共点（不重合）。
-- **考场提醒**：求线段长优先用 |AB|² = AB·AB 展开运算。
+- **文字表述**：当 P 内分线段 AB 成 AP : PB = m : n 时，OP = (m·OB + n·OA)/(m+n)；中点即 m = n = 1 的特例。
+- **适用条件与单位**：O 为任意参考点，内分点 m, n > 0（若为外分点则利用外分比转化为线段向量加减）。
+- **考场提醒**：口诀：“交叉相乘除以比例和”。
 
-##### 物理共点力正交合成与恒力做功公式（高二上 第17.3节）
+##### 三点共线与基底唯一分解系数对比公式（高二上 P113–P115）
 
 $$
-\vec{F}_{\text{net}} = \left(\sum F_i \cos\alpha_i,\; \sum F_i \sin\alpha_i\right), \qquad W = \vec{F} \cdot \vec{s} = |\vec{F}||\vec{s}|\cos\theta
+\overrightarrow{PQ} = k\overrightarrow{QR}\ (k \ne 0) \implies P, Q, R\text{ collinear}; \qquad \alpha\underline{a} + \beta\underline{b} = \alpha'\underline{a} + \beta'\underline{b} \implies \alpha = \alpha',\; \beta = \beta'
 $$
 
-- **文字表述**：合力坐标等于各分力在 x, y 轴正交投影之和；恒力做功等于力向量与位移向量的数量积。
-- **适用条件与单位**：αi 为各分力与 +x 轴正方向的逆时针夹角；θ 为力与位移同起点后的夹角。
-- **考场提醒**：功 W 是标量：锐角做正功，直角不做功（W=0），钝角做负功。
+- **文字表述**：有公共点且互相平行的两向量必共线；用同一组不平行基向量表示同一向量时，对应系数必定唯一相等。
+- **适用条件与单位**：系数对比要求基向量 a 与 b 均非零且互不平行。
+- **考场提醒**：此即课本例题 14（P114）求交点线段比与总复习题 17 第 8–9 题（P119）的核心原理。
 
 ### 04 高频陷阱与避坑辨析
-#### 误区一：在 \(\triangle ABC\) 中直接拿内角 \(B\) 算 \(\overrightarrow{AB} \cdot \overrightarrow{BC}\)
-- **典型错解**：看到 \(\overrightarrow{AB} \cdot \overrightarrow{BC} > 0\)，误以为 \(|\overrightarrow{AB}||\overrightarrow{BC}|\cos B > 0\)，推出 \(\angle B\) 是锐角！
-- **病因诊断**：\(\overrightarrow{AB}\) 指向 \(B\)，而 \(\overrightarrow{BC}\) 从 \(B\) 出发，两者不是同一起点！把 \(\overrightarrow{AB}\) 平移后与 \(\overrightarrow{BC}\) 的夹角是 \(180^\circ - B\)（外角），所以 \(\overrightarrow{AB} \cdot \overrightarrow{BC} = -|\overrightarrow{AB}||\overrightarrow{BC}|\cos B > 0 \implies \cos B < 0\)，\(\angle B\) 其实是钝角！
-- **正解规范**：先改写成同起点 \((-\overrightarrow{BA}) \cdot \overrightarrow{BC} > 0\)，得 \(\cos B < 0\)，故 \(\triangle ABC\) 必为钝角三角形。
-- **自检口诀**：凡是字母“首尾相接”的内积（如 \(\overrightarrow{AB}\cdot\overrightarrow{BC}\)），先把前一个向量颠倒成同起点（加负号）再看角！
+#### 误区一：证明三点共线时漏写“公共点”，或基底未验“不平行”直接比系数
+- **典型错解**：只算出 \(\overrightarrow{PQ} = 2\overrightarrow{RS}\) 就说共线；或未写“\(\underline{a}, \underline{b}\) 不平行”直接由 \(x\underline{a} + y\underline{b} = 3\underline{a} + 2\underline{b}\) 写 \(x=3, y=2\)。
+- **病因诊断**：\(\overrightarrow{PQ} = 2\overrightarrow{RS}\) 没有公共点时两线段可能只是互相平行（如梯形上下底），绝不共线！此外只有当基向量不平行时分解才唯一。
+- **正解规范**：证共线务必选取共点向量（如 \(\overrightarrow{PQ}\) 与 \(\overrightarrow{QR}\)）并注明“有公共点 \(Q\)”；对比系数前固定写一句“因为 \(\underline{a}, \underline{b}\) 不平行”。
+- **自检口诀**：写完共线证明后自查两词：“成倍数”+“公共点”！
 
-#### 误区二：物理正交分解把与 \(y\) 轴的夹角直接套 \(\cos\alpha\)
-- **典型错解**：看到某力大小为 \(10\) N 且方向为“北偏东 \(30^\circ\)”，直接把 \(x\) 分量写成 \(10\cos 30^\circ\)。
-- **病因诊断**：“北偏东 \(30^\circ\)”是与正北（\(+y\) 轴）成 \(30^\circ\)，等价于与正东（\(+x\) 轴）成 \(60^\circ\)！\(x\) 分量应该是 \(10\sin 30^\circ = 10\cos 60^\circ = 5\) N。
-- **正解规范**：画十字坐标轴，先统一换算成与 \(+x\) 轴的逆时针夹角 \(\alpha\)，再套 \((F\cos\alpha,\ F\sin\alpha)\)。
-- **自检口诀**：贴近哪条轴，哪条轴的分量就是 \(\cos\)，远离的那条轴才是 \(\sin\)！
+#### 误区二：物理矢量合成把“与正北夹角”和“与正东夹角”正切搞反
+- **典型错解**：船向正北以 \(4\text{ km/h}\) 行驶，水流向正东 \(3\text{ km/h}\)，求航向与正北方向夹角 \(\theta\) 时写成 \(\tan\theta = \frac{4}{3}\)。
+- **病因诊断**：画出直角三角形：正北分量 \(4\) 是 \(\theta\) 的邻边，正东分量 \(3\) 是 \(\theta\) 的对边，故 \(\tan\theta = \frac{\text{对边}}{\text{邻边}} = \frac{3}{4}\)。
+- **正解规范**：每次先画出方向矢量三角形，标明所问角 \(\theta\) 的对边与邻边再写三角比。
+- **自检口诀**：角度靠近哪条轴，那条轴的分量就是邻边（分母）！
 
 ### 05 阶梯典例精讲
-#### 例题 17.5 · 向量法证明：直径所对的圆周角为直角（L2 向量几何证明）
-已知 \(AB\) 是圆 \(O\) 的一条直径，\(P\) 是圆周上任意一点（异于 \(A, B\)）。试用向量法证明：\(PA \perp PB\)。
+#### 例题 17.5 · 利用向量分点公式与“双表示对比系数法”求交点线段比（课本例题 14 型）（L3 双表示求交点比）
+在 \(\triangle OAB\) 中，设 \(\overrightarrow{OA} = \underline{a}\)，\(\overrightarrow{OB} = \underline{b}\)。点 \(M\) 是 \(OA\) 的中点，点 \(N\) 在 \(OB\) 上且 \(ON : NB = 2 : 1\)。线段 \(AN\) 与 \(BM\) 交于点 \(K\)，若 \(\overrightarrow{AK} = h\overrightarrow{AN}\) 且 \(\overrightarrow{BK} = k\overrightarrow{BM}\)，试用双表示对比系数法求 \(h\) 与 \(k\) 的值，并用 \(\underline{a}, \underline{b}\) 表示 \(\overrightarrow{OK}\)。
 
-- **已知条件**：\(O\) 为 \(AB\) 中点，\(|\overrightarrow{OA}| = |\overrightarrow{OB}| = |\overrightarrow{OP}| = R\)，\(P \ne A, B\)。
+- **已知条件**：\(\overrightarrow{OM} = \frac{1}{2}\underline{a},\; \overrightarrow{ON} = \frac{2}{3}\underline{b},\; \overrightarrow{AK} = h\overrightarrow{AN},\; \overrightarrow{BK} = k\overrightarrow{BM}\)。
 - **审题线索**：
-  - 以圆心 \(O\) 为起点，设 \(\overrightarrow{OA} = \vec{r}\)，则 \(\overrightarrow{OB} = -\vec{r}\)，且 \(|\overrightarrow{OP}| = |\vec{r}|\)
-  - 分别表示出 \(\overrightarrow{PA}\) 与 \(\overrightarrow{PB}\)，计算数量积是否为 \(0\)
-- **解题策略**：以圆心 \(O\) 为参照点展开 \(\overrightarrow{PA} \cdot \overrightarrow{PB}\) 并利用半径相等化简。
-- **原理依据**：向量垂直充要条件（内积为零）与平方差运算。
+  - 途径一：\(\overrightarrow{OK} = \overrightarrow{OA} + h\overrightarrow{AN}\)
+  - 途径二：\(\overrightarrow{OK} = \overrightarrow{OB} + k\overrightarrow{BM}\)，再对不平行基底 \(\underline{a}, \underline{b}\) 对比系数
+- **解题策略**：分别沿着“经过 \(A\)”与“经过 \(B\)”两条路径写出 \(\overrightarrow{OK}\)，再比较 \(\underline{a}, \underline{b}\) 系数求解。
+- **原理依据**：向量三角形加法与不平行基底分解唯一性。
 - **规范解答步骤**：
-  1. 设圆半径为 \(R\)，令 \(\overrightarrow{OA} = \vec{r}\)。因 \(AB\) 为直径，\(O\) 是 \(AB\) 中点，故 \(\overrightarrow{OB} = -\vec{r}\)，且 \(|\vec{r}| = |\overrightarrow{OP}| = R\)。
-  2. 用减法表示两弦向量：\(\overrightarrow{PA} = \overrightarrow{OA} - \overrightarrow{OP} = \vec{r} - \overrightarrow{OP}\)，\(\overrightarrow{PB} = \overrightarrow{OB} - \overrightarrow{OP} = -\vec{r} - \overrightarrow{OP}\)。
-  3. 计算数量积：\(\overrightarrow{PA} \cdot \overrightarrow{PB} = (\vec{r} - \overrightarrow{OP}) \cdot (-\vec{r} - \overrightarrow{OP}) = |\overrightarrow{OP}|^2 - |\vec{r}|^2\)。
-  4. 因 \(|\overrightarrow{OP}| = |\vec{r}| = R\)，故 \(\overrightarrow{PA} \cdot \overrightarrow{PB} = R^2 - R^2 = 0\)。
-  5. 又 \(P\) 异于 \(A, B\)，两向量均非零向量，因此 \(PA \perp PB\)（即 \(\angle APB = 90^\circ\)）。
-- **标准答案**：证毕（\(\overrightarrow{PA}\cdot\overrightarrow{PB} = 0 \implies PA \perp PB\)）。
+  1. 依题意 \(\overrightarrow{OM} = \frac{1}{2}\underline{a}\)，\(\overrightarrow{ON} = \frac{2}{3}\underline{b}\)，故 \(\overrightarrow{AN} = \frac{2}{3}\underline{b} - \underline{a}\)，\(\overrightarrow{BM} = \frac{1}{2}\underline{a} - \underline{b}\)。
+  2. 途径一（经由 \(A\)）：\(\overrightarrow{OK} = \overrightarrow{OA} + h\overrightarrow{AN} = \underline{a} + h\left(\frac{2}{3}\underline{b} - \underline{a}\right) = (1 - h)\underline{a} + \frac{2}{3}h\underline{b}\)。
+  3. 途径二（经由 \(B\)）：\(\overrightarrow{OK} = \overrightarrow{OB} + k\overrightarrow{BM} = \underline{b} + k\left(\frac{1}{2}\underline{a} - \underline{b}\right) = \frac{1}{2}k\underline{a} + (1 - k)\underline{b}\)。
+  4. 因 \(\underline{a}, \underline{b}\) 不平行，对比系数得：\(\begin{cases} 1 - h = \frac{1}{2}k \\ \frac{2}{3}h = 1 - k \end{cases}\)。
+  5. 由第一式得 \(k = 2 - 2h\)，代入第二式：\(\frac{2}{3}h = 1 - (2 - 2h) = 2h - 1 \implies \frac{4}{3}h = 1 \implies h = \frac{3}{4}\)，回代得 \(k = \frac{1}{2}\)。
+  6. 代入得 \(\overrightarrow{OK} = \frac{1}{4}\underline{a} + \frac{1}{2}\underline{b}\)。
+- **标准答案**：\(h = \frac{3}{4},\; k = \frac{1}{2}\)；\(\overrightarrow{OK} = \frac{1}{4}\underline{a} + \frac{1}{2}\underline{b}\)。
 - **采分点**：
-  - 设 \(\overrightarrow{OA} = \vec{r},\ \overrightarrow{OB} = -\vec{r}\) 并写出 \(\overrightarrow{PA}, \overrightarrow{PB}\)（2分）
-  - 算得内积为 \(|\overrightarrow{OP}|^2 - |\vec{r}|^2 = 0\) 并下结论 \(PA \perp PB\)（2分）
-- **验算核对**：本证明不依赖直角坐标系，仅用两向量垂直等价于内积为零即可三行完成。
-- **易错提醒**：最后一步别忘说明“因为 \(P\) 异于 \(A, B\)，故 \(\overrightarrow{PA}, \overrightarrow{PB}\) 均非零向量”，推理才严谨。
+  - 正确写出两路径的 \(\overrightarrow{OK}\) 表达式（2分）
+  - 对比系数联立解得 \(h = \frac{3}{4},\; k = \frac{1}{2}\)（2分）
+  - 回代写出 \(\overrightarrow{OK} = \frac{1}{4}\underline{a} + \frac{1}{2}\underline{b}\)（1分）
+- **验算核对**：检查途径二：\(\frac{1}{2}(\frac{1}{2})\underline{a} + (1 - \frac{1}{2})\underline{b} = \frac{1}{4}\underline{a} + \frac{1}{2}\underline{b}\)，完全一致！
+- **易错提醒**：对比系数前必须写出“因 \(\underline{a}, \underline{b}\) 不平行”，且两路径一定要统一换算成从同一原点 \(O\) 出发的向量 \(\overrightarrow{OK}\)。
 
-#### 例题 17.6 · 共点力的正交分解合成与恒力做功（L3 合力与做功）
-在同一平面内，有三个共点力作用于质点 \(O\)：\(\vec{F}_1\) 大小为 \(4\) N（沿 \(+x\) 轴方向，\(0^\circ\)）；\(\vec{F}_2\) 大小为 \(4\) N（与 \(+x\) 轴成 \(60^\circ\) 角）；\(\vec{F}_3\) 大小为 \(4\) N（与 \(+x\) 轴成 \(120^\circ\) 角）。<br>(a) 求合力 \(\vec{F}_{\text{net}}\) 的大小与方向角；<br>(b) 若质点在合力作用下产生位移 \(\vec{s} = (3, \sqrt{3})\) m，求合力所做的功 \(W\)。
+#### 例题 17.6 · 三点共线证明与河船渡河合速度计算（L2 共线与速度合成）
+(a) 已知向量 \(\overrightarrow{PQ} = 2\underline{a} - 3\underline{b}\)，\(\overrightarrow{QR} = -6\underline{a} + 9\underline{b}\)，证明 \(P, Q, R\) 三点共线；<br>(b) 某人以 \(3\text{ m/s}\) 的速度正对北岸游过一条河，若水流向东的速度为 \(4\text{ m/s}\)，求此人实际合速度的大小及方向（与正北方向的夹角，准确至 \(0.1^\circ\)）。
 
-- **已知条件**：\(\vec{F}_1 = (4, 0)\)，\(|\vec{F}_2| = 4\)（\(60^\circ\)），\(|\vec{F}_3| = 4\)（\(120^\circ\)），\(\vec{s} = (3, \sqrt{3})\)。
+- **已知条件**：(a) \(\overrightarrow{PQ},\; \overrightarrow{QR}\)；(b) 北向速度 \(3\text{ m/s}\)，东向水速 \(4\text{ m/s}\)。
 - **审题线索**：
-  - 分别将三个力写成坐标 \((F\cos\alpha, F\sin\alpha)\) 再相加得 \(\vec{F}_{\text{net}}\)
-  - 恒力做功直接用数量积 \(W = \vec{F}_{\text{net}} \cdot \vec{s}\)
-- **解题策略**：正交分解求合力坐标与模长，再用点积算功。
-- **原理依据**：力的矢量合成与恒力做功数量积公式。
+  - (a) 验证 \(\overrightarrow{QR} = k\overrightarrow{PQ}\) 并指出公共点 \(Q\)
+  - (b) 画直角矢量三角形：北分量 \(3\)、东分量 \(4\)
+- **解题策略**：提取公因数证倍数关系；用矢量加法与勾股定理求合速度。
+- **原理依据**：三点共线判定（P113）与速度矢量合成。
 - **规范解答步骤**：
-  1. 解 (a)：写出各分力坐标：
-  2. \(\vec{F}_1 = (4\cos 0^\circ,\ 4\sin 0^\circ) = (4, 0)\)；
-  3. \(\vec{F}_2 = (4\cos 60^\circ,\ 4\sin 60^\circ) = (2, 2\sqrt{3})\)；
-  4. \(\vec{F}_3 = (4\cos 120^\circ,\ 4\sin 120^\circ) = (-2, 2\sqrt{3})\)。
-  5. 合力坐标 \(\vec{F}_{\text{net}} = \vec{F}_1 + \vec{F}_2 + \vec{F}_3 = (4 + 2 - 2,\ 0 + 2\sqrt{3} + 2\sqrt{3}) = (4, 4\sqrt{3})\) N。
-  6. 合力大小 \(|\vec{F}_{\text{net}}| = \sqrt{4^2 + (4\sqrt{3})^2} = \sqrt{16 + 48} = 8\) N；由 \(\tan\alpha = \frac{4\sqrt{3}}{4} = \sqrt{3}\)（在第一象限），方向角为 \(60^\circ\)。
-  7. 解 (b)：合力做功 \(W = \vec{F}_{\text{net}} \cdot \vec{s} = 4(3) + (4\sqrt{3})(\sqrt{3}) = 12 + 12 = 24\) J。
-- **标准答案**：(a) 合力大小为 \(8\) N，方向与 \(+x\) 轴成 \(60^\circ\) 角；(b) 合力做功为 \(24\) J。
+  1. 解 (a)：观察 \(\overrightarrow{QR} = -6\underline{a} + 9\underline{b} = -3(2\underline{a} - 3\underline{b}) = -3\overrightarrow{PQ}\)。
+  2. 因此 \(\overrightarrow{QR} \parallel \overrightarrow{PQ}\)，又因为两向量具有公共点 \(Q\)，故 \(P, Q, R\) 三点共线。
+  3. 解 (b)：设合速度为 \(\underline{v} = \underline{v}_{\text{swim}} + \underline{v}_{\text{water}}\)，大小 \(|\underline{v}| = \sqrt{3^2 + 4^2} = 5\text{ m/s}\)。
+  4. 设合速度与正北方向的夹角为 \(\theta\)，则 \(\tan\theta = \frac{4}{3} \implies \theta \approx 53.1^\circ\)（即北偏东 \(53.1^\circ\)）。
+- **标准答案**：(a) 证毕；(b) 合速度大小为 \(5\text{ m/s}\)，方向为北偏东 \(53.1^\circ\)。
 - **采分点**：
-  - (a) 正确正交分解求和得 \((4, 4\sqrt{3})\) 并算出大小 \(8\) N 与方向 \(60^\circ\)（3分）
-  - (b) 算得功 \(W = 24\) J（1分）
-- **验算核对**：事实上 \(\vec{F}_1\) 与 \(\vec{F}_3\) 夹角 \(120^\circ\) 且模相等，合力恰为沿 \(60^\circ\) 方向的 \(4\) N，与 \(\vec{F}_2\) 同向相加得 \(8\) N！而 \(|\vec{s}| = 2\sqrt{3}\) m（方向角 \(30^\circ\)），夹角 \(30^\circ\)，\(W = 8 \times 2\sqrt{3} \cos 30^\circ = 24\) J，完全吻合。
-- **易错提醒**：\(\cos 120^\circ = -\frac{1}{2}\) 符号不要算正；功的单位是焦耳（J），结果是标量。
+  - (a) 提取 \(-3\) 并写明“有公共点 \(Q\)”证出共线（2分）
+  - (b) 算得合速度 \(5\text{ m/s}\) 与方向北偏东 \(53.1^\circ\)（2分）
+- **验算核对**：(a) 中 \(k = -3\) 说明点 \(Q\) 位于线段 \(PR\) 之外或反向延伸；(b) 中水速 \(4\) 大于游速 \(3\)，偏角必大于 \(45^\circ\)，\(53.1^\circ\) 合理。
+- **易错提醒**：(a) 切勿只写 \(\overrightarrow{QR} = -3\overrightarrow{PQ}\) 就下结论，必补“且有公共点 \(Q\)”。
 
 ### 06 四阶实战练习题组
-#### 第 1 题（`17.3-p1` · L1 三角形内积判形 · Paper 1 选择题）
-在 \(\triangle ABC\) 中，若 \(\overrightarrow{AB} \cdot \overrightarrow{BC} > 0\)，则 \(\triangle ABC\) 一定是（　）
+#### 第 1 题（`17.3-p1` · L1 分点公式套用 · Paper 1 选择题）
+在 \(\triangle OAB\) 中，\(\overrightarrow{OA} = \underline{a}\)，\(\overrightarrow{OB} = \underline{b}\)，点 \(P\) 在线段 \(AB\) 上且 \(AP : PB = 3 : 2\)，则 \(\overrightarrow{OP}\) 等于（　）
 
-- A. 锐角三角形
-- B. 直角三角形
-- C. 钝角三角形
-- D. 等腰三角形
+- A. \(\frac{3}{5}\underline{a} + \frac{2}{5}\underline{b}\)
+- B. \(\frac{2}{5}\underline{a} + \frac{3}{5}\underline{b}\)
+- C. \(\frac{3}{2}\underline{a} + \frac{2}{3}\underline{b}\)
+- D. \(\frac{2}{3}\underline{a} + \frac{1}{3}\underline{b}\)
 
-- **正确选项**：C
-- **已知条件**：\(\triangle ABC\) 中 \(\overrightarrow{AB} \cdot \overrightarrow{BC} > 0\)。
-- **审题线索**：注意 \(\overrightarrow{AB}\) 与 \(\overrightarrow{BC}\) 不是共起点！先把 \(\overrightarrow{AB}\) 写成 \(-\overrightarrow{BA}\) 再读角！
-- **解题策略**：共起点变换读取内角余弦符号。
-- **原理依据**：向量夹角必须共起点读取。
+- **正确选项**：B
+- **已知条件**：\(AP : PB = 3 : 2\)，\(\overrightarrow{OA} = \underline{a},\; \overrightarrow{OB} = \underline{b}\)。
+- **审题线索**：套用课本 17.3 分点公式 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\)（其中 \(m = 3, n = 2\)）。
+- **解题策略**：直接代入向量分点交叉相乘公式。
+- **原理依据**：课本 P111 向量分点公式。
 - **规范解答步骤**：
-  1. 将 \(\overrightarrow{AB}\) 改写为 \(-\overrightarrow{BA}\)，则原不等式等价于 \(-\overrightarrow{BA} \cdot \overrightarrow{BC} > 0\)，即 \(\overrightarrow{BA} \cdot \overrightarrow{BC} < 0\)。
-  2. 因为 \(\overrightarrow{BA}\) 与 \(\overrightarrow{BC}\) 共起点 \(B\)，夹角即为内角 \(B\)，所以 \(|\overrightarrow{BA}||\overrightarrow{BC}|\cos B < 0 \implies \cos B < 0\)。
-  3. 从而 \(90^\circ < B < 180^\circ\)，\(\triangle ABC\) 一定是钝角三角形，选 C。
-- **标准答案**：C
-- **采分点参考**：
-  - 改写为 \(-\overrightarrow{BA}\cdot\overrightarrow{BC} > 0\)（1分）
-  - 推得 \(\cos B < 0\) 选 C（1分）
-- **验算校核**：另法：两向量夹角为 \(180^\circ - B\)，由 \(\cos(180^\circ - B) > 0\) 知外角为锐角，故内角 \(B\) 必为钝角。
-- **失分警示**：A 选项是最经典的未共起点掉坑选项，千万别误选！
+  1. 由分点公式，\(\overrightarrow{OP} = \frac{3\overrightarrow{OB} + 2\overrightarrow{OA}}{3 + 2} = \frac{2}{5}\underline{a} + \frac{3}{5}\underline{b}\)，选 B。
+- **标准答案**：B
+- **采分点参考**：正确交叉相乘套用分点公式，选 B（1分）
+- **验算校核**：点 \(P\) 更靠近 \(B\)，故 \(\underline{b}\) 的系数 \(\frac{3}{5}\) 大于 \(\underline{a}\) 的系数 \(\frac{2}{5}\)。
+- **失分警示**：A 选项把 \(m, n\) 乘反了对象。
 
 #### 第 2 题（`17.3-p2` · L2 河船合速度 · Paper 1 选择题）
-一艘船在静水中的航速为 \(4\) km/h，船头正对正北方向横渡一条水流速度为 \(3\) km/h（向正东）的河流，则船实际航行的合速度大小 \(v\) 及航向与正北方向夹角 \(\theta\) 的正切值分别为（　）
+一艘船在静水中的航速为 \(4\text{ km/h}\)，船头正对正北方向横渡一条水流速度为 \(3\text{ km/h}\)（向正东）的河流，则船实际航行的合速度大小 \(v\) 及航向与正北方向夹角 \(\theta\) 的正切值分别为（　）
 
-- A. \(5\) km/h，\(\tan\theta = \frac{3}{4}\)
-- B. \(5\) km/h，\(\tan\theta = \frac{4}{3}\)
-- C. \(7\) km/h，\(\tan\theta = \frac{3}{4}\)
-- D. \(\sqrt{7}\) km/h，\(\tan\theta = \frac{4}{3}\)
+- A. \(5\text{ km/h}\)，\(\tan\theta = \frac{3}{4}\)
+- B. \(5\text{ km/h}\)，\(\tan\theta = \frac{4}{3}\)
+- C. \(7\text{ km/h}\)，\(\tan\theta = \frac{3}{4}\)
+- D. \(\sqrt{7}\text{ km/h}\)，\(\tan\theta = \frac{4}{3}\)
 
 - **正确选项**：A
-- **已知条件**：\(\vec{v}_{\text{water}} = (3, 0)\)，\(\vec{v}_{\text{boat}} = (0, 4)\)。
-- **审题线索**：以正东为 \(+x\) 轴、正北为 \(+y\) 轴，水速为 \((3, 0)\)，船速为 \((0, 4)\)。
+- **已知条件**：\(\underline{v}_{\text{water}} = (3, 0)^T\)，\(\underline{v}_{\text{boat}} = (0, 4)^T\)。
+- **审题线索**：以正东为 \(+x\) 轴、正北为 \(+y\) 轴，水速为 \((3, 0)^T\)，船速为 \((0, 4)^T\)。
 - **解题策略**：正交速度向量相加。
 - **原理依据**：速度矢量合成法则。
 - **规范解答步骤**：
-  1. 合速度 \(\vec{v} = (3, 0) + (0, 4) = (3, 4)\)。
-  2. 合速度大小 \(|\vec{v}| = \sqrt{3^2 + 4^2} = 5\) km/h。
-  3. 航向与正北（\(+y\) 轴）夹角 \(\theta\) 满足 \(\tan\theta = \frac{\text{East}}{\text{North}} = \frac{3}{4}\)，选 A。
+  1. 合速度 \(\underline{v} = \begin{pmatrix} 3 \\ 0 \end{pmatrix} + \begin{pmatrix} 0 \\ 4 \end{pmatrix} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}\)。
+  2. 合速度大小 \(|\underline{v}| = \sqrt{3^2 + 4^2} = 5\text{ km/h}\)。
+  3. 航向与正北（\(+y\) 轴）夹角 \(\theta\) 满足 \(\tan\theta = \frac{3}{4}\)，选 A。
 - **标准答案**：A
 - **采分点参考**：
-  - 算得合速度大小 \(5\) km/h（1分）
+  - 算得合速度大小 \(5\text{ km/h}\)（1分）
   - 判出与正北夹角正切 \(\frac{3}{4}\)，选 A（1分）
-- **验算校核**：因东向速度 \(3\) 为对边、北向速度 \(4\) 为邻边，故 \(\tan\theta = \frac{3}{4}\)。
+- **验算校核**：东向速度 \(3\) 为对边、北向速度 \(4\) 为邻边，故 \(\tan\theta = \frac{3}{4}\)。
 - **失分警示**：看清题目问的是与“正北方向”还是与“河岸（正东方向）”的夹角，勿选 B。
 
 #### 第 3 题（`17.3-p3` · L3 中点四边形证明 · Paper 2 几何证明）
@@ -733,53 +732,55 @@ $$
 - **验算校核**：此即著名的瓦里尼翁（Varignon）中点平行四边形定理，向量证明只需三行。
 - **失分警示**：注意字母顺序要写成 \(\overrightarrow{EF}\) 与 \(\overrightarrow{HG}\)（同向相等），若写成 \(\overrightarrow{GH}\) 则差一个负号。
 
-#### 第 4 题（`17.3-p4` · L4 建系法求内积最值 · Paper 2 压轴综合）
-已知正方形 \(ABCD\) 的边长为 \(2\)，点 \(E\) 是边 \(BC\) 的中点，点 \(F\) 是边 \(CD\) 上的动点（含端点）。<br>(a) 以 \(A\) 为原点、边 \(AB\) 为 \(x\) 轴正方向、边 \(AD\) 为 \(y\) 轴正方向建立直角坐标系，求 \(\overrightarrow{AE} \cdot \overrightarrow{AF}\) 的最小值与最大值；<br>(b) 当 \(F\) 恰好是 \(CD\) 的中点时，求 \(\cos(\angle EAF)\) 的值。
+#### 第 4 题（`17.3-p4` · L4 交点比与分点综合 · Paper 2 压轴综合）
+在 \(\triangle OAB\) 中，\(\overrightarrow{OA} = \underline{a}\)，\(\overrightarrow{OB} = \underline{b}\)。点 \(C\) 是 \(OA\) 上靠近 \(A\) 的三等分点（即 \(OC = \frac{2}{3}OA\)），点 \(D\) 为 \(OB\) 的中点，线段 \(AD\) 与 \(BC\) 相交于点 \(P\)。<br>(a) 用 \(\underline{a}, \underline{b}\) 表示向量 \(\overrightarrow{OP}\)；<br>(b) 求比值 \(BP : PC\) 与 \(AP : PD\)。
 
-- **已知条件**：正方形边长 \(2\)，\(A(0,0), B(2,0), C(2,2), D(0,2)\)，\(E(2,1)\)，\(F(t,2)\ (0 \le t \le 2)\)。
-- **审题线索**：(a) 写出各顶点坐标，设动点 \(F(t, 2)\)（其中 \(0 \le t \le 2\)），直接算数量积成一次函数；(b) 令 \(t = 1\) 代入夹角余弦公式。
-- **解题策略**：直角坐标系建模 + 区间一次函数最值 + 夹角余弦。
-- **原理依据**：正方形建系转化向量坐标运算。
+- **已知条件**：\(\overrightarrow{OC} = \frac{2}{3}\underline{a},\; \overrightarrow{OD} = \frac{1}{2}\underline{b},\; P = AD \cap BC\)。
+- **审题线索**：设 \(\overrightarrow{OP} = \overrightarrow{OA} + s\overrightarrow{AD}\) 与 \(\overrightarrow{OP} = \overrightarrow{OB} + t\overrightarrow{BC}\)，对比不平行基底 \(\underline{a}, \underline{b}\) 的系数求解 \(s\) 与 \(t\)！
+- **解题策略**：双表示对比系数法。
+- **原理依据**：基底唯一性与交点线段比例转换。
 - **规范解答步骤**：
-  1. 解 (a)：由题意得 \(A(0, 0),\ B(2, 0),\ C(2, 2),\ D(0, 2)\)，中点 \(E(2, 1)\)，设动点 \(F(t, 2)\)（\(0 \le t \le 2\)）。
-  2. 向量坐标：\(\overrightarrow{AE} = (2, 1)\)，\(\overrightarrow{AF} = (t, 2)\)。
-  3. 数量积 \(\overrightarrow{AE} \cdot \overrightarrow{AF} = 2t + 1(2) = 2t + 2\)。
-  4. 因为 \(0 \le t \le 2\)，当 \(t = 0\)（\(F\) 在 \(D\) 处）时取最小值 \(2\)；当 \(t = 2\)（\(F\) 在 \(C\) 处）时取最大值 \(6\)。
-  5. 解 (b)：当 \(F\) 为 \(CD\) 中点时，\(t = 1\)，\(\overrightarrow{AF} = (1, 2)\)。此时 \(\overrightarrow{AE}\cdot\overrightarrow{AF} = 2(1) + 2 = 4\)，且 \(|\overrightarrow{AE}| = \sqrt{5},\ |\overrightarrow{AF}| = \sqrt{5}\)。
-  6. 故 \(\cos(\angle EAF) = \frac{4}{\sqrt{5}\sqrt{5}} = \frac{4}{5}\)。
-- **标准答案**：(a) 最小值为 \(2\)，最大值为 \(6\)；(b) \(\cos(\angle EAF) = \frac{4}{5}\)。
+  1. 依题意 \(\overrightarrow{AD} = \frac{1}{2}\underline{b} - \underline{a}\)，\(\overrightarrow{BC} = \frac{2}{3}\underline{a} - \underline{b}\)。
+  2. 设 \(\overrightarrow{AP} = s\overrightarrow{AD}\) 且 \(\overrightarrow{BP} = t\overrightarrow{BC}\)（\(0 < s, t < 1\)）。
+  3. 途径一：\(\overrightarrow{OP} = \underline{a} + s\left(\frac{1}{2}\underline{b} - \underline{a}\right) = (1 - s)\underline{a} + \frac{s}{2}\underline{b}\)。
+  4. 途径二：\(\overrightarrow{OP} = \underline{b} + t\left(\frac{2}{3}\underline{a} - \underline{b}\right) = \frac{2t}{3}\underline{a} + (1 - t)\underline{b}\)。
+  5. 因 \(\underline{a}, \underline{b}\) 不平行，对比系数得 \(\begin{cases} 1 - s = \frac{2t}{3} \\ \frac{s}{2} = 1 - t \end{cases}\)。
+  6. 由第二式 \(s = 2 - 2t\) 代入第一式：\(1 - (2 - 2t) = \frac{2t}{3} \implies 2t - 1 = \frac{2t}{3} \implies \frac{4t}{3} = 1 \implies t = \frac{3}{4}\)，从而 \(s = \frac{1}{2}\)。
+  7. 解 (a)：\(\overrightarrow{OP} = \frac{1}{2}\underline{a} + \frac{1}{4}\underline{b}\)；解 (b)：由 \(t = \frac{3}{4}\) 得 \(BP : PC = 3 : 1\)，由 \(s = \frac{1}{2}\) 得 \(AP : PD = 1 : 1\)。
+- **标准答案**：(a) \(\overrightarrow{OP} = \frac{1}{2}\underline{a} + \frac{1}{4}\underline{b}\)；(b) \(BP : PC = 3 : 1\)，\(AP : PD = 1 : 1\)。
 - **采分点参考**：
-  - (a) 建系写对 \(E(2, 1),\ F(t, 2)\)（\(0 \le t \le 2\)）并得 \(2t + 2\)（2分）
-  - (a) 求得最小值 \(2\) 与最大值 \(6\)（1分）
-  - (b) 算出 \(\cos(\angle EAF) = \frac{4}{5}\)（1分）
-- **验算校核**：在 (b) 中设 \(\angle EAB = \alpha\)，则 \(\tan\alpha = \frac{1}{2}\)，且 \(\angle EAF = 90^\circ - 2\alpha\)，故 \(\cos(\angle EAF) = \sin 2\alpha = \frac{2\tan\alpha}{1+\tan^2\alpha} = \frac{1}{5/4} = \frac{4}{5}\)，完全一致！
-- **失分警示**：建系设动点 \(F(t, 2)\) 时，一定要写清参数范围 \(0 \le t \le 2\)，否则求最值没有依据。
+  - (a) 列出两路径 \(\overrightarrow{OP}\) 表达式并解出 \(s = \frac{1}{2},\; t = \frac{3}{4}\)（3分）
+  - (a) 写出 \(\overrightarrow{OP} = \frac{1}{2}\underline{a} + \frac{1}{4}\underline{b}\)（1分）
+  - (b) 正确转化比例 \(BP:PC = 3:1\) 与 \(AP:PD = 1:1\)（1分）
+- **验算校核**：验证途径一：\((1 - \frac{1}{2})\underline{a} + \frac{1/2}{2}\underline{b} = \frac{1}{2}\underline{a} + \frac{1}{4}\underline{b}\)；用分点公式验 \(BP:PC=3:1\)：\(\frac{3\overrightarrow{OC}+1\overrightarrow{OB}}{4} = \frac{3(\frac{2}{3}\underline{a})+\underline{b}}{4} = \frac{1}{2}\underline{a}+\frac{1}{4}\underline{b}\)，完全吻合！
+- **失分警示**：算完 \(t = \frac{3}{4}\) 后注意 \(BP = \frac{3}{4}BC\)，所以 \(BP : PC = 3 : 1\)（绝不是 \(3 : 4\)）。
 
 ### 07 考前 60 秒速记
-- 几何证明四步曲：选基底或建系 → 向量表示 → 内积/数乘运算 → 回译结论（矩形/正方形首选建系）。
-- 三角形中首尾相接向量的点乘（如 \(\overrightarrow{AB}\cdot\overrightarrow{BC}\)）夹角是外角，算内角前必先改写为共起点！
-- 多力合成先按与 \(+x\) 轴夹角正交分解相加；恒力做功 \(W = \vec{F}\cdot\vec{s}\)（标量）。
+- 向量分点公式（P111）：若 \(AP : PB = m : n\)，则 \(\overrightarrow{OP} = \frac{m\overrightarrow{OB} + n\overrightarrow{OA}}{m + n}\)（交叉相乘）。
+- 三点共线证法（P113）：证 \(\overrightarrow{PQ} = k\overrightarrow{QR}\)（平行）且有公共点 \(Q\)。
+- 交点线段比（例题 14）：用两条不同路径表达 \(\overrightarrow{OK}\)，对不平行基底 \(\underline{a}, \underline{b}\) 对比系数解出比例。
 
 ### 08 本节通关自检与教材知识库溯源
 #### 本节通关快测
-已知在 \(\triangle ABC\) 中，\(\overrightarrow{AB} = (2, 3)\)，\(\overrightarrow{AC} = (4, k)\)，若 \(\angle A = 90^\circ\)，求实数 \(k\) 的值及 \(\triangle ABC\) 的面积。
+已知在 \(\triangle OAB\) 中，\(\overrightarrow{OA} = \underline{a}\)，\(\overrightarrow{OB} = \underline{b}\)，点 \(P\) 在线段 \(AB\) 上且 \(AP : PB = 1 : 3\)。试用 \(\underline{a}, \underline{b}\) 表示 \(\overrightarrow{OP}\)，并判断 \(Q\) 若满足 \(\overrightarrow{OQ} = \frac{3}{2}\underline{a} + \frac{1}{2}\underline{b}\)，则 \(O, P, Q\) 是否共线？
 
 - **规范解答步骤**：
-  1. 因 \(\angle A = 90^\circ\)，故 \(\overrightarrow{AB} \cdot \overrightarrow{AC} = 2(4) + 3k = 0 \implies k = -\frac{8}{3}\)。
-  2. 算两直角边长：\(|\overrightarrow{AB}| = \sqrt{2^2 + 3^2} = \sqrt{13}\)，\(|\overrightarrow{AC}| = \sqrt{4^2 + (-8/3)^2} = \sqrt{\frac{208}{9}} = \frac{4\sqrt{13}}{3}\)。
-  3. 面积 \(= \frac{1}{2}|\overrightarrow{AB}||\overrightarrow{AC}| = \frac{1}{2}(\sqrt{13})\left(\frac{4\sqrt{13}}{3}\right) = \frac{26}{3}\)。
-- **标准答案**：\(k = -\frac{8}{3}\)，面积为 \(\frac{26}{3}\)。
+  1. 由分点公式，\(\overrightarrow{OP} = \frac{1\overrightarrow{OB} + 3\overrightarrow{OA}}{1 + 3} = \frac{3}{4}\underline{a} + \frac{1}{4}\underline{b}\)。
+  2. 观察 \(\overrightarrow{OQ} = \frac{3}{2}\underline{a} + \frac{1}{2}\underline{b} = 2\left(\frac{3}{4}\underline{a} + \frac{1}{4}\underline{b}\right) = 2\overrightarrow{OP}\)。
+  3. 因 \(\overrightarrow{OQ} \parallel \overrightarrow{OP}\) 且有公共点 \(O\)，故 \(O, P, Q\) 三点共线。
+- **标准答案**：\(\overrightarrow{OP} = \frac{3}{4}\underline{a} + \frac{1}{4}\underline{b}\)；\(O, P, Q\) 三点共线。
 - **采分点参考**：
-  - 由 \(\overrightarrow{AB}\cdot\overrightarrow{AC}=0\) 解得 \(k = -\frac{8}{3}\)（1分）
-  - 算出面积 \(\frac{26}{3}\)（1分）
+  - 用分点公式算出 \(\overrightarrow{OP}\)（1分）
+  - 写出 \(\overrightarrow{OQ} = 2\overrightarrow{OP}\) 并说明有公共点 \(O\) 证出共线（1分）
 
 #### 关联教材知识库条目
-- **[高数二 高二上 第17.3节] 平面向量在平面几何与力学合成中的简单应用**（定律/定理 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
-  - 核心内容：用向量法处理平面几何证明（平行、三点共线、垂直、面积与长度）及物理中的位移/速度/力合成与功计算，核心是“选基底或建坐标系 → 向量翻译 → 运算回译”。
+- **[高数二 高二上 P109–117（总复习题17 P118–120）] 平面向量在几何证明（分点、共线、双路径求比）与速度合成中的应用**（定律/定理 · 马来西亚华文独中教科书 · 高中适用 · 高级数学（高二上·下册））
+  - 核心内容：用基底向量法证明线线平行、三点共线，通过双路径分解求交点线段比例（P114 例题 14），以及处理物理速度/位移矢量合成（P115–116）。
   $$
-  \vec{F}_{\text{net}} = \vec{F}_1 + \vec{F}_2, \qquad W = \vec{F} \cdot \vec{s} = |\vec{F}||\vec{s}|\cos\theta
+  \overrightarrow{OP} = \frac{n\overrightarrow{OA} + m\overrightarrow{OB}}{m + n}, \qquad \alpha \underline{a} + \beta \underline{b} = \alpha' \underline{a} + \beta' \underline{b} \implies \alpha = \alpha',\; \beta = \beta'
   $$
-  - 要点：几何证明四步曲：选定两个不共线基底向量（或建立直角坐标系）→ 用基底表示待证线段 → 利用数乘共线或内积为零证明平行、共线、垂直 → 回译为几何结论
-  - 要点：经典向量几何结论：直径所对圆周角为直角（PA · PB = 0）、三角形垂心/重心/外心向量关系、三角形中位线定理
-  - 要点：物理应用：合力 F_net = ∑ F_i 按正交分解 x 轴与 y 轴分别求和（∑ F_i cosα_i, ∑ F_i sinα_i）；恒力做功 W = F · s（标量）
-  - 标签：向量几何应用、力的合成与分解、功的计算、正交分解
+  - 要点：17.3 定比分点坐标式与向量式（P111）：点 P 内分 AB 成 m:n 时 OP = (n OA + m OB)/(m+n)。
+  - 要点：三点共线与平行证明（P113）：选两个不共线基底向量 a, b，写出待证向量，证得 AB = k BC（共起点 B）即得共线。
+  - 要点：双路径定交点比例（P114 例题 14）：用两种不同路径把同一向量 OP 表成 λa + μb，由基底分解唯一性令对应系数相等即可求比。
+  - 要点：物理应用（P115–116）：速度与位移合成遵循平行四边形法则（船渡河、飞机逆风真实航向与合速率）；第 17 章不含功 W = F·s。
+  - 标签：定比分点、三点共线、双路径系数对比、速度合成
