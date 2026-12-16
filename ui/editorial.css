@@ -942,10 +942,85 @@ body.focus-reading #reader-toolbar {
     border-radius: 12px;
   }
 
+  .note-v2-actions {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+
+  .note-v2-actions::-webkit-scrollbar {
+    display: none;
+  }
+
+  .note-v2-actions button {
+    flex-shrink: 0;
+    white-space: nowrap;
+    min-height: 36px;
+    font-size: 13px;
+  }
+
+  .exam-subject-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .exam-subject-tabs a {
+    justify-content: center;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .radar-ch-actions a,
+  .radar-ch-actions button {
+    min-height: 38px;
+    font-size: 12.5px;
+  }
+
+  .radar-budget-kpis {
+    width: 100%;
+  }
+
+  .radar-budget-kpis button,
+  .radar-budget-kpis a {
+    flex: 1;
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  #fsrs-modal {
+    padding: 10px;
+  }
+
+  #fsrs-modal .uec-modal-card {
+    max-height: 92dvh;
+    overflow-y: auto;
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  [data-a="fsrs-flip"] {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .fsrs-rate-btn {
+    min-height: 48px;
+    font-size: 14px;
+  }
+
   body.is-reader #reader-toolbar {
     position: static;
     padding: 8px 10px;
     gap: 6px;
+  }
+
+  #reader-toolbar button,
+  #reader-toolbar select {
+    font-size: 12px;
+    min-height: 34px;
   }
 
   .fsrs-rate-row {
@@ -954,6 +1029,11 @@ body.focus-reading #reader-toolbar {
 
   .cause-bar-row {
     grid-template-columns: 105px 1fr 38px;
+  }
+
+  .guide-step-grid,
+  .guide-tips-strip {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1024,4 +1104,94 @@ body.sprint-review-mode #reader-rail details > div > a:not([href$="-m3"]):not([h
 .note-v2-qhead button.is-added {
   color: var(--ed-accent);
   font-weight: 600;
+}
+
+/* Study Playbook (Settings) — Study-Journal Numbered Workflow + Sticky Reference Cards */
+.study-guide-panel {
+  margin-top: 20px;
+  border-left: 4px solid var(--ed-accent);
+}
+
+.guide-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.guide-step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 15px;
+  border: 1px solid var(--ed-border);
+  border-radius: 12px;
+  background: var(--ed-subtle);
+}
+
+.guide-step-num {
+  font-family: Georgia, "Noto Serif SC", serif;
+  font-size: 22px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--ed-accent);
+  min-width: 28px;
+}
+
+.guide-step-card h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  color: var(--ed-ink);
+}
+
+.guide-step-card p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--ed-ink-soft);
+}
+
+.guide-tips-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.guide-tip-card {
+  padding: 13px 15px;
+  border: 1px dashed color-mix(in srgb, var(--ed-accent) 34%, var(--ed-border));
+  border-radius: 12px;
+  background: var(--ed-surface);
+}
+
+.guide-tip-card b {
+  display: block;
+  font-size: 13px;
+  color: var(--ed-ink);
+  margin-bottom: 6px;
+}
+
+.guide-tip-card p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--ed-ink-soft);
+}
+
+.guide-step-card kbd,
+.guide-tip-card kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--ed-border);
+  background: var(--ed-surface);
+  font: 11px ui-monospace, monospace;
+  color: var(--ed-ink);
+}
+
+@media (max-width: 900px) {
+  .guide-step-grid,
+  .guide-tips-strip {
+    grid-template-columns: 1fr;
+  }
 }

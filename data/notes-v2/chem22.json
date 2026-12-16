@@ -968,6 +968,33 @@
           ],
           "verification": "对照化中 p.231 第 7 题选项 A，若先加 H₂S 后加 HCl，则 PbS 与 CuS 会混在一起共沉淀。",
           "pitfall": "误选 C（HCl、NaOH、H₂S）会导致第二步加 NaOH 时 Cu²⁺ 和 Mg²⁺ 同时沉淀成 Cu(OH)₂ 和 Mg(OH)₂，无法分离！"
+        },
+        {
+          "id": "chem22-22.3-q5",
+          "tier": "L4",
+          "tierLabel": "L4 统考真题风",
+          "examStyle": "P2 稀释与分步沉淀",
+          "q": "（2017–2022 统考混合稀释与分步沉淀计算模型）已知 \\(25\\ ^\\circ\\mathrm{C}\\) 时，\\(K_{\\mathrm{sp}}(\\mathrm{AgCl}) = 1.8 \\times 10^{-10}\\)，\\(K_{\\mathrm{sp}}(\\mathrm{Ag_2CrO_4}) = 1.1 \\times 10^{-12}\\)。(1) 将 \\(50.0\\ \\mathrm{mL}\\ 2.0 \\times 10^{-4}\\ \\mathrm{mol\\cdot L^{-1}}\\) 的 \\(\\mathrm{AgNO_3}\\) 溶液与 \\(50.0\\ \\mathrm{mL}\\ 2.0 \\times 10^{-4}\\ \\mathrm{mol\\cdot L^{-1}}\\) 的 \\(\\mathrm{NaCl}\\) 溶液混合，请通过计算 \\(Q_c\\) 判断混合后是否有白色沉淀生成？(2) 向另一份同时含有 \\(0.010\\ \\mathrm{mol\\cdot L^{-1}}\\ \\mathrm{Cl^-}\\) 和 \\(0.010\\ \\mathrm{mol\\cdot L^{-1}}\\ \\mathrm{CrO_4^{2-}}\\) 的混合溶液中逐滴加入浓 \\(\\mathrm{AgNO_3}\\)（忽略体积变化），哪种沉淀先析出？当第二种沉淀刚出现时，溶液中剩余 \\([\\mathrm{Cl^-}]\\) 是多少？",
+          "given": "Ksp(AgCl)=1.8×10⁻¹⁰，Ksp(Ag₂CrO₄)=1.1×10⁻¹²；(1) 等体积混合稀释；(2) [Cl⁻]=[CrO₄²⁻]=0.010 mol·L⁻¹",
+          "method": "第(1)问先按总体积算稀释后浓度再比较 Qc 与 Ksp；第(2)问比较开始沉淀所需 [Ag⁺] 阈值大小",
+          "principle": "Qc > Ksp 析出沉淀；分步沉淀取决于所需沉淀剂最低离子浓度大小，而非直接比 Ksp 数值。",
+          "steps": [
+            "(1) 两溶液等体积混合，总体积翻倍（\\(100.0\\ \\mathrm{mL}\\)），各离子起始浓度减半：\\([\\mathrm{Ag^+}] = [\\mathrm{Cl^-}] = \\frac{2.0 \\times 10^{-4}}{2} = 1.0 \\times 10^{-4}\\ \\mathrm{mol\\cdot L^{-1}}\\)。",
+            "代入离子积：\\(Q_c = [\\mathrm{Ag^+}][\\mathrm{Cl^-}] = (1.0 \\times 10^{-4})^2 = 1.0 \\times 10^{-8} > K_{\\mathrm{sp}}(\\mathrm{AgCl}) = 1.8 \\times 10^{-10}\\)，因此**有白色 \\(\\mathrm{AgCl}\\) 沉淀生成**。",
+            "(2) 分别计算两离子开始沉淀所需的 \\([\\mathrm{Ag^+}]\\) 阈值：",
+            "① 沉淀 \\(\\mathrm{Cl^-}\\) 所需：\\([\\mathrm{Ag^+}]_1 = \\frac{K_{\\mathrm{sp}}(\\mathrm{AgCl})}{[\\mathrm{Cl^-}]} = \\frac{1.8 \\times 10^{-10}}{0.010} = 1.8 \\times 10^{-8}\\ \\mathrm{mol\\cdot L^{-1}}\\)；",
+            "② 沉淀 \\(\\mathrm{CrO_4^{2-}}\\) 所需：\\([\\mathrm{Ag^+}]_2 = \\sqrt{\\frac{K_{\\mathrm{sp}}(\\mathrm{Ag_2CrO_4})}{[\\mathrm{CrO_4^{2-}}]}} = \\sqrt{\\frac{1.1 \\times 10^{-12}}{0.010}} \\approx 1.05 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}\\)。",
+            "因为 \\([\\mathrm{Ag^+}]_1 < [\\mathrm{Ag^+}]_2\\)，所以 **\\(\\mathrm{AgCl}\\)（白色）先沉淀**。",
+            "③ 当砖红色 \\(\\mathrm{Ag_2CrO_4}\\) 刚析出时，\\([\\mathrm{Ag^+}] = 1.05 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}\\)，此时剩余 \\([\\mathrm{Cl^-}] = \\frac{1.8 \\times 10^{-10}}{1.05 \\times 10^{-5}} \\approx 1.7 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}\\)。"
+          ],
+          "ans": "(1) \\(Q_c = 1.0 \\times 10^{-8} > K_{\\mathrm{sp}}\\)，有 \\(\\mathrm{AgCl}\\) 白色沉淀；(2) \\(\\mathrm{AgCl}\\) 先沉淀，第二种沉淀刚出现时剩余 \\([\\mathrm{Cl^-}] \\approx 1.7 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}\\)。",
+          "markingPoints": [
+            "写明混合后总体积稀释减半并算出 Qc = 1.0×10⁻⁸ > Ksp（2分）",
+            "分别正确求出开始沉淀 AgCl 与 Ag₂CrO₄ 的 [Ag⁺] 阈值并比较判断先后（2分）",
+            "准确算出砖红色出现时剩余 [Cl⁻] ≈ 1.7×10⁻⁵ mol·L⁻¹（1分）"
+          ],
+          "verification": "与第 22.3 节莫尔法滴定及官方答案中先稀释再求 Qc 的步骤完全吻合。",
+          "pitfall": "第(1)问忘记等体积混合稀释直接代 2.0×10⁻⁴；第(2)问直接比较 Ksp 大小误以为 Ag₂CrO₄（10⁻¹²）先沉淀，而忘了其为 A₂B 晶型需开方！"
         }
       ],
       "cheatSheet": [

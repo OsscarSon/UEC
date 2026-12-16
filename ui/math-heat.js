@@ -5,8 +5,8 @@
   const e = v => (window.esc ? window.esc(String(v ?? '')) : String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
 
   const EXAM_META = {
-    uec_math_i: { label: '统考高数 I', short: '高数 I', pill: '🎯 统考高数 I (Ch 1–29)', maxCh: 29, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（不考 Ch 30–35）' },
-    uec_math_ii: { label: '统考高数 II', short: '高数 II', pill: '🎯 统考高数 II (Ch 1–35)', maxCh: 35, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（Ch 30–35 占逾 4 成）' }
+    uec_math_i: { label: '统考高数 I', short: '高数 I', pill: '统考高数 I (Ch 1–29)', maxCh: 29, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（不考 Ch 30–35）' },
+    uec_math_ii: { label: '统考高数 II', short: '高数 II', pill: '统考高数 II (Ch 1–35)', maxCh: 35, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（Ch 30–35 占逾 4 成）' }
   };
 
   let activeExam = 'uec_math_i';
@@ -47,25 +47,25 @@
       const iiRank = iiCount > 0 ? (ii.comb?.rank || 99) : 99;
       const sem1Rank = sem1Count > 0 ? (sem1.comb?.rank || 99) : 99;
 
-      let badge = '⚪ 防爆雷基础';
+      let badge = '防爆雷基础';
       let tone = 'muted';
       if (iRank <= 8 && iiRank <= 8) {
-        badge = '🔥 I·II双料必考';
+        badge = 'I·II双料必考';
         tone = 'hot';
       } else if (iRank <= 5) {
-        badge = '🔴 高数I必抢';
+        badge = '高数I必抢';
         tone = 'red';
       } else if (iiRank <= 5) {
-        badge = '🟣 高数II必抢';
+        badge = '高数II必抢';
         tone = 'purple';
       } else if (ch >= 30) {
-        badge = '📘 高数II专属';
+        badge = '高数II专属';
         tone = 'blue';
       } else if (iiCount === 0 && iCount > 0) {
-        badge = '🟢 高数I专属';
+        badge = '高数I专属';
         tone = 'green';
       } else if (iRank <= 14 || iiRank <= 14) {
-        badge = '🟠 高频稳拿';
+        badge = '高频稳拿';
         tone = 'warm';
       }
 
@@ -340,10 +340,10 @@
         </div>
       </div>
     </section>
-    ${tierSection('s', '🔴 S 级 · 必抢大户', '年年常考、分值最重，决定你能不能冲上 75–85+', S)}
-    ${tierSection('a', '🟠 A 级 · 高频稳拿', '卷一选择 + 卷二 4/6 分主力，投入产出比最高', A)}
-    ${tierSection('b', '🟡 B 级 · 轮考防爆雷', '新制 12 题全部必答，不能留彻底空白的章节', B)}
-    ${tierSection('c', '⚪ C 级 · 本卷低频 / 极少考', '时间紧张时排在最后', C, true)}`;
+    ${tierSection('s', '<span class="radar-dot is-s" aria-hidden="true"></span> S 级 · 必抢大户', '年年常考、分值最重，决定你能不能冲上 75–85+', S)}
+    ${tierSection('a', '<span class="radar-dot is-a" aria-hidden="true"></span> A 级 · 高频稳拿', '卷一选择 + 卷二 4/6 分主力，投入产出比最高', A)}
+    ${tierSection('b', '<span class="radar-dot is-b" aria-hidden="true"></span> B 级 · 轮考防爆雷', '新制 12 题全部必答，不能留彻底空白的章节', B)}
+    ${tierSection('c', '<span class="radar-dot is-c" aria-hidden="true"></span> C 级 · 本卷低频 / 极少考', '时间紧张时排在最后', C, true)}`;
   }
 
   async function showChapter(ch, year = 0) {

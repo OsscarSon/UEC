@@ -48,10 +48,10 @@
   };
 
   const TIER_INFO = {
-    S: { badge: '🔥 S级·必抢大户', tone: 'hot', barPct: 96 },
-    A: { badge: '🟠 A级·高频稳拿', tone: 'amber', barPct: 74 },
-    B: { badge: '🟡 B级·中频轮考', tone: 'blue', barPct: 48 },
-    C: { badge: '⚪ C级·低频防雷', tone: 'muted', barPct: 22 }
+    S: { badge: 'S级 · 必抢大户', tone: 'hot', barPct: 96 },
+    A: { badge: 'A级 · 高频稳拿', tone: 'amber', barPct: 74 },
+    B: { badge: 'B级 · 中频轮考', tone: 'blue', barPct: 48 },
+    C: { badge: 'C级 · 低频防雷', tone: 'muted', barPct: 22 }
   };
 
   function ch(chNum, tier, years, p1, p2, focus, pitfall) {
@@ -321,7 +321,7 @@
     const profiles = Object.values(window.ExamRegistry?.getSubject?.(meta.registryId)?.assemblyProfiles?.profiles || {});
     if (!profiles.length) return '';
     return `<details class="panel">
-      <summary><b>📋 兴华 2027 校内考 &amp; UEC 统考试卷结构规格</b> <small class="muted">点击展开（${profiles.length} 类考试）</small></summary>
+      <summary><b>${window.uiIcon?.('book', 15) || ''} 兴华 2027 校内考 &amp; UEC 统考试卷结构规格</b> <small class="muted">点击展开（${profiles.length} 类考试）</small></summary>
       <div style="margin-top:12px">
         ${profiles.map(p => `<div class="review-row"><div><b>${e(p.title)}</b><p class="muted">${e(p.selection_rule)} · 卷一 ${p.mcq_count}题(${p.mcq_marks}分/${p.paper_minutes[0]}分钟) · 卷二 ${p.written_count}题(${p.written_marks}分/${p.paper_minutes[1]}分钟)</p></div></div>`).join('')}
       </div>
@@ -349,12 +349,12 @@
         </div>
       </div>
     </section>
-    ${renderTierSection(meta.code, 's', '🔴 S 级 · 必抢大户', '六年几乎年年必考、卷一+卷二权重最高，决定能否冲 A', S)}
-    ${renderTierSection(meta.code, 'a', '🟠 A 级 · 高频稳拿', '高频稳定命题与必考大题主力，投入产出比极高', A)}
-    ${renderTierSection(meta.code, 'b', '🟡 B 级 · 中频轮考', '每隔 1–2 年轮流上场，掌握核心题型避免意外丢分', B)}
-    ${renderTierSection(meta.code, 'c', '⚪ C 级 · 低频防雷 / 渗透考点', '多渗透在选择题或实验探究细节中，考前速览防踩坑', C, true)}
+    ${renderTierSection(meta.code, 's', '<span class="radar-dot is-s" aria-hidden="true"></span> S 级 · 必抢大户', '六年几乎年年必考、卷一+卷二权重最高，决定能否冲 A', S)}
+    ${renderTierSection(meta.code, 'a', '<span class="radar-dot is-a" aria-hidden="true"></span> A 级 · 高频稳拿', '高频稳定命题与必考大题主力，投入产出比极高', A)}
+    ${renderTierSection(meta.code, 'b', '<span class="radar-dot is-b" aria-hidden="true"></span> B 级 · 中频轮考', '每隔 1–2 年轮流上场，掌握核心题型避免意外丢分', B)}
+    ${renderTierSection(meta.code, 'c', '<span class="radar-dot is-c" aria-hidden="true"></span> C 级 · 低频防雷 / 渗透考点', '多渗透在选择题或实验探究细节中，考前速览防踩坑', C, true)}
     <section class="panel">
-      <div class="panel-heading"><h2>🔥 卷二跨章综合大题 TOP 5</h2><span class="muted">2017–2022 官方真题高频捆绑组合</span></div>
+      <div class="panel-heading"><h2>${window.uiIcon?.('layers', 17) || ''} 卷二跨章综合大题 TOP 5</h2><span class="muted">2017–2022 官方真题高频捆绑组合</span></div>
       <div class="radar-combo-grid">
         ${combos.map((c, idx) => `<article class="radar-combo-card">
           <div class="radar-combo-head">
@@ -370,7 +370,7 @@
       </div>
     </section>
     <section class="panel">
-      <div class="panel-heading"><h2>📝 2017–2022 官方答案评分细则与避坑建议</h2><span class="muted">对照官方参考答案提取的采分铁律</span></div>
+      <div class="panel-heading"><h2>${window.uiIcon?.('pen', 17) || ''} 2017–2022 官方答案评分细则与避坑建议</h2><span class="muted">对照官方参考答案提取的采分铁律</span></div>
       <ol class="radar-rules-list">
         ${rules.map(r => `<li><b>${e(r.title)}</b><p class="muted">${e(r.detail)}</p></li>`).join('')}
       </ol>

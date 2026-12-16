@@ -79,7 +79,8 @@ html{scroll-padding-top:0}.focus-reading .note-module,.focus-reading .lesson-sec
 .chip.on{background:var(--ac2);color:var(--ac);border-color:var(--ac);font-weight:650}
 .chapter-radar-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:4px 0 3px}
 .chapter-radar-line small{color:var(--mu);font-size:11px}
-.math-heat-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
+.math-heat-badge{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
+.math-heat-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex-shrink:0;opacity:.85}
 .math-heat-badge.is-hot{background:#fee2e2;color:#991b1b}
 .math-heat-badge.is-red{background:#ffedd5;color:#9a3412}
 .math-heat-badge.is-purple{background:#f3e8ff;color:#6b21a8}
