@@ -1,12 +1,17 @@
 /* UEC Science OS — Editorial Design System & Unified Stylesheet (Phases 1–3) */
 
 :root {
-  --ed-surface: #ffffff;
-  --ed-subtle: #f5f9f7;
-  --ed-muted-bg: #eef4f1;
-  --ed-border: #dce7e2;
-  --ed-ink: #132a27;
-  --ed-ink-soft: #526a66;
+  --bg: #f4f0e6;
+  --cd: #fbf9f3;
+  --bd: #e2dac8;
+  --tx: #1f2b27;
+  --mu: #646d65;
+  --ed-surface: #fbf9f3;
+  --ed-subtle: #f3efe4;
+  --ed-muted-bg: #ebe5d6;
+  --ed-border: #e0d8c6;
+  --ed-ink: #1f2b27;
+  --ed-ink-soft: #5c655e;
   --ed-accent: #147a63;
   --ed-accent-soft: #e6f4f0;
   --ed-indigo: #4f46e5;
@@ -14,11 +19,17 @@
   --ed-rose: #dc2626;
   --ed-violet: #7c3aed;
   --ed-teal: #0d9488;
+  --ed-journal-font: "LXGW WenKai Screen", "LXGW WenKai", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --ed-shadow: 0 2px 14px rgba(19, 42, 39, 0.05);
   --ed-shadow-lg: 0 18px 48px rgba(15, 35, 32, 0.16);
 }
 
 :root[data-theme="dark"] {
+  --bg: #111e1d;
+  --cd: #1a2c29;
+  --bd: #304b42;
+  --tx: #e1efea;
+  --mu: #a2bbb2;
   --ed-surface: #182725;
   --ed-subtle: #111d1b;
   --ed-muted-bg: #1f3330;
@@ -38,6 +49,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --bg: #111e1d;
+    --cd: #1a2c29;
+    --bd: #304b42;
+    --tx: #e1efea;
+    --mu: #a2bbb2;
     --ed-surface: #182725;
     --ed-subtle: #111d1b;
     --ed-muted-bg: #1f3330;
@@ -61,9 +77,14 @@
 /* -------------------------------------------------------------------------- */
 
 body.is-reader #v {
+  font-family: var(--ed-journal-font);
   font-size: var(--note-font, 16px);
   line-height: 1.78;
   letter-spacing: 0.005em;
+}
+
+.chapter-number {
+  font-family: Georgia, "Noto Serif SC", serif;
 }
 
 :root[data-text="large"] body.is-reader #v {
@@ -280,6 +301,66 @@ body.is-reader #v > .lesson-section {
 .is-reader .note-v2-pitfall-card p b,
 .is-reader .note-v2-pitfall-card li b {
   background: linear-gradient(transparent 56%, color-mix(in srgb, var(--ed-rose) 20%, transparent) 56%);
+}
+
+/* Light Study-Journal Touches (#2 Warm Ivory + #3 Sticky-Note 60s Cheat Sheet & Washi Tape) */
+.is-reader .note-module > h4 {
+  padding-bottom: 6px;
+  border-bottom: 1px dashed var(--ed-border);
+}
+
+.note-v2-takeaway {
+  background: color-mix(in srgb, var(--ed-accent) 9%, var(--ed-surface));
+  border: 1px dashed color-mix(in srgb, var(--ed-accent) 36%, transparent);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.note-v2-cheatsheet {
+  position: relative;
+  background: #fdf8e4;
+  border: 1px solid #e6d7a3;
+  border-radius: 12px;
+  padding: 20px 20px 14px;
+  margin-top: 14px;
+  box-shadow: 0 3px 12px rgba(130, 108, 42, 0.08);
+}
+
+.note-v2-cheatsheet::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 14px;
+  border-radius: 3px;
+  background: rgba(20, 122, 99, 0.22);
+  border: 1px solid rgba(20, 122, 99, 0.14);
+}
+
+:root[data-theme="dark"] .note-v2-cheatsheet {
+  background: #232a21;
+  border-color: #4b472c;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
+}
+
+:root[data-theme="dark"] .note-v2-cheatsheet::before {
+  background: rgba(251, 191, 36, 0.22);
+  border-color: rgba(251, 191, 36, 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .note-v2-cheatsheet {
+    background: #232a21;
+    border-color: #4b472c;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
+  }
+
+  :root:not([data-theme="light"]) .note-v2-cheatsheet::before {
+    background: rgba(251, 191, 36, 0.22);
+    border-color: rgba(251, 191, 36, 0.18);
+  }
 }
 
 /* -------------------------------------------------------------------------- */

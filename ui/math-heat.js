@@ -6,10 +6,7 @@
 
   const EXAM_META = {
     uec_math_i: { label: '统考高数 I', short: '高数 I', pill: '🎯 统考高数 I (Ch 1–29)', maxCh: 29, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（不考 Ch 30–35）' },
-    uec_math_ii: { label: '统考高数 II', short: '高数 II', pill: '🎯 统考高数 II (Ch 1–35)', maxCh: 35, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（Ch 30–35 占逾 4 成）' },
-    semester_final: { label: '高三上半年期末', short: '校内期末', pill: '🏫 高三上半年期末', maxCh: 35, formatNote: '校内 2026 新制：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（复数/微积分二/积分法/数学方法为主力）' },
-    preexam_math_ii: { label: '高三预试', short: '预试', pill: '📝 高三预试', maxCh: 35, formatNote: '高三全范围冲刺模拟：重点检视大题建模与压轴抢分点' },
-    graduation_math_ii: { label: '高三毕业考', short: '毕业考', pill: '🎓 高三毕业考', maxCh: 35, formatNote: '高中三年全范围总检阅：巩固高数 I+II 核心大题' }
+    uec_math_ii: { label: '统考高数 II', short: '高数 II', pill: '🎯 统考高数 II (Ch 1–35)', maxCh: 35, formatNote: '2026新制起全卷必答：选择 15×2=30分 · 卷二 5×4 + 5×6 + 2×10 = 70分（Ch 30–35 占逾 4 成）' }
   };
 
   let activeExam = 'uec_math_i';
@@ -61,9 +58,6 @@
       } else if (iiRank <= 5) {
         badge = '🟣 高数II必抢';
         tone = 'purple';
-      } else if (sem1Rank <= 5 && sem1Count > 0) {
-        badge = '⚡ 校内期末主力';
-        tone = 'amber';
       } else if (ch >= 30) {
         badge = '📘 高数II专属';
         tone = 'blue';
@@ -79,7 +73,6 @@
       if (ch <= 29) parts.push(iCount > 0 ? `I #${iRank}` : 'I 低频');
       else parts.push('仅高数II');
       parts.push(iiCount > 0 ? `II #${iiRank}` : 'II 低频');
-      if (sem1Rank <= 6 && sem1Count > 0) parts.push('期末主力');
 
       metaCache.set(ch, {
         ch,
