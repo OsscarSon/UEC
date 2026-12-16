@@ -267,7 +267,10 @@
         const masteryPenalty = learned ? (st.mastery === 2 ? 0.25 : 0.6) : 1.0;
         const hasV2 = !!window.NOTES_V2?.[d[0] + d[2]];
         const radarMeta = isMath ? window.MathRadar?.chapterMeta?.(d[2]) : null;
-        const radarBoost = radarMeta ? ((radarMeta.iRank <= 8 || radarMeta.iiRank <= 8) ? 8 : (radarMeta.sem1Rank <= 6 ? 5 : 0)) : 0;
+        const sciMeta = !isMath ? window.ScienceRadar?.chapterMeta?.(course.code, d[2]) : null;
+        const radarBoost = radarMeta
+          ? ((radarMeta.iRank <= 8 || radarMeta.iiRank <= 8) ? 8 : (radarMeta.sem1Rank <= 6 ? 5 : 0))
+          : (sciMeta ? (sciMeta.tier === 'S' ? 9 : sciMeta.tier === 'A' ? 5 : 0) : 0);
         const score = Math.round((prioBase * examMult * masteryPenalty) + errBoost + (hasV2 ? 6 : 0) + radarBoost);
         results.push({
           course: course.code,

@@ -131,32 +131,36 @@
     const bio = window.EXAM_SOURCES?.biology;
     return `<div class="pp-science-grid">
       <section class="panel pp-science-card">
-        <div class="panel-heading"><h2>⚛️ 物理真题与解析库</h2><span class="subject-tag physics">2005–2025 历届</span></div>
-        <p>内置 27 章 Note V2 笔记已直连历届统考模型入口；点击下方可直接进入外部题库站查看 2005–2025 年逐题答案与步骤解析，无需下载 PDF。</p>
+        <div class="panel-heading"><h2>⚛️ 物理 2017–2022 考情与真题</h2><span class="subject-tag physics">27 章 V2 · 7大S级</span></div>
+        <p>已接入 2017–2022 统考真题与官方答案雷达，一键直达 S/A 必抢大户及跨章大题 TOP 5；也可配合 NotebookLM 与外部解析库刷题。</p>
         ${phys?.official?.length ? `<ul class="muted">${phys.official.map(x => `<li>${escape(x)}</li>`).join('')}</ul>` : ''}
         <div class="pp-q-actions">
-          <a class="primary" href="https://uec-physics-answer.netlify.app/" target="_blank" rel="noopener">打开 2005–2025 物理真题解析库 ↗</a>
-          <a href="#view=map">看全套物理 V2 笔记 →</a>
-          <a href="#view=bank">刷物理分层题库 →</a>
+          <a class="primary" href="#view=mock&mode=research&subject=phys">查看物理拿分雷达 (2017–2022) →</a>
+          <button type="button" data-a="nb-open">NotebookLM 真题私教 ↗</button>
+          <a href="https://uec-physics-answer.netlify.app/" target="_blank" rel="noopener">2005–2025 外部解析库 ↗</a>
+          <a href="#subject=physics">看全套物理 V2 笔记 →</a>
         </div>
       </section>
       <section class="panel pp-science-card">
-        <div class="panel-heading"><h2>🧪 化学刷题与考纲直达</h2><span class="subject-tag chemistry">35 章 Note V2</span></div>
-        <p>全部 35 章化学 Note V2（含 L1–L4 阶梯真题风格训练、探究实验专题与有机推断）已完整上线。</p>
+        <div class="panel-heading"><h2>🧪 化学 2017–2022 考情与真题</h2><span class="subject-tag chemistry">35 章 V2 · 8大S级</span></div>
+        <p>已接入 2017–2022 统考真题与官方答案雷达，覆盖计量、离子平衡、电化学、醇酚羧酸推断及 B 组探究得分规则。</p>
         ${chem?.official?.length ? `<ul class="muted">${chem.official.map(x => `<li>${escape(x)}</li>`).join('')}</ul>` : ''}
         <div class="pp-q-actions">
-          <a class="primary" href="#view=bank">刷化学分层题库 →</a>
+          <a class="primary" href="#view=mock&mode=research&subject=chem">查看化学拿分雷达 (2017–2022) →</a>
+          <button type="button" data-a="nb-open">NotebookLM 真题私教 ↗</button>
           <a href="#view=mock">化学限时模拟 →</a>
-          <a href="#view=map">看 35 章化学笔记 →</a>
+          <a href="#subject=chemistry">看 35 章化学笔记 →</a>
         </div>
       </section>
       <section class="panel pp-science-card">
-        <div class="panel-heading"><h2>🧬 生物备考与探究训练</h2><span class="subject-tag biology">兴华 &amp; UEC</span></div>
+        <div class="panel-heading"><h2>🧬 生物 2017–2022 考情与真题</h2><span class="subject-tag biology">19 章 V2 · 6大S级</span></div>
+        <p>已接入 2017–2022 统考真题与官方答案雷达，精准标明代谢、物质运输、神经体液调节与分子遗传图解踩分点。</p>
         ${bio?.official?.length ? `<ul class="muted">${bio.official.map(x => `<li>${escape(x)}</li>`).join('')}</ul>` : ''}
         <div class="pp-q-actions">
-          <a class="primary" href="#view=bank">刷生物分层题库 →</a>
+          <a class="primary" href="#view=mock&mode=research&subject=bio">查看生物拿分雷达 (2017–2022) →</a>
+          <button type="button" data-a="nb-open">NotebookLM 真题私教 ↗</button>
           <a href="#view=mock">生物限时模拟 →</a>
-          <a href="#view=map">看生物章节 →</a>
+          <a href="#subject=biology">看 19 章生物笔记 →</a>
         </div>
       </section>
     </div>`;
@@ -288,7 +292,7 @@
     }
 
     if (ppTab === 'science') {
-      if (storageEl) storageEl.textContent = '物理、化学、生物真题与分层题库入口已汇总：';
+      if (storageEl) storageEl.textContent = '物理、化学、生物 2017–2022 拿分雷达与 NotebookLM 真题私教入口已汇总：';
       if (results) results.innerHTML = scienceTabHtml();
       return;
     }

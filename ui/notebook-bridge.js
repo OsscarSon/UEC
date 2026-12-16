@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const NOTEBOOK_URL = 'https://notebook.google.com/notebook/692d5113-8fc0-4915-8e38-2391e60dc1c2';
+  const NOTEBOOK_URL = 'https://notebook.google.com/notebook/4b26b5ee-8997-4145-bfd7-835d0fbc0f6a';
 
   function open() {
     window.open(NOTEBOOK_URL, '_blank', 'noopener,noreferrer');
