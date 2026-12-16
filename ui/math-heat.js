@@ -309,7 +309,7 @@
         <div class="radar-bar" aria-hidden="true"><span style="width:${item.barPct}%"></span></div>
         <div class="radar-ch-actions">
           <a class="radar-btn-note" href="#subject=adv_math_ii&chapter=${item.ch}">看笔记</a>
-          <button type="button" class="radar-btn-drill" data-radar-chapter="${item.ch}">直接刷真题</button>
+          <button type="button" class="radar-btn-drill" data-math-nb-prompt="${item.ch}">复制真题演练指令</button>
         </div>
       </article>`;
     }).join('')}</div>`;
@@ -343,17 +343,14 @@
         </div>
         <div class="radar-budget-kpis">
           <div><b>${coreLearned}/${coreList.length}</b><span>S+A级高频已学</span></div>
-          <a class="primary" href="#view=past-papers">免下载真题直刷室 →</a>
+          <button type="button" class="primary" data-a="nb-open">打开 NotebookLM 真题私教 ↗</button>
         </div>
       </div>
     </section>
     ${tierSection('s', '🔴 S 级 · 必抢大户', '年年常考、分值最重，决定你能不能冲上 75–85+', S)}
     ${tierSection('a', '🟠 A 级 · 高频稳拿', '卷一选择 + 卷二 4/6 分主力，投入产出比最高', A)}
     ${tierSection('b', '🟡 B 级 · 轮考防爆雷', '新制 12 题全部必答，不能留彻底空白的章节', B)}
-    ${tierSection('c', '⚪ C 级 · 本卷低频 / 极少考', '时间紧张时排在最后', C, true)}
-    <section id="radar-evidence" class="panel radar-evidence-box" tabindex="-1">
-      ${activeChapter ? '<p class="muted">正在读取第' + activeChapter + '章历届真题与高仿题…</p>' : '<p class="muted">👆 点击上方任意章节的「直接刷真题」，无需下载 PDF，立刻在下面刷历届真题并核对答案。</p>'}
-    </section>`;
+    ${tierSection('c', '⚪ C 级 · 本卷低频 / 极少考', '时间紧张时排在最后', C, true)}`;
   }
 
   async function showChapter(ch, year = 0) {
@@ -378,11 +375,11 @@
         <h2>第${activeChapter}章 ${e(chInfo?.title || '')} · 真题直刷（${hist.length} 历届 + ${orig.length} 原创）</h2>
         <div class="row" style="gap:8px">
           <a href="#subject=adv_math_ii&chapter=${activeChapter}">进入本章笔记 →</a>
-          <a class="primary" href="#view=past-papers&chapter=${activeChapter}">在真题室全屏刷本章 →</a>
+          <button type="button" class="primary" data-a="nb-open">打开 NotebookLM 真题私教 ↗</button>
         </div>
       </div>
       ${renderQuestionCards([...orig, ...hist.slice(0, 18)], { hideNoteLink: true })}
-      ${hist.length > 18 ? `<p class="muted">此处展示前 18 题，共 ${hist.length} 道历届真题 —— <a href="#view=past-papers&chapter=${activeChapter}">点此查看本章全部真题 →</a></p>` : ''}`;
+      ${hist.length > 18 ? `<p class="muted">此处展示前 18 题，共 ${hist.length} 道历届真题（可在 NotebookLM 中针对本章继续抽题演练）。</p>` : ''}`;
       window.MathExamTypeset?.();
       node.focus({ preventScroll: true });
       node.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -406,6 +403,39 @@
 
   function cleanup() {}
 
+  function buildNotebookPrompt(chNum) {
+    const chInfo = chapterMeta(chNum);
+    const examInfo = EXAM_META[activeExam] || EXAM_META.uec_math_i;
+    const title = chInfo?.title || `第${chNum}章`;
+    return [
+      `请针对【${examInfo.label}】第 ${chNum} 章《${title}》（${chInfo?.badge || '重点章节'}）：`,
+      `1. 从历届统考/校内真题中抽取 2 道试卷一选择题 + 1 道试卷二作答题。`,
+      `2. 先只出原题与分值，不要立刻给答案，等我作答后再核对官方答案逐步批改。`,
+      `3. 批改时请重点排查定义域、符号运算、分类讨论与步骤采分点。`
+    ].join('\n');
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard?.writeText) {
+      return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+    }
+    return fallbackCopy(text);
+  }
+
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.append(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+    } catch {}
+    ta.remove();
+    return Promise.resolve();
+  }
+
   document.addEventListener('click', ev => {
     const examBtn = ev.target.closest('[data-radar-exam]');
     if (examBtn) {
@@ -413,6 +443,18 @@
       activeChapter = 0;
       activeYearFilter = 0;
       window.render?.();
+      return;
+    }
+    const nbBtn = ev.target.closest('[data-math-nb-prompt]');
+    if (nbBtn) {
+      const chNum = Number(nbBtn.dataset.mathNbPrompt);
+      const promptText = buildNotebookPrompt(chNum);
+      copyText(promptText).then(() => {
+        const orig = nbBtn.textContent;
+        nbBtn.textContent = '已复制指令 ✓';
+        setTimeout(() => { if (nbBtn.isConnected) nbBtn.textContent = orig; }, 2200);
+        window.studyToast?.(`已复制高数第${chNum}章 NotebookLM 真题演练指令，打开 NotebookLM 粘贴即可开刷！`);
+      });
       return;
     }
     const chBtn = ev.target.closest('[data-radar-chapter]');
