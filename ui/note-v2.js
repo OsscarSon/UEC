@@ -269,7 +269,6 @@
         <button type="button" data-a="reader-v2-cloze" aria-pressed="${Boolean(clozeOn)}" title="快捷键 Space">挖空背诵</button>
         <button type="button" data-a="fsrs-open-chapter" data-key="${safeEsc(k)}">60秒滑卡</button>
         <button type="button" data-a="nb-open-chapter" data-key="${safeEsc(k)}">Gemini Notebook ↗</button>
-        <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">AI 私教</button>
         <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿</button>
         <button type="button" data-a="reader-v2-print">打印 PDF</button>
       </div>
@@ -325,7 +324,6 @@
             </div>
             <div class="note-v2-actions">
               <button type="button" class="primary" data-a="nb-open-chapter" data-key="${safeEsc(k)}">打开 Gemini Notebook ↗</button>
-              <button type="button" data-a="ai-open-chapter" data-key="${safeEsc(k)}">打开 AI 私教直接提问</button>
               <button type="button" data-a="scratch-open-chapter" data-key="${safeEsc(k)}">随手草稿纸</button>
             </div>
           </section>`;
@@ -539,8 +537,6 @@
         window.print();
       } else if (act === 'nb-open-chapter') {
         window.NotebookBridge?.open?.(btn.dataset.key);
-      } else if (act === 'ai-open-chapter') {
-        window.AITutor?.open?.({ lessonKey: btn.dataset.key });
       } else if (act === 'fsrs-open-chapter') {
         window.FSRSCards?.openDeck?.({ chapterKey: btn.dataset.key, mode: 'chapter' });
       } else if (act === 'scratch-open-chapter') {
