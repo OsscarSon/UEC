@@ -398,8 +398,9 @@
 
   function buildNotebookPrompt(chNum) {
     const chInfo = chapterMeta(chNum);
-    const examInfo = EXAM_META[activeExam] || EXAM_META.uec_math_i;
-    const groupName = activeExam === 'uec_math_ii' ? '高数二统考' : '高数一统考';
+    const useII = Number(chNum) >= 30 || activeExam === 'uec_math_ii';
+    const examInfo = useII ? EXAM_META.uec_math_ii : EXAM_META.uec_math_i;
+    const groupName = useII ? '高数二统考' : '高数一统考';
     const title = chInfo?.title || `第${chNum}章`;
     return [
       `请只勾选【${groupName}】分组（2017–2026 统考真题与答案），针对【${examInfo.label}】第 ${chNum} 章《${title}》（${chInfo?.badge || '重点章节'}）：`,

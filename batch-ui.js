@@ -33,14 +33,14 @@ function mathCourseView(code){
    <div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">
      <button data-a="subject-math-learn" data-k="${mathChapter}">${c.learned_at?'✓ 已学 '+esc(c.learned_at):'今天学完，加入复习'}</button>
      ${['待学习','需复习','已掌握'].map((x,i)=>`<button data-a="subject-math-mastery" data-k="${mathChapter}" data-v="${i}" aria-pressed="${(c.mastery||0)===i}">${x}</button>`).join('')}
-     <a class="primary" href="#view=past-papers&chapter=${mathChapter}">刷本章历届真题 (${meta?meta.totalCount:0}题) →</a>
+     <button type="button" class="primary" data-math-nb-prompt="${mathChapter}">复制本章真题演练指令</button>
    </div>`;
   if(window.NOTES_V2?.[key]&&window.NoteV2?.renderMathHero){
    h+=window.NoteV2.renderMathHero(key,heroHead);
   }else{
    h+=`<section class="card">${heroHead}</section>`;
   }
-  h+=L?L.sections.map(x=>renderSection(x,key,activeCode+':'+key)||'<p>本节内容待补齐。</p>').join(''):`<section class="syllabus-action-card"><h4>高级数学 第${mathChapter}章 · 考纲作战卡</h4><p>本章保留原目录，Note V2 笔记待补齐；你可以直接下方刷本章历届真题或用 Notebook 预习。</p><div class="syllabus-meta-grid"><div class="syllabus-meta-box"><b>考纲与阶段</b><p>${esc(d?.[4]||'对照 UEC 高级数学考纲')}</p></div><div class="syllabus-meta-box"><b>考情雷达</b><p>${meta?`${esc(meta.badge)}（${esc(meta.shortStat)}）`:'对照 UEC 考纲'}</p></div></div><div class="note-v2-actions"><a class="primary" href="#view=past-papers&chapter=${mathChapter}">刷本章历届真题 →</a><button type="button" data-a="nb-open-chapter" data-key="${esc(key)}">打开 Gemini Notebook ↗</button><button type="button" data-a="ai-open-chapter" data-key="${esc(key)}">AI 私教提问</button><button type="button" data-a="scratch-open-chapter" data-key="${esc(key)}">随手草稿纸</button></div></section>`;
+  h+=L?L.sections.map(x=>renderSection(x,key,activeCode+':'+key)||'<p>本节内容待补齐。</p>').join(''):`<section class="syllabus-action-card"><h4>高级数学 第${mathChapter}章 · 考纲作战卡</h4><p>本章保留原目录，Note V2 笔记待补齐；可直接复制本章真题演练指令交由 NotebookLM 抽题。</p><div class="syllabus-meta-grid"><div class="syllabus-meta-box"><b>考纲与阶段</b><p>${esc(d?.[4]||'对照 UEC 高级数学考纲')}</p></div><div class="syllabus-meta-box"><b>考情雷达</b><p>${meta?`${esc(meta.badge)}（${esc(meta.shortStat)}）`:'对照 UEC 考纲'}</p></div></div><div class="note-v2-actions"><button type="button" class="primary" data-math-nb-prompt="${mathChapter}">复制本章真题演练指令</button><button type="button" data-a="nb-open-chapter" data-key="${esc(key)}">打开 Gemini Notebook ↗</button><button type="button" data-a="scratch-open-chapter" data-key="${esc(key)}">随手草稿纸</button></div></section>`;
  }
  h+=`<section class="card" id="subject-progress"><h3>高级数学学习记录</h3><p>已学 ${done}/${units.length} 章。</p><label>累计学习分钟 <input type="number" min="0" step="1" value="${st.study_minutes}" data-math="study_minutes" aria-label="累计学习分钟"></label><label class="block">个人复习笔记<textarea data-math="study_note" rows="5">${esc(st.study_note)}</textarea></label>`;
  for(const d of units){const c=window.StudyApp?.mergedMathState?.(d[2])||chapters[d[2]];if(!c?.learned_at)continue;const due=IV.filter(v=>!(c.rv||[]).includes(v)&&days(c.learned_at,today())>=v);if(due.length)h+=`<p>第${d[2]}章待回忆：${due.map(v=>`<button data-a="subject-math-review" data-k="${d[2]}" data-v="${v}">第${v}天回忆完成</button>`).join('')}</p>`;}
