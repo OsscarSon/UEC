@@ -399,12 +399,13 @@
   function buildNotebookPrompt(chNum) {
     const chInfo = chapterMeta(chNum);
     const examInfo = EXAM_META[activeExam] || EXAM_META.uec_math_i;
+    const groupName = activeExam === 'uec_math_ii' ? '高数二统考' : '高数一统考';
     const title = chInfo?.title || `第${chNum}章`;
     return [
-      `请针对【${examInfo.label}】第 ${chNum} 章《${title}》（${chInfo?.badge || '重点章节'}）：`,
-      `1. 从历届统考/校内真题中抽取 2 道试卷一选择题 + 1 道试卷二作答题。`,
-      `2. 先只出原题与分值，不要立刻给答案，等我作答后再核对官方答案逐步批改。`,
-      `3. 批改时请重点排查定义域、符号运算、分类讨论与步骤采分点。`
+      `请只勾选【${groupName}】分组（2017–2026 统考真题与答案），针对【${examInfo.label}】第 ${chNum} 章《${title}》（${chInfo?.badge || '重点章节'}）：`,
+      `1. 从 2017–2026 年历届统考真题中抽取 2 道试卷一选择题 + 1 道试卷二作答题（按 2026 新制全卷必答标准）。`,
+      `2. 先只出原题与分值，不要立刻给答案，等我作答后再核对官方解答逐步批改。`,
+      `3. 批改时请重点排查定义域、符号运算、分类讨论与卷二步骤采分点。`
     ].join('\n');
   }
 

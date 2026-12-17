@@ -253,12 +253,20 @@
     return { S, A, B, C, meta, combos: subjectData.combos, rules: subjectData.rules };
   }
 
+  const NB_GROUPS = {
+    physics: 'Physics UEC Exam',
+    chemistry: 'Chemistry UEC Exam',
+    biology: 'Biology UEC Exam'
+  };
+
   function buildNotebookPrompt(idOrCode, chNum) {
+    const code = normalizeCode(idOrCode);
     const meta = chapterMeta(idOrCode, chNum);
-    const subj = SUBJECT_META[normalizeCode(idOrCode)] || { name: '理科', legacy: '' };
+    const subj = SUBJECT_META[code] || { name: '理科', legacy: '' };
+    const groupName = NB_GROUPS[code] || `${subj.name}统考 2017–2022`;
     if (!meta) return '';
     return [
-      `请只勾选【${subj.name}统考 2017–2022】真题与答案来源，针对第 ${meta.ch} 章《${meta.title}》（${meta.tier} 级）：`,
+      `请只勾选【${groupName}】分组（2017–2022 ${subj.name}统考真题与答案），针对第 ${meta.ch} 章《${meta.title}》（${meta.tier} 级）：`,
       `1. 从 2017–2022 年真题中抽取 2 道试卷一选择题 + 1 道试卷二作答题（优先覆盖常考考法：${meta.focus}）。`,
       `2. 先只出原题与分值，不要立刻给答案，等我作答后再核对官方答案逐点批改。`,
       `3. 批改时请重点排查本题高危扣分点：${meta.pitfall}`
