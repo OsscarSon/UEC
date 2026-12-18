@@ -286,10 +286,282 @@
       </div>`;
   }
 
+  function heroMotifTheme(v2, k) {
+    const key = String(k || '');
+    const code = String(v2?.courseCode || '');
+    const subj = String(v2?.subject || '');
+    if (key.startsWith('数学') || code.startsWith('adv_math') || subj === '数学') return 'math';
+    if (key.startsWith('物理') || subj === '物理') return 'physics';
+    if (key.startsWith('化学') || subj === '化学') return 'chemistry';
+    return 'biology';
+  }
+
+  function wrapHeroSvg(body) {
+    return `<svg viewBox="0 0 280 156" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+  }
+
+  function chapterHeroMotif(v2, k) {
+    const theme = heroMotifTheme(v2, k);
+    const title = String(v2?.title || '');
+
+    if (theme === 'math') {
+      if (/概率|统计|排列|组合|二项|常态|分布/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M24 128 H258 M142 20 V136" stroke-opacity="0.45"/>' +
+            '<path d="M98 128 V84 H116 V128 M120 128 V48 H138 V128 M146 128 V48 H164 V128 M168 128 V84 H186 V128" stroke-dasharray="3 3" stroke-opacity="0.5"/>' +
+            '<path d="M32 126 C66 126 84 114 102 80 C118 48 128 32 142 32 C156 32 166 48 182 80 C200 114 218 126 252 126" stroke-width="2"/>' +
+            '<circle cx="142" cy="32" r="2.8" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/微分|积分|导数|极限/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M28 126 H254 M52 18 V140" stroke-opacity="0.45"/>' +
+            '<path d="M96 126 V88 H114 V126 M114 126 V72 H132 V126 M132 126 V58 H150 V126 M150 126 V64 H168 V126" stroke-dasharray="2.5 2.5" stroke-opacity="0.55"/>' +
+            '<path d="M46 116 C78 112 104 72 138 56 C172 40 202 88 242 34" stroke-width="2"/>' +
+            '<path d="M74 90 L198 30" stroke-dasharray="4 3"/>' +
+            '<circle cx="138" cy="56" r="3.2" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/三角|正弦|余弦|弧度/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<circle cx="76" cy="78" r="44"/>' +
+            '<path d="M22 78 H258 M76 22 V134" stroke-opacity="0.45"/>' +
+            '<path d="M76 78 L108 48 V78" stroke-dasharray="3 3"/>' +
+            '<circle cx="108" cy="48" r="2.8" fill="currentColor"/>' +
+            '<path d="M132 78 Q154 32 176 78 T220 78 T254 58" stroke-width="1.9"/>'
+          )
+        };
+      }
+      if (/向量|空间|立体|平面/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M130 92 V22 M130 92 L242 92 M130 92 L66 134" stroke-opacity="0.5"/>' +
+            '<path d="M130 92 L214 44 L190 112 Z" stroke-dasharray="3 3" stroke-opacity="0.55"/>' +
+            '<path d="M130 92 L214 44 M206 42 L214 44 L211 52" stroke-width="1.9"/>' +
+            '<path d="M130 92 L190 112 M183 106 L190 112 L181 115" stroke-width="1.7"/>' +
+            '<circle cx="214" cy="44" r="2.6" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/圆锥|椭圆|抛物线|双曲线|圆|坐标|直线|解析/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M26 78 H256 M142 18 V140" stroke-opacity="0.45"/>' +
+            '<ellipse cx="142" cy="78" rx="78" ry="42" stroke-width="1.8"/>' +
+            '<path d="M62 28 L222 128 M62 128 L222 28" stroke-dasharray="4 4" stroke-opacity="0.45"/>' +
+            '<circle cx="94" cy="78" r="2.8" fill="currentColor"/><circle cx="190" cy="78" r="2.8" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/复数|矩阵|行列式|数列|级数/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M62 34 H50 V122 H62 M134 34 H146 V122 H134" stroke-width="1.9"/>' +
+            '<circle cx="78" cy="56" r="3"/><circle cx="118" cy="56" r="3"/><circle cx="78" cy="78" r="3"/><circle cx="118" cy="78" r="3"/><circle cx="78" cy="100" r="3"/><circle cx="118" cy="100" r="3"/>' +
+            '<path d="M168 78 H254 M210 28 V128" stroke-opacity="0.45"/>' +
+            '<circle cx="210" cy="78" r="34" stroke-dasharray="3 3" stroke-opacity="0.55"/>' +
+            '<path d="M210 78 L236 52 M229 52 L236 52 L236 59" stroke-width="1.8"/>'
+          )
+        };
+      }
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<path d="M30 124 H252 M56 20 V140" stroke-opacity="0.45"/>' +
+          '<path d="M44 134 L172 22" stroke-dasharray="4 4" stroke-opacity="0.5"/>' +
+          '<path d="M58 118 C110 114 148 96 178 28" stroke-width="1.9"/>' +
+          '<path d="M74 122 C88 68 134 46 236 38" stroke-width="1.6" stroke-opacity="0.8"/>' +
+          '<circle cx="144" cy="64" r="2.8" fill="currentColor"/>'
+        )
+      };
+    }
+
+    if (theme === 'physics') {
+      if (/光|反射|折射|透镜|棱镜/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<polygon points="108,34 62,122 154,122" stroke-width="1.8"/>' +
+            '<path d="M24 94 L85 78" stroke-width="1.8"/>' +
+            '<path d="M85 78 L131 82" stroke-dasharray="3 3"/>' +
+            '<path d="M131 82 L248 54 M131 82 L250 82 M131 82 L246 112" stroke-width="1.5"/>' +
+            '<path d="M196 36 C206 60 206 100 196 124 C186 100 186 60 196 36 Z" stroke-opacity="0.6"/>'
+          )
+        };
+      }
+      if (/波|振动|声|干涉|衍射/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M24 78 H258" stroke-opacity="0.4"/>' +
+            '<path d="M28 78 Q52 28 76 78 T124 78 T172 78 T220 78 T254 54" stroke-width="2"/>' +
+            '<path d="M28 78 Q52 128 76 78 T124 78 T172 78 T220 78" stroke-dasharray="3 3" stroke-opacity="0.55"/>' +
+            '<circle cx="76" cy="78" r="2.6" fill="currentColor"/><circle cx="124" cy="78" r="2.6" fill="currentColor"/><circle cx="172" cy="78" r="2.6" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/电|磁|感应|交流|场|流/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M52 78 C52 52 72 52 72 78 C72 104 92 104 92 78 C92 52 112 52 112 78 C112 104 132 104 132 78 C132 52 152 52 152 78" stroke-width="1.8"/>' +
+            '<ellipse cx="102" cy="78" rx="68" ry="44" stroke-dasharray="3 3" stroke-opacity="0.6"/>' +
+            '<path d="M174 78 Q194 40 214 78 T254 78" stroke-width="1.8"/>' +
+            '<path d="M168 78 H256" stroke-opacity="0.4"/>'
+          )
+        };
+      }
+      if (/热|温度|气体|热力学/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M46 24 V128 H248" stroke-opacity="0.5"/>' +
+            '<path d="M64 36 C82 88 124 108 232 116" stroke-width="1.9"/>' +
+            '<path d="M84 28 C102 74 146 94 242 102" stroke-dasharray="3 3"/>' +
+            '<circle cx="176" cy="52" r="3"/><path d="M176 52 L196 40"/><circle cx="212" cy="64" r="3"/><path d="M212 64 L230 74"/>'
+          )
+        };
+      }
+      if (/量子|原子|核|相对论|近代/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<ellipse cx="152" cy="78" rx="64" ry="22" transform="rotate(28 152 78)"/>' +
+            '<ellipse cx="152" cy="78" rx="64" ry="22" transform="rotate(-28 152 78)"/>' +
+            '<ellipse cx="152" cy="78" rx="22" ry="64" stroke-dasharray="3 3" stroke-opacity="0.65"/>' +
+            '<circle cx="152" cy="78" r="5" fill="currentColor"/>' +
+            '<circle cx="206" cy="54" r="3" fill="currentColor"/>'
+          )
+        };
+      }
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<polygon points="44,126 226,126 226,46" stroke-opacity="0.6"/>' +
+          '<rect x="136" y="64" width="32" height="22" transform="rotate(-23.5 152 75)" stroke-width="1.8"/>' +
+          '<path d="M152 75 L152 118 M152 75 L196 56 M190 54 L196 56 L193 62" stroke-width="1.6"/>' +
+          '<path d="M38 110 Q106 20 198 110" stroke-dasharray="3 3" stroke-opacity="0.65"/>'
+        )
+      };
+    }
+
+    if (theme === 'chemistry') {
+      if (/有机|烷|烯|炔|芳香|苯|卤|醇|酚|醛|酮|酸|酯|高分子|碳水|胺/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<polygon points="94,42 128,62 128,100 94,120 60,100 60,62" stroke-width="1.9"/>' +
+            '<circle cx="94" cy="81" r="21" stroke-dasharray="3 3"/>' +
+            '<path d="M128 62 L162 42 L196 62 L230 42 L252 56" stroke-width="1.8"/>' +
+            '<path d="M193 62 V94 M199 62 V94"/>'
+          )
+        };
+      }
+      if (/电化学|氧化|还原|电池|电解/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M46 54 V124 H116 V54 M174 54 V124 H244 V54" stroke-width="1.7"/>' +
+            '<path d="M46 86 H116 M174 86 H244" stroke-dasharray="3 3" stroke-opacity="0.55"/>' +
+            '<path d="M68 42 V108 M222 42 V108" stroke-width="2.4"/>' +
+            '<path d="M96 100 V46 Q145 26 194 46 V100" stroke-width="1.5"/>' +
+            '<path d="M68 42 C108 16 182 16 222 42 M214 38 L222 42 L217 49" stroke-dasharray="3 3"/>'
+          )
+        };
+      }
+      if (/原子|周期|化学键|分子|晶体/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<circle cx="152" cy="78" r="7" fill="currentColor"/>' +
+            '<circle cx="152" cy="78" r="28"/>' +
+            '<circle cx="152" cy="78" r="52" stroke-dasharray="4 3"/>' +
+            '<circle cx="180" cy="78" r="3" fill="currentColor"/>' +
+            '<circle cx="116" cy="40" r="3" fill="currentColor"/>' +
+            '<circle cx="188" cy="116" r="3" fill="currentColor"/>'
+          )
+        };
+      }
+      if (/平衡|离子|酸碱|溶液|速率|能量/.test(title)) {
+        return {
+          theme,
+          svg: wrapHeroSvg(
+            '<path d="M42 22 V128 H250" stroke-opacity="0.5"/>' +
+            '<path d="M48 34 C94 38 118 76 164 82 H242" stroke-width="1.9"/>' +
+            '<path d="M48 122 C94 118 118 86 164 82 H242" stroke-dasharray="3 3" stroke-width="1.6"/>' +
+            '<path d="M164 26 V128" stroke-opacity="0.35"/>'
+          )
+        };
+      }
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<path d="M118 26 H162 M126 26 V58 L84 124 H196 L154 58 V26" stroke-width="1.8"/>' +
+          '<path d="M100 100 Q140 92 180 100" stroke-dasharray="3 3"/>' +
+          '<circle cx="132" cy="84" r="3"/><circle cx="148" cy="72" r="2.5"/><circle cx="138" cy="52" r="2"/>' +
+          '<polygon points="218,54 236,64 236,84 218,94 200,84 200,64" stroke-opacity="0.65"/>'
+        )
+      };
+    }
+
+    if (/遗传|基因|DNA|核酸|分裂|生殖|生物技术|应用/.test(title)) {
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<path d="M64 36 C104 36 104 120 144 120 C184 120 184 36 224 36 C244 36 254 54 262 72" stroke-width="1.9"/>' +
+          '<path d="M64 120 C104 120 104 36 144 36 C184 36 184 120 224 120 C244 120 254 102 262 84" stroke-width="1.9"/>' +
+          '<path d="M84 44 V112 M104 70 V86 M124 44 V112 M164 44 V112 M184 70 V86 M204 44 V112" stroke-dasharray="2.5 2.5"/>'
+        )
+      };
+    }
+    if (/细胞|分化|酶|光合|呼吸|物质|能量|代谢/.test(title)) {
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<ellipse cx="152" cy="78" rx="84" ry="44" stroke-width="1.8"/>' +
+          '<path d="M88 78 C98 54 114 96 126 62 C138 42 152 104 166 60 C178 44 196 100 212 72" stroke-width="1.5"/>' +
+          '<circle cx="116" cy="52" r="9" stroke-dasharray="3 3"/><circle cx="192" cy="96" r="6"/>'
+        )
+      };
+    }
+    if (/生态|保育|多样性|演化|植物/.test(title)) {
+      return {
+        theme,
+        svg: wrapHeroSvg(
+          '<path d="M74 122 C88 64 156 28 232 34 C220 96 154 130 74 122 Z" stroke-width="1.8"/>' +
+          '<path d="M58 134 C104 102 158 72 232 34" stroke-width="1.5"/>' +
+          '<path d="M126 92 L118 62 M154 76 L148 48 M142 82 L176 86 M168 68 L202 68" stroke-dasharray="3 3"/>'
+        )
+      };
+    }
+    return {
+      theme,
+      svg: wrapHeroSvg(
+        '<circle cx="102" cy="78" r="24" stroke-width="1.8"/>' +
+        '<circle cx="102" cy="78" r="8" stroke-dasharray="2.5 2.5"/>' +
+        '<path d="M84 62 L64 42 M78 78 L52 78 M84 94 L64 114 M114 56 L124 34 M126 78 H196"/>' +
+        '<rect x="136" y="70" width="18" height="16" rx="4"/><rect x="162" y="70" width="18" height="16" rx="4"/>' +
+        '<path d="M196 78 L206 78 L214 48 L224 106 L232 78 H254" stroke-width="1.7"/>'
+      )
+    };
+  }
+
   function renderMathHero(k, headerHtml = '', extraBadgesHtml = '') {
     const v2 = window.NOTES_V2?.[k];
     if (!v2) return '';
-    return `<section class="card note-v2-hero">${headerHtml}${buildHeroBlock(v2, k, extraBadgesHtml)}</section>`;
+    const motif = chapterHeroMotif(v2, k);
+    return `<section class="card note-v2-hero" data-subject="${motif.theme}"><div class="note-v2-hero-art" aria-hidden="true">${motif.svg}</div>${headerHtml}${buildHeroBlock(v2, k, extraBadgesHtml)}</section>`;
   }
 
   // Wrap vLesson to render compact V2 chapter hero, tabbed metadata, unwritten syllabus card, and strip duplicate legacy dumps.
@@ -336,7 +608,14 @@
 
       const topCard = holder.firstElementChild;
       if (topCard) {
+        const motif = chapterHeroMotif(v2, k);
         topCard.classList.add('note-v2-hero');
+        topCard.dataset.subject = motif.theme;
+        const art = document.createElement('div');
+        art.className = 'note-v2-hero-art';
+        art.setAttribute('aria-hidden', 'true');
+        art.innerHTML = motif.svg;
+        topCard.prepend(art);
         topCard.querySelectorAll(':scope > .mu').forEach(el => {
           const txt = el.textContent?.trim() || '';
           if (!txt || txt === v2.bookCitation || /教材精校|化上|化中|化下/.test(txt)) {

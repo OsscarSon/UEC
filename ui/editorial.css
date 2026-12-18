@@ -368,6 +368,8 @@ body.is-reader #v > .lesson-section {
 /* -------------------------------------------------------------------------- */
 
 .note-v2-hero {
+  position: relative;
+  overflow: hidden;
   background: var(--ed-surface);
   border: 1px solid var(--ed-border);
   border-left: 4px solid var(--ed-accent);
@@ -375,6 +377,76 @@ body.is-reader #v > .lesson-section {
   padding: 16px 20px;
   margin-bottom: 16px;
   box-shadow: var(--ed-shadow);
+}
+
+.note-v2-hero > :not(.note-v2-hero-art) {
+  position: relative;
+  z-index: 1;
+}
+
+.note-v2-hero[data-subject="math"] {
+  --hero-tint: var(--ed-accent);
+}
+
+.note-v2-hero[data-subject="physics"] {
+  --hero-tint: var(--ed-indigo);
+}
+
+.note-v2-hero[data-subject="chemistry"] {
+  --hero-tint: var(--ed-amber);
+}
+
+.note-v2-hero[data-subject="biology"] {
+  --hero-tint: var(--ed-teal);
+}
+
+.note-v2-hero[data-subject] {
+  border-left-color: var(--hero-tint, var(--ed-accent));
+  background-image: radial-gradient(ellipse 68% 95% at 96% 10%, color-mix(in srgb, var(--hero-tint, var(--ed-accent)) 11%, transparent), transparent 72%);
+}
+
+.note-v2-hero-art {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  width: 280px;
+  height: 156px;
+  color: var(--hero-tint, var(--ed-accent));
+  opacity: 0.16;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to left, #000 58%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 58%, transparent 100%);
+}
+
+.note-v2-hero-art svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.chapter-switcher {
+  padding: 10px 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: var(--ed-subtle);
+  border: 1px solid var(--ed-border);
+  box-shadow: none;
+}
+
+.chapter-switcher > summary {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ed-accent);
+  cursor: pointer;
+  list-style-position: inside;
+}
+
+.chapter-switcher[open] > summary {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--ed-border);
 }
 
 .note-v2-hero h3,
@@ -1035,6 +1107,12 @@ body.focus-reading #reader-toolbar {
   .guide-tips-strip {
     grid-template-columns: 1fr;
   }
+
+  .note-v2-hero-art {
+    width: 196px;
+    height: 110px;
+    opacity: 0.1;
+  }
 }
 
 /* -------------------------------------------------------------------------- */
@@ -1053,7 +1131,8 @@ body.focus-reading #reader-toolbar {
   .note-study-tools,
   .uec-drawer,
   .uec-modal-backdrop,
-  .backup-reminder-banner {
+  .backup-reminder-banner,
+  .note-v2-hero-art {
     display: none !important;
   }
 
@@ -1193,5 +1272,11 @@ body.sprint-review-mode #reader-rail details > div > a:not([href$="-m3"]):not([h
   .guide-step-grid,
   .guide-tips-strip {
     grid-template-columns: 1fr;
+  }
+
+  .note-v2-hero-art {
+    width: 196px;
+    height: 110px;
+    opacity: 0.1;
   }
 }

@@ -47,8 +47,8 @@ function mathCourseView(code){
  return h+'</section>';
 }
 function vSubject(){
- stateExtras();const s=subjectByCode(subjectView),units=subjectLessons(subjectView),isMath=subjectView.startsWith('adv_math_');
- let h=subjectButtons()+`<section class="card"><h2>${s.name}</h2><p>${s.official||'现有课程与进度'}</p><div class="row"><button data-a="subject-notes">笔记与课程</button><button data-a="subject-bank">题库与练习</button><button data-a="subject-progress">学习进度</button><button data-a="subject-errors">本科错题</button><button data-a="subject-exams">考试资料</button></div></section>`;
+ stateExtras();const s=subjectByCode(subjectView),units=subjectLessons(subjectView),isMath=subjectView.startsWith('adv_math_'),readingMathChapter=isMath&&mathChapter>0;
+ let h=readingMathChapter?'':subjectButtons()+`<section class="card"><h2>${s.name}</h2><p>${s.official||'现有课程与进度'}</p><div class="row"><button data-a="subject-notes">笔记与课程</button><button data-a="subject-radar">拿分雷达 →</button><button data-a="subject-progress">学习进度</button><button data-a="subject-errors">本科错题</button><button data-a="subject-exams">考试资料</button></div></section>`;
  if(isMath){h+=mathCourseView(subjectView);}
  else{h+=`<section class="card" id="subject-notes"><h3>笔记与课程</h3>${units.map(d=>chLine(d[0],d[2])).join('')}</section><section class="card" id="subject-progress"><h3>学习进度</h3><p>已学${units.filter(d=>S.learn[K(d)]).length}/${units.length}章；沿用原有记录。</p></section>`;}
  const errs=S.err.filter(e=>errorCode(e)===subjectView);
@@ -100,7 +100,7 @@ vLesson=function(k){const L=LS(k),d=find(k);if(d?.[0]==='数学'&&!L)return `<se
  return holder.innerHTML;
 };
 const oldMap=vMap;
-vMap=function(){return subjectButtons()+`<div class="card"><button data-a="bank">跨科题库与搜索</button><p class="mu">数学I、II为两个独立科目，各自包含试卷一、二。下列数学旧目录保留原顺序与数据。</p></div>`+oldMap();};
+vMap=function(){return subjectButtons()+`<div class="card"><p class="mu">数学I、II为两个独立科目，各自包含试卷一、二。下列数学旧目录保留原顺序与数据。</p></div>`+oldMap();};
 const oldErr=vErr;
 vErr=function(){const h=document.createElement('div');h.innerHTML=oldErr();const select=h.querySelector('#es');for(const c of ['adv_math_i','adv_math_ii']){const op=document.createElement('option');op.value=c;op.textContent=SN[c];select.append(op);}return h.innerHTML;};
 const oldCal=vCal;
@@ -120,7 +120,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a==='goal-check'){S.goalChecks=S.goalChecks||{};S.goalChecks[b.dataset.k]=b.dataset.v;save();const article=b.closest('article');article.querySelectorAll('[data-a="goal-check"]').forEach(x=>{const on=x===b;x.setAttribute('aria-pressed',String(on));x.textContent=x.textContent.replace(' ✓','')+(on?' ✓':'');});if(b.dataset.v==='review')article.querySelector('details:last-of-type').open=true;}
  else if(a==='subject'){subjectView=b.dataset.k;mathChapter=0;tab='subject';location.hash='subject='+subjectView;render();scrollTo(0,0);}
  else if(a==='les'){history.replaceState(null,'','#lesson='+encodeURIComponent(b.dataset.k));}
- else if(a==='bank'||a==='subject-bank'){bankFilter=a==='bank'?'all':(subjectView.startsWith('adv_math_')?'adv_math_ii':subjectView);tab='bank';render();}
+ else if(a==='subject-radar'||a==='bank'||a==='subject-bank'){if(typeof window.dashboardGo==='function')window.dashboardGo('mock');else location.hash='view=mock';}
  else if(a==='bank-search'){bankFilter=$('#bank-subject').value;bankQuery=$('#bank-query').value.trim();render();}
  else if(a==='section-check'){stateExtras();S.checks[b.dataset.k]=+b.dataset.v;save();b.parentElement.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.textContent=x.textContent.replace(' ✓','')+(on?' ✓':'');});}
  else if(a==='subject-math-learn'||a==='subject-math-review'||a==='subject-math-mastery'){
