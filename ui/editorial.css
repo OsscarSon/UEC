@@ -449,6 +449,86 @@ body.is-reader #v > .lesson-section {
   border-bottom: 1px dashed var(--ed-border);
 }
 
+.page-heading.has-page-art {
+  position: relative;
+  overflow: hidden;
+  background: var(--ed-surface);
+  border: 1px solid var(--ed-border);
+  border-left: 4px solid var(--page-tint, var(--ed-accent));
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--ed-shadow);
+  background-image: radial-gradient(ellipse 64% 110% at 96% 12%, color-mix(in srgb, var(--page-tint, var(--ed-accent)) 11%, transparent), transparent 72%);
+}
+
+.page-heading.has-page-art > :not(.page-heading-art) {
+  position: relative;
+  z-index: 1;
+}
+
+.page-heading.has-page-art h1 {
+  margin: 4px 0 6px;
+  font-size: 26px;
+}
+
+.page-heading.has-page-art p {
+  margin: 0;
+  max-width: 660px;
+}
+
+.page-heading[data-page-theme="accent"],
+.page-heading[data-page-theme="math"] {
+  --page-tint: var(--ed-accent);
+}
+
+.page-heading[data-page-theme="physics"],
+.page-heading[data-page-theme="indigo"] {
+  --page-tint: var(--ed-indigo);
+}
+
+.page-heading[data-page-theme="chemistry"],
+.page-heading[data-page-theme="amber"] {
+  --page-tint: var(--ed-amber);
+}
+
+.page-heading[data-page-theme="biology"],
+.page-heading[data-page-theme="teal"] {
+  --page-tint: var(--ed-teal);
+}
+
+.page-heading[data-page-theme="rose"] {
+  --page-tint: var(--ed-rose);
+}
+
+.page-heading-art {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  width: 270px;
+  height: 124px;
+  color: var(--page-tint, var(--ed-accent));
+  opacity: 0.17;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to left, #000 58%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 58%, transparent 100%);
+}
+
+.page-heading-art svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.workspace-tabs a,
+.kb-mode-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .note-v2-hero h3,
 .note-v2-hero h2 {
   margin: 6px 0 4px;
@@ -1113,6 +1193,21 @@ body.focus-reading #reader-toolbar {
     height: 110px;
     opacity: 0.1;
   }
+
+  .page-heading.has-page-art {
+    padding: 16px;
+    border-radius: 13px;
+  }
+
+  .page-heading.has-page-art h1 {
+    font-size: 22px;
+  }
+
+  .page-heading-art {
+    width: 185px;
+    height: 96px;
+    opacity: 0.11;
+  }
 }
 
 /* -------------------------------------------------------------------------- */
@@ -1132,7 +1227,8 @@ body.focus-reading #reader-toolbar {
   .uec-drawer,
   .uec-modal-backdrop,
   .backup-reminder-banner,
-  .note-v2-hero-art {
+  .note-v2-hero-art,
+  .page-heading-art {
     display: none !important;
   }
 
@@ -1278,5 +1374,20 @@ body.sprint-review-mode #reader-rail details > div > a:not([href$="-m3"]):not([h
     width: 196px;
     height: 110px;
     opacity: 0.1;
+  }
+
+  .page-heading.has-page-art {
+    padding: 16px;
+    border-radius: 13px;
+  }
+
+  .page-heading.has-page-art h1 {
+    font-size: 22px;
+  }
+
+  .page-heading-art {
+    width: 185px;
+    height: 96px;
+    opacity: 0.11;
   }
 }

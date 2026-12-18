@@ -19,11 +19,46 @@ const button=(tab,label,icon)=>`<button data-a="dash-nav" data-tab="${tab}" clas
 function workspaceNavigation(){
  const group=navigationGroups.find(g=>g.items.some(([key])=>key===tab));
  if(!group||group.items.length<2||tab==='today')return;
+ const subIcon={today:'home',adaptive:'calendar',records:'chart',mock:'target',exams:'book',cal:'calendar',review:'layers',err:'alert',diagnose:'check',settings:'settings',sync:'download'};
  const nav=document.createElement('nav');nav.className='workspace-tabs';nav.dataset.workspace=group.key;nav.setAttribute('aria-label',group.label+'内导航');
- nav.innerHTML=group.items.map(([key,label])=>`<a href="${key==='today'?'#dashboard':'#view='+key}" ${tab===key?'aria-current="page"':''}>${label}</a>`).join('');
+ nav.innerHTML=group.items.map(([key,label])=>`<a href="${key==='today'?'#dashboard':'#view='+key}" ${tab===key?'aria-current="page"':''}>${I(subIcon[key]||'book',14)}<span>${label}</span></a>`).join('');
  const pageHeading=document.querySelector('#v > .page-heading');
  if(pageHeading)pageHeading.after(nav);else document.getElementById('v').prepend(nav);
  SourceTools.animateTabs(nav,group.key);
+}
+const wrapPageSvg=body=>`<svg viewBox="0 0 280 124" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+function pageHeadingMotif(){
+ if(tab==='map'){
+  if(courseFilter==='physics')return {theme:'physics',svg:wrapPageSvg('<ellipse cx="148" cy="62" rx="56" ry="20" transform="rotate(26 148 62)"/><ellipse cx="148" cy="62" rx="56" ry="20" transform="rotate(-26 148 62)"/><circle cx="148" cy="62" r="4.5" fill="currentColor"/><path d="M214 62 Q228 34 242 62 T270 62" stroke-width="1.7"/><path d="M206 62 H272" stroke-dasharray="3 3" stroke-opacity="0.45"/>')};
+  if(courseFilter==='chemistry')return {theme:'chemistry',svg:wrapPageSvg('<polygon points="104,28 134,45 134,79 104,96 74,79 74,45" stroke-width="1.8"/><circle cx="104" cy="62" r="18" stroke-dasharray="3 3"/><path d="M134 45 L162 30 L182 42" stroke-width="1.6"/><path d="M202 22 H234 M208 22 V48 L178 102 H258 L228 48 V22" stroke-width="1.7"/><path d="M190 82 Q218 75 246 82" stroke-dasharray="3 3"/><circle cx="218" cy="66" r="2.5"/><circle cx="226" cy="54" r="2"/>')};
+  if(courseFilter==='biology')return {theme:'biology',svg:wrapPageSvg('<path d="M68 28 C100 28 100 96 132 96 C164 96 164 28 196 28" stroke-width="1.8"/><path d="M68 96 C100 96 100 28 132 28 C164 28 164 96 196 96" stroke-width="1.8"/><path d="M84 34 V90 M116 34 V90 M148 34 V90 M180 34 V90" stroke-dasharray="2.5 2.5"/><path d="M204 94 C214 52 246 28 272 34 C264 76 232 100 204 94 Z" stroke-width="1.6"/><path d="M196 102 L272 34" stroke-dasharray="3 3" stroke-opacity="0.6"/>')};
+  return {theme:'math',svg:wrapPageSvg('<path d="M44 98 H258 M148 18 V108" stroke-opacity="0.45"/><path d="M56 96 C88 96 104 82 118 54 C132 28 140 22 148 22 C156 22 164 28 178 54 C192 82 208 96 244 96" stroke-width="1.9"/><path d="M98 76 L196 24" stroke-dasharray="4 3"/><circle cx="148" cy="22" r="3" fill="currentColor"/><path d="M198 98 V68 H214 V98 M218 98 V46 H234 V98" stroke-dasharray="2.5 2.5" stroke-opacity="0.55"/>')};
+ }
+ if(tab==='mock'){
+  const s=new URLSearchParams(location.hash.slice(1)).get('subject')||'math';
+  const theme={phys:'physics',physics:'physics',chem:'chemistry',chemistry:'chemistry',bio:'biology',biology:'biology'}[s]||'math';
+  return {theme,svg:wrapPageSvg('<circle cx="142" cy="64" r="46" stroke-opacity="0.5"/><circle cx="142" cy="64" r="30" stroke-dasharray="3 3" stroke-opacity="0.6"/><circle cx="142" cy="64" r="14"/><path d="M88 64 H196 M142 14 V114" stroke-opacity="0.4"/><path d="M142 64 L176 32" stroke-width="1.9"/><circle cx="176" cy="32" r="3" fill="currentColor"/><circle cx="122" cy="48" r="2.5" fill="currentColor"/><path d="M214 96 V58 H228 V96 M234 96 V38 H248 V96 M254 96 V72 H268 V96" stroke-width="1.6"/>')};
+ }
+ if(tab==='kb')return {theme:'accent',svg:wrapPageSvg('<path d="M68 28 C98 22 126 26 146 36 C166 26 194 22 224 28 V98 C194 92 166 96 146 106 C126 96 98 92 68 98 Z" stroke-width="1.8"/><path d="M146 36 V106"/><path d="M86 48 H128 M86 64 H124 M86 80 H116 M164 48 H206" stroke-dasharray="3 2.5" stroke-opacity="0.65"/><polygon points="184,64 198,72 198,86 184,94 170,86 170,72" stroke-width="1.5"/><path d="M216 28 V52 L222 46 L228 52 V28" stroke-width="1.5"/>')};
+ if(tab==='review')return {theme:'teal',svg:wrapPageSvg('<path d="M46 22 V100 H252" stroke-opacity="0.45"/><path d="M54 32 C84 74 114 90 156 94" stroke-dasharray="3 3" stroke-opacity="0.55"/><path d="M54 32 C72 62 84 74 98 80 L98 34 C118 58 134 68 154 74 L154 30 C178 48 202 54 246 58" stroke-width="1.9"/><rect x="196" y="68" width="46" height="28" rx="5"/><path d="M204 78 H234 M204 86 H224" stroke-dasharray="2.5 2"/>')};
+ if(tab==='err')return {theme:'rose',svg:wrapPageSvg('<rect x="78" y="22" width="84" height="84" rx="8" stroke-width="1.6"/><path d="M94 42 H146 M94 60 H138 M94 78 H128" stroke-dasharray="3 2.5"/><circle cx="204" cy="58" r="24" stroke-width="1.9"/><path d="M222 76 L246 100" stroke-width="2.4"/><path d="M194 58 L201 65 L216 50" stroke-width="1.9"/>')};
+ if(tab==='diagnose')return {theme:'indigo',svg:wrapPageSvg('<circle cx="96" cy="40" r="14" stroke-width="1.7"/><circle cx="96" cy="88" r="14" stroke-width="1.7"/><circle cx="176" cy="64" r="16" stroke-width="1.9"/><path d="M110 44 L160 58 M110 84 L160 70" stroke-dasharray="3 2.5"/><path d="M192 64 H212 L220 44 L230 84 L238 64 H260" stroke-width="1.7"/><path d="M169 64 L174 69 L184 59" stroke-width="1.8"/>')};
+ if(tab==='exams'||tab==='cal')return {theme:'indigo',svg:wrapPageSvg('<rect x="86" y="20" width="96" height="88" rx="7" stroke-width="1.7"/><path d="M104 38 H164 M104 54 H152 M104 70 H144" stroke-opacity="0.7"/><circle cx="110" cy="88" r="4"/><circle cx="128" cy="88" r="4" fill="currentColor"/><circle cx="146" cy="88" r="4"/><path d="M204 34 H246 V98 H204 Z M204 48 H214 M204 62 H218 M204 76 H214 M204 90 H218" stroke-opacity="0.7"/>')};
+ if(tab==='adaptive'||tab==='plan')return {theme:'accent',svg:wrapPageSvg('<circle cx="110" cy="62" r="32" stroke-width="1.8"/><path d="M110 42 V62 L126 70" stroke-width="1.9"/><path d="M158 38 H246 M158 62 H232 M158 86 H246" stroke-dasharray="3 2.5"/><circle cx="166" cy="38" r="4" fill="currentColor"/><circle cx="196" cy="62" r="4" fill="currentColor"/><circle cx="226" cy="86" r="4"/>')};
+ if(tab==='records')return {theme:'teal',svg:wrapPageSvg('<rect x="74" y="34" width="14" height="14" rx="3"/><rect x="94" y="34" width="14" height="14" rx="3" fill="currentColor" fill-opacity="0.35"/><rect x="74" y="54" width="14" height="14" rx="3" fill="currentColor" fill-opacity="0.35"/><rect x="94" y="54" width="14" height="14" rx="3" fill="currentColor" fill-opacity="0.75"/><rect x="114" y="54" width="14" height="14" rx="3"/><rect x="74" y="74" width="14" height="14" rx="3"/><rect x="94" y="74" width="14" height="14" rx="3" fill="currentColor" fill-opacity="0.5"/><rect x="114" y="74" width="14" height="14" rx="3" fill="currentColor" fill-opacity="0.85"/><path d="M148 92 L176 68 L202 74 L244 32" stroke-width="2"/><circle cx="176" cy="68" r="3" fill="currentColor"/><circle cx="202" cy="74" r="3" fill="currentColor"/><circle cx="244" cy="32" r="3.5" fill="currentColor"/>')};
+ if(tab==='settings')return {theme:'amber',svg:wrapPageSvg('<rect x="76" y="24" width="76" height="80" rx="8" stroke-width="1.7"/><path d="M70 38 H82 M70 54 H82 M70 70 H82 M70 86 H82" stroke-width="1.9"/><path d="M96 46 H134 M96 64 H134 M96 82 H122" stroke-dasharray="3 2.5"/><path d="M174 42 H252 M174 64 H252 M174 86 H252" stroke-opacity="0.6"/><circle cx="198" cy="42" r="5" fill="currentColor"/><circle cx="228" cy="64" r="5" fill="currentColor"/><circle cx="208" cy="86" r="5" fill="currentColor"/>')};
+ if(tab==='sync')return {theme:'indigo',svg:wrapPageSvg('<path d="M94 84 H204 C222 84 234 72 234 58 C234 45 224 34 210 34 C205 22 192 14 176 14 C156 14 140 28 138 46 C126 42 110 48 106 60 C92 60 82 70 82 80 C82 82 88 84 94 84 Z" stroke-width="1.7"/><path d="M142 52 A18 18 0 0 1 174 46 M174 46 L168 42 M174 46 L171 52"/><path d="M176 62 A18 18 0 0 1 144 68 M144 68 L150 72 M144 68 L147 62"/>')};
+ if(tab==='search')return {theme:'accent',svg:wrapPageSvg('<circle cx="128" cy="56" r="26" stroke-width="1.9"/><path d="M148 76 L172 100" stroke-width="2.4"/><rect x="176" y="28" width="64" height="44" rx="6" stroke-dasharray="3 2.5"/><path d="M188 44 H228 M188 56 H216"/>')};
+ return {theme:'accent',svg:wrapPageSvg('<path d="M74 36 H226 M74 62 H204 M74 88 H186" stroke-dasharray="3 3" stroke-opacity="0.55"/><circle cx="222" cy="64" r="26" stroke-width="1.7"/><path d="M222 44 V84 M202 64 H242" stroke-opacity="0.5"/>')};
+}
+function decoratePageHeading(){
+ const ph=document.querySelector('#v > .page-heading');if(!ph)return;
+ const motif=pageHeadingMotif();
+ ph.classList.add('has-page-art');
+ ph.dataset.pageTheme=motif.theme;
+ ph.querySelector('.page-heading-art')?.remove();
+ const art=document.createElement('div');art.className='page-heading-art';art.setAttribute('aria-hidden','true');art.innerHTML=motif.svg;
+ ph.prepend(art);
 }
 const heading=(eyebrow,title,desc='')=>`<div class="page-heading"><span class="eyebrow">${eyebrow}</span><h1>${title}</h1>${desc?`<p>${desc}</p>`:''}</div>`;
 const empty=(title,desc,link='')=>`<div class="empty-state">${I('leaf',30)}<h3>${title}</h3><p>${desc}</p>${link}</div>`;
@@ -41,6 +76,7 @@ function shell(){
  document.querySelector('#v > .hd')?.remove();
  renderBackupReminder();
  workspaceNavigation();
+ decoratePageHeading();
  const hasLesson=!!document.querySelector('.lesson-section');document.body.classList.toggle('is-reader',hasLesson);if(!hasLesson){document.body.classList.remove('focus-reading','sprint-review-mode');}
  document.body.classList.toggle('is-dashboard',tab==='today');
  document.documentElement.dataset.theme=A.ensure().preferences.theme||'system';

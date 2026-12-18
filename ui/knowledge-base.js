@@ -351,9 +351,9 @@
       </div>
       ${renderBookShelf(kb)}
       <div class="kb-mode-tabs" role="tablist" aria-label="知识库浏览模式">
-        <button type="button" class="${mode === 'reader' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="reader">交互式课本精读 (${kb.entries.length})</button>
-        <button type="button" class="${mode === 'organic-map' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="organic-map">高三有机合成转化网</button>
-        <button type="button" class="${mode === 'toc' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="toc">原书目录与页码树 (${totalChapters})</button>
+        <button type="button" class="${mode === 'reader' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="reader">${window.uiIcon?.('book', 15) || ''}<span>交互式课本精读 (${kb.entries.length})</span></button>
+        <button type="button" class="${mode === 'organic-map' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="organic-map">${window.uiIcon?.('flask', 15) || ''}<span>高三有机合成转化网</span></button>
+        <button type="button" class="${mode === 'toc' ? 'on' : ''}" data-a="dash-kb-mode" data-mode="toc">${window.uiIcon?.('layers', 15) || ''}<span>原书目录与页码树 (${totalChapters})</span></button>
       </div>
       ${mode === 'reader' ? renderReaderView(kb) : mode === 'organic-map' ? renderOrganicMapView() : renderTocView(kb)}`;
   }
